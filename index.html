@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12151b">
+<title>VINČA-CORPUS — karta neolitskih figurina Balkana</title>
+<meta name="description" content="Interaktivna karta i katalog neolitskih nalazišta Balkana sa antropomorfnom i zoomorfnom plastikom: vinčanska kultura, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni i Karanovo-Gumelnița, sa slikama predmeta i izvorima.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header id="topbar">
+  <button id="drawer-open" class="iconbtn" aria-label="Filteri i pretraga"
+          aria-controls="sidebar" aria-expanded="false">
+    <span aria-hidden="true">☰</span>
+  </button>
+  <div class="brand">
+    <span class="brand-mark">◈</span>
+    <div>
+      <h1 data-lat>VINČA&#8209;CORPUS</h1>
+      <p>Neolitske figurine Balkana — <em data-lat>Vinča · Starčevo · Lepenski Vir · Butmir · Hamangia · Cucuteni · Karanovo</em></p>
+    </div>
+  </div>
+  <div class="topright">
+    <div class="viewswitch" role="tablist">
+      <button id="tab-map" class="active" role="tab">Karta</button>
+      <button id="tab-gallery" role="tab">Galerija</button>
+      <button id="tab-table" role="tab">Tabele</button>
+      <button id="tab-about" role="tab">Metodologija</button>
+    </div>
+    <div id="pismo" class="viewswitch scriptswitch" data-lat role="group" aria-label="Pismo">
+      <button type="button" data-pismo="cyr" lang="sr-Cyrl" title="Ћирилица">Ћир</button>
+      <button type="button" data-pismo="lat" lang="sr-Latn" title="Latinica">Lat</button>
+    </div>
+  </div>
+</header>
+
+<div id="layout">
+
+  <aside id="sidebar" aria-label="Filteri i pretraga">
+    <div class="drawer-head">
+      <span class="fieldlabel">Filteri</span>
+      <button id="drawer-close" class="iconbtn" aria-label="Zatvori filtere">
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+
+    <div class="panel">
+      <label class="fieldlabel" for="q">Pretraga</label>
+      <input id="q" type="search" placeholder="nalazište, predmet, muzej, literatura…" autocomplete="off">
+      <div id="resultcount" class="resultcount"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Kultura</span>
+        <button class="mini" data-all="culture">sve</button>
+      </div>
+      <div id="f-culture" class="chips"></div>
+    </div>
+
+    <div class="panel">
+      <span class="fieldlabel">Boja markera</span>
+      <div class="segmented" id="colormode">
+        <button data-mode="culture" class="active">po kulturi</button>
+        <button data-mode="nfig">po obimu zbirke</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <span class="fieldlabel">Hronologija (godine p.n.e.)</span>
+      <div class="rangebox">
+        <label class="rangerow">
+          <span>od</span>
+          <input id="r-from" type="range" step="50">
+        </label>
+        <label class="rangerow">
+          <span>do</span>
+          <input id="r-to" type="range" step="50">
+        </label>
+        <div id="rangeout" class="rangeout"></div>
+      </div>
+      <p class="panel-note">Nalazište ulazi u izbor ako se njegovo trajanje makar delimično poklapa sa izabranim opsegom.</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Tip predmeta</span>
+        <button class="mini" data-all="findtype">sve</button>
+      </div>
+      <div id="f-findtype" class="chips"></div>
+      <label class="switchrow">
+        <input id="only-img" type="checkbox">
+        <span>samo nalazišta sa slikom</span>
+      </label>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Tip nalazišta</span>
+        <button class="mini" data-all="sitetype">sve</button>
+      </div>
+      <div id="f-sitetype" class="chips"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Država</span>
+        <button class="mini" data-all="country">sve</button>
+      </div>
+      <div id="f-country" class="chips scrollbox"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Muzej i zbirka</span>
+        <button class="mini" data-all="museum">sve</button>
+      </div>
+      <div id="f-museum" class="chips scrollbox"></div>
+    </div>
+
+    <div class="panel">
+      <span class="fieldlabel">Podloga</span>
+      <select id="basemap">
+        <option value="carto">Tamna (CartoDB)</option>
+        <option value="osm">OpenStreetMap</option>
+        <option value="topo">Topografska (OpenTopoMap)</option>
+        <option value="light">Svetla (CartoDB Positron)</option>
+      </select>
+    </div>
+
+    <div class="panel export">
+      <span class="fieldlabel">Izvoz filtriranog skupa</span>
+      <div class="btnrow" data-lat>
+        <button id="exp-csv">CSV</button>
+        <button id="exp-json">JSON</button>
+        <button id="exp-geojson">GeoJSON</button>
+      </div>
+    </div>
+    <button id="drawer-apply" type="button">Prikaži rezultate</button>
+  </aside>
+  <div id="scrim" hidden></div>
+
+  <main id="stage">
+    <section id="view-map" class="view active">
+      <div id="map"></div>
+      <div id="legend">
+        <button id="legend-toggle" type="button" aria-controls="legend-body" aria-expanded="true">
+          <strong id="legend-title">Legenda — boja markera</strong>
+          <span class="chev" aria-hidden="true"></span>
+        </button>
+        <div id="legend-body">
+          <ul id="legend-list"></ul>
+          <span class="legend-note" id="legend-note"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-gallery" class="view">
+      <div id="gallerywrap"></div>
+    </section>
+
+    <section id="view-table" class="view">
+      <div id="tablewrap"></div>
+    </section>
+
+    <section id="view-about" class="view">
+      <div id="aboutwrap"></div>
+    </section>
+  </main>
+
+  <aside id="detail" aria-live="polite">
+    <button id="detail-close" aria-label="Zatvori">×</button>
+    <div id="detail-body"></div>
+  </aside>
+
+</div>
+
+<div id="lightbox" hidden>
+  <button id="lightbox-close" aria-label="Zatvori sliku">×</button>
+  <figure>
+    <img id="lightbox-img" alt="">
+    <figcaption id="lightbox-cap"></figcaption>
+  </figure>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="js/core.js"></script>
+<script src="js/data-vinca-srbija.js"></script>
+<script src="js/data-vinca-rumunija.js"></script>
+<script src="js/data-vinca-jug.js"></script>
+<script src="js/data-starcevo.js"></script>
+<script src="js/data-lepenski.js"></script>
+<script src="js/data-butmir.js"></script>
+<script src="js/data-hamangia.js"></script>
+<script src="js/data-cucuteni.js"></script>
+<script src="js/data-karanovo.js"></script>
+<script src="js/data-images.js"></script>
+<script src="js/app.js"></script>
+<script src="js/translit.js"></script>
+</body>
+</html>

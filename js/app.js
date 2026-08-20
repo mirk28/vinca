@@ -1,0 +1,950 @@
+(function () {
+  'use strict';
+
+  var DB = window.VINCA;
+  var META = DB.meta;
+  var culOrder = function (c) { return META.cultures[c].order; };
+  var CUL_KEYS = Object.keys(META.cultures).sort(function (a, b) { return culOrder(a) - culOrder(b); });
+
+  var ALL = DB.sites.slice().sort(function (a, b) {
+    return (culOrder(a.culture) - culOrder(b.culture)) ||
+      String(a.country).localeCompare(String(b.country), 'sr') ||
+      a.id.localeCompare(b.id);
+  });
+
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
+
+  /* ====================== SLIKE, LICENCE, PREDMETI ======================
+   * Umesto da se u bazi ponavlja puna adresa, za slobodne slike se čuva samo
+   * naziv fajla na Commons-u; iz njega se grade i adresa slike i adresa
+   * stranice sa podacima o autoru i licenci. Lokalna slika, ako postoji, ima
+   * prednost — tako aplikacija radi i bez interneta.                     */
+
+  function commonsThumb(name, w) {
+    return 'https://commons.wikimedia.org/wiki/Special:FilePath/' +
+      encodeURIComponent(name.replace(/ /g, '_')) + '?width=' + w;
+  }
+  function commonsPage(name) {
+    return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(name.replace(/ /g, '_'));
+  }
+
+  function licenseOf(f) {
+    return META.licenses[f.license] || { label: f.license || 'nenavedena licenca', free: false };
+  }
+
+  function pripremiPredmete(s) {
+    var lista = (s.finds || []).slice();
+
+    // Slike ubačene ručno u img/<id-nalazišta>/ dolaze iz manifesta koji
+    // pravi tools/scan-images.js i dopisuju se na kraj spiska predmeta.
+    (DB.images && DB.images[s.id] ? DB.images[s.id] : []).forEach(function (im, i) {
+      lista.push({
+        fid: s.id + '-loc' + (i + 1),
+        title: im.title || im.file,
+        type: im.type || 'antropomorfna',
+        material: im.material || '',
+        dating: im.dating || '',
+        museum: im.museum || '',
+        inv: im.inv || '',
+        img: im.path,
+        credit: im.credit,
+        license: im.license,
+        srcUrl: im.srcUrl || ''
+      });
+    });
+
+    lista.forEach(function (f) {
+      var lic = licenseOf(f);
+      var lokalna = f.img && f.img.indexOf('img/') === 0 ? f.img : '';
+      f._free = !!lic.free;
+      f._lic = lic;
+      f._puna = lokalna || (lic.free ? (f.img || (f.commons ? commonsThumb(f.commons, 1200) : '')) : '');
+      f._mala = lokalna || (lic.free ? (f.img || (f.commons ? commonsThumb(f.commons, 480) : '')) : '');
+      f._izvor = f.srcUrl || (f.commons ? commonsPage(f.commons) : '');
+      f._site = s;
+    });
+
+    s._finds = lista;
+    s._slike = lista.filter(function (f) { return f._mala; });
+    s._tipovi = lista.map(function (f) { return f.type; });
+    return s;
+  }
+  ALL.forEach(pripremiPredmete);
+
+  function band(n) {
+    for (var i = 0; i < META.nfigBands.length; i++) {
+      if (n <= META.nfigBands[i].max) return META.nfigBands[i];
+    }
+    return META.nfigBands[META.nfigBands.length - 1];
+  }
+
+  /* Godine su u bazi negativni brojevi, jer se samo tako mogu porediti i
+     sortirati; u prikazu se okreću u uobičajen zapis. */
+  function opseg(a, b) { return Math.abs(a) + '–' + Math.abs(b) + '. p.n.e.'; }
+
+  var state = {
+    q: '',
+    culture: new Set(), sitetype: new Set(), findtype: new Set(),
+    country: new Set(), museum: new Set(),
+    from: META.span.from, to: META.span.to,
+    onlyImg: false,
+    colorMode: 'culture',
+    filtered: ALL
+  };
+
+  /* ============================ MAPA ============================ */
+
+  var TILES = {
+    carto: ['https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', '&copy; OpenStreetMap, &copy; CARTO'],
+    light: ['https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', '&copy; OpenStreetMap, &copy; CARTO'],
+    osm: ['https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', '&copy; OpenStreetMap contributors'],
+    topo: ['https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', '&copy; OpenTopoMap (CC-BY-SA)']
+  };
+
+  var map = L.map('map', { worldCopyJump: true, zoomControl: true, minZoom: 3 })
+    .setView([45.0, 24.0], 6);
+
+  var tileLayer = L.tileLayer(TILES.carto[0], { attribution: TILES.carto[1], maxZoom: 18 }).addTo(map);
+
+  $('#basemap').addEventListener('change', function (e) {
+    var t = TILES[e.target.value];
+    map.removeLayer(tileLayer);
+    tileLayer = L.tileLayer(t[0], { attribution: t[1], maxZoom: 18 }).addTo(map);
+  });
+
+  var cluster = L.markerClusterGroup({
+    maxClusterRadius: 40,
+    spiderfyOnMaxZoom: true,
+    showCoverageOnHover: false,
+    disableClusteringAtZoom: 10
+  }).addTo(map);
+
+  function dms(v, isLat) {
+    var hemi = isLat ? (v >= 0 ? 'N' : 'S') : (v >= 0 ? 'E' : 'W');
+    // Zaokruživanje na desetinke sekunde ide pre prenosa, da 0.3° nikad ne
+    // ispadne kao 17'60.0".
+    var total = Math.round(Math.abs(v) * 36000) / 10;
+    var d = Math.floor(total / 3600);
+    var m = Math.floor((total - d * 3600) / 60);
+    var s = total - d * 3600 - m * 60;
+    return d + '°' + String(m).padStart(2, '0') + "'" + s.toFixed(1).padStart(4, '0') + '"' + hemi;
+  }
+  function coordText(s) { return s.lat.toFixed(4) + ', ' + s.lon.toFixed(4); }
+
+  // U režimu „po kulturi" boja nosi kulturu, a šupalj marker označava
+  // nalazište bez ijedne objavljene figurine — tako su obe ose vidljive
+  // istovremeno. Veličina uvek nosi obim zbirke.
+  function pinColor(s) {
+    return state.colorMode === 'nfig' ? band(s.nfig).color : META.cultures[s.culture].color;
+  }
+  function pinSize(s) { return band(s.nfig).size; }
+
+  function pinHtml(s) {
+    var color = pinColor(s);
+    var d = pinSize(s);
+    var hollow = state.colorMode === 'culture' && !s.nfig;
+    var oblik = s.sitetype;
+    // Tel i svetilište su isečeni clip-path-om pa nemaju ivicu koja bi nosila
+    // „šuplji" prikaz; za njih se homonim prazne zbirke označava prozirnom
+    // ispunom uz obojen obris.
+    var isecen = oblik === 'tel' || oblik === 'svetiliste';
+    var style = 'width:' + d + 'px;height:' + d + 'px;';
+    if (!hollow) {
+      style += 'background:' + color + (isecen ? ';outline-color:' + color : '');
+    } else if (isecen) {
+      style += 'background:' + color + '40;outline-color:' + color;
+    } else {
+      style += 'background:transparent;border-color:' + color + ';border-width:3px';
+    }
+    return '<div class="pin ' + oblik + (hollow ? ' hollow' : '') + '" style="' + style + '"></div>';
+  }
+
+  function ikona(s) {
+    var d = pinSize(s);
+    return L.divIcon({ className: '', html: pinHtml(s), iconSize: [d, d], iconAnchor: [d / 2, d / 2] });
+  }
+
+  function markerFor(s) {
+    var cu = META.cultures[s.culture], bd = band(s.nfig);
+    var m = L.marker([s.lat, s.lon], { icon: ikona(s), riseOnHover: true });
+    var prva = s._slike[0];
+
+    m.bindTooltip(
+      (prva ? '<img class="t-thumb" src="' + esc(prva._mala) + '" alt="" loading="lazy">' : '') +
+      '<div class="t-name" data-lat>' + esc(s.name) + '</div>' +
+      '<div class="t-modern" data-lat>' + esc(cu.short) + ' · ' + esc(s.phase) + '</div>' +
+      '<div class="t-meta">' +
+        '<b>' + META.sitetypes[s.sitetype].icon + ' ' + esc(META.sitetypes[s.sitetype].short) + '</b>' +
+        ' · <span style="color:' + cu.color + '">' + esc(cu.label) + '</span><br>' +
+        esc(s.country) + (s.region ? ' — ' + esc(s.region) : '') + '<br>' +
+        'Trajanje: ' + opseg(s.from, s.to) + '<br>' +
+        'Predmeta u katalogu: <b>' + s._finds.length + '</b>' +
+        (s._slike.length ? ' · sa slikom: <b>' + s._slike.length + '</b>' : '') +
+      '</div>' +
+      '<div class="t-coord">' + coordText(s) + '  ·  ' + dms(s.lat, true) + ' ' + dms(s.lon, false) + '</div>' +
+      '<div class="t-badge" style="background:' + bd.color + '22;color:' + bd.color + ';border:1px solid ' + bd.color + '55">' +
+        esc(bd.label) + '</div>' +
+      '<div class="t-cta">klik za opis zbirke, predmete i izvore</div>',
+      { className: 'tip', direction: 'auto', offset: [0, 0], sticky: false }
+    );
+
+    m.on('click', function () { openDetail(s); });
+    m.siteRef = s;
+    return m;
+  }
+
+  var markerIndex = {};
+  ALL.forEach(function (s) { markerIndex[s.id] = markerFor(s); });
+
+  /* ============================ PREDMETI ============================ */
+
+  function findCard(f, klasa) {
+    var ft = META.findtypes[f.type] || { label: f.type, icon: '·' };
+    var slika = f._mala
+      ? '<img src="' + esc(f._mala) + '" alt="' + esc(f.title) + '" loading="lazy">'
+      : '<div class="noimg">' + ft.icon + '</div>';
+    var mere = [f.material, f.h ? f.h + ' cm' : ''].filter(Boolean).join(' · ');
+    return '<div class="' + klasa + '" data-fid="' + esc(f.fid) + '" data-site="' + esc(f._site.id) + '">' +
+      slika +
+      '<div class="fmeta">' +
+        '<div class="ftitle" data-lat>' + esc(f.title) + '</div>' +
+        '<div class="fsub">' + ft.icon + ' ' + esc(ft.label.toLowerCase()) +
+          (mere ? '<br>' + esc(mere) : '') +
+          (f.dating ? '<br><span data-lat>' + esc(f.dating) + '</span>' : '') +
+          (f.museum ? '<br><span data-lat>' + esc(f.museum) + '</span>' : '') +
+          (f.inv ? ' <span data-lat>' + esc(f.inv) + '</span>' : '') + '</div>' +
+        '<div class="flic">' + (f._free
+          ? '<span data-lat>' + esc(f.credit) + ' · ' + esc(f.license) + '</span>'
+          : 'zaštićeno — vidi kod izvora') + '</div>' +
+      '</div></div>';
+  }
+
+  function nadjiPredmet(siteId, fid) {
+    var s = ALL.find(function (x) { return x.id === siteId; });
+    if (!s) return null;
+    return s._finds.find(function (f) { return f.fid === fid; }) || null;
+  }
+
+  /* ============================ LIGHTBOX ============================ */
+
+  function otvoriSliku(f) {
+    if (!f) return;
+    var ft = META.findtypes[f.type] || { label: f.type };
+    var mere = [f.material, f.h ? 'visina ' + f.h + ' cm' : ''].filter(Boolean).join(' · ');
+    $('#lightbox-img').src = f._puna || '';
+    $('#lightbox-img').alt = f.title;
+    $('#lightbox-img').style.display = f._puna ? '' : 'none';
+    $('#lightbox-cap').innerHTML =
+      '<strong data-lat>' + esc(f.title) + '</strong><br>' +
+      esc(ft.label) + (mere ? ' · ' + esc(mere) : '') +
+      (f.dating ? ' · <span data-lat>' + esc(f.dating) + '</span>' : '') + '<br>' +
+      '<span data-lat>' + esc(f._site.name) + '</span>, ' + esc(f._site.country) +
+      (f.museum ? ' · <span data-lat>' + esc(f.museum) + '</span>' : '') +
+      (f.inv ? ' <span data-lat>' + esc(f.inv) + '</span>' : '') + '<br>' +
+      'Foto: <span data-lat>' + esc(f.credit) + '</span> · licenca <span data-lat>' + esc(f.license) + '</span>' +
+      (f._izvor ? ' · <a href="' + esc(f._izvor) + '" target="_blank" rel="noopener">stranica izvora</a>' : '');
+    $('#lightbox').hidden = false;
+  }
+  function zatvoriSliku() { $('#lightbox').hidden = true; $('#lightbox-img').src = ''; }
+
+  $('#lightbox-close').addEventListener('click', zatvoriSliku);
+  $('#lightbox').addEventListener('click', function (e) {
+    if (e.target === $('#lightbox') || e.target.tagName === 'FIGURE') zatvoriSliku();
+  });
+
+  /* ============================ DETALJ ============================ */
+
+  function openDetail(s) {
+    var cu = META.cultures[s.culture], st = META.sitetypes[s.sitetype], bd = band(s.nfig);
+    var wikiQ = encodeURIComponent(s.name.replace(/\s*\(.*?\)\s*/g, '').split('—')[0].trim());
+    var html =
+      '<span class="d-culture" data-lat style="color:' + cu.color + ';border-color:' + cu.color + '66">' +
+        esc(cu.short) + ' · ' + esc(s.phase) + '</span>' +
+      '<h2 data-lat>' + esc(s.name) + '</h2>' +
+      (s.local ? '<div class="d-local" data-lat>' + esc(s.local) + '</div>' : '') +
+      '<div class="d-badges">' +
+        '<span class="d-badge" style="background:' + cu.color + '22;color:' + cu.color + ';border:1px solid ' + cu.color + '55">' + esc(cu.label) + '</span>' +
+        '<span class="d-badge" style="background:' + bd.color + '22;color:' + bd.color + ';border:1px solid ' + bd.color + '55">' + esc(bd.label) + '</span>' +
+        '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(st.short) + '</span>' +
+        '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(META.conf[s.conf].label) + '</span>' +
+      '</div>' +
+      '<dl class="d-grid">' +
+        '<dt>Kultura i faza</dt><dd>' + esc(cu.label) + '<br><span data-lat style="color:var(--fg-dim)">' + esc(s.phase) + '</span></dd>' +
+        '<dt>Trajanje</dt><dd>' + opseg(s.from, s.to) + '</dd>' +
+        '<dt>Tip nalazišta</dt><dd>' + st.icon + ' ' + esc(st.label) + '</dd>' +
+        '<dt>Lokacija</dt><dd>' + esc(s.country) + (s.region ? '<br><span style="color:var(--fg-dim)">' + esc(s.region) + '</span>' : '') + '</dd>' +
+        '<dt>Koordinate</dt><dd class="d-coord">' + coordText(s) + '<br>' + dms(s.lat, true) + ' &nbsp; ' + dms(s.lon, false) + '</dd>' +
+        '<dt>Iskopavanja</dt><dd data-lat>' + esc(s.digs) + '</dd>' +
+        '<dt>Građa se čuva</dt><dd data-lat>' + esc(s.museum.join('; ')) + '</dd>' +
+        '<dt>Obim zbirke</dt><dd>' + (s.nfig ? '<b>' + s.nfig + '</b> figurina (približno, po objavljenoj građi)' : '<em style="color:var(--fg-dim)">broj nije objavljen</em>') + '</dd>' +
+      '</dl>' +
+      '<div class="d-section-title">Zbirka figurina i kontekst nalaza</div>' +
+      '<p class="d-desc">' + esc(s.desc) + '</p>' +
+      (s._finds.length
+        ? '<div class="d-section-title">Predmeti u katalogu (' + s._finds.length + ')</div>' +
+          '<div class="finds">' + s._finds.map(function (f) { return findCard(f, 'find'); }).join('') + '</div>'
+        : '') +
+      '<div class="d-section-title">Izvori i literatura</div>' +
+      '<ul class="d-src" data-lat>' + s.src.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
+      '<div class="d-links">' +
+        '<a href="https://www.openstreetmap.org/?mlat=' + s.lat + '&mlon=' + s.lon + '#map=13/' + s.lat + '/' + s.lon + '" target="_blank" rel="noopener" data-lat>OpenStreetMap</a>' +
+        '<a href="https://www.google.com/maps/search/?api=1&query=' + s.lat + ',' + s.lon + '" target="_blank" rel="noopener" data-lat>Google Maps</a>' +
+        (s.wiki
+          ? '<a href="' + esc(s.wiki) + '" target="_blank" rel="noopener">Vikipedija</a>'
+          : '<a href="https://sr.wikipedia.org/w/index.php?search=' + wikiQ + '" target="_blank" rel="noopener">Vikipedija</a>') +
+      '</div>';
+
+    $('#detail-body').innerHTML = html;
+    $('#detail').classList.add('open');
+  }
+
+  $('#detail-close').addEventListener('click', function () { $('#detail').classList.remove('open'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!$('#lightbox').hidden) { zatvoriSliku(); return; }
+    $('#detail').classList.remove('open');
+  });
+  $('#detail-body').addEventListener('click', function (e) {
+    var k = e.target.closest('.find');
+    if (k) otvoriSliku(nadjiPredmet(k.dataset.site, k.dataset.fid));
+  });
+
+  /* ============================ FILTERI ============================ */
+
+  function facet(key) {
+    var counts = {};
+    ALL.forEach(function (s) { counts[s[key]] = (counts[s[key]] || 0) + 1; });
+    return counts;
+  }
+  // Muzeji i tipovi predmeta su višestruki po nalazištu, pa se ne mogu
+  // prebrojati kao obično polje.
+  function facetList(fn) {
+    var counts = {};
+    ALL.forEach(function (s) {
+      var vidjeno = {};
+      fn(s).forEach(function (v) {
+        if (!v || vidjeno[v]) return;
+        vidjeno[v] = 1;
+        counts[v] = (counts[v] || 0) + 1;
+      });
+    });
+    return counts;
+  }
+
+  function buildChips(containerId, key, entries) {
+    var el = $(containerId);
+    el.innerHTML = entries.map(function (e) {
+      return '<span class="chip" data-key="' + key + '" data-val="' + esc(e.val) + '"' +
+        (e.lat ? ' data-lat' : '') + '>' +
+        (e.color ? '<span class="dot" style="background:' + e.color + '"></span>' : '') +
+        esc(e.label) + ' <span class="n">' + e.n + '</span></span>';
+    }).join('');
+    el.addEventListener('click', function (ev) {
+      var chip = ev.target.closest('.chip');
+      if (!chip) return;
+      var v = chip.dataset.val, set = state[key];
+      if (set.has(v)) set.delete(v); else set.add(v);
+      chip.classList.toggle('on');
+      apply();
+    });
+  }
+
+  var culCounts = facet('culture'), stCounts = facet('sitetype'), ctryCounts = facet('country');
+  var ftCounts = facetList(function (s) { return s._tipovi; });
+  var muCounts = facetList(function (s) { return s.museum; });
+
+  buildChips('#f-culture', 'culture', CUL_KEYS.map(function (k) {
+    return { val: k, label: META.cultures[k].short, n: culCounts[k] || 0,
+             color: META.cultures[k].color, lat: true };
+  }));
+  buildChips('#f-sitetype', 'sitetype', Object.keys(META.sitetypes).map(function (k) {
+    return { val: k, label: META.sitetypes[k].icon + ' ' + META.sitetypes[k].short, n: stCounts[k] || 0 };
+  }).filter(function (e) { return e.n; }));
+  buildChips('#f-findtype', 'findtype', Object.keys(META.findtypes).map(function (k) {
+    return { val: k, label: META.findtypes[k].icon + ' ' + k.replace(/-/g, ' '), n: ftCounts[k] || 0 };
+  }).filter(function (e) { return e.n; }));
+  buildChips('#f-country', 'country', Object.keys(ctryCounts).sort(function (a, b) {
+    return a.localeCompare(b, 'sr');
+  }).map(function (k) {
+    return { val: k, label: k, n: ctryCounts[k] };
+  }));
+  buildChips('#f-museum', 'museum', Object.keys(muCounts).sort(function (a, b) {
+    return (muCounts[b] - muCounts[a]) || a.localeCompare(b, 'sr');
+  }).map(function (k) {
+    return { val: k, label: k, n: muCounts[k], lat: true };
+  }));
+
+  document.querySelectorAll('.mini[data-all]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var key = b.dataset.all;
+      state[key].clear();
+      document.querySelectorAll('.chip[data-key="' + key + '"]').forEach(function (c) { c.classList.remove('on'); });
+      apply();
+    });
+  });
+
+  /* Hronologija: dva klizača umesto jednog dvostrukog, jer dvostruki na dodir
+     traži pogađanje koju od dve ručke si uhvatio. Vrednosti su negativne
+     godine, pa je „od" uvek manji broj. */
+  var rFrom = $('#r-from'), rTo = $('#r-to');
+  [rFrom, rTo].forEach(function (r) {
+    r.min = META.span.from; r.max = META.span.to;
+  });
+  rFrom.value = META.span.from; rTo.value = META.span.to;
+
+  function ispisiOpseg() {
+    $('#rangeout').textContent = state.from === META.span.from && state.to === META.span.to
+      ? 'ceo obuhvat: ' + opseg(state.from, state.to)
+      : opseg(state.from, state.to);
+  }
+  function hronologija() {
+    var a = Number(rFrom.value), b = Number(rTo.value);
+    if (a > b) { if (this === rFrom) { b = a; rTo.value = b; } else { a = b; rFrom.value = a; } }
+    state.from = a; state.to = b;
+    ispisiOpseg();
+    apply();
+  }
+  rFrom.addEventListener('input', hronologija);
+  rTo.addEventListener('input', hronologija);
+
+  $('#only-img').addEventListener('change', function (e) {
+    state.onlyImg = e.target.checked;
+    apply();
+  });
+
+  var qEl = $('#q'), qTimer;
+  qEl.addEventListener('input', function () {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(function () {
+      // Baza je pisana latinicom, pa se ćirilični upit prevodi pre poređenja —
+      // inače pretraga ne bi radila u ćiriličnom prikazu.
+      var q = qEl.value.trim();
+      if (window.VINCA_PISMO) q = window.VINCA_PISMO.uLatinicu(q);
+      state.q = q.toLowerCase();
+      apply();
+    }, 160);
+  });
+
+  function matches(s) {
+    if (state.culture.size && !state.culture.has(s.culture)) return false;
+    if (state.sitetype.size && !state.sitetype.has(s.sitetype)) return false;
+    if (state.country.size && !state.country.has(s.country)) return false;
+    if (state.museum.size && !s.museum.some(function (m) { return state.museum.has(m); })) return false;
+    if (state.findtype.size && !s._tipovi.some(function (t) { return state.findtype.has(t); })) return false;
+    // Poklapanje opsega, ne obuhvatanje: nalazište koje traje 5400–4500 mora
+    // izaći i kad je izabrano 5000–4900.
+    if (s.to < state.from || s.from > state.to) return false;
+    if (state.onlyImg && !s._slike.length) return false;
+    if (state.q) {
+      var hay = [s.name, s.local, s.phase, s.country, s.region, s.desc, s.digs,
+                 META.cultures[s.culture].label, META.sitetypes[s.sitetype].label,
+                 s.museum.join(' '), s.src.join(' '),
+                 s._finds.map(function (f) {
+                   return [f.title, f.material, f.museum, f.inv, f.dating].join(' ');
+                 }).join(' ')].join(' ').toLowerCase();
+      if (hay.indexOf(state.q) === -1) return false;
+    }
+    return true;
+  }
+
+  function apply() {
+    state.filtered = ALL.filter(matches);
+    cluster.clearLayers();
+    cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
+    var predmeta = state.filtered.reduce(function (n, s) { return n + s._finds.length; }, 0);
+    var slika = state.filtered.reduce(function (n, s) { return n + s._slike.length; }, 0);
+    $('#resultcount').innerHTML = '<b>' + state.filtered.length + '</b> / ' + ALL.length +
+      ' nalazišta &nbsp;·&nbsp; <b>' + predmeta + '</b> predmeta &nbsp;·&nbsp; <b>' + slika + '</b> slika';
+    // Dno fioke na telefonu: brojač je na vrhu, van vidokruga posle biranja
+    // filtera, pa se ponavlja na dugmetu kojim se fioka zatvara.
+    $('#drawer-apply').innerHTML = 'Prikaži <b>' + state.filtered.length + '</b> nalazišta';
+    renderTable();
+    renderGallery();
+  }
+
+  /* ============================ GALERIJA ============================ */
+
+  function renderGallery() {
+    var predmeti = [];
+    state.filtered.forEach(function (s) {
+      s._finds.forEach(function (f) { predmeti.push(f); });
+    });
+    predmeti.sort(function (a, b) {
+      // Slike prvo, pa po kulturi i nalazištu — inače bi kartice bez slike
+      // razbile mrežu na početku.
+      return (b._mala ? 1 : 0) - (a._mala ? 1 : 0) ||
+        culOrder(a._site.culture) - culOrder(b._site.culture) ||
+        a._site.name.localeCompare(b._site.name, 'sr') ||
+        String(a.fid).localeCompare(String(b.fid));
+    });
+
+    var saSlikom = predmeti.filter(function (f) { return f._mala; }).length;
+    var html = '<div class="gal-head"><h1>Galerija predmeta</h1>' +
+      '<span class="count">' + predmeti.length + ' predmeta · ' + saSlikom + ' sa slikom</span></div>' +
+      '<p class="gal-note">Prikazani su svi predmeti iz trenutno filtriranog skupa nalazišta. ' +
+      'Klik otvara sliku u punoj veličini, sa autorom, licencom i vezom ka stranici izvora. ' +
+      'Kartice bez slike su predmeti čija fotografija nije dostupna pod slobodnom licencom — ' +
+      'za njih stoji uputstvo i veza ka izvoru. Filter „samo nalazišta sa slikom" u levoj traci ' +
+      'uklanja nalazišta bez ijedne slobodne fotografije.</p>';
+
+    if (!predmeti.length) {
+      html += '<p style="color:var(--fg-dim);padding:24px 0">Nijedan predmet ne odgovara filterima.</p>';
+      $('#gallerywrap').innerHTML = html;
+      return;
+    }
+
+    html += '<div class="gal-grid">' + predmeti.map(function (f) {
+      var cu = META.cultures[f._site.culture];
+      var ft = META.findtypes[f.type] || { label: f.type, icon: '·' };
+      var mere = [f.material, f.h ? f.h + ' cm' : ''].filter(Boolean).join(' · ');
+      return '<div class="gal-card" data-fid="' + esc(f.fid) + '" data-site="' + esc(f._site.id) + '">' +
+        (f._mala
+          ? '<img src="' + esc(f._mala) + '" alt="' + esc(f.title) + '" loading="lazy">'
+          : '<div class="noimg"><span>' + ft.icon + '</span><span>bez slobodne slike</span></div>') +
+        '<div class="gal-body">' +
+          '<h3 data-lat>' + esc(f.title) + '</h3>' +
+          '<div class="site" data-lat>' + esc(f._site.name) + '</div>' +
+          '<div class="meta">' + ft.icon + ' ' + esc(ft.label) +
+            (mere ? '<br>' + esc(mere) : '') +
+            (f.dating ? '<br><span data-lat>' + esc(f.dating) + '</span>' : '') +
+            (f.museum ? '<br><span data-lat>' + esc(f.museum) + '</span>' : '') + '</div>' +
+          '<span class="gal-tag" style="background:' + cu.color + '22;color:' + cu.color + '">' + esc(cu.short) + '</span>' +
+          '<div class="lic">' + (f._free
+            ? 'foto: <span data-lat>' + esc(f.credit) + '</span> · <span data-lat>' + esc(f.license) + '</span>'
+            : 'fotografija zaštićena — vidi kod izvora') + '</div>' +
+        '</div></div>';
+    }).join('') + '</div>';
+
+    $('#gallerywrap').innerHTML = html;
+    $('#gallerywrap').querySelectorAll('.gal-card').forEach(function (k) {
+      k.addEventListener('click', function () {
+        var f = nadjiPredmet(k.dataset.site, k.dataset.fid);
+        if (!f) return;
+        if (f._puna) otvoriSliku(f);
+        else openDetail(f._site);
+      });
+    });
+  }
+
+  /* ============================ TABELE ============================ */
+
+  var sortKey = 'name', sortDir = 1;
+
+  function renderTable() {
+    var byCul = {};
+    state.filtered.forEach(function (s) {
+      (byCul[s.culture] = byCul[s.culture] || {});
+      (byCul[s.culture][s.country] = byCul[s.culture][s.country] || []).push(s);
+    });
+
+    var html = '';
+    CUL_KEYS.forEach(function (c) {
+      if (!byCul[c]) return;
+      var cu = META.cultures[c];
+      var zemlje = Object.keys(byCul[c]).sort(function (a, b) { return a.localeCompare(b, 'sr'); });
+      var ukupno = zemlje.reduce(function (n, z) { return n + byCul[c][z].length; }, 0);
+
+      html += '<div class="cul-head" style="border-color:' + cu.color + '">' +
+        '<h1 style="color:' + cu.color + '">' + esc(cu.label) + '</h1>' +
+        '<span class="count">' + ukupno + ' nalazišta · ' + esc(cu.span) + ' · ' + esc(cu.note) + '</span>' +
+        '<p class="cul-intro">' + esc(cu.intro) + '</p></div>';
+
+      zemlje.forEach(function (z) {
+        var rows = byCul[c][z].slice().sort(function (a, b) {
+          if (sortKey === 'lat') return (a.lat - b.lat) * sortDir;
+          if (sortKey === 'nfig') return (a.nfig - b.nfig) * sortDir;
+          if (sortKey === 'from') return (a.from - b.from) * sortDir;
+          return String(a[sortKey] || '').localeCompare(String(b[sortKey] || ''), 'sr') * sortDir;
+        });
+
+        html += '<div class="ctry-block">' +
+          '<div class="ctry-head"><span class="bar" style="background:' + cu.color + '"></span>' +
+          '<h2>' + esc(z) + '</h2>' +
+          '<span class="count">' + rows.length + ' nalazišta</span></div>' +
+          '<table class="db"><thead><tr>' +
+            '<th data-sort="name">Nalazište</th>' +
+            '<th data-sort="phase">Faza</th>' +
+            '<th data-sort="from">Trajanje</th>' +
+            '<th data-sort="sitetype">Tip</th>' +
+            '<th data-sort="region">Oblast</th>' +
+            '<th data-sort="lat">Koordinate</th>' +
+            '<th data-sort="nfig">Figurina</th>' +
+            '<th data-sort="desc">Zbirka i muzej</th>' +
+          '</tr></thead><tbody>';
+
+        rows.forEach(function (s) {
+          var bd = band(s.nfig), st = META.sitetypes[s.sitetype];
+          html += '<tr data-id="' + s.id + '">' +
+            '<td class="nm" data-lat>' + esc(s.name) +
+              (s.local && s.local !== s.name ? '<br><span style="color:var(--fg-dim);font-weight:400">' + esc(s.local) + '</span>' : '') + '</td>' +
+            '<td data-label="Faza" data-lat>' + esc(s.phase) + '</td>' +
+            '<td data-label="Trajanje">' + opseg(s.from, s.to) + '</td>' +
+            '<td data-label="Tip">' + st.icon + ' ' + esc(st.short) + '</td>' +
+            '<td data-label="Oblast">' + esc(s.region) + '</td>' +
+            '<td class="co" data-label="Koordinate">' + coordText(s) + '</td>' +
+            '<td data-label="Figurina"><span class="tag" style="background:' + bd.color + '22;color:' + bd.color + '">' +
+              (s.nfig ? s.nfig : '—') + '</span>' +
+              (s._finds.length ? '<br><span style="color:var(--fg-dim)">' + s._finds.length + ' u katalogu</span>' : '') + '</td>' +
+            '<td class="ds" data-label="Zbirka">' +
+              esc(s.desc.length > 210 ? s.desc.slice(0, 210).replace(/\s\S*$/, '') + '…' : s.desc) +
+              '<br><span data-lat style="color:#67707e">' + esc(s.museum.join('; ')) + '</span></td>' +
+          '</tr>';
+        });
+        html += '</tbody></table></div>';
+      });
+    });
+
+    if (!html) html = '<p style="color:var(--fg-dim);padding:40px 0">Nijedno nalazište ne odgovara filterima.</p>';
+    $('#tablewrap').innerHTML = html;
+
+    $('#tablewrap').querySelectorAll('th[data-sort]').forEach(function (th) {
+      th.addEventListener('click', function () {
+        var k = th.dataset.sort;
+        if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }
+        renderTable();
+      });
+    });
+    $('#tablewrap').querySelectorAll('tr[data-id]').forEach(function (tr) {
+      tr.addEventListener('click', function () {
+        openDetail(ALL.find(function (x) { return x.id === tr.dataset.id; }));
+      });
+    });
+  }
+
+  /* ============================ METODOLOGIJA ============================ */
+
+  function renderAbout() {
+    var n = ALL.length;
+    var byCul = facet('culture'), byType = facet('sitetype');
+    var predmeta = ALL.reduce(function (a, s) { return a + s._finds.length; }, 0);
+    var slika = ALL.reduce(function (a, s) { return a + s._slike.length; }, 0);
+    var figurina = ALL.reduce(function (a, s) { return a + s.nfig; }, 0);
+    var drzave = new Set();
+    ALL.forEach(function (s) { s.country.split('/').forEach(function (c) { drzave.add(c.trim()); }); });
+    var muzeja = Object.keys(muCounts).length;
+    var bezSlike = ALL.filter(function (s) { return !s._slike.length; }).length;
+
+    $('#aboutwrap').innerHTML =
+      '<h2>Obim, metod i granice ovog kataloga</h2>' +
+      '<div class="statgrid">' +
+        '<div class="stat"><div class="v">' + n + '</div><div class="k">nalazišta</div></div>' +
+        '<div class="stat"><div class="v">' + predmeta + '</div><div class="k">predmeta u katalogu</div></div>' +
+        '<div class="stat"><div class="v">' + slika + '</div><div class="k">slika u galeriji</div></div>' +
+        '<div class="stat"><div class="v">' + figurina.toLocaleString('sr-RS') + '</div><div class="k">objavljenih figurina ukupno</div></div>' +
+        '<div class="stat"><div class="v">' + drzave.size + '</div><div class="k">država i teritorija</div></div>' +
+        '<div class="stat"><div class="v">' + muzeja + '</div><div class="k">muzeja i zbirki</div></div>' +
+        CUL_KEYS.map(function (k) {
+          var cu = META.cultures[k];
+          return '<div class="stat"><div class="v" style="color:' + cu.color + '">' + (byCul[k] || 0) +
+            '</div><div class="k">' + esc(cu.stat) + '</div></div>';
+        }).join('') +
+        '<div class="stat"><div class="v">' + (byType.tel || 0) + '</div><div class="k">telova</div></div>' +
+        '<div class="stat"><div class="v">' + (byType.nekropola || 0) + '</div><div class="k">nekropola</div></div>' +
+      '</div>' +
+
+      '<div class="callout"><strong>Šta je ovde jedinica zapisa.</strong> Jedan zapis je jedno <em>nalazište</em>, ' +
+      'a pojedinačni predmeti stoje unutar njega. Razlog je praktičan i on određuje ceo katalog: figurina iz ' +
+      'evropskog neolita ima na desetine hiljada, a fotografija pod slobodnom licencom ima nekoliko stotina. ' +
+      'Da je predmet bio jedinica zapisa, karta bi prikazivala ne rasprostiranje plastike nego rasprostiranje ' +
+      'fotografa. Zato nalazište ulazi u bazu sa opisom zbirke, brojem objavljenih figurina i literaturom i bez ' +
+      'ijedne slike — trenutno ih je takvih ' + bezSlike + ' od ' + n + '.</div>' +
+
+      '<h2>Sedam kultura i zašto stoje zajedno</h2>' +
+      '<p>Katalog je zamišljen oko <strong>vinčanske kulture</strong>, ali vinčanska plastika se ne može čitati sama. ' +
+      'Ono što je na njoj posebno vidi se jedino u poređenju: da figurina stoji u kući a ne u grobu, vidi se prema ' +
+      'Hamangiji, gde stoji u grobu; da je od pečene zemlje, vidi se prema Lepenskom Viru, gde je od peščara; da je ' +
+      'brojna, vidi se prema Starčevu, gde je nema skoro nikako; da je ornament urezan a ne slikan, vidi se prema ' +
+      'Cucuteniju. Zato su u bazi i njeni prethodnici, susedi i naslednici, svaki sa sopstvenom bojom na karti.</p>' +
+      '<table class="meta"><thead><tr><th>Kultura</th><th>Trajanje</th><th>Nalazišta</th><th>Prostor</th></tr></thead><tbody>' +
+        CUL_KEYS.map(function (k) {
+          var cu = META.cultures[k];
+          return '<tr><td><strong style="color:' + cu.color + '">' + esc(cu.short) + '</strong> — ' + esc(cu.label) +
+            '</td><td>' + esc(cu.span) + '</td><td>' + (byCul[k] || 0) + '</td><td style="color:var(--fg-dim)">' +
+            esc(cu.note.split(' · ')[1] || '') + '</td></tr>';
+        }).join('') +
+      '</tbody></table>' +
+      '<ul>' + CUL_KEYS.map(function (k) {
+        var cu = META.cultures[k];
+        return '<li><strong style="color:' + cu.color + '">' + esc(cu.label) + ' (' + (byCul[k] || 0) + ')</strong>. ' + cu.desc + '</li>';
+      }).join('') + '</ul>' +
+
+      '<h2>Odakle koordinate</h2>' +
+      '<p>Koordinate nisu merene na terenu. Za nalazišta koja imaju uređen prostor ili obeleženo zaštićeno ' +
+      'područje — Vinča-Belo Brdo, Lepenski Vir, Pločnik, Butmir, Karanovo — tačka je uzeta sa same lokacije i ' +
+      'nosi oznaku <em>ubikacija sigurna</em>. Za nalazišta poznata samo po imenu sela i položaja iz literature ' +
+      'tačka je centar tog položaja: <em>ubikacija približna</em>. Za nekoliko nalazišta koja su uništena ' +
+      'melioracijom, gradnjom ili podizanjem nivoa vode posle izgradnje hidroelektrana ostaje samo opisna ' +
+      'lokalizacija iz izveštaja o iskopavanju: <em>ubikacija pretpostavljena</em>.</p>' +
+      '<div class="callout"><strong>Đerdap je poseban slučaj.</strong> Izgradnjom Hidroelektrane Đerdap I 1969–1972. ' +
+      'nivo Dunava podignut je toliko da je većina lepenskih naselja potopljena. Samo naselje Lepenski Vir je ' +
+      'premešteno 30 metara uzbrdo i danas stoji na novoj koti; Vlasac, Padina i Hajdučka Vodenica su pod vodom. ' +
+      'Koordinate u ovoj bazi upućuju na izvorni položaj po iskopavačkim planovima, a ne na današnju obalu.</div>' +
+
+      '<h2>Datovanje i njegove granice</h2>' +
+      '<p>Polja <code>od</code> i <code>do</code> daju okvir trajanja <em>nalazišta</em>, ne pojedinačnog predmeta, ' +
+      'i izražena su u kalibrovanim godinama pre naše ere. Za nalazišta sa objavljenim nizom radiokarbonskih datuma ' +
+      '(Vinča-Belo Brdo, Lepenski Vir, Okolište, Uivar) okvir prati te datume. Za nalazišta datovana samo tipološki, ' +
+      'po keramici, okvir je okvir odgovarajuće faze — što znači da je širi nego što bi stvarno trajanje bilo.</p>' +
+      '<div class="callout"><strong>Zašto se datumi u literaturi razlikuju za vekove.</strong> Stariji radovi, ' +
+      'uključujući Vasićeve i Garašaninove, koriste nekalibrovane radiokarbonske godine ili čisto tipološko ' +
+      'datovanje po egejskim paralelama, i vinčansku kulturu redovno spuštaju do 3000. p.n.e. Kalibracija ' +
+      'radiokarbonske skale, sprovedena šezdesetih i sedamdesetih godina, pomerila je ceo evropski neolit ' +
+      'nazad za oko hiljadu godina — i tim je oborena i osnovna pretpostavka starije škole, da balkanski neolit ' +
+      'zavisi od Egeje i Anatolije. Ovaj katalog dosledno koristi kalibrovane datume, pa se brojevi neće poklapati ' +
+      'sa onima iz literature pre 1980.</div>' +
+
+      '<h2>Tipologija predmeta</h2>' +
+      '<p>Podela na tipove je namerno gruba, jer se detaljne tipologije razlikuju od kulture do kulture i od ' +
+      'istraživača do istraživača. Ono što se u ovoj bazi razdvaja jesu vrste predmeta koje se u literaturi ' +
+      'razlikuju bez spora:</p><ul>' +
+        Object.keys(META.findtypes).map(function (k) {
+          return '<li><strong>' + META.findtypes[k].icon + ' ' + esc(META.findtypes[k].label) + '</strong>' +
+            (ftCounts[k] ? ' — na ' + ftCounts[k] + ' nalazišta u bazi' : '') + '</li>';
+        }).join('') +
+      '</ul>' +
+      '<div class="callout"><strong>Šta „figurina" ovde nije.</strong> U broj objavljenih figurina po nalazištu ' +
+      'nisu ušli tegovi za razboj, kalemovi, prosti konusi i fragmenti neodređene namene, iako se u starijim ' +
+      'izveštajima često vode zajedno sa plastikom. Ušli su fragmenti figurina koje su izdavači objavili kao ' +
+      'takve — što je važno jer je većina neolitske plastike nađena polomljena, i to je verovatno bilo namerno.</div>' +
+
+      '<h2>Slike, autori i licence</h2>' +
+      '<p>Pravilo je jedno i proverava se automatski pri svakoj izmeni baze: <strong>nijedna slika bez navedenog ' +
+      'autora i licence</strong>. Alat <code>tools/build-report.js</code> prekida rad ako predmet ima sliku a nema ' +
+      'polja <code>credit</code> i <code>license</code>, ili ako licenca nije jedna od popisanih. Slike stižu iz ' +
+      'tri kanala:</p><ul>' +
+        '<li><strong>Slobodne slike sa Wikimedia Commons-a i drugih otvorenih arhiva.</strong> U bazi se čuva samo ' +
+        'naziv fajla, a aplikacija iz njega gradi i adresu slike i adresu stranice na kojoj stoje puni podaci o ' +
+        'autoru i licenci. Klik na sliku u galeriji vodi upravo tamo.</li>' +
+        '<li><strong>Lokalne slike koje dodaje korisnik.</strong> Fajlovi se ubace u <code>img/&lt;id-nalazišta&gt;/</code>, ' +
+        'autor i licenca se upišu u <code>IZVORI.txt</code> u istom folderu, i pokrene se <code>npm run images</code>. ' +
+        'Lokalna slika ima prednost nad daljinskom, pa aplikacija tako radi i bez interneta.</li>' +
+        '<li><strong>Samo veza ka izvoru.</strong> Za predmete čija je fotografija pod punom autorskopravnom ' +
+        'zaštitom — a to je većina muzejskih fotografija — kartica u galeriji ostaje, ali bez slike: nosi opis, ' +
+        'mere, inventarski broj i vezu ka muzejskoj stranici. Njih se ne izostavlja, jer bi baza inače prikazivala ' +
+        'samo ono što je slučajno slobodno.</li>' +
+      '</ul>' +
+      '<div class="callout"><strong>Napomena o muzejskim fotografijama.</strong> Da je predmet star sedam hiljada ' +
+      'godina ne znači da je fotografija tog predmeta slobodna. Predmet je javno dobro, fotografija je delo sa ' +
+      'sopstvenim autorom i sopstvenim rokom zaštite. Zato ovde nema ni jedne muzejske fotografije preuzete bez ' +
+      'osnova, a tamo gde slobodne slike nema, stoji veza ka izvoru — što je i jedini ispravan način da katalog ' +
+      'bude obuhvatan a da ne prisvaja tuđe.</div>' +
+
+      '<h2>Sistematske greške koje ovaj katalog izbegava</h2><ol>' +
+        '<li><strong>Karta figurina nije karta rasprostiranja.</strong> Gustina tačaka na ovoj karti pre svega ' +
+        'pokazuje gde se kopalo. Podunavlje i Pomoravlje su gusti zato što su tu bili instituti i velike ' +
+        'zaštitne kampanje pred izgradnju hidroelektrana i puteva; belina u zapadnoj Srbiji i unutrašnjosti ' +
+        'Bosne najvećim delom znači da tamo nije bilo sistematskog rekognosciranja, ne da tamo nije bilo ljudi.</li>' +
+        '<li><strong>„Boginja majka" kao gotov odgovor.</strong> Tumačenje svake ženske figurine kao ' +
+        'predstave boginje plodnosti, koje su u XX veku raširili Gimbutas i Gelb, danas se u struci ne prihvata ' +
+        'kao opšte objašnjenje. Protivnalazi su konkretni: znatan deo vinčanske plastike je bespolan ili muški, ' +
+        'nalazi se u smeću i u zapunama kuća a ne na oltarima, i namerno je lomljen. Ovaj katalog beleži šta je ' +
+        'nađeno i gde, a ne šta je predmet značio.</li>' +
+        '<li><strong>Vinčansko pismo.</strong> Urezani znaci sa Turdaša, Tărtărije i Gradešnice postoje i ' +
+        'zabeleženi su u bazi kao predmeti tipa <em>pločica sa znacima</em>. Ono što ne postoji jeste dokaz da su ' +
+        'oni pismo: nema ponovljenih nizova dovoljne dužine, nema dvojezičnih tekstova, a broj različitih znakova ' +
+        'ne odgovara ni slogovnom ni azbučnom sistemu. Tvrdnja da su starije od klinastog pisma zasniva se na ' +
+        'tačnom datovanju i pogrešnoj pretpostavci — da je znak isto što i pismo.</li>' +
+        '<li><strong>Tărtărijske pločice i njihova stratigrafija.</strong> Najcitiraniji predmet ovog kruga ' +
+        'istovremeno je i najproblematičniji: pločice je 1961. objavio N. Vlassa, ali položaj nalaza nije ' +
+        'dokumentovan fotografijom niti planom, a nađene su zajedno sa predmetima različitog datovanja. ' +
+        'Zbirka je zabeležena, sa izričitom napomenom o tome, jer je izostavljanje ne bi učinilo manje citiranom.</li>' +
+        '<li><strong>Brojevi iz starijih izveštaja.</strong> Broj figurina po nalazištu nije uporediv između ' +
+        'kampanja: Vasić je početkom XX veka beležio celu plastiku zajedno sa tegovima i kalemovima, dok savremene ' +
+        'objave razdvajaju kategorije. Zato je polje o obimu zbirke <em>približno</em> i služi poređenju veličine, ' +
+        'ne prebrojavanju.</li>' +
+        '<li><strong>Pripisivanje kulturi na osnovu jednog fragmenta.</strong> Nalazište sa tri fragmenta ' +
+        'vinčanske keramike nije vinčansko naselje. Tamo gde je pripadnost sporna, to stoji u opisu zbirke, a ne ' +
+        'ćuti se radi urednije karte.</li>' +
+      '</ol>' +
+
+      '<h2>Literatura koja stoji ispod cele baze</h2>' +
+      '<p>Uz izvore navedene kod svakog nalazišta, ovo su radovi na kojima počiva podela na kulture, hronologija i ' +
+      'tipologija:</p><ul>' +
+        '<li><strong>M. Vasić, <em>Preistoriska Vinča</em> I–IV</strong> (1932–1936) — osnovna objava Belog Brda i ' +
+        'do danas najveći korpus vinčanske plastike na jednom mestu.</li>' +
+        '<li><strong>M. Garašanin, <em>Hronologija vinčanske grupe</em></strong> (1951) i <em>Praistorija na tlu ' +
+        'SR Srbije</em> (1973) — periodizacija Vinča A–D koja je i danas u upotrebi.</li>' +
+        '<li><strong>D. Srejović, <em>Lepenski Vir</em></strong> (1969) i <em>Umetnost Lepenskog Vira</em> (1979) — ' +
+        'objava đerdapske skulpture.</li>' +
+        '<li><strong>D. Srejović i L. Babović, <em>Umetnost Lepenskog Vira</em></strong> (1983); ' +
+        '<strong>D. Borić</strong>, radovi o hronologiji Đerdapa (2002–2016).</li>' +
+        '<li><strong>N. Tasić (ur.), <em>Vinča — praistorijska metropola</em></strong> (2008) — sinteza posle ' +
+        'obnovljenih iskopavanja.</li>' +
+        '<li><strong>J. Chapman, <em>The Vinča Culture of South-East Europe</em></strong> (1981) i ' +
+        '<em>Fragmentation in Archaeology</em> (2000) — najuticajnije objašnjenje namernog lomljenja figurina.</li>' +
+        '<li><strong>D. Bailey, <em>Prehistoric Figurines</em></strong> (2005) — kritika tumačenja plastike kao ' +
+        'religijske predstave.</li>' +
+        '<li><strong>Gh. Lazarovici, <em>Neoliticul Banatului</em></strong> (1979); <strong>Z. Maxim</strong> za ' +
+        'Erdelj; <strong>S. Marinescu-Bîlcu</strong> za Cucuteni.</li>' +
+        '<li><strong>H. Todorova, <em>Eneolithic Bulgaria</em></strong> (1978) i <em>Die kupferzeitlichen Äxte</em>; ' +
+        '<strong>I. Ivanov</strong> za Varnu.</li>' +
+        '<li><strong>A. Benac</strong>, <em>Studije o kamenom i bakarnom dobu u sjeverozapadnom Balkanu</em> (1964); ' +
+        '<strong>J. Müller, K. Rassmann, N. Hofmann (ur.), <em>Okolište</em></strong> (2013).</li>' +
+        '<li><strong>M. Gimbutas, <em>The Goddesses and Gods of Old Europe</em></strong> (1974/1982) — navedena ' +
+        'zato što je oblikovala celu popularnu sliku ovog materijala, uz napomenu da njena tumačenja struka ' +
+        'danas ne prihvata.</li>' +
+      '</ul>' +
+
+      '<h2>Ograničenja</h2>' +
+      '<p>Ovo je istraživački alat, ne konačan naučni katalog. Broj figurina po nalazištu je približan i preuzet ' +
+      'iz objavljenih izveštaja, koji su međusobno neuporedivi po kriterijumima. Pripisivanje predmeta fazi ' +
+      'unutar kulture prati objavu i nije proveravano nezavisno. Nekoliko nalazišta poznato je samo iz ' +
+      'rekognosciranja i njihova pripadnost kulturi je verovatna, ne dokazana — to stoji u opisu zbirke. ' +
+      'Svaki unos pre naučne upotrebe treba proveriti u navedenoj primarnoj literaturi.</p>';
+  }
+
+  /* ============================ IZVOZ ============================ */
+
+  function download(name, text, mime) {
+    var b = new Blob(['\ufeff' + text], { type: mime + ';charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(b); a.download = name; a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
+
+  function izvozniZapis(s) {
+    var o = {};
+    Object.keys(s).forEach(function (k) { if (k.charAt(0) !== '_') o[k] = s[k]; });
+    return o;
+  }
+
+  $('#exp-csv').addEventListener('click', function () {
+    var cols = ['id', 'name', 'local', 'culture', 'phase', 'from', 'to', 'sitetype', 'country', 'region',
+                'lat', 'lon', 'conf', 'nfig', 'digs', 'museum', 'desc', 'finds', 'src'];
+    var q = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
+    var csv = cols.join(';') + '\n' + state.filtered.map(function (s) {
+      return cols.map(function (c) {
+        if (c === 'src' || c === 'museum') return q((s[c] || []).join(' | '));
+        if (c === 'finds') return q((s.finds || []).map(function (f) { return f.title; }).join(' | '));
+        return q(s[c]);
+      }).join(';');
+    }).join('\n');
+    download('vinca-corpus.csv', csv, 'text/csv');
+  });
+
+  $('#exp-json').addEventListener('click', function () {
+    download('vinca-corpus.json', JSON.stringify(state.filtered.map(izvozniZapis), null, 2), 'application/json');
+  });
+
+  $('#exp-geojson').addEventListener('click', function () {
+    var gj = {
+      type: 'FeatureCollection',
+      features: state.filtered.map(function (s) {
+        var props = izvozniZapis(s);
+        delete props.lat; delete props.lon;
+        return { type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: props };
+      })
+    };
+    download('vinca-corpus.geojson', JSON.stringify(gj, null, 2), 'application/geo+json');
+  });
+
+  /* ============================ VIEW SWITCH ============================ */
+
+  var tabs = {
+    '#tab-map': '#view-map', '#tab-gallery': '#view-gallery',
+    '#tab-table': '#view-table', '#tab-about': '#view-about'
+  };
+  Object.keys(tabs).forEach(function (t) {
+    $(t).addEventListener('click', function () {
+      Object.keys(tabs).forEach(function (x) {
+        $(x).classList.toggle('active', x === t);
+        $(tabs[x]).classList.toggle('active', x === t);
+      });
+      if (t === '#tab-map') setTimeout(function () { map.invalidateSize(); }, 30);
+      zatvoriFioku();
+    });
+  });
+
+  /* ======================= FIOKA I LEGENDA (uži ekrani) ======================= */
+
+  var uzak = window.matchMedia('(max-width: 900px)');
+  var telefon = window.matchMedia('(max-width: 700px)');
+
+  function otvoriFioku() {
+    $('#sidebar').classList.add('open');
+    $('#scrim').hidden = false;
+    $('#drawer-open').setAttribute('aria-expanded', 'true');
+    $('#drawer-close').focus();
+  }
+  function zatvoriFioku(vratiFokus) {
+    if (!$('#sidebar').classList.contains('open')) return;
+    $('#sidebar').classList.remove('open');
+    $('#scrim').hidden = true;
+    $('#drawer-open').setAttribute('aria-expanded', 'false');
+    if (vratiFokus) $('#drawer-open').focus();
+  }
+
+  $('#drawer-open').addEventListener('click', otvoriFioku);
+  $('#drawer-close').addEventListener('click', function () { zatvoriFioku(true); });
+  $('#drawer-apply').addEventListener('click', function () { zatvoriFioku(true); });
+  $('#scrim').addEventListener('click', function () { zatvoriFioku(true); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && $('#lightbox').hidden) zatvoriFioku(true);
+  });
+
+  // Kad se prozor proširi, bočna traka opet postaje stalna kolona; zaostalo
+  // stanje „otvoreno" bi tada ostavilo zastor preko celog sadržaja.
+  uzak.addEventListener('change', function (e) { if (!e.matches) zatvoriFioku(); });
+
+  var legToggle = $('#legend-toggle');
+  legToggle.addEventListener('click', function () {
+    if (!telefon.matches) return;
+    legToggle.setAttribute('aria-expanded',
+      legToggle.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+  });
+  function legendaPremaSirini() {
+    legToggle.setAttribute('aria-expanded', telefon.matches ? 'false' : 'true');
+  }
+  telefon.addEventListener('change', legendaPremaSirini);
+  legendaPremaSirini();
+
+  /* ============================ INIT ============================ */
+
+  function renderLegend() {
+    var poKulturi = state.colorMode === 'culture';
+    $('#legend-title').textContent = poKulturi ? 'Legenda — kultura' : 'Legenda — obim zbirke';
+    var stavke = poKulturi
+      ? CUL_KEYS.map(function (k) { return { color: META.cultures[k].color, label: META.cultures[k].label }; })
+      : META.nfigBands.map(function (b) { return { color: b.color, label: b.label }; });
+    $('#legend-list').innerHTML = stavke.map(function (x) {
+      return '<li><span class="dot" style="background:' + x.color + '"></span>' + x.label + '</li>';
+    }).join('') + (poKulturi
+      ? '<li><span class="dot" style="background:transparent;border:2px solid var(--fg-dim)"></span>šupalj marker = broj figurina nije objavljen</li>'
+      : '');
+    $('#legend-note').textContent = poKulturi
+      ? 'Oblik markera označava tip nalazišta, a veličina obim zbirke figurina. Pređite mišem za brzi pregled, kliknite za predmete i izvore.'
+      : 'Boja i veličina prikazuju broj objavljenih figurina. Oblik markera označava tip nalazišta.';
+  }
+
+  // setIcon ne dopire do markera koji su trenutno sakriveni unutar klastera,
+  // pa posle izmene ikona klaster mora da se ponovo izgradi.
+  function refreshIcons() {
+    ALL.forEach(function (s) { markerIndex[s.id].setIcon(ikona(s)); });
+    cluster.clearLayers();
+    cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
+  }
+
+  $('#colormode').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-mode]');
+    if (!b || b.dataset.mode === state.colorMode) return;
+    state.colorMode = b.dataset.mode;
+    $('#colormode').querySelectorAll('button').forEach(function (x) {
+      x.classList.toggle('active', x === b);
+    });
+    refreshIcons();
+    renderLegend();
+  });
+
+  ispisiOpseg();
+  renderLegend();
+  renderAbout();
+  apply();
+
+  console.log('VINČA-CORPUS: ' + ALL.length + ' nalazišta, ' +
+    ALL.reduce(function (a, s) { return a + s._finds.length; }, 0) + ' predmeta učitano.');
+})();

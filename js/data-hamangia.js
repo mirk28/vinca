@@ -1,0 +1,242 @@
+/* HAM · Kultura Hamangia
+ * Dobrudža, između Dunava i Crnog mora. Jedina kultura ovog kruga u kojoj su
+ * figurine redovan grobni inventar, i jedina koja pravi sedeće muške figure.
+ */
+window.VINCA = window.VINCA || { sites: [], images: {} };
+
+window.VINCA.sites.push(
+
+{
+  id: 'ham-001',
+  name: 'Cernavodă — Columbia D',
+  local: 'Cernavodă',
+  culture: 'ham',
+  phase: 'Hamangia III',
+  from: -5000, to: -4600,
+  country: 'Rumunija',
+  region: 'Județ Constanța, Dobrudža, kod ušća kanala u Dunav',
+  lat: 44.3400, lon: 28.0300,
+  conf: 'srednja',
+  sitetype: 'nekropola',
+  digs: 'Dumitru Berciu i Sebastian Morintz 1954–1961, zaštitna iskopavanja pred izgradnju kanala',
+  museum: ['Muzeul Național de Istorie a României, Bucureşti', 'Muzeul de Istorie Națională și Arheologie Constanța'],
+  nfig: 30,
+  desc: 'Nekropola sa oko četiri stotine grobova, iz koje potiče najpoznatiji pojedinačni predmet evropskog neolita: par figurina poznat kao „Mislilac" i „Sedeća žena", nađen zajedno u jednom grobu 1956. godine. Mislilac sedi na niskom stolčiću sa laktovima na kolenima i licem u rukama; žena sedi na zemlji sa rukom na kolenu. Par je jedini nalaz te vrste u celom neolitskom Balkanu i postao je vizuelni simbol epohe — u Rumuniji je bio i na novčanici od dvesta leja. Za razliku od vinčanske plastike, hamangijska je grobni inventar, statična, bez ornamenta i sa telom svedenim na geometrijske mase.',
+  finds: [
+    {
+      fid: 'ham-001-a', title: '„Mislilac" i „Sedeća žena" iz Černavode', type: 'antropomorfna',
+      material: 'pečena zemlja', h: 11.5, dating: 'Hamangia III, oko 5000–4600. p.n.e.',
+      museum: 'Muzeul Național de Istorie a României, Bucureşti',
+      commons: 'Bucharest - The Thinker & The Sitting Woman of Cernavoda img 01.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'ham-001-b', title: '„Mislilac" iz Černavode, pojedinačan snimak', type: 'antropomorfna',
+      material: 'pečena zemlja', h: 11.5, dating: 'Hamangia III',
+      museum: 'Muzeul Național de Istorie a României, Bucureşti',
+      commons: 'Bucharest - The Thinker of Cernavoda - img.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'ham-001-c', title: '„Mislilac iz Hamangije", muzejska postavka', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'Hamangia III',
+      museum: 'Muzeul Național de Istorie a României, Bucureşti',
+      commons: 'Ganditorul de la Hamangia.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'ham-001-d', title: 'Par figurina, drugi ugao', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'Hamangia III',
+      museum: 'Muzeul Național de Istorie a României, Bucureşti',
+      commons: 'The Thinker & The Sitting Woman of Cernavoda.png',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    }
+  ],
+  src: [
+    'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
+    'Morintz, S. i Berciu, D. 1956. Săpăturile de la Cernavodă. Materiale și Cercetări Arheologice 2',
+    'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
+  ],
+  wiki: 'https://en.wikipedia.org/wiki/The_Thinker_of_Hamangia'
+},
+
+{
+  id: 'ham-002',
+  name: 'Baia — Hamangia',
+  local: 'Baia — Hamangia (Golovița)',
+  culture: 'ham',
+  phase: 'Hamangia I–III (tipsko nalazište)',
+  from: -5250, to: -4600,
+  country: 'Rumunija',
+  region: 'Județ Tulcea, Dobrudža, uz jezero Golovița',
+  lat: 44.7333, lon: 28.6667,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Dumitru Berciu i Sebastian Morintz 1950-e',
+  museum: ['Institutul de Cercetări Eco-Muzeale, Tulcea'],
+  nfig: 25,
+  desc: 'Tipsko nalazište po kome kultura nosi ime, na obali dobrudžanskih laguna. Naselje je definisalo osnovnu periodizaciju kulture na četiri faze i dalo prve serije keramike sa urezanim i utisnutim ornamentom, koja je i osnovni argument za anadolsko-egejsko poreklo Hamangije, a ne za balkansko.',
+  src: [
+    'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
+  ]
+},
+
+{
+  id: 'ham-003',
+  name: 'Ceamurlia de Jos',
+  local: 'Ceamurlia de Jos',
+  culture: 'ham',
+  phase: 'Hamangia I–II',
+  from: -5250, to: -4800,
+  country: 'Rumunija',
+  region: 'Județ Tulcea, Dobrudža',
+  lat: 44.7500, lon: 28.7833,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Dumitru Berciu 1950-e',
+  museum: ['Institutul de Cercetări Eco-Muzeale, Tulcea', 'Muzeul Național de Istorie a României, Bucureşti'],
+  nfig: 20,
+  desc: 'Naselje rane faze kulture, u istom lagunskom pojasu kao tipsko nalazište, sa plastikom koja pokazuje početni oblik hamangijskog tipa: stojeća figura sa rukama svedenim na kratke izraštaje i sa glavom bez izrađenih crta lica. Poređenje sa poznim primercima iz Černavode pokazuje da je sedeća figura razvijeni, a ne izvorni oblik.',
+  src: [
+    'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
+    'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
+  ]
+},
+
+{
+  id: 'ham-004',
+  name: 'Durankulak — Golemija ostrov',
+  local: 'Дуранкулак — Големият остров',
+  culture: 'ham',
+  phase: 'Hamangia I–IV, pa Varna i Kodžadermen u nadslojevima',
+  from: -5250, to: -4300,
+  country: 'Bugarska',
+  region: 'Oblast Dobrič, Durankulaško jezero, crnomorska obala',
+  lat: 43.6833, lon: 28.5333,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Henrieta Todorova 1974–1997',
+  museum: ['Regionalen istoričeski muzej Dobrič', 'Arheologičeski muzej Varna', 'NAIM, Sofija'],
+  nfig: 150,
+  desc: 'Najveće i najbolje istraženo hamangijsko nalazište, sa naseljem na ostrvu u jezeru i sa nekropolom od preko hiljadu dvesta grobova — najvećom praistorijskom nekropolom Evrope. Todorova je ovde istražila neprekinut niz od rane Hamangije do eneolitskih kultura, pa je Durankulak hronološki i tipološki repar za celu istočnu obalu. Za katalog je najvažnije to što je plastika nalažena u grobovima sa poznatim polom i uzrastom pokojnika, pa je jedino ovde moguće pitanje o vezi figurine i pokojnika postaviti statistički, a ne nagađanjem.',
+  finds: [
+    {
+      fid: 'ham-004-a', title: 'Nekropola u Durankulaku', type: 'antropomorfna',
+      material: 'nalazište', dating: 'Hamangia I–IV',
+      museum: 'Regionalen istoričeski muzej Dobrič',
+      commons: 'Durankulak-nekropol (Hamangia).jpg',
+      credit: 'Wikimedia Commons', license: 'slobodna'
+    },
+    {
+      fid: 'ham-004-b', title: 'Grobni inventar iz Durankulaka', type: 'nakit',
+      material: 'kost, školjka spondilus, keramika', dating: 'Hamangia III–IV',
+      museum: 'Regionalen istoričeski muzej Dobrič',
+      commons: 'Durankulak-pogrebaleninventar.jpg',
+      credit: 'Wikimedia Commons', license: 'slobodna'
+    },
+    {
+      fid: 'ham-004-c', title: 'Ženska figurina od pečene zemlje', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: '4900–4600. p.n.e.',
+      museum: 'Arheologičeski muzej Varna', inv: 'Varm53',
+      commons: 'Female figurine, clay, 4900-4600 BC, AM Varna, Varm53.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'ham-004-d', title: 'Ženske figurine od zemlje, slonovače i kosti', type: 'antropomorfna',
+      material: 'pečena zemlja, slonovača, kost', dating: '4900–4600. p.n.e.',
+      museum: 'Arheologičeski muzej Varna', inv: 'Varm51',
+      commons: 'Female figurines, clay, ivory, bone, 4900-4600 BC, AM Varna, Varm51.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'ham-004-e', title: 'Kamena građevina na Velikom ostrvu', type: 'model-kuce',
+      material: 'kamen', dating: 'oko 5500. p.n.e. po podatku uz snimak',
+      museum: 'in situ',
+      commons: "Stone building with two floors from 5500 BC. Neolithic cult complex on the Big Island in Bulgaria's Durankulak Lake.jpg",
+      credit: 'Wikimedia Commons', license: 'slobodna'
+    }
+  ],
+  src: [
+    'Todorova, H. (ur.) 2002. Durankulak II: Die prähistorischen Gräberfelder. Sofia–Berlin',
+    'Todorova, H. 1986. Kamenno-mednata epoha v Bălgarija. Sofija: Nauka i izkustvo',
+    'Avramova, M. 2002. Der Schmuck aus den Gräbern von Durankulak. U: Durankulak II'
+  ]
+},
+
+{
+  id: 'ham-005',
+  name: 'Istria — Pod',
+  local: 'Istria — Pod (kod Histrije)',
+  culture: 'ham',
+  phase: 'Hamangia II–III',
+  from: -5100, to: -4600,
+  country: 'Rumunija',
+  region: 'Județ Constanța, Dobrudža, uz jezero Sinoe',
+  lat: 44.5500, lon: 28.7667,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranja i manja iskopavanja u okviru istraživanja antičke Histrije',
+  museum: ['Muzeul Cetatea Histria', 'Muzeul de Istorie Națională și Arheologie Constanța'],
+  nfig: 10,
+  desc: 'Neolitsko nalazište u neposrednoj blizini antičke Histrije, poznato pretežno iz manjih iskopavanja vođenih uz rad na grčkom gradu. Zbirka je mala, a položaj se navodi opisno, pa je koordinata pretpostavljena. U bazi je zato što pokazuje da je hamangijska naseljenost lagunskog pojasa bila gusta, a ne svedena na tri poznata nalazišta.',
+  finds: [
+    {
+      fid: 'ham-005-a', title: 'Hamangijski predmeti u muzeju Histrije', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'Hamangia II–III',
+      museum: 'Muzeul Cetatea Histria',
+      commons: '2006 0814Hamangia Histria Museum20060298.jpg',
+      credit: 'Wikimedia Commons', license: 'slobodna'
+    }
+  ],
+  src: [
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța',
+    'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
+  ]
+},
+
+{
+  id: 'ham-006',
+  name: 'Medgidia — Cocoașă',
+  local: 'Medgidia — Cocoașă',
+  culture: 'ham',
+  phase: 'Hamangia III–IV',
+  from: -5000, to: -4500,
+  country: 'Rumunija',
+  region: 'Județ Constanța, središnja Dobrudža',
+  lat: 44.2500, lon: 28.2667,
+  conf: 'srednja',
+  sitetype: 'nekropola',
+  digs: 'Puiu Haşotti i Muzej u Konstanci, 1980-e',
+  museum: ['Muzeul de Istorie Națională și Arheologie Constanța'],
+  nfig: 20,
+  desc: 'Nekropola pozne faze kulture, sa figurinama u grobovima, u središnjoj Dobrudži gde je Hamangija najgušće naseljena. Nalazište je jedno od retkih iskopanih posle Bercijuove generacije, pa je dokumentacija bolja i podaci o kontekstu upotrebljivi za poređenje sa Durankulakom.',
+  src: [
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța',
+    'Haşotti, P. 1988. Consideraţii asupra culturii Hamangia. Pontica 21–22'
+  ]
+},
+
+{
+  id: 'ham-007',
+  name: 'Techirghiol',
+  local: 'Techirghiol',
+  culture: 'ham',
+  phase: 'Hamangia I–II',
+  from: -5250, to: -4800,
+  country: 'Rumunija',
+  region: 'Județ Constanța, uz jezero Tekirgjol, crnomorska obala',
+  lat: 44.0500, lon: 28.6000,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Dumitru Berciu i Sebastian Morintz 1950-e; kasnija zaštitna iskopavanja',
+  museum: ['Muzeul de Istorie Națională și Arheologie Constanța'],
+  nfig: 15,
+  desc: 'Rano-hamangijsko naselje na obali slanog jezera, sa keramikom koja je jedan od glavnih argumenata za vezu Hamangije sa anadolskim krugom. Plastike je malo i pripada najstarijem tipu — stojeća figura bez izrađenog lica. Deo nalazišta je odnela erozija obale.',
+  src: [
+    'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
+  ]
+}
+
+);

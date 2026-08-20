@@ -1,0 +1,66 @@
+KAKO SE DODAJE LOKALNA SLIKA
+============================
+
+Statična stranica ne može da izlista folder, pa se spisak slika mora
+unaprediti u JavaScript fajl. To radi alat tools/scan-images.js.
+
+1. Napravi folder sa identifikatorom nalazišta, tačno onako kako stoji u
+   polju `id` u js/data-*.js:
+
+       img/vin-001/          (Vinča — Belo Brdo)
+       img/lep-001/          (Lepenski Vir)
+       img/kar-002/          (Varna — nekropola)
+
+2. Ubaci fotografije u taj folder. Priznaju se .jpg .jpeg .png .webp
+   .avif i .gif. Preporuka: duža strana oko 1600 px, jer se slika u
+   galeriji prikazuje umanjena a u punoj veličini na klik.
+
+3. U istom folderu napravi IZVORI.txt sa po jednim redom za svaku sliku:
+
+       fajl | naslov predmeta | autor fotografije | licenca | adresa izvora | tip
+
+   Prva četiri polja su obavezna. Redovi koji počinju sa # su beleške.
+
+   `licenca` mora biti tačno jedan od ključeva iz META.licenses u
+   js/core.js:
+
+       CC0
+       CC BY 4.0
+       CC BY-SA 4.0
+       CC BY-SA 3.0
+       CC BY-SA
+       javno dobro
+       slobodna
+       zaštićeno
+
+   `tip` je ključ iz META.findtypes u js/core.js; ako se izostavi, uzima
+   se „antropomorfna":
+
+       antropomorfna  zoomorfna  prosopomorfna  hibridna
+       model-kuce     zrtvenik   pintadera      plocica     nakit
+
+   Primer sadržaja fajla img/vin-001/IZVORI.txt:
+
+       # Vinča — Belo Brdo, sopstveni snimci iz stalne postavke
+       glava-01.jpg | Glava figurine sa maskom | foto M. Petrović | CC BY-SA 4.0 | https://primer.rs/glava-01 | antropomorfna
+       zrtvenik.jpg | Žrtvenik na četiri noge  | foto M. Petrović | CC BY-SA 4.0 |                             | zrtvenik
+
+4. Pokreni:
+
+       npm run images
+
+   Alat prepisuje js/data-images.js i prekida rad ako slika nema red u
+   IZVORI.txt, ako red nema autora i licencu, ako je licenca nepoznata ili
+   ako naziv foldera ne odgovara nijednom nalazištu u bazi.
+
+NAPOMENA O AUTORSKOM PRAVU
+--------------------------
+To što je predmet star sedam hiljada godina ne znači da je fotografija tog
+predmeta slobodna. Predmet je javno dobro, fotografija je delo sa svojim
+autorom i svojim rokom zaštite. Muzejske fotografije se ne ubacuju u ovaj
+folder bez dozvole. Za njih se u js/data-*.js upisuje zapis bez slike, sa
+`license: 'zaštićeno'` i sa `srcUrl` koji vodi na muzejsku stranicu —
+kartica u galeriji tada nosi opis i vezu ka izvoru.
+
+Lokalna slika ima prednost nad daljinskom, pa nalazište koje već ima sliku
+sa Wikimedia Commons-a možeš „prekriti" boljim sopstvenim snimkom.

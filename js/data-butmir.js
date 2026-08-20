@@ -1,0 +1,211 @@
+/* BUT · Butmirska kultura
+ * Zapadni ogranak balkanskog neolita, u centralnoj Bosni, savremen razvijenoj
+ * vinčanskoj. Plastika ima sopstveni tip: glava sa naglašenim nosom i bez usta,
+ * telo bez urezanog ornamenta, površina glačana do sjaja.
+ */
+window.VINCA = window.VINCA || { sites: [], images: {} };
+
+window.VINCA.sites.push(
+
+{
+  id: 'but-001',
+  name: 'Butmir',
+  local: 'Бутмир, Илиџа',
+  culture: 'but',
+  phase: 'Butmir I–III (tipsko nalazište)',
+  from: -5100, to: -4500,
+  country: 'Bosna i Hercegovina',
+  region: 'Kanton Sarajevo, Ilidža, Sarajevsko polje',
+  lat: 43.8244, lon: 18.3286,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Vaclav Radimský i Franjo Fiala 1893–1896; Alojz Benac revizije posle 1945.',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo', 'Naturhistorisches Museum, Wien'],
+  nfig: 80,
+  desc: 'Tipsko nalazište butmirske kulture i jedno od prvih neolitskih nalazišta Balkana koje je postalo poznato u evropskoj nauci: otkriveno je slučajno 1893. pri kopanju temelja, a već u avgustu 1894. su ga učesnici međunarodnog kongresa arheologa i antropologa u Sarajevu obišli na terenu. Objava Fiale i Hörnesa u dva toma dala je butmirskoj plastici mesto u svakom pregledu evropskog neolita. Figurine su realistične u licu — naglašen nos, udubljenja za oči, usta često nema — a telo je glatko i bez ornamenta, što je jasna razlika prema vinčanskim primercima istog vremena. Nalazište je danas pod naseljem i aerodromskim kompleksom.',
+  finds: [
+    {
+      fid: 'but-001-a', title: 'Idoli iz Butmira, tabla iz Munroa 1912', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'Butmir II–III',
+      museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
+      commons: 'Plate LXVII.jpg',
+      credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
+      license: 'javno dobro'
+    },
+    {
+      fid: 'but-001-b', title: 'Butmirski predmeti, tabla 170 iz Munroa 1912', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'Butmir II–III',
+      museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
+      commons: 'P.461-fig.170-Palæolithic Man and Terramara Settlements in Europe.jpg',
+      credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
+      license: 'javno dobro'
+    },
+    {
+      fid: 'but-001-c', title: 'Iskopavanja u Butmiru 1894. i nalazi od kamena', type: 'antropomorfna',
+      material: 'kamen i pečena zemlja', dating: 'Butmir I–III',
+      museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
+      commons: 'Plate LXV.jpg',
+      credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
+      license: 'javno dobro'
+    },
+    {
+      fid: 'but-001-d', title: 'Iskopavanja u Butmiru, glineni ukopi', type: 'antropomorfna',
+      material: 'nalazište', dating: 'Butmir I–III',
+      museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
+      commons: 'Plate LXVI.jpg',
+      credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
+      license: 'javno dobro'
+    }
+  ],
+  src: [
+    'Radimský, V. i Hoernes, M. 1895. Die neolithische Station von Butmir bei Sarajevo I. Wien',
+    'Fiala, F. i Hoernes, M. 1898. Die neolithische Station von Butmir bei Sarajevo II. Wien',
+    'Benac, A. 1961. Studien zur Stein- und Kupferzeit im nordwestlichen Balkan. Bericht der RGK 42',
+    'Munro, R. 1895. Rambles and Studies in Bosnia-Herzegovina and Dalmatia. Edinburgh'
+  ],
+  wiki: 'https://sr.wikipedia.org/wiki/Бутмирска_култура'
+},
+
+{
+  id: 'but-002',
+  name: 'Obre II — Gornje Polje',
+  local: 'Обре II — Горње Поље',
+  culture: 'but',
+  phase: 'Butmir I–III',
+  from: -5100, to: -4500,
+  country: 'Bosna i Hercegovina',
+  region: 'Kakanj, dolina Bosne, centralna Bosna',
+  lat: 43.9489, lon: 18.0356,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Alojz Benac i Marija Gimbutas 1963–1968 (jugoslovensko-američki projekat)',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 120,
+  desc: 'Najbolje stratifikovano butmirsko naselje i mesto na kome je dobijena prva pouzdana periodizacija kulture na tri faze. Zbirka plastike je najveća u butmirskom krugu i objavljena je u kontekstu, po slojevima, što je za tumačenje razvoja tipa važnije od pojedinačnih lepih primeraka. U istom mikroregionu je i rano-neolitsko Obre I (v. sta-014), pa se na jednom mestu vidi ceo neolitski niz centralne Bosne.',
+  src: [
+    'Benac, A. 1973. Obre I i Obre II. Glasnik Zemaljskog muzeja 26–27',
+    'Gimbutas, M. 1974. Obre, Yugoslavia: two Neolithic sites. Archaeology 27',
+    'Sterud, E. i Sterud, A. 1974. A quantitative analysis of the material culture of Obre. Wissenschaftliche Mitteilungen des Bosnisch-Herzegowinischen Landesmuseums 4'
+  ]
+},
+
+{
+  id: 'but-003',
+  name: 'Okolište',
+  local: 'Околиште',
+  culture: 'but',
+  phase: 'Butmir I–II',
+  from: -5200, to: -4700,
+  country: 'Bosna i Hercegovina',
+  region: 'Visoko, dolina Bosne, centralna Bosna',
+  lat: 43.9930, lon: 18.1450,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Johannes Müller (Univerzitet u Kilu) i Zilka Kujundžić-Vejzagić (Zemaljski muzej) 2002–2008',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo', 'Univerzitet u Kilu, studijska zbirka'],
+  nfig: 70,
+  desc: 'Najbolje istraženo butmirsko naselje po savremenoj metodologiji: geomagnetna prospekcija je dala plan celog naselja sa oko sto pedeset kuća i sa odbrambenim jarcima, a iskopavanja seriju radiokarbonskih datuma. Zbog toga je Okolište danas hronološki repar butmirske kulture, a Butmir i Obre se datuju u odnosu na njega. Objavljena je i plastika, sa kontekstom nalaza po kućama.',
+  finds: [
+    {
+      fid: 'but-003-a', title: 'Neolitsko naselje Okolište, rekonstrukcija', type: 'model-kuce',
+      material: 'prikaz naselja', dating: 'oko 5200. p.n.e.',
+      museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
+      commons: 'Okoliste. Neolithic settlement 5200 BC. Bosnia and Herzegovina (cropped).jpg',
+      credit: 'Wikimedia Commons', license: 'slobodna'
+    }
+  ],
+  src: [
+    'Müller, J., Rassmann, K. i Hofmann, R. (ur.) 2013. Okolište 1 — Untersuchungen einer spätneolithischen Siedlungskammer in Zentralbosnien. Bonn: Habelt',
+    'Kujundžić-Vejzagić, Z. i dr. 2004. Okolište — Grabung und Geomagnetik eines zentralbosnischen Tells. Bericht der RGK 85'
+  ]
+},
+
+{
+  id: 'but-004',
+  name: 'Nebo',
+  local: 'Небо, Пављац код Травника',
+  culture: 'but',
+  phase: 'Butmir III',
+  from: -4800, to: -4500,
+  country: 'Bosna i Hercegovina',
+  region: 'Travnik, dolina Lašve, centralna Bosna',
+  lat: 44.1667, lon: 17.7833,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Alojz Benac 1947–1949',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 45,
+  desc: 'Naselje pozne butmirske faze, sa zbirkom plastike i sa najboljom butmirskom spiralnom keramikom. Benac je na Nebu prvi izdvojio treću fazu kulture, pa je nalazište ključno za njenu unutrašnju hronologiju. Figurine sa Neba pokazuju najizraženiji butmirski tip lica: dugačak i uzdignut nos, bez usta, sa udubljenjima za oči.',
+  src: [
+    'Benac, A. 1952. Prehistorijsko naselje Nebo i problem butmirske kulture. Ljubljana',
+    'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
+  ]
+},
+
+{
+  id: 'but-005',
+  name: 'Kraljevine — Novi Šeher',
+  local: 'Краљевине — Нови Шехер',
+  culture: 'but',
+  phase: 'Butmir II–III',
+  from: -4900, to: -4500,
+  country: 'Bosna i Hercegovina',
+  region: 'Maglaj, dolina Bosne, severna centralna Bosna',
+  lat: 44.3833, lon: 18.1667,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Alojz Benac i Zemaljski muzej, manja iskopavanja i rekognosciranja',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 15,
+  desc: 'Nalazište na severnoj granici butmirskog prostora, gde se kultura sreće sa vinčanskim uticajima iz Posavine. Zbirka je mala i dokumentacija nejednaka, pa je koordinata približna. U bazi je zato što obeležava granični pojas dve kulture, a ne zato što je bogato.',
+  src: [
+    'Benac, A. 1961. Studien zur Stein- und Kupferzeit im nordwestlichen Balkan. Bericht der RGK 42',
+    'Čović, B. (ur.) 1988. Arheološki leksikon Bosne i Hercegovine. Sarajevo: Zemaljski muzej'
+  ]
+},
+
+{
+  id: 'but-006',
+  name: 'Donje Moštre',
+  local: 'Доње Моштре',
+  culture: 'but',
+  phase: 'Butmir I–II',
+  from: -5200, to: -4700,
+  country: 'Bosna i Hercegovina',
+  region: 'Visoko, dolina Bosne, centralna Bosna',
+  lat: 43.9700, lon: 18.1300,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Zemaljski muzej i Univerzitet u Kilu, u okviru projekta o naseljskoj strukturi centralne Bosne, 2000-e',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 20,
+  desc: 'Naselje u istoj visočkoj kotlini kao Okolište, istraživano u okviru istog projekta radi poređenja naseljske strukture na malom prostoru. Za katalog je važno kao dokaz da su butmirska naselja stajala u gustoj mreži, na po nekoliko kilometara razdaljine, a ne kao izolovana mesta.',
+  src: [
+    'Hofmann, R. i dr. 2006. Prospektionen und Ausgrabungen in Okolište und Donje Moštre. Bericht der RGK 87',
+    'Müller, J. i dr. (ur.) 2013. Okolište 1. Bonn: Habelt'
+  ]
+},
+
+{
+  id: 'but-007',
+  name: 'Lisičići',
+  local: 'Лисичићи',
+  culture: 'but',
+  phase: 'pozni neolit Neretve, butmirski uticaji i hvarski elementi',
+  from: -4900, to: -4400,
+  country: 'Bosna i Hercegovina',
+  region: 'Konjic, dolina Neretve, Hercegovina',
+  lat: 43.6333, lon: 17.9333,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Alojz Benac 1950-e',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 10,
+  desc: 'Naselje u dolini Neretve, na putu između centralne Bosne i Adrijatika, sa keramikom u kojoj se mešaju butmirski i jadranski hvarski elementi. Plastike je malo. U bazi je kao granična tačka: pokazuje dokle butmirski obrazac ide prema jugu i gde ga zamenjuje jadranski neolit koji plastiku skoro ne poznaje.',
+  src: [
+    'Benac, A. 1958. Neolitsko naselje u Lisičićima kod Konjica. Sarajevo: Naučno društvo BiH',
+    'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
+  ]
+}
+
+);

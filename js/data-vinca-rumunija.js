@@ -1,0 +1,327 @@
+/* VIN · Vinčanska kultura — Rumunija (Banat, Erdelj, Oltenija)
+ * U rumunskoj literaturi ista kultura ide pod imenom Vinča–Turdaș, po
+ * nalazištu Turdaș (mađ. Tordos) na Mureșu.
+ */
+window.VINCA = window.VINCA || { sites: [], images: {} };
+
+window.VINCA.sites.push(
+
+{
+  id: 'vin-101',
+  name: 'Turdaș — Luncă',
+  local: 'Turdaș (mađ. Tordos)',
+  culture: 'vin',
+  phase: 'Vinča B–C (Turdaș)',
+  from: -5200, to: -4600,
+  country: 'Rumunija',
+  region: 'Județ Hunedoara, dolina Mureșa',
+  lat: 45.9000, lon: 23.0500,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Zsófia Torma 1875–1899; Marton Roska 1910-ih; Sabin Adrian Luca 1992–1998.',
+  museum: ['Muzeul Național de Istorie a Transilvaniei, Cluj', 'Muzeul Civilizației Dacice și Romane, Deva'],
+  nfig: 300,
+  desc: 'Nalazište koje je dalo drugu polovinu imena kulture i najveću zbirku predmeta sa urezanim znacima u celom kompleksu. Sofija Torma je od 1875. sakupila više hiljada predmeta i prva ukazala na sličnost tih znakova sa mesopotamskim — teza koja je od tada bez prestanka u obrtu, i koja je i osnov kasnije rasprave o „vinčanskom pismu". Znaci postoje i zabeleženi su; ono što ne postoji jeste dokaz da su pismo, jer nema ponovljenih nizova dovoljne dužine ni dvojezičnih tekstova.',
+  finds: [
+    {
+      fid: 'vin-101-a', title: 'Pločica sa urezanim znacima iz Turdaša', type: 'plocica',
+      material: 'pečena zemlja', dating: 'Vinča B–C',
+      museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
+      commons: 'Tordosi naptárkő.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'vin-101-b', title: 'Predmet sa urezanim znacima, Turdaș — snimak I', type: 'plocica',
+      material: 'pečena zemlja', dating: 'Vinča B–C',
+      museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
+      commons: 'Tordosi naptár-csillagtérkép 01.JPG',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'vin-101-c', title: 'Predmet sa urezanim znacima, Turdaș — snimak II', type: 'plocica',
+      material: 'pečena zemlja', dating: 'Vinča B–C',
+      museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
+      commons: 'Tordosi naptár-csillagtérkép 02.JPG',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'vin-101-d', title: 'Predmeti pozne turdaške kulture, zbirka u Aiudu', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'pozni Turdaș',
+      museum: 'Muzeul de Istorie Aiud',
+      commons: 'Aiud History Museum 2011 - Late Turdas Culture and Decea Muresului Culture Items.JPG',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    }
+  ],
+  src: [
+    'Torma, Zs. 1879. Neolith kőkorszakbeli telepek Hunyadmegyében. Erdélyi Múzeum',
+    'Roska, M. 1941. A Torma Zsófia-gyűjtemény. Cluj',
+    'Luca, S. A. 2001. Așezări neolitice pe valea Mureșului II: Turdaș-Luncă. Alba Iulia',
+    'Winn, S. M. M. 1981. Pre-writing in Southeastern Europe: The Sign System of the Vinča Culture. Calgary'
+  ],
+  wiki: 'https://en.wikipedia.org/wiki/Vin%C4%8Da_symbols'
+},
+
+{
+  id: 'vin-102',
+  name: 'Tărtăria',
+  local: 'Tărtăria (mađ. Alsótatárlaka)',
+  culture: 'vin',
+  phase: 'Vinča A–B, sa spornom stratigrafijom nalaza pločica',
+  from: -5300, to: -4700,
+  country: 'Rumunija',
+  region: 'Județ Alba, dolina Mureșa',
+  lat: 45.9500, lon: 23.3167,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Nicolae Vlassa 1961; Sabin Adrian Luca i Marius Ciută od 2007.',
+  museum: ['Muzeul Național de Istorie a Transilvaniei, Cluj'],
+  nfig: 20,
+  desc: 'Najcitiranije i istovremeno najproblematičnije nalazište celog kruga. Vlassa je 1961. objavio tri glinene pločice sa urezanim znacima, nađene u jami zajedno sa ljudskim kostima i sa predmetima različitog datovanja — ali položaj nalaza nije dokumentovan ni fotografijom ni planom, a beleške su nepotpune. Zbog toga se pločice ne mogu sigurno pripisati nijednom sloju, iako se u popularnoj literaturi redovno navode kao „najstarije pismo na svetu". Nalazište je u bazi upravo zato: izostavljanje ga ne bi učinilo manje citiranim.',
+  finds: [
+    {
+      fid: 'vin-102-a', title: 'Tărtărijska pločica — prva', type: 'plocica',
+      material: 'pečena zemlja', h: 6, dating: 'sporno, po objavi Vinča A–B',
+      museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
+      commons: 'Tartaria 1 sml.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'vin-102-b', title: 'Tărtărijska pločica — druga', type: 'plocica',
+      material: 'pečena zemlja', dating: 'sporno, po objavi Vinča A–B',
+      museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
+      commons: 'Tartaria2.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    }
+  ],
+  src: [
+    'Vlassa, N. 1963. Chronology of the Neolithic in Transylvania. Dacia 7',
+    'Merlini, M. i Lazarovici, Gh. 2008. Settling discovery circumstances, dating and utilization of the Tărtăria tablets. Acta Terrae Septemcastrensis 7',
+    'Makkay, J. 1990. A tartariai leletek. Budapest'
+  ],
+  wiki: 'https://en.wikipedia.org/wiki/T%C4%83rt%C4%83ria_tablets'
+},
+
+{
+  id: 'vin-103',
+  name: 'Parța — svetilište',
+  local: 'Parța',
+  culture: 'vin',
+  phase: 'Vinča B2–C (Banatska kultura, faza Parța)',
+  from: -5200, to: -4700,
+  country: 'Rumunija',
+  region: 'Județ Timiș, Banat, dolina Timiša',
+  lat: 45.6500, lon: 21.1667,
+  conf: 'srednja',
+  sitetype: 'svetiliste',
+  digs: 'Gheorghe Lazarovici i Florin Drașovean 1979–1988',
+  museum: ['Muzeul Banatului, Timișoara'],
+  nfig: 80,
+  desc: 'Jedino nalazište celog vinčanskog kruga na kome je iskopana građevina koju struka bez većeg spora naziva svetilištem: prostorija sa monumentalnim glinenim oltarom i dvoglavom figurom u prirodnoj veličini, sa bikovskom glavom na jednoj i ljudskom na drugoj strani. Oltar je rekonstruisan i izložen u Temišvaru. Za katalog je važan zato što pokazuje da vinčanska kultura ima i monumentalnu plastiku, a ne samo sitnu — samo je izuzetno retka.',
+  finds: [
+    {
+      fid: 'vin-103-a', title: 'Replika oltara iz svetilišta u Parți', type: 'zrtvenik',
+      material: 'glina, rekonstrukcija', dating: 'Vinča B2–C',
+      museum: 'Muzeul Banatului, Timișoara',
+      commons: 'Replica of the Altar from the Sanctuary at Parta.jpg',
+      credit: 'Wikimedia Commons', license: 'CC BY-SA'
+    },
+    {
+      fid: 'vin-103-b', title: 'Dvoglava monumentalna figura (bik i čovek)', type: 'hibridna',
+      material: 'glina na drvenoj konstrukciji', h: 200, dating: 'Vinča B2–C',
+      museum: 'Muzeul Banatului, Timișoara',
+      credit: 'Muzeul Banatului', license: 'zaštićeno',
+      srcUrl: 'https://muzeulbanatului.ro/'
+    }
+  ],
+  src: [
+    'Lazarovici, Gh., Drașovean, F. i Maxim, Z. 2001. Parța — monografie arheologică. Timișoara: Waldpress',
+    'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca'
+  ]
+},
+
+{
+  id: 'vin-104',
+  name: 'Uivar',
+  local: 'Uivar (nem. Neuhof)',
+  culture: 'vin',
+  phase: 'Vinča C–D (Banatska kultura III)',
+  from: -5000, to: -4500,
+  country: 'Rumunija',
+  region: 'Județ Timiš, Banat, dolina Bege',
+  lat: 45.6167, lon: 20.9667,
+  conf: 'visoka',
+  sitetype: 'tel',
+  digs: 'Wolfram Schier i Florin Drașovean 1998–2009 (nemačko-rumunski projekat)',
+  museum: ['Muzeul Banatului, Timișoara', 'Freie Universität Berlin, studijska zbirka'],
+  nfig: 120,
+  desc: 'Tel opkopan rovovima, istražen kombinacijom geomagnetnog snimanja i ciljanih iskopa — metodološki najsavremenije istraženo vinčansko nalazište uopšte. Objavljena je i najbolja serija radiokarbonskih datuma za poznu fazu kulture, kojom je razjašnjen kraj vinčanskog perioda u Banatu. Plastika je obrađena zajedno sa kontekstom, po objektima, i pokazuje jasnu koncentraciju u pojedinim kućama — što je jedan od retkih stvarnih argumenata u sporu o kućnim kultnim mestima.',
+  src: [
+    'Schier, W. i Draşovean, F. 2004. Vorbericht über die rumänisch-deutschen Ausgrabungen in Uivar. Prähistorische Zeitschrift 79',
+    'Draşovean, F. i Schier, W. 2010. The Neolithic tell of Uivar. U: Beginnings — New Research in the Appearance of the Neolithic'
+  ]
+},
+
+{
+  id: 'vin-105',
+  name: 'Zorlențu Mare',
+  local: 'Zorlențu Mare',
+  culture: 'vin',
+  phase: 'Vinča B–C',
+  from: -5200, to: -4650,
+  country: 'Rumunija',
+  region: 'Județ Caraș-Severin, Banat',
+  lat: 45.4167, lon: 21.8667,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Ion Miloia 1930-ih; Gheorghe Lazarovici 1960-ih i 1970-ih',
+  museum: ['Muzeul Banatului, Timișoara', 'Muzeul Banatului Montan, Reșița'],
+  nfig: 70,
+  desc: 'Jedno od nalazišta na kojima je Lazarovici izgradio periodizaciju banatskog neolita, sa dobro definisanim horizontima i brojnom plastikom. Zbirka sadrži veliki broj glava sa maskom i nekoliko prozopomorfnih poklopaca, oblika koji vezuje banatska nalazišta sa srpskim Podunavljem.',
+  src: [
+    'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca',
+    'Lazarovici, Gh. 1975. Așezarea neolitică de la Zorlențu Mare. Banatica 3'
+  ]
+},
+
+{
+  id: 'vin-106',
+  name: 'Liubcova — Orniţa',
+  local: 'Liubcova — Orniţa',
+  culture: 'vin',
+  phase: 'Vinča B–C',
+  from: -5200, to: -4650,
+  country: 'Rumunija',
+  region: 'Județ Caraș-Severin, leva obala Dunava, Đerdap',
+  lat: 44.7500, lon: 21.7500,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Silvia Marinescu-Bîlcu i Eugen Comșa 1970-ih i 1980-ih',
+  museum: ['Muzeul Banatului Montan, Reșița', 'Institutul de Arheologie „Vasile Pârvan", Bucureşti'],
+  nfig: 130,
+  desc: 'Naselje na rumunskoj obali Dunava naspram srpskog Đerdapa, sa jednom od najbogatijih zbirki vinčanske plastike u Rumuniji. Nalazište je važno i geografski: leži tačno na prostoru gde se vinčanska kultura naslanja na stariji đerdapski krug, pa daje uporednu građu za pitanje šta se dogodilo sa lepenskim naseljima posle dolaska poljodelstva.',
+  src: [
+    'Luca, S. A. 1998. Liubcova-Orniţa: monografie arheologică. Târgoviște',
+    'Comșa, E. 1969. Considerații cu privire la cultura Vinča în Banat. Banatica 1'
+  ]
+},
+
+{
+  id: 'vin-107',
+  name: 'Rast',
+  local: 'Rast',
+  culture: 'vin',
+  phase: 'Vinča C',
+  from: -5000, to: -4650,
+  country: 'Rumunija',
+  region: 'Județ Dolj, Oltenija, leva obala Dunava',
+  lat: 43.8833, lon: 23.2833,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Vladimir Dumitrescu 1960–1961',
+  museum: ['Muzeul Național de Istorie a României, Bucureşti', 'Muzeul Olteniei, Craiova'],
+  nfig: 100,
+  desc: 'Nalazište sa jednom od najpoznatijih grupa vinčanskih figurina u Rumuniji: u kući je nađen skup od više figurina zajedno, sa modelima nameštaja i minijaturnim posudama. Dumitrescuova objava iz 1980. je za taj period bila neobično podrobna u opisu položaja svakog predmeta, pa je Rast jedan od retkih ranijih nalaza koji se i danas može koristiti za pitanje konteksta.',
+  finds: [
+    {
+      fid: 'vin-107-a', title: 'Grupa figurina iz kuće u Rastu', type: 'antropomorfna',
+      material: 'pečena zemlja', dating: 'Vinča C',
+      museum: 'Muzeul Național de Istorie a României, Bucureşti',
+      credit: 'Muzeul Național de Istorie a României', license: 'zaštićeno',
+      srcUrl: 'https://www.mnir.ro/'
+    }
+  ],
+  src: [
+    'Dumitrescu, V. 1980. The Neolithic Settlement at Rast. Oxford: BAR International Series 72',
+    'Dumitrescu, V. 1968. Arta neolitică în România. Bucureşti'
+  ]
+},
+
+{
+  id: 'vin-108',
+  name: 'Hodoni — Pocioroane',
+  local: 'Hodoni',
+  culture: 'vin',
+  phase: 'Vinča C–D (Banatska kultura III)',
+  from: -4900, to: -4550,
+  country: 'Rumunija',
+  region: 'Județ Timiș, Banat',
+  lat: 45.9333, lon: 20.9167,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Florin Draşovean i saradnici, 1980-e i 1990-e',
+  museum: ['Muzeul Banatului, Timișoara'],
+  nfig: 45,
+  desc: 'Poznovinčansko naselje u banatskoj ravnici, iskopavano u okviru programa istraživanja banatske kulture. Zbirka plastike je karakteristična za završnu fazu: pločasta tela, malo urezanog ornamenta i porast broja zoomorfnih primeraka. Uz naselje su nađeni i grobovi, što je za ovu kulturu neobično i navodi se u sporu o pogrebnim običajima.',
+  src: [
+    'Draşovean, F. i Mariş, A. 1998. Hodoni — locuirile neolitice târzii. Reşiţa',
+    'Draşovean, F. 1996. Cultura Vinča târzie în Banat. Timișoara'
+  ]
+},
+
+{
+  id: 'vin-109',
+  name: 'Foeni — Sălaș',
+  local: 'Foeni — Sălaș',
+  culture: 'vin',
+  phase: 'Vinča A (Foeni grupa)',
+  from: -5400, to: -5000,
+  country: 'Rumunija',
+  region: 'Județ Timiș, Banat, uz granicu sa Srbijom',
+  lat: 45.5833, lon: 20.8667,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Florin Draşovean 1990-ih',
+  museum: ['Muzeul Banatului, Timișoara'],
+  nfig: 30,
+  desc: 'Nalazište po kome je nazvana Foeni grupa, najranija faza vinčanskog kruga u Banatu, koja se u literaturi navodi kao dokaz da vinčanska kultura ne nastaje na mestu iz starčevačke nego dolazi kao nova celina. Plastika je malobrojna ali tipološki jasno vinčanska od prvog horizonta, bez prelaznih oblika — što je jedan od glavnih argumenata te teze.',
+  src: [
+    'Draşovean, F. 1997. Die Stufe Vinča A im Banat. U: Zwischen Karpaten und Ägäis',
+    'Draşovean, F. 1996. Cultura Vinča târzie în Banat. Timișoara'
+  ]
+},
+
+{
+  id: 'vin-110',
+  name: 'Gornea — Căunița de Sus',
+  local: 'Gornea',
+  culture: 'vin',
+  phase: 'Vinča B–C',
+  from: -5200, to: -4650,
+  country: 'Rumunija',
+  region: 'Județ Caraș-Severin, Đerdap, leva obala Dunava',
+  lat: 44.6833, lon: 21.8500,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Gheorghe Lazarovici 1968–1972, u okviru zaštitnih radova pred izgradnju Đerdapa',
+  museum: ['Muzeul Banatului Montan, Reșița'],
+  nfig: 60,
+  desc: 'Đerdapsko naselje iskopano u velikoj zaštitnoj kampanji pred podizanje nivoa Dunava, kao i srpska nalazišta na drugoj obali. Deo lokaliteta je pod vodom. Zbirka plastike je objavljena zajedno sa građom drugih klisurskih nalazišta i sadrži i vinčanske figurine i starije, đerdapske oblike u nižim slojevima.',
+  src: [
+    'Lazarovici, Gh. 1977. Gornea — preistorie. Reşiţa',
+    'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca'
+  ]
+},
+
+{
+  id: 'vin-111',
+  name: 'Balta Sărată',
+  local: 'Balta Sărată (Caransebeș)',
+  culture: 'vin',
+  phase: 'Vinča B–C (Banatska kultura II)',
+  from: -5200, to: -4650,
+  country: 'Rumunija',
+  region: 'Județ Caraș-Severin, Banat, dolina Timiša',
+  lat: 45.4000, lon: 22.2167,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Gheorghe Lazarovici i saradnici, 1960-e i 1970-e; kasnija revizijska istraživanja',
+  museum: ['Muzeul Județean de Etnografie și al Regimentului de Graniță, Caransebeș'],
+  nfig: 50,
+  desc: 'Naselje u gornjem toku Timiša, jedno od nalazišta koja definišu banatsku varijantu vinčanske kulture u brdskom pojasu. Zbirka sadrži veći broj figurina i žrtvenika, i objavljena je u okviru sinteze o banatskom neolitu.',
+  src: [
+    'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca',
+    'Lazarovici, Gh. i Săcărin, C. 1979. Așezarea de la Balta Sărată. Banatica 5'
+  ]
+}
+
+);

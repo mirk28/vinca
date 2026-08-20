@@ -1,0 +1,624 @@
+/*
+ * Pokreće app.js u jsdom-u, sa minimalnim Leaflet stubom, i proverava da se
+ * karta, filteri, hronološki klizači, galerija, tabele, panel detalja i
+ * lightbox izvršavaju bez greške i daju očekivan sadržaj. Zamena za ručnu
+ * proveru u pregledaču.
+ *
+ * Pokretanje:  node tools/smoke-test.js
+ */
+const fs = require('fs');
+const path = require('path');
+const { JSDOM } = require('jsdom');
+
+const ROOT = path.join(__dirname, '..');
+const failures = [];
+const ok = (cond, msg) => { if (!cond) failures.push(msg); };
+
+const dom = new JSDOM(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'), {
+  url: 'http://localhost/',
+  runScripts: 'outside-only'
+});
+const { window } = dom;
+
+/* --- Minimalni Leaflet stub: beleži šta app.js traži od mape --- */
+const created = { markers: [], icons: [], tooltips: 0, clusterLayers: [] };
+const chain = obj => Object.assign(obj, {
+  addTo() { return this; }, on() { return this; }, off() { return this; },
+  setIcon(i) { this.icon = i; created.icons.push(i); return this; },
+  bindTooltip(html) { created.tooltips++; this.tip = html; return this; },
+  openPopup() { return this; }
+});
+const L = {
+  map: () => chain({
+    setView() { return this; }, invalidateSize() {}, flyTo() {}, setMaxBounds() {},
+    addLayer() {}, removeLayer() {}, getZoom: () => 6, fitBounds() {}
+  }),
+  tileLayer: () => chain({}),
+  control: { layers: () => chain({}), scale: () => chain({}), attribution: () => chain({}) },
+  divIcon: o => ({ html: o.html, size: o.iconSize }),
+  marker: (latlng, o) => chain({ latlng, options: o, icon: o && o.icon }),
+  markerClusterGroup: () => chain({
+    clearLayers() { created.clusterLayers = []; },
+    addLayers(ms) { created.clusterLayers = ms; created.markers = ms; },
+    addLayer(m) { created.clusterLayers.push(m); }
+  }),
+  latLngBounds: (...a) => ({ a }),
+  latLng: (...a) => ({ a }),
+  Browser: {}, DomEvent: { stop() {}, disableClickPropagation() {} }
+};
+
+window.L = L;
+window.URL.createObjectURL = () => 'blob:stub';
+window.URL.revokeObjectURL = () => {};
+
+/* --- matchMedia: jsdom ga uopšte nema. Stub razume samo `max-width`, što je
+   sve što app.js pita, i vezuje ga za promenljivu širinu — pa se ponašanje na
+   telefonu može stvarno pokrenuti, a ne samo pretpostaviti. --- */
+let širina = 1400;
+const upiti = [];
+window.matchMedia = q => {
+  const m = /max-width:\s*(\d+)px/.exec(q);
+  const max = m ? Number(m[1]) : Infinity;
+  const mql = {
+    media: q, slušaoci: [],
+    get matches() { return širina <= max; },
+    addEventListener(_, h) { this.slušaoci.push(h); },
+    removeEventListener(_, h) { this.slušaoci = this.slušaoci.filter(x => x !== h); },
+    addListener(h) { this.slušaoci.push(h); },
+    removeListener() {}
+  };
+  upiti.push(mql);
+  return mql;
+};
+const postaviŠirinu = w => {
+  širina = w;
+  upiti.forEach(m => m.slušaoci.forEach(h => h({ matches: m.matches, media: m.media })));
+};
+
+/* --- Učitavanje istih fajlova koje učitava index.html, u istom redu --- */
+const load = f => window.eval(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'));
+const FILES = [...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
+  .matchAll(/<script src="js\/([^"]+)"><\/script>/g)].map(m => m[1]);
+ok(FILES[0] === 'core.js', 'core.js nije prvi skript u index.html');
+ok(FILES.includes('app.js') && FILES.includes('translit.js'),
+  'index.html ne učitava app.js i translit.js');
+let tekući = '';
+try {
+  for (const f of FILES) { tekući = f; load(f); }
+} catch (e) {
+  console.error(`Greška pri izvršavanju js/${tekući}: ${e && e.stack}`);
+  process.exit(1);
+}
+
+const $ = s => window.document.querySelector(s);
+const $$ = s => [...window.document.querySelectorAll(s)];
+const klik = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+const čekaj = (ms = 0) => new Promise(r => setTimeout(r, ms));
+
+const DB = window.VINCA;
+const META = DB.meta;
+const SITES = DB.sites;
+const N = SITES.length;
+const CUL = Object.keys(META.cultures).sort((a, b) => META.cultures[a].order - META.cultures[b].order);
+
+const nalazi = s => s.finds || [];
+const slobodna = f => {
+  const lic = META.licenses[f.license];
+  return !!(lic && lic.free && (f.img || f.commons));
+};
+const saSlikom = s => nalazi(s).some(slobodna);
+const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
+
+/* --- 0. Preslovljavanje --- */
+{
+  const T = window.VINCA_PISMO;
+  ok(T, 'translit.js nije izložio VINCA_PISMO');
+
+  ok(window.document.documentElement.lang === 'sr-Cyrl',
+    `podrazumevano pismo nije ćirilica: lang="${window.document.documentElement.lang}"`);
+  ok($('#tab-map').textContent === 'Карта', `jezičak karte nije preslovljen: "${$('#tab-map').textContent}"`);
+  ok($('#tab-gallery').textContent === 'Галерија',
+    `jezičak galerije nije preslovljen: "${$('#tab-gallery').textContent}"`);
+  ok($('#q').getAttribute('placeholder').includes('налазиште'),
+    `placeholder pretrage nije preslovljen: "${$('#q').getAttribute('placeholder')}"`);
+
+  // Ono što nosi data-lat mora ostati latinicom i u ćiriličnom prikazu.
+  ok($('.brand h1').textContent === 'VIN\u010CA\u2011CORPUS',
+    `znak zaglavlja je preslovljen: "${$('.brand h1').textContent}"`);
+  ok($('.brand p em').textContent.includes('Vin\u010Da'),
+    `spisak kultura u zaglavlju je preslovljen: "${$('.brand p em').textContent}"`);
+  ok($$('.chip[data-key="culture"]').every(c => !/[\u0400-\u04FF]/.test(c.textContent)),
+    'oznake kultura u filteru su preslovljene, a to su latinične skraćenice');
+
+  // Naziv nalazišta u tabeli mora stajati doslovno kao u bazi.
+  const poId = new Map(SITES.map(s => [s.id, s]));
+  let provereno = 0;
+  for (const tr of $$('#tablewrap tr[data-id]')) {
+    const s = poId.get(tr.dataset.id);
+    if (!s) continue;
+    const ćelija = tr.querySelector('td.nm');
+    if (!ćelija.textContent.startsWith(s.name)) {
+      ok(false, `naziv "${s.name}" (${s.id}) je izmenjen u tabeli: "${ćelija.textContent}"`);
+      break;
+    }
+    provereno++;
+  }
+  ok(provereno === N, `provereno ${provereno}/${N} naziva u tabeli`);
+  ok($('#pismo button[data-pismo="cyr"]').classList.contains('active'),
+    'dugme za ćirilicu nije označeno kao izabrano');
+
+  ok($('#exp-geojson').textContent === 'GeoJSON',
+    `dugme za izvoz je preslovljeno: "${$('#exp-geojson').textContent}"`);
+  ok($('#basemap').textContent.includes('CartoDB') && $('#basemap').textContent.includes('Тамна'),
+    `izbor podloge nije tačno preslovljen: "${$('#basemap').textContent.replace(/\s+/g, ' ').trim()}"`);
+
+  // Digraf mora da se raspozna od slučajnog susreta d+ž, l+j, n+j.
+  ok(T.uĆirilicu('Ljubljana i Njegoš, džak') === 'Љубљана и Његош, џак',
+    `digrafi: "${T.uĆirilicu('Ljubljana i Njegoš, džak')}"`);
+  ok(T.uĆirilicu('nadživeti') === 'надживети',
+    `nadživeti nije d+ž nego digraf: "${T.uĆirilicu('nadživeti')}"`);
+  ok(T.uĆirilicu('injekcija') === 'инјекција',
+    `injekcija nije n+j nego digraf: "${T.uĆirilicu('injekcija')}"`);
+
+  // Tri sloja zaštite stranih oblika: dijakritik, imenovani izuzetak, marka.
+  for (const [ulaz, zašto] of [
+    ['Turdaș', 'rumunski dijakritik'],
+    ['Gumelnița', 'rumunski dijakritik'],
+    ['Parța', 'rumunski dijakritik'],
+    ['Székesfehérvár', 'mađarski dijakritik'],
+    ['Cucuteni', 'imenovani izuzetak'],
+    ['Hamangia', 'imenovani izuzetak'],
+    ['Tartaria', 'imenovani izuzetak'],
+    ['Durankulak', 'imenovani izuzetak'],
+    ['Wikimedia Commons', 'ime izvora'],
+    ['OpenStreetMap', 'ime marke'],
+    ['Google Maps', 'ime marke'],
+    ['CSV', 'naziv formata'],
+    ['GeoJSON', 'naziv formata']
+  ]) {
+    ok(T.uĆirilicu(ulaz) === ulaz, `"${ulaz}" (${zašto}) preslovljeno u "${T.uĆirilicu(ulaz)}"`);
+  }
+  ok(T.uĆirilicu('Turdaș je dao ime kulturi') === 'Turdaș је дао име култури',
+    `mešana rečenica: "${T.uĆirilicu('Turdaș je dao ime kulturi')}"`);
+
+  // Zaštita izvučena iz baze ne sme da preraste u zaštitu srpskih reči.
+  for (const [ulaz, izlaz] of [
+    ['Vinča i Pločnik', 'Винча и Плочник'],
+    ['figurine od pečene zemlje', 'фигурине од печене земље'],
+    ['naselje i nekropola', 'насеље и некропола'],
+    ['V milenijum p.n.e.', 'V миленијум п.н.е.']
+  ]) {
+    ok(T.uĆirilicu(ulaz) === izlaz,
+      `"${ulaz}" preslovljeno u "${T.uĆirilicu(ulaz)}", očekivano "${izlaz}"`);
+  }
+
+  const rečenica = 'Đačko društvo iz Njujorka čuvalo je džezvu i ljubičicu.';
+  ok(T.uLatinicu(T.uĆirilicu(rečenica)) === rečenica,
+    `povratni prolaz kvari tekst: "${T.uLatinicu(T.uĆirilicu(rečenica))}"`);
+
+  klik($('#pismo button[data-pismo="lat"]'));
+  ok($('#tab-map').textContent === 'Karta',
+    `prebacivanje na latinicu ne vraća original: "${$('#tab-map').textContent}"`);
+  ok(window.document.documentElement.lang === 'sr-Latn',
+    `lang nije promenjen na sr-Latn: "${window.document.documentElement.lang}"`);
+  ok(!/[\u0400-\u04FF]/.test($('#legend-list').textContent),
+    'legenda je ostala ćirilična posle prebacivanja na latinicu');
+}
+/* Ostale provere porede latinične natpise iz core.js, pa idu u latiničnom
+   prikazu. */
+
+/* --- 1. Shema iz plana stvarno postoji u bazi --- */
+ok(CUL.length === 7, `core.js definiše ${CUL.length} kultura, očekivano 7`);
+for (const k of ['vin', 'sta', 'lep', 'but', 'ham', 'cuc', 'kar']) {
+  ok(META.cultures[k], `nedostaje kultura "${k}" u core.js`);
+  ok(SITES.some(s => s.culture === k), `kultura "${k}" nema nijedno nalazište`);
+}
+ok(META.span.from < META.span.to, 'hronološki obuhvat u core.js je izokrenut');
+for (const s of SITES) {
+  ok(s.from >= META.span.from && s.to <= META.span.to,
+    `nalazište ${s.id} ispada iz hronološkog obuhvata iz core.js`);
+}
+ok(SITES.some(s => s.sitetype === 'tel'), 'nijedno nalazište nije tel');
+ok(SITES.some(s => s.sitetype === 'nekropola'), 'nijedna nekropola u bazi');
+ok(SITES.some(s => s.sitetype === 'pecina'), 'nijedna pećina u bazi');
+ok(SITES.some(s => !nalazi(s).length),
+  'svako nalazište ima predmet — dvoslojni zapis dopušta i nalazište bez slike');
+
+/* --- 2. Inicijalno stanje --- */
+ok(created.markers.length === N, `na karti je ${created.markers.length} markera, očekivano ${N}`);
+ok(created.tooltips === N, `vezano je ${created.tooltips} tooltipova, očekivano ${N}`);
+ok($('#resultcount').textContent.includes(String(N)),
+  `brojač rezultata ne prikazuje ${N}: "${$('#resultcount').textContent}"`);
+ok($('#resultcount').textContent.includes(String(predmetaU(SITES))),
+  `brojač ne prikazuje ukupan broj predmeta (${predmetaU(SITES)}): "${$('#resultcount').textContent}"`);
+
+/* --- 3. Filter po kulturi ima tačne brojeve i sužava kartu, tabelu i galeriju --- */
+const culChips = $$('.chip[data-key="culture"]');
+ok(culChips.length === CUL.length, `filter kultura ima ${culChips.length} dugmadi, očekivano ${CUL.length}`);
+for (const k of CUL) {
+  const chip = culChips.find(c => c.dataset.val === k);
+  const uKulturi = SITES.filter(s => s.culture === k);
+  ok(chip, `nedostaje dugme za kulturu "${k}"`);
+  if (!chip) continue;
+  ok(chip.textContent.includes(String(uKulturi.length)),
+    `dugme "${k}" prikazuje "${chip.textContent.trim()}", očekivano ${uKulturi.length}`);
+
+  klik(chip);
+  ok(created.markers.length === uKulturi.length,
+    `filter "${k}": na karti ${created.markers.length} markera, očekivano ${uKulturi.length}`);
+  ok($$('#tablewrap tr[data-id]').length === uKulturi.length,
+    `filter "${k}": u tabeli ${$$('#tablewrap tr[data-id]').length} redova, očekivano ${uKulturi.length}`);
+  ok($('#tablewrap').textContent.includes(META.cultures[k].label),
+    `filter "${k}": tabela nema naslov kulture`);
+  ok($$('#gallerywrap .gal-card').length === predmetaU(uKulturi),
+    `filter "${k}": galerija ima ${$$('#gallerywrap .gal-card').length} kartica, ` +
+    `očekivano ${predmetaU(uKulturi)}`);
+  klik(chip);
+}
+ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva nalazišta');
+
+/* --- 4. Tabela grupiše sve kulture, redom iz core.js --- */
+{
+  const body = $('#tablewrap').textContent;
+  const positions = CUL.map(k => ({ k, i: body.indexOf(META.cultures[k].label) }));
+  for (const { k, i } of positions) ok(i >= 0, `tabela nema odeljak za kulturu "${k}"`);
+  const actual = positions.slice().sort((a, b) => a.i - b.i).map(x => x.k);
+  ok(JSON.stringify(actual) === JSON.stringify(CUL),
+    `redosled kultura u tabeli je ${actual.join(', ')}, očekivano ${CUL.join(', ')}`);
+}
+
+/* --- 5. Boja markera: po kulturi, pa po obimu zbirke --- */
+{
+  const culColors = CUL.map(k => META.cultures[k].color);
+  const poKulturi = created.markers.filter(m => culColors.some(c => m.icon.html.includes(c))).length;
+  ok(poKulturi === N, `${poKulturi}/${N} markera koristi boju kulture u podrazumevanom režimu`);
+  ok(created.markers.some(m => m.icon.html.includes('hollow')),
+    'nijedan marker nije šupalj — nalazište bez objavljenog broja figurina se ne raspoznaje');
+  for (const k of CUL) {
+    ok(created.markers.some(m => m.icon.html.includes(META.cultures[k].color)),
+      `nijedan marker ne koristi boju kulture "${k}" (${META.cultures[k].color})`);
+    ok($('#legend-list').textContent.includes(META.cultures[k].label),
+      `legenda ne prikazuje kulturu "${k}"`);
+  }
+
+  // Veličina markera prati opseg zbirke, pa najveće i najmanje ne smeju biti iste.
+  const veličine = new Set(created.markers.map(m => m.icon.size[0]));
+  ok(veličine.size >= 3, `markeri imaju ${veličine.size} različitih veličina, očekivano bar 3`);
+
+  klik($('#colormode').querySelector('button[data-mode="nfig"]'));
+  const bandColors = META.nfigBands.map(b => b.color);
+  const poObimu = created.markers.filter(m => bandColors.some(c => m.icon.html.includes(c))).length;
+  ok(poObimu === N, `posle prebacivanja ${poObimu}/${N} markera koristi boju obima zbirke`);
+  ok(!created.markers.some(m => m.icon.html.includes('hollow')),
+    'šupljih markera ne sme biti u režimu po obimu zbirke');
+  ok($('#legend-title').textContent.includes('obim'),
+    `legenda nije promenjena: "${$('#legend-title').textContent}"`);
+  for (const b of META.nfigBands) {
+    ok($('#legend-list').textContent.includes(b.label), `legenda ne prikazuje opseg "${b.label}"`);
+  }
+  ok(created.clusterLayers.length === N,
+    `klaster nije ponovo izgrađen posle promene boje (${created.clusterLayers.length}/${N})`);
+
+  klik($('#colormode').querySelector('button[data-mode="culture"]'));
+  ok($('#legend-title').textContent.includes('kultur'), 'legenda se ne vraća na režim po kulturi');
+  const legendOrder = [...$('#legend-list').querySelectorAll('li')]
+    .map(li => li.textContent.trim())
+    .filter(t => !t.startsWith('šupalj'));
+  const wanted = CUL.map(k => META.cultures[k].label);
+  ok(JSON.stringify(legendOrder) === JSON.stringify(wanted),
+    `redosled legende je ${legendOrder.join(' | ')}, očekivano ${wanted.join(' | ')}`);
+}
+
+/* --- 6. Ostali filteri: tip nalazišta, tip predmeta, država, muzej --- */
+for (const [key, brojač] of [
+  ['sitetype', v => SITES.filter(s => s.sitetype === v).length],
+  ['country', v => SITES.filter(s => s.country === v).length],
+  ['findtype', v => SITES.filter(s => nalazi(s).some(f => f.type === v)).length],
+  ['museum', v => SITES.filter(s => s.museum.includes(v)).length]
+]) {
+  const chips = $$(`.chip[data-key="${key}"]`);
+  ok(chips.length > 0, `filter "${key}" nije izgrađen`);
+  for (const chip of chips) {
+    const v = chip.dataset.val;
+    const očekivano = brojač(v);
+    ok(chip.textContent.includes(String(očekivano)),
+      `dugme "${key}=${v}" prikazuje "${chip.textContent.trim()}", očekivano ${očekivano}`);
+    klik(chip);
+    ok(created.markers.length === očekivano,
+      `filter "${key}=${v}": na karti ${created.markers.length}, očekivano ${očekivano}`);
+    klik(chip);
+  }
+  ok(created.markers.length === N, `poništavanje filtera "${key}" ne vraća sva nalazišta`);
+}
+
+/* Dugme „sve" mora da počisti i stanje i oznake na dugmadima. */
+{
+  const chip = $$('.chip[data-key="country"]')[0];
+  klik(chip);
+  ok(created.markers.length < N, 'filter države nije ništa suzio');
+  klik($('.mini[data-all="country"]'));
+  ok(created.markers.length === N, 'dugme „sve" ne poništava filter države');
+  ok(!$$('.chip[data-key="country"]').some(c => c.classList.contains('on')),
+    'dugme „sve" ne skida oznaku sa dugmadi');
+}
+
+/* --- 7. Hronološki klizači --- */
+{
+  const rFrom = $('#r-from'), rTo = $('#r-to');
+  ok(Number(rFrom.min) === META.span.from && Number(rTo.max) === META.span.to,
+    `granice klizača su ${rFrom.min}…${rTo.max}, očekivano ${META.span.from}…${META.span.to}`);
+  ok($('#rangeout').textContent.includes('ceo obuhvat'),
+    `ispis opsega ne kaže da je izabran ceo obuhvat: "${$('#rangeout').textContent}"`);
+
+  const granica = -5000;
+  rTo.value = granica;
+  rTo.dispatchEvent(new window.Event('input', { bubbles: true }));
+  const očekivano = SITES.filter(s => !(s.to < META.span.from || s.from > granica)).length;
+  ok(created.markers.length === očekivano,
+    `hronološki filter do ${granica}: na karti ${created.markers.length}, očekivano ${očekivano}`);
+  ok(očekivano < N, 'hronološki filter ništa ne isključuje — provera je besmislena');
+  ok(!$('#rangeout').textContent.includes('ceo obuhvat'),
+    'ispis opsega i dalje tvrdi da je izabran ceo obuhvat');
+
+  // „od" ne sme da pretekne „do": klizač se sam poravnava.
+  rFrom.value = -4000;
+  rFrom.dispatchEvent(new window.Event('input', { bubbles: true }));
+  ok(Number(rTo.value) >= Number(rFrom.value),
+    `„do" (${rTo.value}) je ostalo ispred „od" (${rFrom.value})`);
+
+  rFrom.value = META.span.from; rTo.value = META.span.to;
+  rTo.dispatchEvent(new window.Event('input', { bubbles: true }));
+  rFrom.dispatchEvent(new window.Event('input', { bubbles: true }));
+  ok(created.markers.length === N, 'vraćanje klizača na krajeve ne vraća sva nalazišta');
+}
+
+/* --- 8. „Samo nalazišta sa slikom" --- */
+{
+  const sa = SITES.filter(saSlikom).length;
+  ok(sa > 0 && sa < N, `nalazišta sa slobodnom slikom: ${sa} od ${N} — provera nema smisla`);
+  const cb = $('#only-img');
+  cb.checked = true;
+  cb.dispatchEvent(new window.Event('change', { bubbles: true }));
+  ok(created.markers.length === sa,
+    `„samo sa slikom": na karti ${created.markers.length}, očekivano ${sa}`);
+  ok($$('#gallerywrap .gal-card img').length > 0, 'galerija je bez ijedne slike u tom režimu');
+  cb.checked = false;
+  cb.dispatchEvent(new window.Event('change', { bubbles: true }));
+  ok(created.markers.length === N, 'skidanje kvačice ne vraća sva nalazišta');
+}
+
+/* --- 9. Galerija --- */
+{
+  const ukupno = predmetaU(SITES);
+  const kartice = $$('#gallerywrap .gal-card');
+  ok(kartice.length === ukupno, `galerija ima ${kartice.length} kartica, očekivano ${ukupno}`);
+
+  const slobodnih = SITES.reduce((n, s) => n + nalazi(s).filter(slobodna).length, 0);
+  ok($$('#gallerywrap .gal-card img').length === slobodnih,
+    `galerija prikazuje ${$$('#gallerywrap .gal-card img').length} slika, očekivano ${slobodnih}`);
+  ok($('#gallerywrap .gal-head .count').textContent.includes(String(slobodnih)),
+    `zaglavlje galerije ne prikazuje broj slika: "${$('#gallerywrap .gal-head .count').textContent}"`);
+
+  // Slike prvo: kartice bez slike ne smeju da razbiju mrežu na početku.
+  const prvaBez = kartice.findIndex(k => k.querySelector('.noimg'));
+  const poslednjaSa = kartice.reduce((i, k, j) => (k.querySelector('img') ? j : i), -1);
+  ok(prvaBez === -1 || prvaBez > poslednjaSa,
+    `kartica bez slike (${prvaBez}) stoji pre kartice sa slikom (${poslednjaSa})`);
+
+  // Svaka kartica mora imati oznaku kulture i red o licenci.
+  const bezLicence = kartice.filter(k => !k.querySelector('.lic')).length;
+  const bezOznake = kartice.filter(k => !k.querySelector('.gal-tag')).length;
+  ok(bezLicence === 0, `${bezLicence} kartica u galeriji je bez podatka o licenci`);
+  ok(bezOznake === 0, `${bezOznake} kartica u galeriji je bez oznake kulture`);
+}
+
+/* --- 10. Lightbox --- */
+{
+  const karta = $$('#gallerywrap .gal-card').find(k => k.querySelector('img'));
+  ok(karta, 'u galeriji nema ni jedne kartice sa slikom');
+  const f = SITES.flatMap(nalazi).find(x => x.fid === karta.dataset.fid);
+  ok(f, `predmet "${karta.dataset.fid}" iz galerije ne postoji u bazi`);
+  ok($('#lightbox').hidden, 'lightbox je otvoren pre nego što je dirnut');
+  klik(karta);
+  ok(!$('#lightbox').hidden, 'klik na karticu sa slikom ne otvara lightbox');
+  ok($('#lightbox-img').getAttribute('src'), 'lightbox je otvoren bez adrese slike');
+  const cap = $('#lightbox-cap').textContent;
+  for (const čeka of [f.title, f.credit, f.license]) {
+    ok(cap.includes(čeka), `potpis u lightboxu ne sadrži "${čeka}": "${cap}"`);
+  }
+  ok($('#lightbox-cap').querySelector('a[href]'), 'potpis u lightboxu nema vezu ka stranici izvora');
+  window.document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  ok($('#lightbox').hidden, 'lightbox se ne zatvara na Escape');
+
+  // Kartica bez slobodne slike vodi na panel nalazišta, ne u prazan lightbox.
+  const bez = $$('#gallerywrap .gal-card').find(k => k.querySelector('.noimg'));
+  if (bez) {
+    klik(bez);
+    ok($('#lightbox').hidden, 'kartica bez slike otvara prazan lightbox');
+    ok($('#detail').classList.contains('open'), 'kartica bez slike ne otvara panel nalazišta');
+    klik($('#detail-close'));
+  }
+}
+
+/* --- 11. Panel detalja radi za svaku kulturu --- */
+for (const k of CUL) {
+  const s = SITES.find(x => x.culture === k && nalazi(x).length) || SITES.find(x => x.culture === k);
+  const row = $(`#tablewrap tr[data-id="${s.id}"]`);
+  ok(row, `nema reda u tabeli za "${s.id}"`);
+  if (!row) continue;
+  klik(row);
+  const d = $('#detail').textContent;
+  ok(d.includes(s.name), `panel detalja ne prikazuje "${s.name}"`);
+  ok(d.includes(META.cultures[k].label), `panel detalja ne prikazuje kulturu za "${s.name}"`);
+  ok(d.includes(META.sitetypes[s.sitetype].label), `panel detalja ne prikazuje tip nalazišta za "${s.name}"`);
+  ok(d.includes(s.src[0]), `panel detalja ne prikazuje prvi izvor za "${s.name}"`);
+  ok($('#detail').querySelector('.d-links a[href*="openstreetmap"]'), 'panel detalja nema vezu ka OSM-u');
+  if (nalazi(s).length) {
+    ok($$('#detail-body .find').length === nalazi(s).length,
+      `panel za "${s.name}" prikazuje ${$$('#detail-body .find').length} predmeta, ` +
+      `očekivano ${nalazi(s).length}`);
+  }
+}
+
+/* Klik na predmet u panelu otvara istu sliku kao iz galerije. */
+{
+  const s = SITES.find(x => nalazi(x).some(slobodna));
+  klik($(`#tablewrap tr[data-id="${s.id}"]`));
+  const kartica = $$('#detail-body .find').find(k => k.querySelector('img'));
+  ok(kartica, `panel za "${s.name}" nema ni jedan predmet sa slikom`);
+  if (kartica) {
+    klik(kartica);
+    ok(!$('#lightbox').hidden, 'klik na predmet u panelu ne otvara sliku');
+    klik($('#lightbox-close'));
+  }
+}
+
+/* --- 12. Pretraga --- */
+const pretraga = async (v, najmanje, opis) => {
+  const q = $('#q');
+  q.value = v;
+  q.dispatchEvent(new window.Event('input', { bubbles: true }));
+  await čekaj(220);
+  ok(created.markers.length >= najmanje,
+    `pretraga „${v}" nalazi ${created.markers.length} nalazišta, očekivano bar ${najmanje}${opis ? ' — ' + opis : ''}`);
+};
+
+/* --- 13. Metodologija --- */
+{
+  const about = $('#aboutwrap').textContent;
+  for (const k of CUL) {
+    ok(about.includes(META.cultures[k].label), `odeljak Metodologija ne pominje kulturu "${k}"`);
+  }
+  for (const naslov of [
+    'Šta je ovde jedinica zapisa',
+    'Sedam kultura',
+    'Odakle koordinate',
+    'Datovanje i njegove granice',
+    'Tipologija predmeta',
+    'Slike, autori i licence',
+    'Sistematske greške',
+    'Ograničenja'
+  ]) {
+    ok(about.includes(naslov), `nedostaje odeljak „${naslov}" u Metodologiji`);
+  }
+  ok(about.includes('Vinčansko pismo'), 'nedostaje stavka o vinčanskom pismu u spisku grešaka');
+  ok(about.includes('Boginja majka'), 'nedostaje stavka o „boginji majci" u spisku grešaka');
+  ok(about.includes('Đerdap je poseban slučaj'), 'nedostaje napomena o potopljenim đerdapskim nalazištima');
+  ok($$('#aboutwrap .stat').length >= 6 + CUL.length,
+    `brojčanik u Metodologiji ima ${$$('#aboutwrap .stat').length} polja, očekivano bar ${6 + CUL.length}`);
+  ok(about.includes(String(N)), `brojčanik ne prikazuje ukupan broj nalazišta (${N})`);
+}
+
+/* --- 14. Ponašanje na uskom ekranu --- */
+{
+  const ćelije = $$('#tablewrap tr[data-id] td').filter(td => !td.classList.contains('nm'));
+  const bezOznake = ćelije.filter(td => !td.getAttribute('data-label'));
+  ok(ćelije.length > 0, 'tabela nema ćelija za proveru oznaka');
+  ok(bezOznake.length === 0, `${bezOznake.length} ćelija tabele nema data-label`);
+
+  const fioka = $('#sidebar'), zastor = $('#scrim'), otvori = $('#drawer-open');
+  ok(zastor.hidden && !fioka.classList.contains('open'), 'fioka je otvorena pre nego što je dirnuta');
+
+  postaviŠirinu(390);
+  ok($('#legend-toggle').getAttribute('aria-expanded') === 'false',
+    'legenda na telefonu nije sklopljena');
+
+  klik(otvori);
+  ok(fioka.classList.contains('open') && !zastor.hidden, 'dugme za filtere ne otvara fioku');
+  ok(otvori.getAttribute('aria-expanded') === 'true', 'aria-expanded nije postavljen pri otvaranju');
+
+  for (const [sel, kako] of [['#scrim', 'zastor'], ['#drawer-close', 'X'], ['#drawer-apply', 'dugme na dnu']]) {
+    klik(otvori);
+    klik($(sel));
+    ok(!fioka.classList.contains('open') && zastor.hidden, `fioka se ne zatvara na ${kako}`);
+  }
+
+  klik(otvori);
+  window.document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  ok(!fioka.classList.contains('open'), 'fioka se ne zatvara na Escape');
+
+  ok($('#drawer-apply').textContent.includes(String(N)),
+    `dugme na dnu fioke ne prikazuje broj pogodaka: "${$('#drawer-apply').textContent}"`);
+
+  // Prelazak na jezičak mora da zatvori fioku, jer je sadržaj ispod nje.
+  klik(otvori);
+  klik($('#tab-gallery'));
+  ok(!fioka.classList.contains('open'), 'promena prikaza ne zatvara fioku');
+  ok($('#view-gallery').classList.contains('active'), 'jezičak Galerija ne otvara galeriju');
+  klik($('#tab-map'));
+  ok($('#view-map').classList.contains('active'), 'jezičak Karta ne vraća kartu');
+
+  klik(otvori);
+  postaviŠirinu(1400);
+  ok(!fioka.classList.contains('open') && zastor.hidden,
+    'zastor ostaje posle širenja prozora na stonu širinu');
+  ok($('#legend-toggle').getAttribute('aria-expanded') === 'true',
+    'legenda ostaje sklopljena na stonoj širini');
+}
+
+/* --- 15. Sadržaj iscrtan POSLE prelaska na ćirilicu --- */
+(async () => {
+  await pretraga('vinča', 20, 'naziv kulture je u opisima i nazivima');
+  await pretraga('mislilac', 1, 'naziv predmeta iz polja finds');
+  await pretraga('narodni muzej u beogradu', 3, 'naziv muzeja');
+  await pretraga('gimbutas', 2, 'ime iz literature');
+  await pretraga('', N, 'brisanje pretrage vraća sve');
+
+  klik($('#pismo button[data-pismo="cyr"]'));
+
+  const s = SITES.find(x => x.local && x.wiki && nalazi(x).some(slobodna));
+  klik($(`#tablewrap tr[data-id="${s.id}"]`));
+
+  // Leafletovo sučelje je tuđi tekst pun imena marki; u jsdom-u je Leaflet
+  // zamenjen stubom, pa se pravilo proverava na ručnom čvoru.
+  const POTPIS = '\u00a9 OpenStreetMap contributors, \u00a9 CARTO';
+  const pod = window.document.createElement('div');
+  pod.className = 'leaflet-control-attribution';
+  pod.textContent = POTPIS;
+  window.document.body.appendChild(pod);
+
+  await čekaj(0);
+
+  const d = $('#detail');
+  for (const [sel, čeka] of [
+    ['h2', s.name], ['.d-local', s.local], ['.d-src li', s.src[0]],
+    ['.d-links a[href*="openstreetmap"]', 'OpenStreetMap'],
+    ['.d-links a[href*="google"]', 'Google Maps']
+  ]) {
+    const el = d.querySelector(sel);
+    ok(el && el.textContent.includes(čeka),
+      `u panelu (${s.id}) "${sel}" ne sadrži "${čeka}" nego "${el && el.textContent}"`);
+  }
+  ok(d.querySelector('.d-links a:last-child').textContent === 'Википедија',
+    'link ka Vikipediji nije preslovljen — to je srpska reč');
+  ok(d.textContent.includes('Координате'),
+    'naslovi polja u naknadno iscrtanom panelu nisu preslovljeni');
+  ok(pod.textContent === POTPIS, `potpis karte je preslovljen: "${pod.textContent}"`);
+  pod.remove();
+
+  // Predmet u naknadno iscrtanom panelu: naziv i licenca ostaju latinicom.
+  const kartica = $$('#detail-body .find').find(k => k.querySelector('img'));
+  if (kartica) {
+    const f = nalazi(s).find(x => x.fid === kartica.dataset.fid);
+    ok(kartica.querySelector('.ftitle').textContent === f.title,
+      `naziv predmeta je preslovljen: "${kartica.querySelector('.ftitle').textContent}"`);
+    ok(kartica.querySelector('.flic').textContent.includes(f.license),
+      `licenca je preslovljena: "${kartica.querySelector('.flic').textContent}"`);
+    klik(kartica);
+    ok($('#lightbox-cap').textContent.includes(f.credit),
+      `autor u lightboxu je preslovljen: "${$('#lightbox-cap').textContent}"`);
+    klik($('#lightbox-close'));
+  }
+
+  izveštaj();
+})();
+
+function izveštaj() {
+  if (failures.length) {
+    console.error(`Smoke test: ${failures.length} problema\n  ` + failures.join('\n  '));
+    process.exit(1);
+  }
+  console.log(`Smoke test: prošao — ${N} nalazišta, ${predmetaU(SITES)} predmeta, ${CUL.length} kultura, ` +
+    'oba režima boje, pet grupa filtera, hronološki klizači, galerija i lightbox, tabele, ' +
+    `panel detalja, oba pisma (${N} naziva ostalo nepromenjeno u ćirilici) i fioka na uskom ekranu.`);
+}
