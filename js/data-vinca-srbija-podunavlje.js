@@ -447,17 +447,18 @@ window.VINCA.sites.push(
   phase: 'Vinča B–C',
   from: -5200, to: -4600,
   country: 'Srbija',
-  region: 'Grad Beograd, Čukarica, savska padina',
-  lat: 44.7577, lon: 20.4135,
-  conf: 'srednja',
+  region: 'Grad Beograd, Čukarica, Žarkovo, Ledine',
+  lat: 44.755936, lon: 20.407291,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Zaštitna iskopavanja Muzeja grada Beograda pri gradnji na Belim vodama, 1950-e i kasnije',
   museum: ['Muzej grada Beograda'],
   nfig: 0,
-  desc: 'Vinčansko naselje na čukaričkoj padini, jedno od nalazišta koja ulaze u pregled vinčanske kulture na području Beograda uz Belo Brdo (v. vin-001), Banjicu (v. vin-007) i Kormadin (v. vin-014). Zbirka je poznata iz zaštitnih iskopavanja pre gradnje; broj objavljenih figurina nije naveden. Nalazište je danas pod izgradnjom i položaj se u literaturi navodi opisno, po potesu, pa je koordinata približna.',
+  desc: 'Vinčansko naselje na čukaričkoj padini, jedno od nalazišta koja ulaze u pregled vinčanske kulture na području Beograda uz Belo Brdo (v. vin-001), Banjicu (v. vin-007) i Kormadin (v. vin-014). Zbirka je poznata iz zaštitnih iskopavanja pre gradnje; broj objavljenih figurina nije naveden. Nalazište je danas pod izgradnjom, a koordinata je iz registarskog sloja karte i pokazuje zaštićeni obim nalazišta; registar ga vodi u vinčansko-pločničkoj fazi.',
   src: [
     'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet',
-    'Todorović, J. 1981. Praistorijska nalazišta na teritoriji Beograda. Godišnjak grada Beograda 28'
+    'Todorović, J. 1981. Praistorijska nalazišta na teritoriji Beograda. Godišnjak grada Beograda 28',
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 115323'
   ]
 },
 

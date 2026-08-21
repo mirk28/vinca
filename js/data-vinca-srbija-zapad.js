@@ -5799,5 +5799,129 @@ window.VINCA.sites.push(
     'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 28',
     'Стојић, М. и Церовић, М. 2011. Шабац: културна стратиграфија праисторијских локалитета у Подрињу. Археолошка грађа Србије VII. Београд–Шабац, кат. бр. 89'
   ]
+},
+{
+  id: 'vin-8302',
+  name: 'Kupusna greda — Noćaj',
+  local: 'Купусна греда — Ноћај',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Noćaj, Kupusna greda',
+  lat: 44.90626, lon: 19.60894,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Kupusna greda u ataru Noćaja, u mačvanskom delu opštine Sremska Mitrovica. Vode ga i šabačka sveska Arheološke građe Srbije i topografski prilog iz 2023, koji položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Kupusna greda iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta unutar potesa nije objavljen.',
+  src: [
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 22',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 244'
+  ]
+},
+{
+  id: 'vin-8303',
+  name: 'Lug — Štitar',
+  local: 'Луг — Штитар',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, Mačva, Štitar, Lug',
+  lat: 44.80217, lon: 19.59808,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Lug u ataru Štitara, jedno od niza mačvanskih nalazišta u tom selu (v. vin-8177). Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Lug iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta unutar potesa nije objavljen.',
+  src: [
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 69',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 389'
+  ]
+},
+{
+  id: 'vin-8304',
+  name: 'Gačevo — Štitar',
+  local: 'Гачево — Штитар',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, Mačva, Štitar, Gačevo',
+  lat: 44.79707, lon: 19.57493,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Gačevo u ataru Štitara. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Gačevo iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta unutar potesa nije objavljen.',
+  src: [
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 84',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 382'
+  ]
+},
+{
+  id: 'vin-8305',
+  name: 'Krsmanovača — Šabac',
+  local: 'Крсмановача — Шабац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, grad Šabac, Šabac, Krsmanovača',
+  lat: 44.79176, lon: 19.68363,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Krsmanovača u ataru Šapca, severno od grada. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Krsmanovača iz gazetira GeoNames, jedini toponim tog imena u okolini grada; položaj nalazišta unutar potesa nije objavljen.',
+  src: [
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 95'
+  ]
+},
+{
+  id: 'vin-8306',
+  name: 'Selište — Pocerski Pričinović',
+  local: 'Селиште — Поцерски Причиновић',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, grad Šabac, Pocerski Pričinović, Selište',
+  lat: 44.77361, lon: 19.71333,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Selište u ataru Pocerskog Pričinovića. Ime potesa je u Pocerini često, ali gazetir GeoNames u okolini ovog sela nosi samo jedan toponim tog imena, pa je marker prenet na njega. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture; položaj nalazišta unutar potesa nije objavljen.',
+  src: [
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 209'
+  ]
+},
+{
+  id: 'vin-8307',
+  name: 'Grabovac — Petkovica',
+  local: 'Грабовац — Петковица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, Pocerina, Petkovica, Grabovac',
+  lat: 44.63972, lon: 19.43833,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na uzvišenju Grabovac u ataru Petkovice, u pocerskom pojasu (v. vin-8200). Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je uzvišenje Grabovac iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta na uzvišenju nije objavljen.',
+  src: [
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 223',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 256'
+  ]
 }
 );
