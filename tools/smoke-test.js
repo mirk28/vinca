@@ -338,10 +338,13 @@ for (const [key, brojač] of [
      preko devedeset — pokreće na uzorku: prvo, srednje i poslednje dugme.
      Mehanizam je isti za sve vrednosti, a jsdom bez toga potroši više
      gigabajta na skoro dve stotine iscrtavanja. */
+  /* Za velike grupe brojeve proveravamo samo na uzorku — sa 600+ nalazišta
+     svaki klik ponovo crta tabelu i galeriju, pa puni prolaz iscrpljuje memoriju. */
   const uzorak = chips.length > 20
     ? [...new Set([0, chips.length >> 1, chips.length - 1])].map(i => chips[i])
     : chips;
-  for (const chip of chips) {
+  const zaBroj = chips.length > 40 ? uzorak : chips;
+  for (const chip of zaBroj) {
     const v = chip.dataset.val;
     const očekivano = brojač(v);
     ok(chip.textContent.includes(String(očekivano)),

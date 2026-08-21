@@ -484,4 +484,25 @@ window.VINCA.sites.push(
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
   ]
 },
+
+{
+  id: 'vin-623',
+  name: 'Staro Selo — Selevac',
+  local: 'Старо Село — Селевац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'donji tok Velike Morave i tok Mlave, Selevac',
+  lat: 44.49776, lon: 20.87153,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Selevac, poznato iz topografskog registra (potes/lokalitet: Staro Selo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Selevac iz gazetira (GeoNames 786000), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  src: [
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
 );

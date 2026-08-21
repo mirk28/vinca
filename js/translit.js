@@ -109,7 +109,10 @@
    * ostalo latinicom. */
   var IZ_BAZE_STOP = ('brdo belo veliki mali gornji donji polje selo grad ' +
     'reka potok njive livade kod nad pod kraj vir sela ostrov most ' +
-    'crkvine crkva humka gradac ćuka kula banja voda vode').split(' ');
+    'crkvine crkva humka gradac ćuka kula banja voda vode ' +
+    'naselje nekropola lokalitet potes groblje iskopavanje ' +
+    'rekognosciranje praistorijsko neolitsko vinčansko vinča ' +
+    'karta galerija tabela filteri nalazište figurine').split(' ');
 
   var STRANE = {};
   STRANE_REČI.forEach(function (w) { if (w) STRANE[w] = 1; });

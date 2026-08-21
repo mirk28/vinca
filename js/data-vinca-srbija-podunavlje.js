@@ -761,4 +761,46 @@ window.VINCA.sites.push(
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
   ]
 },
+
+{
+  id: 'vin-535',
+  name: 'Poljana — Požarevac',
+  local: 'Пољана — Пожаревац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'donji tok Velike Morave i tok Mlave, Požarevac',
+  lat: 44.62133, lon: 21.18782,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Požarevac, poznato iz topografskog registra (potes/lokalitet: Poljana). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Požarevac iz gazetira (GeoNames 786827), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  src: [
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
+
+{
+  id: 'vin-536',
+  name: 'Lipe — Smederevo',
+  local: 'Липе — Смедерево',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'donji tok Velike Morave i tok Mlave, Smederevo',
+  lat: 44.66436, lon: 20.92763,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Smederevo, poznato iz topografskog registra (potes/lokalitet: Lipe). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Smederevo iz gazetira (GeoNames 785756), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  src: [
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
 );
