@@ -9,7 +9,7 @@
     "commons": "node tools/check-commons.js",
     "harvest": "python tools/harvest.py",
     "report": "node tools/build-report.js",
-    "test": "node tools/smoke-test.js",
+    "test": "node --max-old-space-size=8192 tools/smoke-test.js",
     "lint": "node -e \"const fs=require('fs'),cp=require('child_process');let bad=0;for(const f of fs.readdirSync('js').filter(f=>f.endsWith('.js'))){const r=cp.spawnSync(process.execPath,['--check','js/'+f],{encoding:'utf8'});if(r.status){bad++;console.error(r.stderr)}}process.exit(bad?1:0)\"",
     "check": "npm run lint && node tools/scan-images.js && node tools/build-report.js && node --max-old-space-size=8192 tools/smoke-test.js"
   },

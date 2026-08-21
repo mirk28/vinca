@@ -27,6 +27,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Šabac'],
   nfig: 0,
   desc: 'Naselje na platou od 1,76 ha, jedno od dva vinčanska koja su Trbuhović i Vasiljević evidentirali u ataru Štitara; drugo je Lug (v. vin-8103). Šabački tom Arheološke građe Srbije oba imenuje potesom, a za Belajevac uz vinčanski horizont navodi i gvozdenodobni. Vinčanskim ga vode Trbuhović i Vasiljević, Chapman i Stojić i Cerović, a Trbuhović i Vasiljević ga opredeljuju u vinčansko-pločničku fazu. Plastika nije objavljena. Koordinata je potes Belajevac iz gazetira GeoNames, jedini toponim tog imena kod Štitara, oko 1,7 km od sela; položaj naselja unutar potesa nije objavljen.',
+  descEn: 'Settlement on a plateau of 1.76 ha, one of two Vinča sites that Trbuhović and Vasiljević recorded in the territory of Štitar; the other is Lug (see vin-8103). The Šabac volume of Arheološka građa Srbije names both by locus, and for Belajevac, beside the Vinča horizon, it also notes an Iron Age one. Trbuhović and Vasiljević, Chapman, and Stojić and Cerović list it as Vinča, and Trbuhović and Vasiljević assign it to the Vinča–Pločnik phase. Plastic art has not been published. The coordinate is the locus Belajevac from the GeoNames gazetteer, the only toponym of that name near Štitar, about 1.7 km from the village; the settlement’s position within the locus has not been published.',
   src: [
     'Trbuhović, V. i Vasiljević, M. 1983. Najstarije zemljoradničke kulture u Podrinju. Šabac: Narodni muzej Šabac, 51',
     'Стојић, М. и Церовић, М. 2011. Шабац: културна стратиграфија праисторијских локалитета у Подрињу. Археолошка грађа Србије VII. Београд–Шабац, кат. бр. 380',
@@ -51,6 +52,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Terensko nalazište upisano u registar nepokretnih kulturnih dobara; po objavljenom opredeljenju reč je o praistorijskom naselju vinčansko-pločničke faze. Plastika nije objavljena i nije poznato gde se prikupljena građa čuva. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje sam teren.',
+  descEn: 'Field site entered in the register of immovable cultural property; according to the published determination it is a prehistoric settlement of the Vinča–Pločnik phase. Plastic art has not been published and it is not known where the collected material is kept. The coordinate is from the register of immovable cultural property and shows the terrain itself.',
   src: [
     'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Терен „Град-Грнчарац", Јаловик (запис 113933)',
     'Арсић, Р. 2006. Град, Грнчарац. У: Споменичко наслеђе Колубарског и Мачванског округа. Ваљево: Завод за заштиту споменика културе Ваљево, 110',
@@ -74,6 +76,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Valjevo'],
   nfig: 0,
   desc: 'Naselje na brežuljku Kik, desetak kilometara od Koceljeve. Po odlikama površinskog materijala vezuje se za finalnu fazu vinčanske kulture i stariji eneolit — opredeljenje izvedeno iz keramike sa površine, bez stratigrafske potvrde. Plastika nije objavljena. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje sam brežuljak.',
+  descEn: 'Settlement on the Kik hillock, about ten kilometres from Koceljeva. By the character of the surface material it is linked with the final phase of the Vinča culture and the earlier Eneolithic — a determination drawn from surface pottery, without stratigraphic confirmation. Plastic art has not been published. The coordinate is from the register of immovable cultural property and shows the hillock itself.',
   src: [
     'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Брежуљак „Кик" код села Свилеуве (запис 111988)',
     'Арсић, Р. 2006. Кик. У: Споменичко наслеђе Колубарског и Мачванског округа. Ваљево: Завод за заштиту споменика културе Ваљево, 114',
@@ -98,6 +101,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Valjevo'],
   nfig: 0,
   desc: 'Jedno od tri nalazišta otkrivena zaštitnim iskopavanjima na ugljenokopu Tamnava, uz Masinske njive i Jaričište. Do tih radova se verovalo da u Tamnavi velikih neolitskih naselja nema; iskopavanja su pokazala neprekinuto naseljavanje od srednjeg neolita do bronzanog doba i time bitno izmenila arheološku kartu ovog dela Srbije. Objavljena je industrija glačanog kamena, a plastika nije zasebno objavljena i faza nije utvrđena. Koordinata je centar sela Kalenića, a nalazište je u međuvremenu obuhvaćeno kopom.',
+  descEn: 'One of three sites discovered by rescue excavations at the Tamnava coal mine, together with Masinske njive and Jaričište. Until that work it was believed that Tamnava had no large Neolithic settlements; the excavations showed continuous occupation from the Middle Neolithic to the Bronze Age and thereby substantially changed the archaeological map of this part of Serbia. The ground-stone industry has been published, while plastic art has not been published separately and the phase has not been determined. The coordinate is the centre of the village of Kalenić, and the site has since been taken into the mine.',
   src: [
     'Антоновић, Д. 2011. Индустрија глачаног камена са локалитета Црквине. Београд',
     'Завод за заштиту споменика културе Ваљево 2013. Заштитна археолошка истраживања на угљенокопу Тамнава. Београд–Ваљево'
@@ -120,6 +124,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Valjevo'],
   nfig: 0,
   desc: 'Najstariji nalazi na području opštine Ub potiču iz Trlića, Kalinovca i Brgula (v. vin-806, vin-807) i opredeljuju se u vinčansku kulturu. Reč je o površinskim nalazima bez iskopavanja; obim naselja, plastika i faza nisu poznati. Koordinata je centar sela.',
+  descEn: 'The earliest finds in the municipality of Ub come from Trlić, Kalinovac and Brgule (see vin-806, vin-807) and are assigned to the Vinča culture. These are surface finds without excavation; the extent of the settlement, plastic art and phase are unknown. The coordinate is the centre of the village.',
   src: [
     'Blagojević, M. 1990. Neolitska naselja u dolini Kolubare. Valjevo: Narodni muzej Valjevo',
     'Завод за заштиту споменика културе Ваљево, археолошка топографија општине Уб'
@@ -142,6 +147,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Valjevo'],
   nfig: 0,
   desc: 'Nalazi vinčanske kulture prikupljeni u ataru Kalinovca, u istom nizu kao Trlić (v. vin-805) i Brgule (v. vin-807). Bez iskopavanja, bez objavljene plastike i bez utvrđene faze. Koordinata je centar sela.',
+  descEn: 'Finds of the Vinča culture collected in the territory of Kalinovac, in the same series as Trlić (see vin-805) and Brgule (see vin-807). Without excavation, without published plastic art and without a determined phase. The coordinate is the centre of the village.',
   src: [
     'Blagojević, M. 1990. Neolitska naselja u dolini Kolubare. Valjevo: Narodni muzej Valjevo',
     'Завод за заштиту споменика културе Ваљево, археолошка топографија општине Уб'
@@ -164,6 +170,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Valjevo'],
   nfig: 0,
   desc: 'Nalazi vinčanske kulture u ataru Brgula, treći u nizu ubskih površinskih nalazišta (v. vin-805, vin-806). Obim naselja, plastika i faza nisu poznati. Koordinata je centar sela.',
+  descEn: 'Finds of the Vinča culture in the territory of Brgule, the third in the series of Ub surface sites (see vin-805, vin-806). The extent of the settlement, plastic art and phase are unknown. The coordinate is the centre of the village.',
   src: [
     'Blagojević, M. 1990. Neolitska naselja u dolini Kolubare. Valjevo: Narodni muzej Valjevo',
     'Завод за заштиту споменика културе Ваљево, археолошка топографија општине Уб'
@@ -186,6 +193,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Užice'],
   nfig: 0,
   desc: 'Gradinsko naselje na strmom brdu iznad klanca Đetinje, na 666 m nadmorske visine, jedanaest kilometara zapadno od Užica. Utvrđena su tri horizonta stanovanja: najniži pripada neolitu, srednji vinčansko-pločničkoj fazi, treći bronzanom dobu. Ovo je jedan od retkih zapisa u katalogu za vinčansko naselje na dominantnom uzvišenju u zapadnoj Srbiji. Plastika nije objavljena. Koordinata je centar sela Stapara, a nalazište je na uzvišenju izvan sela.',
+  descEn: 'Hillfort settlement on a steep hill above the Đetinja gorge, at 666 m above sea level, eleven kilometres west of Užice. Three occupation horizons have been established: the lowest belongs to the Neolithic, the middle to the Vinča–Pločnik phase, the third to the Bronze Age. This is one of the rare catalogue entries for a Vinča settlement on a dominant elevation in western Serbia. Plastic art has not been published. The coordinate is the centre of the village of Stapari, and the site is on the elevation outside the village.',
   src: [
     'Републички завод за заштиту споменика културе, Стапарска градина — непокретно културно добро',
     'Зотовић, М. 1985. Археолошка топографија ужичког краја. Ужице: Народни музеј'
@@ -208,6 +216,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Šalitrena pećina, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Šalitrena pećina, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117302, preuzeto 2026-08-21'
   ]
@@ -229,6 +238,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Ilića brdo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Ilića brdo, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 106734, preuzeto 2026-08-21'
   ]
@@ -250,6 +260,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Panađurište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Panađurište, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 113736, preuzeto 2026-08-21'
   ]
@@ -271,6 +282,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Gradac, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Gradac, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 1',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 351',
@@ -294,6 +306,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Vidin grad, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Vidin grad, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 101',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 331'
@@ -316,6 +329,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Radašnica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Radašnica, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 30'
   ]
@@ -337,6 +351,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Crkvina, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Crkvina, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 31',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 342',
@@ -360,6 +375,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Šanac u Grabovici, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Šanac u Grabovici, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 18'
   ]
@@ -381,6 +397,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Ante, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Ante, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 36'
   ]
@@ -402,6 +419,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Velike livade, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Velike livade, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 41',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 347'
@@ -424,6 +442,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Prosek, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Prosek, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 52',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 361',
@@ -447,6 +466,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Zabran, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Zabran, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 57',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 333',
@@ -470,6 +490,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Priljevska crkva, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Priljevska crkva, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 60',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 343'
@@ -492,6 +513,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Bojića ada, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Bojića ada, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 62',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 336'
@@ -514,6 +536,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Vladića brdo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Vladića brdo, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 63',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 338'
@@ -536,6 +559,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Lipovica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Lipovica, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 75',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 178',
@@ -559,6 +583,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Vidojevica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Vidojevica, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 84',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 339'
@@ -581,6 +606,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Kik, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Kik, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 86'
   ]
@@ -602,6 +628,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Škola, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Škola, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 89',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 320',
@@ -625,6 +652,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Ševarine, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Ševarine, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 98',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 322'
@@ -647,6 +675,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Donji Dobrić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Donji Dobrić, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Donji Dobrić, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Donji Dobrić, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 330'
   ]
@@ -668,6 +697,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Bogosavac, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bogosavac, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 152',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 58'
@@ -690,6 +720,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Crna bara, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Crna bara, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Crna bara, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Crna bara, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 49'
   ]
@@ -711,6 +742,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Crna bara, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Crna bara, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Crna bara, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Crna bara, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 10',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 74'
@@ -733,6 +765,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Drenovac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Drenovac, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Drenovac, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Drenovac, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 24'
   ]
@@ -754,6 +787,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Duvanište, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Duvanište, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 130'
   ]
@@ -775,6 +809,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Glušci, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Glušci, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Glušci, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Glušci, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 17',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 124'
@@ -797,6 +832,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Glušci, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Glušci, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Glušci, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Glušci, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 20',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 127'
@@ -819,6 +855,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Glušci, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Glušci, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Glušci, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Glušci, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 12',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 128'
@@ -841,6 +878,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Glušci, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Glušci, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Glušci, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Glušci, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 40'
   ]
@@ -862,6 +900,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Glušci, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Glušci, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Glušci, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Glušci, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 39',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 131'
@@ -884,6 +923,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Zasavica, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Zasavica, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Gornja Zasavica, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Zasavica, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 2'
   ]
@@ -905,6 +945,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Klenje, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Klenje, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Klenje, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Klenje, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 58'
   ]
@@ -926,6 +967,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 153'
   ]
@@ -947,6 +989,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 164'
   ]
@@ -968,6 +1011,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 131',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 160'
@@ -990,6 +1034,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 167'
   ]
@@ -1011,6 +1056,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 165'
   ]
@@ -1032,6 +1078,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Mačvanski Pričinović, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Pričinović, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 35'
   ]
@@ -1053,6 +1100,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Mačvanski Pričinović, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Pričinović, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 32'
   ]
@@ -1074,6 +1122,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Mačvanski Pričinović, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Pričinović, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 63'
   ]
@@ -1095,6 +1144,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petlovača, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petlovača, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Petlovača, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Petlovača, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 114'
   ]
@@ -1116,6 +1166,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petlovača, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petlovača, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Petlovača, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Petlovača, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 119'
   ]
@@ -1137,6 +1188,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petlovača, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petlovača, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Petlovača, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Petlovača, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 115',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 262'
@@ -1159,6 +1211,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radenković, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radenković, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Radenković, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radenković, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 16'
   ]
@@ -1180,6 +1233,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radenković, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radenković, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Radenković, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radenković, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 1',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 291'
@@ -1202,6 +1256,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Ribari, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ribari, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 170',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 300'
@@ -1224,6 +1279,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Ribari, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ribari, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 116'
   ]
@@ -1245,6 +1301,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Krkovača u ataru Ribara. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Krkovača iz gazetira GeoNames, jedini toponim tog imena u zemlji, oko 1,7 km od centra sela; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Krkovača in the territory of Ribari. The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Krkovača from the GeoNames gazetteer, the only toponym of that name in the country, about 1.7 km from the village centre; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 174',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 305'
@@ -1267,6 +1324,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Ribari, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ribari, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 168'
   ]
@@ -1288,6 +1346,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Ribari, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ribari, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 118'
   ]
@@ -1309,6 +1368,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Ribari, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ribari, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 117'
   ]
@@ -1330,6 +1390,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Ribari, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ribari, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 176'
   ]
@@ -1351,6 +1412,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Skrađani, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Skrađani, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Skrađani, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Skrađani, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 129'
   ]
@@ -1372,6 +1434,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Jerez kod naselja Skrađani. Koordinata je potes Jerez iz gazetira (GeoNames 3255887), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Jerez near the settlement of Skrađani. The coordinate is the locus Jerez from the gazetteer (GeoNames 3255887), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 120',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 323'
@@ -1394,6 +1457,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Slepčević, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Slepčević, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 133',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 336'
@@ -1416,6 +1480,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Ševar kod naselja Slepčević. Koordinata je potes Ševar iz gazetira (GeoNames 3316727), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Ševar near the settlement of Slepčević. The coordinate is the locus Ševar from the gazetteer (GeoNames 3316727), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 103',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 339'
@@ -1438,6 +1503,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Slepčević, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Slepčević, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 136',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 338',
@@ -1461,6 +1527,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Uzveće, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Uzveće, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Uzveće, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Uzveće, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 19'
   ]
@@ -1482,6 +1549,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Uzveće, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Uzveće, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Uzveće, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Uzveće, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 34'
   ]
@@ -1503,6 +1571,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Zminjak, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Zminjak, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Zminjak, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Zminjak, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 111'
   ]
@@ -1524,6 +1593,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bela Reka, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bela Reka, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Bela Reka, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bela Reka, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 215',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 25'
@@ -1546,6 +1616,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Bogosavac, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bogosavac, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 184',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 57'
@@ -1568,6 +1639,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bojić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bojić, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Bojić, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bojić, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 207'
   ]
@@ -1589,6 +1661,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Čokešina, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Čokešina, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Čokešina, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Čokešina, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 221',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 80'
@@ -1611,6 +1684,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Desić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Desić, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Desić, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Desić, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 226'
   ]
@@ -1632,6 +1706,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Dobrić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Dobrić, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Dobrić, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Dobrić, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 188',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 87'
@@ -1654,6 +1729,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Vranjska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Gornja Vranjska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Vranjska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 183',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 138'
@@ -1676,6 +1752,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Vranjska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Gornja Vranjska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Vranjska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 192',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 430'
@@ -1698,6 +1775,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Grušić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Grušić, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Grušić, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Grušić, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 211',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 146'
@@ -1720,6 +1798,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Maovi, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Maovi, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Maovi, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Maovi, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 189'
   ]
@@ -1741,6 +1820,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Metlić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Metlić, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Metlić, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Metlić, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 201',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 225'
@@ -1763,6 +1843,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Miloševac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Miloševac, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Miloševac, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Miloševac, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 227'
   ]
@@ -1784,6 +1865,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Miloševac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Miloševac, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Miloševac, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Miloševac, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 230'
   ]
@@ -1805,6 +1887,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Nakučani, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Nakučani, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Nakučani, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Nakučani, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 195',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 238'
@@ -1827,6 +1910,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Nakučani, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Nakučani, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Nakučani, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Nakučani, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 199'
   ]
@@ -1848,6 +1932,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Nakučani, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Nakučani, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Nakučani, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Nakučani, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 198'
   ]
@@ -1869,6 +1954,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Pocerski Metković, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Pocerski Metković, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Pocerski Metković, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Pocerski Metković, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 208'
   ]
@@ -1890,6 +1976,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Riđake, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Riđake, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Riđake, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Riđake, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 238',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 311'
@@ -1912,6 +1999,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Rumska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Rumska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Rumska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Rumska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 200',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 313'
@@ -1934,6 +2022,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Sinošević, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Sinošević, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Sinošević, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Sinošević, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 202'
   ]
@@ -1955,6 +2044,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Vladimirci, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vladimirci, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Vladimirci, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Vladimirci, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 234',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 431'
@@ -1977,6 +2067,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Lipovica u ataru Vukošića. Topografski prilog iz 2023. položaj ocenjuje kao veoma približno poznat, pa pouzdanost ostaje srednja i uz imenovan toponim. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Lipovica iz gazetira GeoNames, jedini toponim tog imena u okolini sela, oko 3,2 km od centra; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Lipovica in the territory of Vukošić. The 2023 topographic supplement rates the position as only very approximately known, so confidence remains medium even with a named toponym. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Lipovica from the GeoNames gazetteer, the only toponym of that name near the village, about 3.2 km from the centre; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 194',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 435'
@@ -1999,6 +2090,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Cerovac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Cerovac, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Cerovac, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Cerovac, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 239'
   ]
@@ -2020,6 +2112,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Vranjska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Gornja Vranjska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Vranjska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 243'
   ]
@@ -2041,6 +2134,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Jelenča, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Jelenča, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Jelenča, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Jelenča, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 245'
   ]
@@ -2062,6 +2156,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mala Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mala Vranjska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Mala Vranjska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mala Vranjska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 242'
   ]
@@ -2083,6 +2178,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mala Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mala Vranjska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Mala Vranjska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mala Vranjska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 241'
   ]
@@ -2104,6 +2200,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mala Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mala Vranjska, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Mala Vranjska, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mala Vranjska, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 246'
   ]
@@ -2125,6 +2222,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Miokus, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Miokus, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Miokus, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Miokus, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 256',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 230'
@@ -2147,6 +2245,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Miokus, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Miokus, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Miokus, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Miokus, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 255',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 265'
@@ -2169,6 +2268,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Žabar, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Žabar, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Žabar, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Žabar, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 240',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 445'
@@ -2191,6 +2291,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bukor, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bukor, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Bukor, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bukor, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 310',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 66'
@@ -2213,6 +2314,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Stepanovo brdo kod naselja Gornja Sipulja, sa koordinatom objavljenom u katalogu Arheološke građe Srbije. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Stepanovo brdo near the settlement of Gornja Sipulja, with a coordinate published in the catalogue Arheološka građa Srbije. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 314',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 22'
@@ -2235,6 +2337,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gradojević, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gradojević, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Gradojević, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gradojević, not the location of the site itself.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 309'
   ]
@@ -2256,6 +2359,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Veliki Bračinac kod naselja Pomijača, sa koordinatom objavljenom u katalogu Arheološke građe Srbije. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Veliki Bračinac near the settlement of Pomijača, with a coordinate published in the catalogue Arheološka građa Srbije. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 315',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 77'
@@ -2278,6 +2382,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Banjevac, poznato iz topografskog registra (potes/lokalitet: Turska karaula - Busija). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Banjevac iz gazetira (GeoNames 3204534), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Banjevac, known from the topographic register (toponym/locality: Turska karaula - Busija). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Banjevac from the gazetteer (GeoNames 3204534), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 357'
   ]
@@ -2299,6 +2404,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Krasava, poznato iz topografskog registra (potes/lokalitet: Matići). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Krasava iz gazetira (GeoNames 3197358), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Krasava, known from the topographic register (toponym/locality: Matići). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Krasava from the gazetteer (GeoNames 3197358), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 359',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 51'
@@ -2321,6 +2427,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Krupanj, poznato iz topografskog registra (potes/lokalitet: Sklopovi). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Krupanj iz gazetira (GeoNames 3197111), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Krupanj, known from the topographic register (toponym/locality: Sklopovi). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Krupanj from the gazetteer (GeoNames 3197111), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 356'
   ]
@@ -2342,6 +2449,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ljubovija, poznato iz topografskog registra (potes/lokalitet: Hram). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ljubovija iz gazetira (GeoNames 3196331), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Ljubovija, known from the topographic register (toponym/locality: Hram). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ljubovija from the gazetteer (GeoNames 3196331), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 354'
   ]
@@ -2363,6 +2471,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Salakovac, poznato iz topografskog registra (potes/lokalitet: Bresje I Nalazišta iz mlađeg). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Salakovac iz gazetira (GeoNames 786134), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Salakovac, known from the topographic register (toponym/locality: Bresje I Nalazišta iz mlađeg). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Salakovac from the gazetteer (GeoNames 786134), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Јацановић, Д. 2008, Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије IV, Београд–Пожаревац, Карта 1, бр. 6'
   ]
@@ -2384,6 +2493,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Vinci, poznato iz topografskog registra (potes/lokalitet: Obala Dunava). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vinci iz gazetira (GeoNames 784425), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Vinci, known from the topographic register (toponym/locality: Obala Dunava). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Vinci from the gazetteer (GeoNames 784425), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Јацановић, Д. 2008, Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије IV, Београд–Пожаревац, Карта 1, бр. 16'
   ]
@@ -2405,6 +2515,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Vinci, poznato iz topografskog registra (potes/lokalitet: Umka). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vinci iz gazetira (GeoNames 784425), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Vinci, known from the topographic register (toponym/locality: Umka). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Vinci from the gazetteer (GeoNames 784425), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Јацановић, Д. 2008, Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије IV, Београд–Пожаревац, Карта 1, бр. 17'
   ]
@@ -2426,6 +2537,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bradić, poznato iz topografskog registra (potes/lokalitet: Kućerine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bradić iz gazetira (GeoNames 3203588), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bradić, known from the topographic register (toponym/locality: Kućerine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bradić from the gazetteer (GeoNames 3203588), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 344'
   ]
@@ -2447,6 +2559,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bradić, poznato iz topografskog registra (potes/lokalitet: Mramorje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bradić iz gazetira (GeoNames 3203588), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bradić, known from the topographic register (toponym/locality: Mramorje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bradić from the gazetteer (GeoNames 3203588), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 345'
   ]
@@ -2468,6 +2581,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Metlik kod naselja Donja Badanja, sa koordinatom objavljenom u katalogu Arheološke građe Srbije. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Metlik near the settlement of Donja Badanja, with a coordinate published in the catalogue Arheološka građa Srbije. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 350',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 26'
@@ -2490,6 +2604,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Donja Sipulja, poznato iz topografskog registra (potes/lokalitet: Staro selo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Donja Sipulja iz gazetira (GeoNames 3201627), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Donja Sipulja, known from the topographic register (toponym/locality: Staro selo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Donja Sipulja from the gazetteer (GeoNames 3201627), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 349'
   ]
@@ -2511,6 +2626,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Badanja, poznato iz topografskog registra (potes/lokalitet: Orlovac - Jerinin grad). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Badanja iz gazetira (GeoNames 3200296), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Gornja Badanja, known from the topographic register (toponym/locality: Orlovac - Jerinin grad). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Badanja from the gazetteer (GeoNames 3200296), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 348'
   ]
@@ -2532,6 +2648,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Milina, poznato iz topografskog registra (potes/lokalitet: Detinji Potok). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Milina iz gazetira (GeoNames 3195124), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Milina, known from the topographic register (toponym/locality: Detinji Potok). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Milina from the gazetteer (GeoNames 3195124), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 324'
   ]
@@ -2553,6 +2670,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Spasovine kod naselja Milina, sa koordinatom objavljenom u katalogu Arheološke građe Srbije. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Spasovine near the settlement of Milina, with a coordinate published in the catalogue Arheološka građa Srbije. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 323',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 69'
@@ -2575,6 +2693,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Milina, poznato iz topografskog registra (potes/lokalitet: Staro selo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Milina iz gazetira (GeoNames 3195124), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Milina, known from the topographic register (toponym/locality: Staro selo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Milina from the gazetteer (GeoNames 3195124), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 325'
   ]
@@ -2596,6 +2715,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Tršić, poznato iz topografskog registra (potes/lokalitet: Velika livada). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Tršić iz gazetira (GeoNames 3188725), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Tršić, known from the topographic register (toponym/locality: Velika livada). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Tršić from the gazetteer (GeoNames 3188725), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 341'
   ]
@@ -2617,6 +2737,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Banovo polje, poznato iz topografskog registra (potes/lokalitet: Žurica greda). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Banovo polje iz gazetira (GeoNames 3204517), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Banovo polje, known from the topographic register (toponym/locality: Žurica greda). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Banovo polje from the gazetteer (GeoNames 3204517), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 11'
   ]
@@ -2638,6 +2759,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Kućište I). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Duvanište, known from the topographic register (toponym/locality: Kućište I). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Duvanište from the gazetteer (GeoNames 3200932), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 9',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 117'
@@ -2660,6 +2782,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Kućište II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Duvanište, known from the topographic register (toponym/locality: Kućište II). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Duvanište from the gazetteer (GeoNames 3200932), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 121'
   ]
@@ -2681,6 +2804,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Obrovac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Duvanište, known from the topographic register (toponym/locality: Obrovac). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Duvanište from the gazetteer (GeoNames 3200932), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 122'
   ]
@@ -2702,6 +2826,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Borina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Borina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 154'
   ]
@@ -2723,6 +2848,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Brdanjak/ Bradnjak). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Brdanjak/ Bradnjak). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 156'
   ]
@@ -2744,6 +2870,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Breg u Milački). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Breg u Milački). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 163'
   ]
@@ -2765,6 +2892,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Kućni plac Janka Topalovica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Kućni plac Janka Topalovica). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 158'
   ]
@@ -2786,6 +2914,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Obrovac u Milački). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Obrovac u Milački). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 162'
   ]
@@ -2807,6 +2936,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Poljanice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Poljanice). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 159'
   ]
@@ -2828,6 +2958,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Segedin). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Segedin). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 142'
   ]
@@ -2849,6 +2980,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Stamenića Kućište (III)). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Stamenića Kućište (III)). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 151'
   ]
@@ -2870,6 +3002,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Utrina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Utrina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 155'
   ]
@@ -2891,6 +3024,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Vučje polje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Vučje polje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 157'
   ]
@@ -2912,6 +3046,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Metković, poznato iz topografskog registra (potes/lokalitet: Kotlina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Metković iz gazetira (GeoNames 3195220), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mačvanski Metković, known from the topographic register (toponym/locality: Kotlina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Metković from the gazetteer (GeoNames 3195220), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 36'
   ]
@@ -2933,6 +3068,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Metković, poznato iz topografskog registra (potes/lokalitet: Njiva Erić Slavoljuba). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Metković iz gazetira (GeoNames 3195220), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mačvanski Metković, known from the topographic register (toponym/locality: Njiva Erić Slavoljuba). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Metković from the gazetteer (GeoNames 3195220), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 38'
   ]
@@ -2954,6 +3090,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Metković, poznato iz topografskog registra (potes/lokalitet: Suva Bara). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Metković iz gazetira (GeoNames 3195220), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mačvanski Metković, known from the topographic register (toponym/locality: Suva Bara). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Metković from the gazetteer (GeoNames 3195220), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 37'
   ]
@@ -2975,6 +3112,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz topografskog registra (potes/lokalitet: Bara Veljača). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović iz gazetira (GeoNames 3195961), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mačvanski Pričinović, known from the topographic register (toponym/locality: Bara Veljača). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Pričinović from the gazetteer (GeoNames 3195961), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 31'
   ]
@@ -2996,6 +3134,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz topografskog registra (potes/lokalitet: Vrtlog u Toliću). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović iz gazetira (GeoNames 3195961), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mačvanski Pričinović, known from the topographic register (toponym/locality: Vrtlog u Toliću). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Pričinović from the gazetteer (GeoNames 3195961), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 33'
   ]
@@ -3017,6 +3156,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Noćaj, poznato iz topografskog registra (potes/lokalitet: Livade). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Noćaj iz gazetira (GeoNames 3194474), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Noćaj, known from the topographic register (toponym/locality: Livade). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Noćaj from the gazetteer (GeoNames 3194474), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 18'
   ]
@@ -3038,6 +3178,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radenković, poznato iz topografskog registra (potes/lokalitet: Jelensko brdo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radenković iz gazetira (GeoNames 3192138), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Radenković, known from the topographic register (toponym/locality: Jelensko brdo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radenković from the gazetteer (GeoNames 3192138), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 13'
   ]
@@ -3059,6 +3200,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radenković, poznato iz topografskog registra (potes/lokalitet: Runjića brdo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radenković iz gazetira (GeoNames 3192138), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Radenković, known from the topographic register (toponym/locality: Runjića brdo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radenković from the gazetteer (GeoNames 3192138), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 5'
   ]
@@ -3080,6 +3222,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radenković, poznato iz topografskog registra (potes/lokalitet: Skelica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radenković iz gazetira (GeoNames 3192138), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Radenković, known from the topographic register (toponym/locality: Skelica). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radenković from the gazetteer (GeoNames 3192138), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 14'
   ]
@@ -3101,6 +3244,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Alfirevića brdo - kasarske livade). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Alfirevića brdo - kasarske livade). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 141'
   ]
@@ -3122,6 +3266,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Benske bare). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Benske bare). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 147',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 360'
@@ -3144,6 +3289,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Doktorovača 1). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Doktorovača 1). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 140'
   ]
@@ -3165,6 +3311,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Hala ‘’Proizvođač’’ Đeneralovaca). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Hala ‘’Proizvođač’’ Đeneralovaca). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 146'
   ]
@@ -3186,6 +3333,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Hipodrom). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Hipodrom). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 149'
   ]
@@ -3207,6 +3355,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Kamičak Pijaca). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Kamičak Pijaca). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 145'
   ]
@@ -3228,6 +3377,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Ulica Janka Veselinovića). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Ulica Janka Veselinovića). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 148'
   ]
@@ -3249,6 +3399,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Zabran). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Zabran). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 150'
   ]
@@ -3270,6 +3421,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Skrađani, poznato iz topografskog registra (potes/lokalitet: Krivača 1). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Skrađani iz gazetira (GeoNames 3190693), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Skrađani, known from the topographic register (toponym/locality: Krivača 1). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Skrađani from the gazetteer (GeoNames 3190693), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 41'
   ]
@@ -3291,6 +3443,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Skrađani, poznato iz topografskog registra (potes/lokalitet: Krivača 2). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Skrađani iz gazetira (GeoNames 3190693), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Skrađani, known from the topographic register (toponym/locality: Krivača 2). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Skrađani from the gazetteer (GeoNames 3190693), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 166'
   ]
@@ -3312,6 +3465,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Skrađani, poznato iz topografskog registra (potes/lokalitet: Stari Skrađani). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Skrađani iz gazetira (GeoNames 3190693), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Skrađani, known from the topographic register (toponym/locality: Stari Skrađani). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Skrađani from the gazetteer (GeoNames 3190693), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 123'
   ]
@@ -3333,6 +3487,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Krušik). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Slepčević, known from the topographic register (toponym/locality: Krušik). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Slepčević from the gazetteer (GeoNames 3190578), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 135'
   ]
@@ -3354,6 +3509,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Osredak). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Slepčević, known from the topographic register (toponym/locality: Osredak). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Slepčević from the gazetteer (GeoNames 3190578), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 105'
   ]
@@ -3375,6 +3531,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Crna bara). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Crna bara). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 99'
   ]
@@ -3396,6 +3553,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Grmik). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Grmik). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 102'
   ]
@@ -3417,6 +3575,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Istočna crkvina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Istočna crkvina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 98'
   ]
@@ -3438,6 +3597,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Jašarevača). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Jašarevača). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 101'
   ]
@@ -3459,6 +3619,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Jasenovica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Jasenovica). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 90'
   ]
@@ -3480,6 +3641,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Jerez). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Jerez). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 83'
   ]
@@ -3501,6 +3663,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Njiva Nikole Maksimovića). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Njiva Nikole Maksimovića). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 86'
   ]
@@ -3522,6 +3685,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Potes). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Potes). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 88'
   ]
@@ -3543,6 +3707,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Šargića brdo u Kalemu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Šargića brdo u Kalemu). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 89'
   ]
@@ -3564,6 +3729,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Seosko groblje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Seosko groblje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 100'
   ]
@@ -3585,6 +3751,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Tufegdžića zabran). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Tufegdžića zabran). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 87'
   ]
@@ -3606,6 +3773,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Velika Gradina II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Štitar, known from the topographic register (toponym/locality: Velika Gradina II). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Štitar from the gazetteer (GeoNames 3189859), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 82'
   ]
@@ -3627,6 +3795,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Vranovača I kod naselja Zminjak. Koordinata je potes Vranovača iz gazetira (GeoNames 3255886), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Vranovača I near the settlement of Zminjak. The coordinate is the locus Vranovača from the gazetteer (GeoNames 3255886), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 112'
   ]
@@ -3648,6 +3817,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Vranovača II kod naselja Zminjak. Koordinata je potes Vranovača iz gazetira (GeoNames 3255886), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Vranovača II near the settlement of Zminjak. The coordinate is the locus Vranovača from the gazetteer (GeoNames 3255886), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 113'
   ]
@@ -3669,6 +3839,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz topografskog registra (potes/lokalitet: Krčevnine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac iz gazetira (GeoNames 3203817), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bogosavac, known from the topographic register (toponym/locality: Krčevnine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bogosavac from the gazetteer (GeoNames 3203817), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 185'
   ]
@@ -3690,6 +3861,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz topografskog registra (potes/lokalitet: Okno). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac iz gazetira (GeoNames 3203817), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bogosavac, known from the topographic register (toponym/locality: Okno). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bogosavac from the gazetteer (GeoNames 3203817), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 182'
   ]
@@ -3711,6 +3883,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Culjković, poznato iz topografskog registra (potes/lokalitet: Đalmuša). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Culjković iz gazetira (GeoNames 3202281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Culjković, known from the topographic register (toponym/locality: Đalmuša). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Culjković from the gazetteer (GeoNames 3202281), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 212'
   ]
@@ -3732,6 +3905,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Dobrić, poznato iz topografskog registra (potes/lokalitet: Dvorište Ekonomije). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Dobrić iz gazetira (GeoNames 3201946), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Dobrić, known from the topographic register (toponym/locality: Dvorište Ekonomije). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Dobrić from the gazetteer (GeoNames 3201946), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 186'
   ]
@@ -3753,6 +3927,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Logor na Crvenom brdu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lipolist, known from the topographic register (toponym/locality: Logor na Crvenom brdu). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lipolist from the gazetteer (GeoNames 3196511), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 217'
   ]
@@ -3774,6 +3949,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lojanice, poznato iz topografskog registra (potes/lokalitet: Deonice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lojanice iz gazetira (GeoNames 3196278), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lojanice, known from the topographic register (toponym/locality: Deonice). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lojanice from the gazetteer (GeoNames 3196278), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 233'
   ]
@@ -3795,6 +3971,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Maovi, poznato iz topografskog registra (potes/lokalitet: Bus). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Maovi iz gazetira (GeoNames 3195523), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Maovi, known from the topographic register (toponym/locality: Bus). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Maovi from the gazetteer (GeoNames 3195523), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 187'
   ]
@@ -3816,6 +3993,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Matijevac, poznato iz topografskog registra (potes/lokalitet: Luke). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Matijevac iz gazetira (GeoNames 3195374), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Matijevac, known from the topographic register (toponym/locality: Luke). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Matijevac from the gazetteer (GeoNames 3195374), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 232'
   ]
@@ -3837,6 +4015,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mehovine, poznato iz topografskog registra (potes/lokalitet: Vračevac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mehovine iz gazetira (GeoNames 3195279), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mehovine, known from the topographic register (toponym/locality: Vračevac). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mehovine from the gazetteer (GeoNames 3195279), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 236'
   ]
@@ -3858,6 +4037,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petkovica, poznato iz topografskog registra (potes/lokalitet: Belo brdo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petkovica iz gazetira (GeoNames 3193437), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Petkovica, known from the topographic register (toponym/locality: Belo brdo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Petkovica from the gazetteer (GeoNames 3193437), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 218'
   ]
@@ -3879,6 +4059,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petkovica, poznato iz topografskog registra (potes/lokalitet: Gradište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petkovica iz gazetira (GeoNames 3193437), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Petkovica, known from the topographic register (toponym/locality: Gradište). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Petkovica from the gazetteer (GeoNames 3193437), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 222'
   ]
@@ -3900,6 +4081,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petkovica, poznato iz topografskog registra (potes/lokalitet: Granik). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petkovica iz gazetira (GeoNames 3193437), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Petkovica, known from the topographic register (toponym/locality: Granik). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Petkovica from the gazetteer (GeoNames 3193437), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 220'
   ]
@@ -3921,6 +4103,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radovašnica, poznato iz topografskog registra (potes/lokalitet: Strelačka). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radovašnica iz gazetira (GeoNames 3256493), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Radovašnica, known from the topographic register (toponym/locality: Strelačka). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radovašnica from the gazetteer (GeoNames 3256493), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 225'
   ]
@@ -3942,6 +4125,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Radovašnica, poznato iz topografskog registra (potes/lokalitet: Šuma iznad Manastira). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Radovašnica iz gazetira (GeoNames 3256493), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Radovašnica, known from the topographic register (toponym/locality: Šuma iznad Manastira). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Radovašnica from the gazetteer (GeoNames 3256493), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 224'
   ]
@@ -3963,6 +4147,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Skupljen, poznato iz topografskog registra (potes/lokalitet: Ada). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Skupljen iz gazetira (GeoNames 3217004), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Skupljen, known from the topographic register (toponym/locality: Ada). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Skupljen from the gazetteer (GeoNames 3217004), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 237'
   ]
@@ -3984,6 +4169,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Varna, poznato iz topografskog registra (potes/lokalitet: Potes). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna iz gazetira (GeoNames 3188361), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Varna, known from the topographic register (toponym/locality: Potes). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Varna from the gazetteer (GeoNames 3188361), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 205'
   ]
@@ -4005,6 +4191,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Varna, poznato iz topografskog registra (potes/lokalitet: Trnjaci). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna iz gazetira (GeoNames 3188361), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Varna, known from the topographic register (toponym/locality: Trnjaci). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Varna from the gazetteer (GeoNames 3188361), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 191'
   ]
@@ -4026,6 +4213,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Badovinci, poznato iz topografskog registra (potes/lokalitet: Batar (I)). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Badovinci iz gazetira (GeoNames 3204635), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Badovinci, known from the topographic register (toponym/locality: Batar (I)). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Badovinci from the gazetteer (GeoNames 3204635), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, Карта 1, бр. 1'
   ]
@@ -4047,6 +4235,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Badovinci, poznato iz topografskog registra (potes/lokalitet: Brestine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Badovinci iz gazetira (GeoNames 3204635), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Badovinci, known from the topographic register (toponym/locality: Brestine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Badovinci from the gazetteer (GeoNames 3204635), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 3'
   ]
@@ -4068,6 +4257,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Badovinci, poznato iz topografskog registra (potes/lokalitet: Garibovac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Badovinci iz gazetira (GeoNames 3204635), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Badovinci, known from the topographic register (toponym/locality: Garibovac). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Badovinci from the gazetteer (GeoNames 3204635), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 1'
   ]
@@ -4089,6 +4279,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Badovinci, poznato iz topografskog registra (potes/lokalitet: Groblje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Badovinci iz gazetira (GeoNames 3204635), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Badovinci, known from the topographic register (toponym/locality: Groblje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Badovinci from the gazetteer (GeoNames 3204635), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 5'
   ]
@@ -4110,6 +4301,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Badovinci, poznato iz topografskog registra (potes/lokalitet: Paunića navoz). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Badovinci iz gazetira (GeoNames 3204635), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Badovinci, known from the topographic register (toponym/locality: Paunića navoz). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Badovinci from the gazetteer (GeoNames 3204635), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 6'
   ]
@@ -4131,6 +4323,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Badovinci, poznato iz topografskog registra (potes/lokalitet: Trnjaci). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Badovinci iz gazetira (GeoNames 3204635), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Badovinci, known from the topographic register (toponym/locality: Trnjaci). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Badovinci from the gazetteer (GeoNames 3204635), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 7'
   ]
@@ -4152,6 +4345,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Crkvina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Beljin, known from the topographic register (toponym/locality: Crkvina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Beljin from the gazetteer (GeoNames 3204315), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 37'
   ]
@@ -4173,6 +4367,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz topografskog registra (potes/lokalitet: Beljevina i Likića šuma). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac iz gazetira (GeoNames 3203817), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bogosavac, known from the topographic register (toponym/locality: Beljevina i Likića šuma). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bogosavac from the gazetteer (GeoNames 3203817), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 54',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 70'
@@ -4195,6 +4390,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz topografskog registra (potes/lokalitet: Krčevine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac iz gazetira (GeoNames 3203817), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bogosavac, known from the topographic register (toponym/locality: Krčevine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bogosavac from the gazetteer (GeoNames 3203817), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 55'
   ]
@@ -4216,6 +4412,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bojić, poznato iz topografskog registra (potes/lokalitet: Gaj u Rečanskoj mali). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bojić iz gazetira (GeoNames 3203795), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Bojić, known from the topographic register (toponym/locality: Gaj u Rečanskoj mali). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Bojić from the gazetteer (GeoNames 3203795), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 59',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 203'
@@ -4238,6 +4435,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ćukovine, poznato iz topografskog registra (potes/lokalitet: Ušće Klenovice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ćukovine iz gazetira (GeoNames 3216878), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Ćukovine, known from the topographic register (toponym/locality: Ušće Klenovice). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ćukovine from the gazetteer (GeoNames 3216878), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 81',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 307'
@@ -4260,6 +4458,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Culjković, poznato iz topografskog registra (potes/lokalitet: Đalamuša). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Culjković iz gazetira (GeoNames 3202281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Culjković, known from the topographic register (toponym/locality: Đalamuša). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Culjković from the gazetteer (GeoNames 3202281), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 78'
   ]
@@ -4281,6 +4480,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Debrc, poznato iz topografskog registra (potes/lokalitet: Gradužine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Debrc iz gazetira (GeoNames 3202130), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Debrc, known from the topographic register (toponym/locality: Gradužine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Debrc from the gazetteer (GeoNames 3202130), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 82',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 264'
@@ -4303,6 +4503,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Debrc, poznato iz topografskog registra (potes/lokalitet: Grobnice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Debrc iz gazetira (GeoNames 3202130), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Debrc, known from the topographic register (toponym/locality: Grobnice). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Debrc from the gazetteer (GeoNames 3202130), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 83'
   ]
@@ -4324,6 +4525,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Donja Trešnjica, poznato iz topografskog registra (potes/lokalitet: Pećina Radašnica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Donja Trešnjica iz gazetira (GeoNames 3201608), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Donja Trešnjica, known from the topographic register (toponym/locality: Pećina Radašnica). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Donja Trešnjica from the gazetteer (GeoNames 3201608), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 90',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 353'
@@ -4346,6 +4548,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Staro selo i Selište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Duvanište, known from the topographic register (toponym/locality: Staro selo i Selište). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Duvanište from the gazetteer (GeoNames 3200932), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 119',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 124'
@@ -4368,6 +4571,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Jazovnik, poznato iz topografskog registra (potes/lokalitet: Dolovi). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Jazovnik iz gazetira (GeoNames 3198736), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Jazovnik, known from the topographic register (toponym/locality: Dolovi). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Jazovnik from the gazetteer (GeoNames 3198736), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 153'
   ]
@@ -4389,6 +4593,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mačvanski Metković, poznato iz topografskog registra (potes/lokalitet: Lese u Avlištu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Metković iz gazetira (GeoNames 3195220), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mačvanski Metković, known from the topographic register (toponym/locality: Lese u Avlištu). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mačvanski Metković from the gazetteer (GeoNames 3195220), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 8'
   ]
@@ -4410,6 +4615,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mišar, poznato iz topografskog registra (potes/lokalitet: Dumača – Šljunkara). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mišar iz gazetira (GeoNames 3195029), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mišar, known from the topographic register (toponym/locality: Dumača – Šljunkara). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mišar from the gazetteer (GeoNames 3195029), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 232'
   ]
@@ -4431,6 +4637,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Orid, poznato iz topografskog registra (potes/lokalitet: Kućište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Orid iz gazetira (GeoNames 3194012), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Orid, known from the topographic register (toponym/locality: Kućište). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Orid from the gazetteer (GeoNames 3194012), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 254',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 253'
@@ -4453,6 +4660,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Šančine kod naselja Petkovica. Koordinata je potes Šančine iz gazetira (GeoNames 3256075), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Šančine near the settlement of Petkovica. The coordinate is the locus Šančine from the gazetteer (GeoNames 3256075), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 258',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 219'
@@ -4475,6 +4683,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Čagalj). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Provo, known from the topographic register (toponym/locality: Čagalj). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Provo from the gazetteer (GeoNames 3192281), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 278'
   ]
@@ -4496,6 +4705,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ravnaja, poznato iz topografskog registra (potes/lokalitet: Brestovi). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ravnaja iz gazetira (GeoNames 3191854), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Ravnaja, known from the topographic register (toponym/locality: Brestovi). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ravnaja from the gazetteer (GeoNames 3191854), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 114'
   ]
@@ -4517,6 +4727,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Bair). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Bair). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 351',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 144'
@@ -4539,6 +4750,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Doktorovača – Voćnjak). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Doktorovača – Voćnjak). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 354'
   ]
@@ -4560,6 +4772,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Kanal na Kasarskim livadama). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Kanal na Kasarskim livadama). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 362',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 143'
@@ -4582,6 +4795,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Obrovac na Kućištu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Slepčević, known from the topographic register (toponym/locality: Obrovac na Kućištu). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Slepčević from the gazetteer (GeoNames 3190578), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 334',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 132'
@@ -4604,6 +4818,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Vrtine u Crvenoj bari). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Slepčević, known from the topographic register (toponym/locality: Vrtine u Crvenoj bari). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Slepčević from the gazetteer (GeoNames 3190578), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 340',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 134'
@@ -4626,6 +4841,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Suvo Selo, poznato iz topografskog registra (potes/lokalitet: Mađarsko groblje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Suvo Selo iz gazetira (GeoNames 3189413), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Suvo Selo, known from the topographic register (toponym/locality: Mađarsko groblje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Suvo Selo from the gazetteer (GeoNames 3189413), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 345',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 274'
@@ -4648,6 +4864,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kusanje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Svileuva, known from the topographic register (toponym/locality: Kusanje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Svileuva from the gazetteer (GeoNames 3189254), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 347'
   ]
@@ -4669,6 +4886,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Uzveće, poznato iz topografskog registra (potes/lokalitet: Janjići u Bogojevači). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Uzveće iz gazetira (GeoNames 3188429), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Uzveće, known from the topographic register (toponym/locality: Janjići u Bogojevači). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Uzveće from the gazetteer (GeoNames 3188429), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 419',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 26'
@@ -4691,6 +4909,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Varna, poznato iz topografskog registra (potes/lokalitet: Gaćićevka u Kitogu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna iz gazetira (GeoNames 3188361), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Varna, known from the topographic register (toponym/locality: Gaćićevka u Kitogu). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Varna from the gazetteer (GeoNames 3188361), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 426',
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 190'
@@ -4713,6 +4932,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Varna, poznato iz topografskog registra (potes/lokalitet: Kitog II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna iz gazetira (GeoNames 3188361), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Varna, known from the topographic register (toponym/locality: Kitog II). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Varna from the gazetteer (GeoNames 3188361), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 427'
   ]
@@ -4734,6 +4954,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Vukošić, poznato iz topografskog registra (potes/lokalitet: Prosje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vukošić iz gazetira (GeoNames 3187052), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Vukošić, known from the topographic register (toponym/locality: Prosje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Vukošić from the gazetteer (GeoNames 3187052), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 436'
   ]
@@ -4755,6 +4976,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Zminjak, poznato iz topografskog registra (potes/lokalitet: Požar). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Zminjak iz gazetira (GeoNames 3186366), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Zminjak, known from the topographic register (toponym/locality: Požar). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Zminjak from the gazetteer (GeoNames 3186366), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 440'
   ]
@@ -4776,6 +4998,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Zminjak, poznato iz topografskog registra (potes/lokalitet: Selište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Zminjak iz gazetira (GeoNames 3186366), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Zminjak, known from the topographic register (toponym/locality: Selište). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Zminjak from the gazetteer (GeoNames 3186366), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 441'
   ]
@@ -4797,6 +5020,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Bair). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Beljin, known from the topographic register (toponym/locality: Bair). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Beljin from the gazetteer (GeoNames 3204315), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 272',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 38'
@@ -4819,6 +5043,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Graduština). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Beljin, known from the topographic register (toponym/locality: Graduština). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Beljin from the gazetteer (GeoNames 3204315), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 269'
   ]
@@ -4840,6 +5065,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Kuće). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Beljin, known from the topographic register (toponym/locality: Kuće). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Beljin from the gazetteer (GeoNames 3204315), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 273'
   ]
@@ -4861,6 +5087,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Ravnice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Beljin, known from the topographic register (toponym/locality: Ravnice). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Beljin from the gazetteer (GeoNames 3204315), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 270'
   ]
@@ -4882,6 +5109,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Tokalićevka). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Beljin, known from the topographic register (toponym/locality: Tokalićevka). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Beljin from the gazetteer (GeoNames 3204315), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 275'
   ]
@@ -4903,6 +5131,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Krnić, poznato iz topografskog registra (potes/lokalitet: Kisela voda). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Krnić iz gazetira (GeoNames 3197182), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Krnić, known from the topographic register (toponym/locality: Kisela voda). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Krnić from the gazetteer (GeoNames 3197182), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 262'
   ]
@@ -4924,6 +5153,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mesarci, poznato iz topografskog registra (potes/lokalitet: Grčka bara). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mesarci iz gazetira (GeoNames 3195236), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mesarci, known from the topographic register (toponym/locality: Grčka bara). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mesarci from the gazetteer (GeoNames 3195236), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 271'
   ]
@@ -4945,6 +5175,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Miokus, poznato iz topografskog registra (potes/lokalitet: Svračjak (B)). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Miokus iz gazetira (GeoNames 3195068), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Miokus, known from the topographic register (toponym/locality: Svračjak (B)). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Miokus from the gazetteer (GeoNames 3195068), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 265'
   ]
@@ -4966,6 +5197,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mišar, poznato iz topografskog registra (potes/lokalitet: Groblje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mišar iz gazetira (GeoNames 3195029), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mišar, known from the topographic register (toponym/locality: Groblje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mišar from the gazetteer (GeoNames 3195029), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 250'
   ]
@@ -4987,6 +5219,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mišar, poznato iz topografskog registra (potes/lokalitet: Staro selo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mišar iz gazetira (GeoNames 3195029), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mišar, known from the topographic register (toponym/locality: Staro selo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mišar from the gazetteer (GeoNames 3195029), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 249'
   ]
@@ -5008,6 +5241,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Ada - Pesadin). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Provo, known from the topographic register (toponym/locality: Ada - Pesadin). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Provo from the gazetteer (GeoNames 3192281), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 268'
   ]
@@ -5029,6 +5263,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Crkvina u zaseoku Duboka mala, u ataru Prova, poznato iz topografskog registra. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar zaseoka Duboka mala iz gazetira (GeoNames 3216990), ne položaj samog nalazišta — zaseok se imenom poklapa jednoznačno, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site at the locus Crkvina in the hamlet Duboka mala, in the territory of Provo, known from the topographic register. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of the hamlet Duboka mala from the gazetteer (GeoNames 3216990), not the location of the site itself — the hamlet matches uniquely by name, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 266',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 277'
@@ -5051,6 +5286,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Crkvine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Provo, known from the topographic register (toponym/locality: Crkvine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Provo from the gazetteer (GeoNames 3192281), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 260'
   ]
@@ -5072,6 +5308,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Selište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Provo, known from the topographic register (toponym/locality: Selište). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Provo from the gazetteer (GeoNames 3192281), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 259'
   ]
@@ -5093,6 +5330,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Begluk - Bara II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Begluk - Bara II). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 254'
   ]
@@ -5114,6 +5352,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Dumača Šljunkara). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Dumača Šljunkara). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 248'
   ]
@@ -5135,6 +5374,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Obala Dumače). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Šabac, known from the topographic register (toponym/locality: Obala Dumače). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Šabac from the gazetteer (GeoNames 3191376), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 247'
   ]
@@ -5156,6 +5396,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Vlasanica, poznato iz topografskog registra (potes/lokalitet: Petkovac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vlasanica iz gazetira (GeoNames 3187523), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Vlasanica, known from the topographic register (toponym/locality: Petkovac). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Vlasanica from the gazetteer (GeoNames 3187523), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 263'
   ]
@@ -5177,6 +5418,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Orid, poznato iz topografskog registra (potes/lokalitet: Utrina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Orid iz gazetira (GeoNames 3194012), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Orid, known from the topographic register (toponym/locality: Utrina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Orid from the gazetteer (GeoNames 3194012), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -5198,6 +5440,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Debelo brdo I kod naselja Batalage. Koordinata je uzvišenje Debelo brdo iz gazetira (GeoNames 3319202), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Debelo brdo I near the settlement of Batalage. The coordinate is the elevation Debelo brdo from the gazetteer (GeoNames 3319202), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 294'
   ]
@@ -5219,6 +5462,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Debelo brdo II kod naselja Batalage. Koordinata je uzvišenje Debelo brdo iz gazetira (GeoNames 3319202), jedini toponim tog imena u okolini naselja; tačan nalazni položaj nije objavljen, pa je pouzdanost srednja. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Debelo brdo II near the settlement of Batalage. The coordinate is the elevation Debelo brdo from the gazetteer (GeoNames 3319202), the only toponym of that name in the settlement’s vicinity; the exact findspot has not been published, so confidence is medium. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 292'
   ]
@@ -5240,6 +5484,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Družetić, poznato iz topografskog registra (potes/lokalitet: Bodnjik Obodnjik). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Družetić iz gazetira (GeoNames 3201140), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Družetić, known from the topographic register (toponym/locality: Bodnjik Obodnjik). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Družetić from the gazetteer (GeoNames 3201140), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 286'
   ]
@@ -5261,6 +5506,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Družetić, poznato iz topografskog registra (potes/lokalitet: Vis). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Družetić iz gazetira (GeoNames 3201140), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Družetić, known from the topographic register (toponym/locality: Vis). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Družetić from the gazetteer (GeoNames 3201140), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 288'
   ]
@@ -5282,6 +5528,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Galović, poznato iz topografskog registra (potes/lokalitet: Glavičica - Jagodina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Galović iz gazetira (GeoNames 3200728), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Galović, known from the topographic register (toponym/locality: Glavičica - Jagodina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Galović from the gazetteer (GeoNames 3200728), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 311'
   ]
@@ -5303,6 +5550,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potesu Rimsko groblje kod naselja Gornja Sipulja, sa koordinatom objavljenom u katalogu Arheološke građe Srbije. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Rimsko groblje near the settlement of Gornja Sipulja, with a coordinate published in the catalogue Arheološka građa Srbije. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 313',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 21'
@@ -5325,6 +5573,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gradojević, poznato iz topografskog registra (potes/lokalitet: Grad II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gradojević iz gazetira (GeoNames 3199675), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Gradojević, known from the topographic register (toponym/locality: Grad II). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gradojević from the gazetteer (GeoNames 3199675), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 308'
   ]
@@ -5346,6 +5595,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Koceljeva, poznato iz topografskog registra (potes/lokalitet: Ćevkića brdo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Koceljeva iz gazetira (GeoNames 3197946), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Koceljeva, known from the topographic register (toponym/locality: Ćevkića brdo). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Koceljeva from the gazetteer (GeoNames 3197946), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 301'
   ]
@@ -5367,6 +5617,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Koceljeva, poznato iz topografskog registra (potes/lokalitet: Dragina mala). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Koceljeva iz gazetira (GeoNames 3197946), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Koceljeva, known from the topographic register (toponym/locality: Dragina mala). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Koceljeva from the gazetteer (GeoNames 3197946), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 289'
   ]
@@ -5388,6 +5639,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Koceljeva, poznato iz topografskog registra (potes/lokalitet: Orašje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Koceljeva iz gazetira (GeoNames 3197946), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Koceljeva, known from the topographic register (toponym/locality: Orašje). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Koceljeva from the gazetteer (GeoNames 3197946), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 290'
   ]
@@ -5409,6 +5661,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lajkovac, poznato iz topografskog registra (potes/lokalitet: Jaričište 1). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lajkovac iz gazetira (GeoNames 788812), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lajkovac, known from the topographic register (toponym/locality: Jaričište 1). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lajkovac from the gazetteer (GeoNames 788812), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 281'
   ]
@@ -5430,6 +5683,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mali borak, poznato iz topografskog registra (potes/lokalitet: Crkvine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mali borak iz gazetira (GeoNames 788276), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mali borak, known from the topographic register (toponym/locality: Crkvine). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mali borak from the gazetteer (GeoNames 788276), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 283'
   ]
@@ -5451,6 +5705,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mali borak, poznato iz topografskog registra (potes/lokalitet: Masinske njive). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mali borak iz gazetira (GeoNames 788276), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mali borak, known from the topographic register (toponym/locality: Masinske njive). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mali borak from the gazetteer (GeoNames 788276), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 282'
   ]
@@ -5472,6 +5727,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Pomijača, poznato iz topografskog registra (potes/lokalitet: Mali Bračinac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Pomijača iz gazetira (GeoNames 3216896), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen. Objavljena GPS tačka iz lozničkog toma Arheološke građe Srbije pripada susednom potesu Veliki Bračinac (v. vin-8114) i nije preneta ovamo.',
+  descEn: 'Vinča site near the settlement of Pomijača, known from the topographic register (toponym/locality: Mali Bračinac). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Pomijača from the gazetteer (GeoNames 3216896), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published. A published GPS point from the Loznica volume of Arheološka građa Srbije belongs to the neighbouring locus Veliki Bračinac (see vin-8114) and has not been transferred here.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 316'
   ]
@@ -5493,6 +5749,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kik III). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen. Registarska koordinata brežuljka Kik vodi se kao poseban zapis (v. vin-803) i pokazuje samo brežuljak, pa nije preneta na ovaj zapis kao da je njegov položaj.',
+  descEn: 'Vinča site near the settlement of Svileuva, known from the topographic register (toponym/locality: Kik III). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Svileuva from the gazetteer (GeoNames 3189254), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published. The register coordinate of the Kik hillock is kept as a separate record (see vin-803) and shows only the hillock, so it has not been transferred to this entry as if it were its location.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 298'
   ]
@@ -5514,6 +5771,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kućerine II u Ristivojčevića mali). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Svileuva, known from the topographic register (toponym/locality: Kućerine II u Ristivojčevića mali). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Svileuva from the gazetteer (GeoNames 3189254), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 300'
   ]
@@ -5535,6 +5793,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Puretići). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Svileuva, known from the topographic register (toponym/locality: Puretići). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Svileuva from the gazetteer (GeoNames 3189254), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 299'
   ]
@@ -5556,6 +5815,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Rtovi). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Svileuva, known from the topographic register (toponym/locality: Rtovi). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Svileuva from the gazetteer (GeoNames 3189254), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 297'
   ]
@@ -5577,6 +5837,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Tekeriš, poznato iz topografskog registra (potes/lokalitet: Šarampov). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Tekeriš iz gazetira (GeoNames 3189175), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Tekeriš, known from the topographic register (toponym/locality: Šarampov). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Tekeriš from the gazetteer (GeoNames 3189175), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 321'
   ]
@@ -5598,6 +5859,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Tekeriš, poznato iz topografskog registra (potes/lokalitet: Srebrne rupe). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Tekeriš iz gazetira (GeoNames 3189175), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Tekeriš, known from the topographic register (toponym/locality: Srebrne rupe). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Tekeriš from the gazetteer (GeoNames 3189175), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 317'
   ]
@@ -5619,6 +5881,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Tekeriš, poznato iz topografskog registra (potes/lokalitet: Vodenčina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Tekeriš iz gazetira (GeoNames 3189175), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Tekeriš, known from the topographic register (toponym/locality: Vodenčina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Tekeriš from the gazetteer (GeoNames 3189175), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 319',
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 87'
@@ -5641,6 +5904,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ub, poznato iz topografskog registra (potes/lokalitet: Male livade). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ub iz gazetira (GeoNames 784795), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Ub, known from the topographic register (toponym/locality: Male livade). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Ub from the gazetteer (GeoNames 784795), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 280'
   ]
@@ -5662,6 +5926,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Zukve, poznato iz topografskog registra (potes/lokalitet: Šume). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Zukve iz gazetira (GeoNames 3186309), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Zukve, known from the topographic register (toponym/locality: Šume). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Zukve from the gazetteer (GeoNames 3186309), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 291'
   ]
@@ -5683,6 +5948,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Preseka u ataru Noćaja, u mačvanskom delu opštine Sremska Mitrovica. Vinčanskim ga vode Trbuhović i Vasiljević, a topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Preseka iz gazetira GeoNames, jedini toponim tog imena u okolini sela, oko 3,2 km od centra; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Preseka in the territory of Noćaj, in the Mačva part of the municipality of Sremska Mitrovica. Trbuhović and Vasiljević list it as Vinča, and the 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Preseka from the GeoNames gazetteer, the only toponym of that name near the village, about 3.2 km from the centre; the site’s position within the locus has not been published.',
   src: [
     'Trbuhović, V. i Vasiljević, M. 1983. Najstarije zemljoradničke kulture u Podrinju. Šabac: Narodni muzej Šabac',
     'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 15',
@@ -5706,6 +5972,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na uzvišenju Glavica u ataru Krasave, drugo vinčansko nalazište u tom selu pored Matića (v. vin-8117) i Proseka (v. vin-820). Loznička sveska Arheološke građe Srbije nosi ga na karti rasprostiranja, a topografski prilog iz 2023. položaj ocenjuje kao približno poznat. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je uzvišenje Glavica iz gazetira GeoNames, jedini toponim tog imena kod sela, oko 0,9 km od centra.',
+  descEn: 'Settlement on the elevation Glavica in the territory of Krasava, the second Vinča site in that village beside Matići (see vin-8117) and Prosek (see vin-820). The Loznica volume of Arheološka građa Srbije places it on the distribution map, and the 2023 topographic supplement rates the position as approximately known. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the elevation Glavica from the GeoNames gazetteer, the only toponym of that name near the village, about 0.9 km from the centre.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, Карта 1, бр. 50',
     'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 360',
@@ -5729,6 +5996,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Gradinsko naselje na Ostenjaku u Likodri, sa vinčanskim i vučedolskim horizontom. Nalazište vode Trbuhović i Vasiljević, šabačka i loznička sveska Arheološke građe Srbije i topografski prilog iz 2023, a loznička sveska uz njega objavljuje i GPS očitavanje. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Hillfort settlement on Ostenjak in Likodra, with a Vinča and a Vučedol horizon. The site is listed by Trbuhović and Vasiljević, the Šabac and Loznica volumes of Arheološka građa Srbije and the 2023 topographic supplement, and the Loznica volume also publishes a GPS reading with it. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 59',
     'Стојић, М. и Церовић, М. 2011. Шабац: културна стратиграфија праисторијских локалитета у Подрињу. Археолошка грађа Србије VII. Београд–Шабац, кат. бр. 173',
@@ -5752,6 +6020,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na uzvišenju Anatema u ataru Balinovića, u valjevskom delu Podgorine. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je vrh Anatema iz OpenStreetMap-a, jedini toponim tog imena kod sela, oko 0,4 km od centra.',
+  descEn: 'Settlement on the elevation Anatema in the territory of Balinović, in the Valjevo part of Podgorina. The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the peak Anatema from OpenStreetMap, the only toponym of that name near the village, about 0.4 km from the centre.',
   src: [
     'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 364',
     'OpenStreetMap — врх Анатема код Балиновића (OSM node/7608861329)'
@@ -5774,6 +6043,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčanski horizont na Paulju u Brezjaku, potesu poznatijem po bronzanodobnoj nekropoli. Loznička sveska Arheološke građe Srbije vodi ga kao vinčansko nalazište i uz njega objavljuje GPS očitavanje. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča horizon at Paulje in Brezjak, a locus better known for a Bronze Age cemetery. The Loznica volume of Arheološka građa Srbije lists it as a Vinča site and publishes a GPS reading with it. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 10'
   ]
@@ -5795,6 +6065,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Nemić u Donjoj Bukovici, u Azbukovici. Nose ga i šabačka i loznička sveska Arheološke građe Srbije, a loznička uz nalazište objavljuje GPS očitavanje. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Settlement at the locus Nemić in Donja Bukovica, in Azbukovica. It is carried by both the Šabac and Loznica volumes of Arheološka građa Srbije, and the Loznica volume publishes a GPS reading with the site. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 28',
     'Стојић, М. и Церовић, М. 2011. Шабац: културна стратиграфија праисторијских локалитета у Подрињу. Археолошка грађа Србије VII. Београд–Шабац, кат. бр. 89'
@@ -5816,6 +6087,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Kupusna greda u ataru Noćaja, u mačvanskom delu opštine Sremska Mitrovica. Vode ga i šabačka sveska Arheološke građe Srbije i topografski prilog iz 2023, koji položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Kupusna greda iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Kupusna greda in the territory of Noćaj, in the Mačva part of the municipality of Sremska Mitrovica. It is listed by the Šabac volume of Arheološka građa Srbije and the 2023 topographic supplement, which rates the position as precisely known but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Kupusna greda from the GeoNames gazetteer, the only toponym of that name near the village; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 22',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 244'
@@ -5837,6 +6109,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Lug u ataru Štitara, jedno od niza mačvanskih nalazišta u tom selu (v. vin-8177). Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Lug iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Lug in the territory of Štitar, one of a series of Mačva sites in that village (see vin-8177). The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Lug from the GeoNames gazetteer, the only toponym of that name near the village; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 69',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 389'
@@ -5858,6 +6131,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Gačevo u ataru Štitara. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Gačevo iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Gačevo in the territory of Štitar. The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Gačevo from the GeoNames gazetteer, the only toponym of that name near the village; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 84',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 382'
@@ -5879,6 +6153,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Krsmanovača u ataru Šapca, severno od grada. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Krsmanovača iz gazetira GeoNames, jedini toponim tog imena u okolini grada; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Krsmanovača in the territory of Šabac, north of the town. The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the locus Krsmanovača from the GeoNames gazetteer, the only toponym of that name near the town; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 95'
   ]
@@ -5899,6 +6174,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na potesu Selište u ataru Pocerskog Pričinovića. Ime potesa je u Pocerini često, ali gazetir GeoNames u okolini ovog sela nosi samo jedan toponim tog imena, pa je marker prenet na njega. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture; položaj nalazišta unutar potesa nije objavljen.',
+  descEn: 'Settlement at the locus Selište in the territory of Pocerski Pričinović. The locus name is common in Pocerina, but the GeoNames gazetteer near this village carries only one toponym of that name, so the marker was placed on it. The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used; the site’s position within the locus has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 209'
   ]
@@ -5919,6 +6195,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na uzvišenju Grabovac u ataru Petkovice, u pocerskom pojasu (v. vin-8200). Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je uzvišenje Grabovac iz gazetira GeoNames, jedini toponim tog imena u okolini sela; položaj nalazišta na uzvišenju nije objavljen.',
+  descEn: 'Settlement on the elevation Grabovac in the territory of Petkovica, in the Pocerina belt (see vin-8200). The 2023 topographic supplement rates the position as precisely known, but does not print a coordinate. Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the elevation Grabovac from the GeoNames gazetteer, the only toponym of that name near the village; the site’s position on the elevation has not been published.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 223',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 256'

@@ -25,7 +25,12 @@ const created = { markers: [], icons: [], tooltips: 0, clusterLayers: [] };
 const chain = obj => Object.assign(obj, {
   addTo() { return this; }, on() { return this; }, off() { return this; },
   setIcon(i) { this.icon = i; created.icons.push(i); return this; },
-  bindTooltip(html) { created.tooltips++; this.tip = html; return this; },
+  bindTooltip(html) {
+    created.tooltips++;
+    this.tip = typeof html === 'function' ? html : html;
+    return this;
+  },
+  unbindTooltip() { this.tip = null; return this; },
   openPopup() { return this; }
 });
 const L = {
@@ -80,8 +85,11 @@ const load = f => window.eval(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'))
 const FILES = [...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
   .matchAll(/<script src="js\/([^"]+)"><\/script>/g)].map(m => m[1]);
 ok(FILES[0] === 'core.js', 'core.js nije prvi skript u index.html');
+ok(FILES.includes('i18n.js'), 'index.html ne učitava i18n.js');
 ok(FILES.includes('app.js') && FILES.includes('translit.js'),
   'index.html ne učitava app.js i translit.js');
+ok(FILES.indexOf('i18n.js') < FILES.indexOf('app.js'),
+  'i18n.js mora da se učita pre app.js');
 let tekući = '';
 try {
   for (const f of FILES) { tekući = f; load(f); }
@@ -246,12 +254,44 @@ const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
   ok(!/[\u0400-\u04FF]/.test($('#legend-list').textContent),
     'legenda je ostala ćirilična posle prebacivanja na latinicu');
 }
+
+/* --- 0b. Jezik SR / EN --- */
+{
+  ok(window.VINCA_I18N, 'i18n.js nije izložio VINCA_I18N');
+  ok($('#jezik'), 'nedostaje prekidač jezika #jezik');
+  ok($('#jezik button[data-lang="sr"]') && $('#jezik button[data-lang="en"]'),
+    'prekidač jezika nema dugmad SR i EN');
+
+  /* Bez punog rebuild-a tabele: inače jsdom potroši heap na 2× 679 redova. */
+  window.__VINCA_SKIP_LANG_UI = true;
+  try {
+    klik($('#jezik button[data-lang="en"]'));
+    ok($('#tab-map').textContent === 'Map',
+      `EN ne menja jezičak karte: "${$('#tab-map').textContent}"`);
+    ok(window.document.documentElement.lang.startsWith('en'),
+      `html[lang] nije engleski: "${window.document.documentElement.lang}"`);
+    ok($('#pismo').hidden, 'prekidač pisma ostaje vidljiv na engleskom');
+    ok($('.brand h1').textContent.includes('roots of European'),
+      `EN naslov nije preveden: "${$('.brand h1').textContent}"`);
+    ok($('#legend-title').textContent === 'Legend — culture',
+      `EN legenda: "${$('#legend-title').textContent}"`);
+
+    klik($('#jezik button[data-lang="sr"]'));
+    ok($('#tab-map').textContent === 'Karta',
+      `povratak na SR ne vraća jezičak: "${$('#tab-map').textContent}"`);
+    ok(!$('#pismo').hidden, 'prekidač pisma ostaje sakriven posle povratka na SR');
+    ok(window.document.documentElement.lang === 'sr-Latn',
+      `povratak na SR treba da vrati sačuvano latinično pismo: "${window.document.documentElement.lang}"`);
+  } finally {
+    window.__VINCA_SKIP_LANG_UI = false;
+  }
+}
 /* Ostale provere porede latinične natpise iz core.js, pa idu u latiničnom
    prikazu. */
 
 /* --- 1. Shema iz plana stvarno postoji u bazi --- */
-ok(CUL.length === 7, `core.js definiše ${CUL.length} kultura, očekivano 7`);
-for (const k of ['vin', 'sta', 'lep', 'but', 'ham', 'cuc', 'kar']) {
+ok(CUL.length === 8, `core.js definiše ${CUL.length} kultura, očekivano 8`);
+for (const k of ['vin', 'sta', 'lep', 'but', 'ham', 'cuc', 'kar', 'vuc']) {
   ok(META.cultures[k], `nedostaje kultura "${k}" u core.js`);
   ok(SITES.some(s => s.culture === k), `kultura "${k}" nema nijedno nalazište`);
 }
@@ -268,7 +308,7 @@ ok(SITES.some(s => !nalazi(s).length),
 
 /* --- 2. Inicijalno stanje --- */
 ok(created.markers.length === N, `na karti je ${created.markers.length} markera, očekivano ${N}`);
-ok(created.tooltips === N, `vezano je ${created.tooltips} tooltipova, očekivano ${N}`);
+ok(created.tooltips >= N, `vezano je ${created.tooltips} tooltipova, očekivano bar ${N}`);
 ok($('#resultcount').textContent.includes(String(N)),
   `brojač rezultata ne prikazuje ${N}: "${$('#resultcount').textContent}"`);
 ok($('#resultcount').textContent.includes(String(predmetaU(SITES))),
@@ -686,7 +726,7 @@ const pretraga = async (v, najmanje, opis) => {
   }
   for (const naslov of [
     'Šta je ovde jedinica zapisa',
-    'Sedam kultura',
+    'Osam kultura',
     'Odakle koordinate',
     'Datovanje i njegove granice',
     'Tipologija predmeta',

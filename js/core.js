@@ -11,7 +11,7 @@
  *   id        string   jedinstveni identifikator (vin-001, sta-004, …)
  *   name      string   naziv nalazišta u obliku uobičajenom u literaturi
  *   local     string   naziv u izvornom pismu / jeziku (opciono)
- *   culture   enum     vin | sta | lep | but | ham | cuc | kar
+ *   culture   enum     vin | sta | lep | but | ham | cuc | kar | vuc
  *   phase     string   lokalna periodizacija (Vinča B2, Karanovo VI, Cucuteni A3…)
  *   from, to  number   apsolutni okvir u godinama p.n.e., NEGATIVNI brojevi
  *                      (-5400 = 5400. p.n.e.); služi hronološkom filteru
@@ -25,9 +25,11 @@
  *   museum    string[] gde se građa čuva
  *   nfig      number   približan broj objavljenih figurina; 0 = nepoznato
  *   desc      string   opis zbirke figurina i konteksta nalaza
+ *   descEn    string   engleski prevod `desc` (opciono; UI ga pokazuje kad je jezik EN)
  *   finds     object[] pojedinačni predmeti (opciono)
  *   src       string[] izvori i literatura
  *   wiki      string   link na Vikipediju (opciono)
+ *   digsEn    string   engleski prevod `digs` (opciono)
  *
  * Shema predmeta u `finds`:
  *   fid       string   jedinstveni identifikator predmeta
@@ -54,8 +56,8 @@ window.VINCA.meta = {
   version: '1.0',
 
   // Granice hronoloških klizača. Levo je najstariji sloj Lepenskog Vira,
-  // desno kraj pozne faze Cucuteni-Tripolja.
-  span: { from: -9500, to: -3000 },
+  // desno kraj vučedolske kulture (pozniji eneolit zapadnog Balkana).
+  span: { from: -9500, to: -2200 },
 
   /* Kulture. Svaka dobija sopstvenu boju na karti; `order` određuje redosled
    * svuda (filteri, tabele, legenda, izveštaj).
@@ -139,6 +141,17 @@ window.VINCA.meta = {
       stat: 'Karanovo–Gumelnița',
       intro: 'Kultura telova istočnog Balkana i najbogatija metalom: nekropola u Varni dala je najstarije obrađeno zlato na svetu. Plastika je raznovrsna — od kostanih idola „en violon" preko zlatnih pločastih figura do velikih glinenih grupa kakva je „Porodica" iz Hotnice. Ovde se najbolje vidi da figurina u eneolitu prestaje da bude samo kućni predmet i ulazi u grob i u ostavu.',
       desc: 'Eneolitski kompleks istočnog Balkana: Karanovo V–VI u Bugarskoj, Gumelnița u južnoj Rumuniji, Kodžadermen u Dobrudži. Naselja su telovi — veštačka uzvišenja od nagomilanih slojeva, po nekoliko metara visoka. Kultura je poznata po najstarijoj obradi zlata (Varna, oko 4600–4200. p.n.e.) i po velikoj tipološkoj širini plastike: glinene figurine, pločasti zlatni idoli, kostani idoli tipa „en violon" i grupni nalazi u ostavama.'
+    },
+    vuc: {
+      label: 'Vučedolska kultura',
+      short: 'VUC',
+      color: '#b87333',
+      order: 7,
+      span: '3000–2200. p.n.e.',
+      note: 'rani–klasični–pozni Vučedol · Slavonija, Srem, zapadna Panonija, središnja Bosna, istočne Alpe',
+      stat: 'vučedolska kultura',
+      intro: 'Najmlađi sloj u katalogu i naslednik badensko-kostolačkog kruga na zapadnom Balkanu. Plastika nije masovna kao vinčanska: karakteristični su zoomorfni kultni sudovi — najpoznatija „vučedolska golubica" (verovatnije jarebica) — zatim modeli nogu/cipela i retke antropomorfne figure sa urezanim i belo inkrustiranim ornamentom. Bez nje se ne vidi šta se desilo sa figuralnom tradicijom posle kraja vinčanskog i karanovskog kruga.',
+      desc: 'Poznoeolitska (eneolitska) kultura zapadnog Balkana i srednjeg Podunavlja, tipsko nalazište Vučedol kod Vukovara. Trajala je otprilike od 3000. do 2200. p.n.e., sa jezgrom u istočnoj Slavoniji i Sremu i dometom do Mađarske, Slovenije, Bosne i Boke. Poznata je po visokoj metalurgiji bakra, po bogatoj inkrustiranoj keramici i po kultnim zoomorfnim posudama. Antropomorfna plastika je skromnija nego u vinčanskoj kulturi, ali zato tipološki jasna i u literaturi dobro dokumentovana (Schmidt 1945; Dimitrijević; Durman).'
     }
   },
 
@@ -200,6 +213,8 @@ window.VINCA.meta = {
     'Moldavija':           { short: 'MD',  iso: 'md' },
     'Severna Makedonija':  { short: 'NMK', iso: 'mk' },
     'Hrvatska':            { short: 'HR',  iso: 'hr' },
+    'Crna Gora':           { short: 'MNE', iso: 'me' },
+    'Slovenija':           { short: 'SLO', iso: 'si' },
     'Austrija':            { short: 'A',   iso: 'at' },
     'Sjedinjene Države':   { short: 'USA', iso: 'us' }
   },

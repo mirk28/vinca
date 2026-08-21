@@ -11,6 +11,7 @@
 | **HAM** — Hamangia | 5250–4500. p.n.e. | 7 | 1 | 47 | 270 |
 | **CUC** — Cucuteni–Tripolje | 5050–3500. p.n.e. | 22 | 4 | 88 | 2.112 |
 | **KAR** — Karanovo–Gumelnița–Kodžadermen | 4700–3900. p.n.e. | 23 | 5 | 106 | 1.850 |
+| **VUC** — Vučedolska kultura | 3000–2200. p.n.e. | 7 | 0 | 2 | 43 |
 
 *Automatski generisano iz baze — ne uređivati ručno. Izvor: `js/data-*.js`. Regeneracija: `node tools/build-report.js`*
 
@@ -20,16 +21,16 @@
 
 | Pokazatelj | Vrednost |
 |---|---|
-| Nalazišta | **664** |
+| Nalazišta | **671** |
 | Muzejskih zbirki bez dokumentovanog nalazišta | 15 |
-| Predmeta u katalogu | **446** |
-| Predmeta sa slobodnom slikom | 434 |
+| Predmeta u katalogu | **448** |
+| Predmeta sa slobodnom slikom | 436 |
 | Predmeta samo sa vezom ka izvoru | 12 |
 | Predmeta bez datovanja i inventarskog broja | 116 |
-| Objavljenih figurina ukupno (približno) | **9.374** |
-| Država i teritorija | 12 |
-| Muzeja i zbirki | 110 |
-| Naselja / telova / nekropola / pećina / svetilišta / ostava | 631 / 16 / 8 / 6 / 2 / 1 |
+| Objavljenih figurina ukupno (približno) | **9.417** |
+| Država i teritorija | 13 |
+| Muzeja i zbirki | 118 |
+| Naselja / telova / nekropola / pećina / svetilišta / ostava | 635 / 17 / 9 / 7 / 2 / 1 |
 
 ### Jedinica zapisa
 
@@ -40,7 +41,7 @@ Jedan zapis je jedno **nalazište**; pojedinačni predmeti stoje unutar njega, u
 | Tip | Predmeta |
 |---|---|
 | ☖ Antropomorfna figurina | 129 |
-| ☗ Zoomorfna figurina | 18 |
+| ☗ Zoomorfna figurina | 20 |
 | ☻ Prozopomorfni poklopac ili maska | 12 |
 | ☯ Hibridna predstava (čovek–životinja, čovek–riba) | 11 |
 | ⌂ Model kuće ili svetilišta | 18 |
@@ -62,11 +63,11 @@ Nijedna slika u bazi ne postoji bez polja `credit` i `license`; generator prekid
 |---|---|---|
 | `CC0` | dopušteno | 24 |
 | `CC BY 4.0` | dopušteno | 6 |
-| `CC BY-SA 4.0` | dopušteno | 155 |
+| `CC BY-SA 4.0` | dopušteno | 156 |
 | `CC BY-SA 3.0` | dopušteno | 98 |
 | `CC BY 3.0` | dopušteno | 41 |
 | `CC BY-SA` | dopušteno | 57 |
-| `javno dobro` | dopušteno | 27 |
+| `javno dobro` | dopušteno | 28 |
 | `slobodna` | dopušteno | 26 |
 | `zaštićeno` | samo veza ka izvoru | 12 |
 
@@ -1021,6 +1022,57 @@ Eneolitski kompleks istočnog Balkana: Karanovo V–VI u Bugarskoj, Gumelnița u
 
 ---
 
+# VUC — Vučedolska kultura
+
+**3000–2200. p.n.e.** · rani–klasični–pozni Vučedol · Slavonija, Srem, zapadna Panonija, središnja Bosna, istočne Alpe
+
+Najmlađi sloj u katalogu i naslednik badensko-kostolačkog kruga na zapadnom Balkanu. Plastika nije masovna kao vinčanska: karakteristični su zoomorfni kultni sudovi — najpoznatija „vučedolska golubica" (verovatnije jarebica) — zatim modeli nogu/cipela i retke antropomorfne figure sa urezanim i belo inkrustiranim ornamentom. Bez nje se ne vidi šta se desilo sa figuralnom tradicijom posle kraja vinčanskog i karanovskog kruga.
+
+Poznoeolitska (eneolitska) kultura zapadnog Balkana i srednjeg Podunavlja, tipsko nalazište Vučedol kod Vukovara. Trajala je otprilike od 3000. do 2200. p.n.e., sa jezgrom u istočnoj Slavoniji i Sremu i dometom do Mađarske, Slovenije, Bosne i Boke. Poznata je po visokoj metalurgiji bakra, po bogatoj inkrustiranoj keramici i po kultnim zoomorfnim posudama. Antropomorfna plastika je skromnija nego u vinčanskoj kulturi, ali zato tipološki jasna i u literaturi dobro dokumentovana (Schmidt 1945; Dimitrijević; Durman).
+
+*7 nalazišta · 43 objavljenih figurina · 2 predmeta u katalogu*
+
+## VUC · Bosna i Hercegovina
+
+*1 nalazišta*
+
+| Nalazište | Faza / trajanje | Tip | Oblast i koordinate | Figurina | Zbirka, muzej i izvori |
+|---|---|---|---|---|---|
+| Hrustovača<br>`vuc-007` | Vučedol (bosanski krug)<br>2800–2200. p.n.e. | pećina<br>*ubikacija približna* | Unsko-sanski kanton, pećina Hrustovača kod Sanski Most<br>`44.7660, 16.6670` | — | Pećinski lokalitet u zapadnoj Bosni sa vučedolskim materijalom; ulazi u bosanski krug kulture uz Debelo brdo i srodne položaje. Plastika nije objavljena kao brojčani zbir figurina. Koordinata je približna po pećini kod Sanskog Mosta.<br><br>**Iskopavanja:** Istraživanja pećine u okviru praistorije BiH (Benac i kasnija literatura).<br>**Čuva se:** Zemaljski muzej Bosne i Hercegovine, Sarajevo<br><br>**Izvori:** Benac, A. 1964. Studije o kamenom i bakarnom dobu u sjeverozapadnom Balkanu; Dimitrijević, S. 1979. Vučedolska kultura i vučedolski kulturni kompleks. U: Praistorija jugoslavenskih zemalja III. Sarajevo |
+
+
+## VUC · Crna Gora
+
+*1 nalazišta*
+
+| Nalazište | Faza / trajanje | Tip | Oblast i koordinate | Figurina | Zbirka, muzej i izvori |
+|---|---|---|---|---|---|
+| Mala Gruda<br>`vuc-006` | pozni Vučedol (jugoistočni krug)<br>2800–2200. p.n.e. | nekropola<br>*ubikacija približna* | Opština Kotor / Tivat, Boka Kotorska<br>`42.4310, 18.7000` | — | Humka u Boki Kotorskoj koja se u literaturi vezuje za jugoistočni (jadranski) krug vučedolske kulture. Poznata je pre svega po metalnim nalazima (zlato, bakar), a ne po masovnoj glinenoj plastici — zato obim figurina nije naveden. U katalog ulazi kao južna granica rasprostiranja kulture. Koordinata je približna po položaju humke kod Tivta/Radanovića.<br><br>**Iskopavanja:** Iskopavanje humke Mala Gruda (Parović-Pešikan i sar.); nalazi u literaturi o eneolitu Jadrana.<br>**Čuva se:** Centar za konzervaciju i arheologiju Crne Gore; Narodni muzej Crne Gore<br><br>**Izvori:** Parović-Pešikan, M. 1970-e/80-e radovi o Mali Grudi; Dimitrijević, S. 1979. Vučedolska kultura i vučedolski kulturni kompleks. U: Praistorija jugoslavenskih zemalja III. Sarajevo; Primas, M. 1996. Velika Gruda I. Bonn |
+
+
+## VUC · Hrvatska
+
+*4 nalazišta*
+
+| Nalazište | Faza / trajanje | Tip | Oblast i koordinate | Figurina | Zbirka, muzej i izvori |
+|---|---|---|---|---|---|
+| Vučedol<br>`vuc-001` | Vučedol A–C (tipsko nalazište)<br>3000–2200. p.n.e. | naselje<br>*ubikacija sigurna* | Vukovarsko-srijemska županija, desna obala Dunava nizvodno od Vukovara<br>`45.3360, 19.0600` | **25** | Tipsko nalazište vučedolske kulture na lesnoj gredi iznad Dunava, oko pet kilometara nizvodno od Vukovara. Višeslojno: starčevački, badenski, kostolački i vučedolski horizonti. Na položaju Gradac Schmidt je 1938. otkrio kultni zoomorfni sud poznat kao „vučedolska golubica" (verovatnije jarebica) — najprepoznatljiviji predmet kulture, danas u Arheološkom muzeju u Zagrebu. Uz njega idu inkrustirana keramika, modeli nogu/cipela i retka antropomorfna plastika. Koordinata prati uređeni arheološki kompleks i muzej na lokalitetu.<br><br>**Iskopavanja:** R. R. Schmidt 1938 (Gradac); sistematska iskopavanja od 1984; nastavak posle razminiranja od 2000; Muzej vučedolske kulture na lokalitetu od 2015.<br>**Čuva se:** Arheološki muzej u Zagrebu; Muzej vučedolske kulture, Vučedol; Gradski muzej Vukovar<br><br>**Predmeti:** „Vučedolska golubica" (kultni zoomorfni sud) (zoomorfna, 19.5 cm, slika); Vučedolska golubica, drugi snimak (zoomorfna, 19.5 cm, slika)<br><br>**Izvori:** Schmidt, R. R. 1945. Die Burg Vučedol. Zagreb: Ausgabe des Kroatischen Archäologischen Museums; Durman, A. 1988. Vučedol — The Copper Settlement and Metallurgy. Zagreb; Dimitrijević, S. 1979. Vučedolska kultura i vučedolski kulturni kompleks. U: Praistorija jugoslavenskih zemalja III. Sarajevo; Wikipedia: Vučedol (45.336°N 19.06°E) |
+| Vinkovci — Hotel Slavonija / Ervenica<br>*Vinkovci*<br>`vuc-002` | klasični Vučedol<br>2800–2400. p.n.e. | naselje<br>*ubikacija približna* | Vukovarsko-srijemska županija, Vinkovci, ušće Ervenice u Bosut<br>`45.2883, 18.8047` | **10** | Drugo najveće vučedolsko naselje posle tipskog lokaliteta, na uzvišenjima uz ušće Ervenci u Bosut. Dimitrijević je po nalazima sa „Tržnice" u centru Vinkovaca izveo periodizaciju klasične faze. Zaštitna iskopavanja otkrila su metalurške ostatke i keramiku sa belom inkrustacijom; antropomorfna i zoomorfna plastika je skromnija nego na Vučedolu, ali dokumentovana. Koordinata je centar Vinkovaca (približna ubikacija velikog naselja u današnjem gradu).<br><br>**Iskopavanja:** Zaštitna iskopavanja na položaju Hotela „Slavonija" 1977–1978 (S. Dimitrijević); Ervenica i kasnija zaštitna iskopavanja (Miloglav i sar.).<br>**Čuva se:** Gradski muzej Vinkovci; Arheološki muzej u Zagrebu<br><br>**Izvori:** Dimitrijević, S. 1979. Vučedolska kultura i vučedolski kulturni kompleks. U: Praistorija jugoslavenskih zemalja III. Sarajevo; Miloglav, I. 2012. Keramika vučedolske kulture. Doktorska disertacija / monografski radovi o Ervenici i Damića gradini; Miloglav, I. 2013. Ceramic petrology of the Vučedol culture. Anthropologie 51/2 |
+| Sarvaš — Gradac<br>*Sarvaš*<br>`vuc-003` | rani i klasični Vučedol<br>3000–2400. p.n.e. | naselje<br>*ubikacija približna* | Osječko-baranjska županija, Sarvaš kod Osijeka<br>`45.5260, 18.8380` | **8** | Višeslojno naselje u istočnoj Slavoniji sa istaknutim vučedolskim horizontima; u periodizaciji kulture stoji uz Vučedol i Vinkovce kao jedan od ključnih referenata. Objavljena je i fragmentarna plastika (uključujući modele nogu/cipela zajedno sa Vučedolom). Koordinata je centar sela Sarvaš — ubikacija približna.<br><br>**Iskopavanja:** Istraživanja u okviru eneolitskih kampanja u istočnoj Slavoniji; stratigrafija sa starijim i mlađim vučedolskim horizontom (Dimitrijević i kasnija literatura).<br>**Čuva se:** Muzej Slavonije, Osijek; Arheološki muzej u Zagrebu<br><br>**Izvori:** Dimitrijević, S. 1979. Vučedolska kultura i vučedolski kulturni kompleks. U: Praistorija jugoslavenskih zemalja III. Sarajevo; Durman, A. 2000. Vučedolski Orion i najstariji europski kalendar. Zagreb |
+| Stari Mikanovci — Damića gradina<br>*Stari Mikanovci*<br>`vuc-004` | klasični Vučedol<br>2800–2400. p.n.e. | tel<br>*ubikacija približna* | Vukovarsko-srijemska županija, Stari Mikanovci<br>`45.2830, 18.5580` | — | Višeslojni tel (Sopot, Baden, Vučedol, Vinkovci, Bosut). Vučedolski horizont pripada klasičnoj fazi; objavljene su velike serije keramike, a broj figurina nije dat kao zaseban zbir — zato je obim zbirke ovde neobjavljen. Koordinata je centar Starog Mikanovca (približna).<br><br>**Iskopavanja:** Zaštitna iskopavanja 1980. zbog izgradnje škole (Iskra Janošić); kasnije analize keramike (Miloglav).<br>**Čuva se:** Gradski muzej Vinkovci<br><br>**Izvori:** Iskra Janošić, I. 1984. Izvještaji o iskopavanjima na Damića gradini; Miloglav, I. 2013. Ceramic petrology of the Vučedol culture. Anthropologie 51/2 |
+
+
+## VUC · Mađarska
+
+*1 nalazišta*
+
+| Nalazište | Faza / trajanje | Tip | Oblast i koordinate | Figurina | Zbirka, muzej i izvori |
+|---|---|---|---|---|---|
+| Zók<br>`vuc-005` | Vučedol–Zók (mađarski krug)<br>3000–2500. p.n.e. | naselje<br>*ubikacija približna* | Baranya vármegye, Zók kod Pečuja<br>`45.9960, 18.0060` | — | Tipsko nalazište mađarske grane vučedolskog kompleksa (kultura Vučedol–Zók). Keramika i metalurgija povezuju Baranju sa slavonskim jezgrom; objavljena plastika je malobrojna u odnosu na keramički korpus, pa broj figurina ovde nije naveden. Koordinata je centar sela Zók.<br><br>**Iskopavanja:** Klasična istraživanja mađarske praistorije; lokalitet je eponim za mađarsku varijantu Vučedol–Zók kompleksa.<br>**Čuva se:** Janus Pannonius Múzeum, Pécs<br><br>**Izvori:** Banner, J. 1956. Die Péceler Kultur. Archaeologia Hungarica; Kalicz, N. 1968. Die Frühbronzezeit in Nordostungarn; Dimitrijević, S. 1979. Vučedolska kultura i vučedolski kulturni kompleks. U: Praistorija jugoslavenskih zemalja III. Sarajevo |
+
+
+---
+
 ## Popis slika, autora i licenci
 
 Svaka slika u katalogu, sa autorom i licencom. Predmeti bez slobodne fotografije nose vezu ka stranici izvora i ovde su izostavljeni.
@@ -1461,6 +1513,8 @@ Svaka slika u katalogu, sa autorom i licencom. Predmeti bez slobodne fotografije
 | Glineni oltar na nogarima | Muzej grada Bukurešta — palata Șuțu | CristianChirita | `CC BY-SA 3.0` |
 | Poklopac u obliku svinjske glave | Muzej gumelnicke civilizacije, Olteniţa | Neoclassicism Enthusiast | `CC BY-SA 4.0` |
 | Zatvoren sud sa izlivnikom | Muzej gumelnicke civilizacije, Olteniţa | Neoclassicism Enthusiast | `CC BY-SA 4.0` |
+| „Vučedolska golubica" (kultni zoomorfni sud) | Vučedol | Crucifixion | `javno dobro` |
+| Vučedolska golubica, drugi snimak | Vučedol | LZMK | `CC BY-SA 4.0` |
 
 ---
 

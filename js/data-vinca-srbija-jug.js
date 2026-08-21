@@ -27,6 +27,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Padinsko naselje između 203 i 210 m nadmorske visine. Plastika nije objavljena i faza nije utvrđena. Koordinata je potes Srednje polje iz gazetira GeoNames, jedini toponim tog imena u ataru aleksinačkog Bradarca — istoimeno selo postoji i kod Požarevca, a razlikuju se po nadmorskoj visini navedenoj u izvoru. Sam položaj naselja unutar potesa nije objavljen.',
+  descEn: 'Slope settlement between 203 and 210 m above sea level. Plastic art has not been published and the phase has not been determined. The coordinate is the locus Srednje polje from the GeoNames gazetteer, the only toponym of that name in the territory of Aleksinac Bradarac — a village of the same name also exists near Požarevac, and they are distinguished by the elevation given in the source. The settlement’s exact position within the locus has not been published.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
     'GeoNames, gazetir Republike Srbije — потес Средње Поље код Брадарца'
@@ -49,6 +50,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Padinsko naselje između 203 i 224 m nadmorske visine, na potesu nazvanom po rudarskom oknu aleksinačkog basena. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Aleksinca, ne položaj nalazišta.',
+  descEn: 'Slope settlement between 203 and 224 m above sea level, at a locus named after a mining shaft of the Aleksinac basin. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of Aleksinac, not the location of the site.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -70,6 +72,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Padinsko naselje između 199 i 236 m nadmorske visine. U pregledu aleksinačke opštine nalazišta kod Katuna se izričito navode kao vinčanska. Plastika nije objavljena i faza nije utvrđena. Naziv položaja preuzet je u obliku u kome ga izvor donosi. Koordinata je centar sela Katuna.',
+  descEn: 'Slope settlement between 199 and 236 m above sea level. In the survey of the Aleksinac municipality, sites near Katun are expressly listed as Vinča. Plastic art has not been published and the phase has not been determined. The name of the position is taken in the form in which the source gives it. The coordinate is the centre of the village of Katun.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -91,6 +94,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Padinsko naselje između 206 i 207 m nadmorske visine u ataru Velog Polja. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  descEn: 'Slope settlement between 206 and 207 m above sea level in the territory of Velo Polje. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village, not the location of the site.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -112,6 +116,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Niš'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 186 m nadmorske visine u Niškom polju, nekoliko kilometara od Bubnja (v. vin-021). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Pasipoljane, ne položaj nalazišta.',
+  descEn: 'Plain settlement at 186 m above sea level in the Niš basin, several kilometres from Bubanj (see vin-021). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Pasipoljana, not the location of the site.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
     'Bulatović, A. i Milanović, D. 2020. Bubanj — the Eneolithic and Early Bronze Age site. Wien: OREA'
@@ -134,6 +139,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Niš'],
   nfig: 0,
   desc: 'Padinsko naselje između 280 i 310 m nadmorske visine, na prelazu iz Niškog polja ka Svrljiškim planinama. U evidenciji niškog muzeja atar Malče nosi nalazišta obe neolitske grupe, starčevačke i vinčanske. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement between 280 and 310 m above sea level, on the transition from the Niš basin toward the Svrljig Mountains. In the records of the Niš museum, the territory of Malča carries sites of both Neolithic groups, Starčevo and Vinča. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
     'Народни музеј Ниш, евиденција праисторијских налазишта нишког краја'
@@ -156,6 +162,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Padinsko naselje između 460 i 500 m nadmorske visine, na potesu koji se u izvoru vodi između atara Osmakova i Vraništa. To je jedno od najviših vinčanskih naselja u ovom popisu izvan planinskog juga. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Osmakova.',
+  descEn: 'Slope settlement between 460 and 500 m above sea level, at a locus which in the source is listed between the territories of Osmakovo and Vranište. This is one of the highest Vinča settlements in this catalogue outside the mountainous south. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of Osmakovo.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -177,6 +184,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčanski nalazi vezani su za plato ispred pećine, ne za njenu unutrašnjost — to je uobičajen obrazac za pećinska nalazišta ovog kruga, gde je pećina zaklon i ostava a ne stanište. Nadmorska visina se u izvoru ne navodi. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Petrlaša.',
+  descEn: 'Vinča finds are linked to the plateau in front of the cave, not to its interior — a usual pattern for cave sites of this circle, where the cave is a shelter and store rather than a dwelling. Elevation is not stated in the source. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Petrlaš.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -198,6 +206,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Niš'],
   nfig: 0,
   desc: 'Pećinsko nalazište na 700 m nadmorske visine u Svrljiškim planinama, jedno od dva pećinska vinčanska položaja u ovom popisu (v. vin-908). Za razliku od Petrlaške, ovde se nalazi vezuju za samu pećinu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Prekonoge, a pećina je u planini iznad sela.',
+  descEn: 'Cave site at 700 m above sea level in the Svrljig Mountains, one of two Vinča cave positions in this catalogue (see vin-908). Unlike Petrlaška, here the finds are linked to the cave itself. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Prekonoga, and the cave is in the mountain above the village.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 56'
@@ -220,6 +229,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 355 m nadmorske visine, ispod rimskog Timakum Majusa po kome položaj i nosi ime. Vinčanski horizont je konstatovan uz istraživanje antičkog naselja i nije zasebno objavljen; plastika nije poznata i faza nije utvrđena. Koordinata je centar sela Niševca.',
+  descEn: 'Plain settlement at 355 m above sea level, below Roman Timacum Maius after which the position is named. The Vinča horizon was noted in the course of research on the antique settlement and has not been published separately; plastic art is unknown and the phase has not been determined. The coordinate is the centre of the village of Niševac.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -241,6 +251,7 @@ window.VINCA.sites.push(
   museum: ['Zavičajni muzej Knjaževac'],
   nfig: 0,
   desc: 'Padinsko naselje između 230 i 240 m nadmorske visine, u dolini Timoka. Ovo je najistočnija tačka vinčanskog popisa u slivu Timoka pre prelaska u prostor koji u eneolitu zauzima bubanjsko-salkuca-krivodolski kompleks. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Knjaževca.',
+  descEn: 'Slope settlement between 230 and 240 m above sea level, in the Timok valley. This is the easternmost point of the Vinča catalogue in the Timok catchment before the transition into the area which in the Eneolithic is occupied by the Bubanj–Sălcuţa–Krivodol complex. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of Knjaževac.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -262,6 +273,7 @@ window.VINCA.sites.push(
   museum: ['Arheološki institut, Beograd'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 50 m nadmorske visine, na dunavskoj obali nizvodno od Đerdapske klisure, istraženo u okviru zaštitnog programa pred podizanje nivoa vode. Vinčanski horizont je jedan od više na višeslojnom nalazištu; plastika nije zasebno objavljena i faza nije utvrđena. Koordinata je centar sela Korbova, a nalazište je na obali.',
+  descEn: 'Plain settlement at 50 m above sea level, on the Danube bank downstream of the Iron Gates gorge, investigated within a rescue programme before the rise in water level. The Vinča horizon is one of several on a multi-layered site; plastic art has not been published separately and the phase has not been determined. The coordinate is the centre of the village of Korbovo, and the site is on the bank.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
     'Sladić, M. 1986. Zbradila-Korbovo, izveštaj o zaštitnim istraživanjima. Đerdapske sveske 3'
@@ -284,6 +296,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Padinsko naselje između 350 i 400 m nadmorske visine, u pobrđu između doline Južne Morave i Toplice. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Mačine, ne položaj nalazišta.',
+  descEn: 'Slope settlement between 350 and 400 m above sea level, in the foothills between the South Morava and Toplica valleys. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Mačina, not the location of the site.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -305,6 +318,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje na 207 m nadmorske visine, jedno od četiri vinčanska položaja evidentirana u ataru Čekmina (v. vin-915, vin-916, vin-917). Ta gustina je posledica sistematskog rekognosciranja Leskovačke kotline, a ne izuzetne naseljenosti tog atara. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement at 207 m above sea level, one of four Vinča positions recorded in the territory of Čekmin (see vin-915, vin-916, vin-917). That density is a consequence of systematic survey of the Leskovac basin, not of exceptional settlement of that territory. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -327,6 +341,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje na 206 m nadmorske visine u ataru Čekmina (v. vin-914). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela — sva četiri čekminska zapisa stoje na istoj tački jer razdvojeni položaji nisu objavljeni.',
+  descEn: 'Slope settlement at 206 m above sea level in the territory of Čekmin (see vin-914). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village — all four Čekmin records stand on the same point because separated positions have not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -349,6 +364,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje na 209 m nadmorske visine u ataru Čekmina (v. vin-914). Toponim Selište, koji se u ovom bloku ponavlja u više atara, po pravilu označava napušteno seosko zemljište i ne mora imati veze sa neolitskim naseljem. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement at 209 m above sea level in the territory of Čekmin (see vin-914). The toponym Selište, which recurs in several territories in this block, as a rule denotes abandoned village land and need not relate to a Neolithic settlement. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -371,6 +387,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje između 206 i 207 m nadmorske visine u ataru Čekmina (v. vin-914). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement between 206 and 207 m above sea level in the territory of Čekmin (see vin-914). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -393,6 +410,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje na 250 m nadmorske visine, u leskovačkom Priboju — ne u istoimenom gradu u Zlatiborskom okrugu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement at 250 m above sea level, in Leskovac Priboj — not the town of the same name in the Zlatibor District. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -415,6 +433,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje između 223 i 234 m nadmorske visine u ataru Vinarca. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  descEn: 'Slope settlement between 223 and 234 m above sea level in the territory of Vinarce. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village, not the location of the site.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -437,6 +456,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Padinsko naselje na 270 m nadmorske visine, na istočnom obodu Leskovačke kotline. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Gornje Slatine.',
+  descEn: 'Slope settlement at 270 m above sea level, on the eastern edge of the Leskovac basin. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Gornja Slatina.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -459,6 +479,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 222 m nadmorske visine, prvo od tri evidentirana u ataru Bobišta (v. vin-922, vin-923). Ravničarski tip položaja u Leskovačkom polju vezuje se u literaturi pretežno za starije neolitske horizonte. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Plain settlement at 222 m above sea level, the first of three recorded in the territory of Bobište (see vin-922, vin-923). The plain type of position in the Leskovac field is linked in the literature mainly with earlier Neolithic horizons. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -481,6 +502,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 223 m nadmorske visine u ataru Bobišta (v. vin-921). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela — tri bobiška zapisa stoje na istoj tački jer razdvojeni položaji nisu objavljeni.',
+  descEn: 'Plain settlement at 223 m above sea level in the territory of Bobište (see vin-921). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village — three Bobište records stand on the same point because separated positions have not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -503,6 +525,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 223 m nadmorske visine u ataru Bobišta (v. vin-921). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Plain settlement at 223 m above sea level in the territory of Bobište (see vin-921). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -525,6 +548,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 225 m nadmorske visine u ataru Bratmilovaca. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  descEn: 'Plain settlement at 225 m above sea level in the territory of Bratmilovac. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village, not the location of the site.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -547,6 +571,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Ravničarsko naselje između 224 i 225 m nadmorske visine u ataru Mrštana. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  descEn: 'Plain settlement between 224 and 225 m above sea level in the territory of Mrštane. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village, not the location of the site.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -569,6 +594,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Naselje na dominantnom uzdignutom platou između 260 i 270 m nadmorske visine. Tip položaja na dominantnom uzvišenju vezuje se u literaturi za pozne faze vinčanske kulture, ali za ovo nalazište faza nije utvrđena. Plastika nije objavljena. Koordinata je centar sela Male Grabovnice.',
+  descEn: 'Settlement on a dominant raised plateau between 260 and 270 m above sea level. The type of position on a dominant elevation is linked in the literature with late phases of the Vinča culture, but for this site the phase has not been determined. Plastic art has not been published. The coordinate is the centre of the village of Mala Grabovnica.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -591,6 +617,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Ravničarsko naselje na 240 m nadmorske visine u dolini Puste reke. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Bojnika, ne položaj nalazišta.',
+  descEn: 'Plain settlement at 240 m above sea level in the valley of the Pusta reka. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of Bojnik, not the location of the site.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -613,6 +640,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Na položaju Cunga prikupljeni su ostaci vinčansko-pločničke faze: kremeno oruđe i ploče. Opredeljenje počiva na kamenoj industriji i keramici sa površine, bez stratigrafske potvrde; plastika nije objavljena. Koordinata je centar sela Gornjeg Brijanja.',
+  descEn: 'At the position Cunga, remains of the Vinča–Pločnik phase were collected: flint tools and plates. The determination rests on the stone industry and surface pottery, without stratigraphic confirmation; plastic art has not been published. The coordinate is the centre of the village of Gornje Brijanje.',
   src: [
     'Булатовић, А. и Јовић, С. 2010. Лесковац — културна стратиграфија праисторијских локалитета у Лесковачкој котлини. Београд–Лесковац: Археолошки институт и Народни музеј Лесковац'
   ]
@@ -634,6 +662,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac'],
   nfig: 0,
   desc: 'Naselje na dominantnom uzvišenju od 946 m nadmorske visine — najviši vinčanski položaj u celom ovom popisu. Visina sama po sebi ne dokazuje odbrambenu funkciju, ali je za pozne faze kulture kombinacija visine i dominantnog položaja pravilo. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Tulara u medveđanskoj opštini.',
+  descEn: 'Settlement on a dominant elevation of 946 m above sea level — the highest Vinča position in this entire catalogue. Height alone does not prove a defensive function, but for the late phases of the culture the combination of height and a dominant position is the rule. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Tulare in the Medveđa municipality.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
   ]
@@ -655,6 +684,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Naselje na dominantnom uzdignutom platou od 520 m nadmorske visine. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Golemog Sela, ne položaj nalazišta.',
+  descEn: 'Settlement on a dominant raised plateau of 520 m above sea level. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Golemo Selo, not the location of the site.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -677,6 +707,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 880 m nadmorske visine, drugo po visini u ovom popisu (v. vin-929). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Tesovišta.',
+  descEn: 'Slope settlement at 880 m above sea level, second in height in this catalogue (see vin-929). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Tesovište.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
@@ -700,6 +731,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Naselje na dominantnom uzdignutom platou između 420 i 425 m nadmorske visine, u Vranjskoj kotlini. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Ranutovca.',
+  descEn: 'Settlement on a dominant raised plateau between 420 and 425 m above sea level, in the Vranje basin. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Ranutovac.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
@@ -723,6 +755,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 412 m nadmorske visine, u gradskom ataru Vranja. Naselje starčevačke i vinčanske kulture na vranjskoj Raški zasebno je obrađeno u literaturi. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Vranja, ne položaj nalazišta.',
+  descEn: 'Slope settlement at 412 m above sea level, in the urban territory of Vranje. A Starčevo and Vinča culture settlement on Vranje’s Raška has been treated separately in the literature. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of Vranje, not the location of the site.',
   src: [
     'Булатовић, А. 2005. Рашка у Врању — насеље старчевачке и винчанске културе. Врањски гласник 33',
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање'
@@ -745,6 +778,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 383 m nadmorske visine, drugi vinčanski položaj u gradskom ataru Vranja (v. vin-933). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar naselja Donje Vranje, po kome nalazište i nosi ime, a ne položaj samog nalazišta.',
+  descEn: 'Slope settlement at 383 m above sea level, the second Vinča position in the urban territory of Vranje (see vin-933). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the settlement Donje Vranje, after which the site is named, not the location of the site itself.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -767,6 +801,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 390 m nadmorske visine, jedan od tri vinčanska položaja u ataru Donjeg Pavlovca (v. vin-936, vin-937). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement at 390 m above sea level, one of three Vinča positions in the territory of Donji Pavlovac (see vin-936, vin-937). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -789,6 +824,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 390 m nadmorske visine u ataru Donjeg Pavlovca (v. vin-935). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela — sva tri pavlovačka zapisa stoje na istoj tački.',
+  descEn: 'Slope settlement at 390 m above sea level in the territory of Donji Pavlovac (see vin-935). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village — all three Pavlovac records stand on the same point.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -811,6 +847,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 392 m nadmorske visine u ataru Donjeg Pavlovca (v. vin-935). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'Slope settlement at 392 m above sea level in the territory of Donji Pavlovac (see vin-935). Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
@@ -833,6 +870,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
   desc: 'Padinsko naselje na 520 m nadmorske visine, najjužnija tačka vinčanskog popisa u dolini Južne Morave pre prelaska u prostor koji pripada drugim neolitskim grupama. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Klinovca.',
+  descEn: 'Slope settlement at 520 m above sea level, the southernmost point of the Vinča catalogue in the South Morava valley before the transition into an area belonging to other Neolithic groups. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Klinovac.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
@@ -856,6 +894,7 @@ window.VINCA.sites.push(
   museum: ['Muzej u Kosovskoj Mitrovici'],
   nfig: 0,
   desc: 'Naselje starije vinčanske faze na obali Ibra, u nizu kosovskometohijskih nalazišta uz Valač (v. vin-202) i Fafos (v. vin-203). Materijal nađen u jamama nosi odlike starije vinčanske faze, dok se nalazi izvan jama vezuju za drugačiji horizont. Broj objavljenih figurina nije naveden. Koordinata je centar sela, ne položaj nalazišta.',
+  descEn: 'Settlement of an earlier Vinča phase on the bank of the Ibar, in the series of Kosovo and Metohija sites alongside Valač (see vin-202) and Fafos (see vin-203). Material found in pits bears traits of an earlier Vinča phase, while finds outside the pits are linked with a different horizon. The number of published figurines is not stated. The coordinate is the centre of the village, not the location of the site.',
   src: [
     'Tasić, N. 1958. Žitkovac — naselje vinčanske grupe. Glasnik Muzeja Kosova i Metohije 3',
     'Garašanin, M. 1979. Centralnobalkanska zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
@@ -878,6 +917,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Velika Humska Čuka, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Velika Humska Čuka, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117089, preuzeto 2026-08-21',
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry EE 7'
@@ -900,6 +940,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Piskavica kod sela Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Piskavica near the village of Lasovo, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. Z32'
   ]
@@ -921,6 +962,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Šumlatica kod sela Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Šumlatica near the village of Lasovo, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta'
   ]
@@ -942,6 +984,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Hisar, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at the locus Hisar, with a coordinate from a published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117369, preuzeto 2026-08-21'
   ]
@@ -963,6 +1006,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Toponica, poznato iz topografskog registra (potes/lokalitet: Đuzin breg). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Toponica iz gazetira (GeoNames 790457), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Gornja Toponica, known from the topographic register (toponym/locality: Đuzin breg). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Toponica from the gazetteer (GeoNames 790457), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Милојевић, П. и Трајковић-Филиповић, Т., Праисторијска налазишта у алексиначкој котлини: евиденција и ревизија старих података, Завичајни музеј Алексинац и Народни музеј Ниш, Каталог, кат. 35-99'
   ]
@@ -984,6 +1028,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Dimitrovgrad, poznato iz topografskog registra (potes/lokalitet: Petrlaška Pećina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Dimitrovgrad iz gazetira (GeoNames 791487), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Dimitrovgrad, known from the topographic register (toponym/locality: Petrlaška Pećina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Dimitrovgrad from the gazetteer (GeoNames 791487), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 55'
   ]
@@ -1005,6 +1050,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Supska, poznato iz topografskog registra (potes/lokalitet: Stublina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Supska iz gazetira (GeoNames 785291), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Supska, known from the topographic register (toponym/locality: Stublina). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Supska from the gazetteer (GeoNames 785291), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 39'
   ]
@@ -1026,6 +1072,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Babičko, poznato iz topografskog registra (potes/lokalitet: Babičko). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Babičko iz gazetira (GeoNames 793053), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Babičko, known from the topographic register (toponym/locality: Babičko). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Babičko from the gazetteer (GeoNames 793053), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 1'
   ]
@@ -1047,6 +1094,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Donja Slatina, poznato iz topografskog registra (potes/lokalitet: Dački rid (Ortački rid)). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Donja Slatina iz gazetira (GeoNames 791266), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Donja Slatina, known from the topographic register (toponym/locality: Dački rid (Ortački rid)). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Donja Slatina from the gazetteer (GeoNames 791266), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 22'
   ]
@@ -1068,6 +1116,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Slatina, poznato iz topografskog registra (potes/lokalitet: Prkljevica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Slatina iz gazetira (GeoNames 790465), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Gornja Slatina, known from the topographic register (toponym/locality: Prkljevica). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Gornja Slatina from the gazetteer (GeoNames 790465), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 33'
   ]
@@ -1089,6 +1138,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Grajevce, poznato iz topografskog registra (potes/lokalitet: Sevdin grob). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Grajevce iz gazetira (GeoNames 790210), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Grajevce, known from the topographic register (toponym/locality: Sevdin grob). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Grajevce from the gazetteer (GeoNames 790210), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 43'
   ]
@@ -1110,6 +1160,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Kaštavar, poznato iz topografskog registra (potes/lokalitet: Kaštavar). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Kaštavar iz gazetira (GeoNames 789548), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Kaštavar, known from the topographic register (toponym/locality: Kaštavar). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Kaštavar from the gazetteer (GeoNames 789548), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 51'
   ]
@@ -1131,6 +1182,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Kaštavar, poznato iz topografskog registra (potes/lokalitet: Selište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Kaštavar iz gazetira (GeoNames 789548), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Kaštavar, known from the topographic register (toponym/locality: Selište). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Kaštavar from the gazetteer (GeoNames 789548), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 50'
   ]
@@ -1152,6 +1204,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lece, poznato iz topografskog registra (potes/lokalitet: Rudarska kolonija). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lece iz gazetira (GeoNames 788757), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Lece, known from the topographic register (toponym/locality: Rudarska kolonija). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Lece from the gazetteer (GeoNames 788757), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 57'
   ]
@@ -1173,6 +1226,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Mijajlica, poznato iz topografskog registra (potes/lokalitet: Mijajlica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mijajlica iz gazetira (GeoNames 787995), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Mijajlica, known from the topographic register (toponym/locality: Mijajlica). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Mijajlica from the gazetteer (GeoNames 787995), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 66'
   ]
@@ -1194,6 +1248,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Podrimce, poznato iz topografskog registra (potes/lokalitet: Međa). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Podrimce iz gazetira (GeoNames 786952), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Podrimce, known from the topographic register (toponym/locality: Međa). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Podrimce from the gazetteer (GeoNames 786952), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 75'
   ]
@@ -1215,6 +1270,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Strojkovce, poznato iz topografskog registra (potes/lokalitet: Kod vodenice (Srednja bila?)). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Strojkovce iz gazetira (GeoNames 785395), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Strojkovce, known from the topographic register (toponym/locality: Kod vodenice (Srednja bila?)). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Strojkovce from the gazetteer (GeoNames 785395), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 87'
   ]
@@ -1236,6 +1292,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Vlasotince, poznato iz topografskog registra (potes/lokalitet: Vodovod-luka). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vlasotince iz gazetira (GeoNames 784318), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Vlasotince, known from the topographic register (toponym/locality: Vodovod-luka). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Vlasotince from the gazetteer (GeoNames 784318), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 100'
   ]
@@ -1257,6 +1314,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Pločnik, poznato iz topografskog registra (potes/lokalitet: Šanac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Pločnik iz gazetira (GeoNames 786984), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Pločnik, known from the topographic register (toponym/locality: Šanac). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Pločnik from the gazetteer (GeoNames 786984), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -1278,6 +1336,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Prekodolce, poznato iz topografskog registra (potes/lokalitet: Rupe - Gramadišta). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Prekodolce iz gazetira (GeoNames 786797), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  descEn: 'Vinča site near the settlement of Prekodolce, known from the topographic register (toponym/locality: Rupe - Gramadišta). Plastic art has not been published and the phase has not been determined, so the full span of the culture is used. The coordinate is the centre of settlement Prekodolce from the gazetteer (GeoNames 786797), not the location of the site itself — the place name matches uniquely on the map, while the exact findspot has not been published.',
   src: [
     'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 12'
   ]
@@ -1299,6 +1358,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Naselje na dominantnom uzdignutom platou od 300–320 m u ataru Gubarevca kod Leskovca (srednji tok Južne Morave) — nije isto što i Guberevac kod Sopota. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Gubarevca, ne položaj potesa Vranja Noga.',
+  descEn: 'Settlement on a dominant raised plateau of 300–320 m in the territory of Gubarevac near Leskovac (middle course of the South Morava) — not the same as Guberevac near Sopot. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of the village of Gubarevac, not the position of the locus Vranja Noga.',
   src: [
     'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69; Appendix LN entry 76 (Vranja Noga, Gornji Guberevac)',
     'OpenStreetMap / Nominatim — naselje Губеревац, Лесковац (42.94797, 22.02854)'

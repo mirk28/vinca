@@ -22,6 +22,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a Transilvaniei, Cluj', 'Muzeul Civilizației Dacice și Romane, Deva'],
   nfig: 300,
   desc: 'Nalazište koje je dalo drugu polovinu imena kulture i najveću zbirku predmeta sa urezanim znacima u celom kompleksu. Sofija Torma je od 1875. sakupila više hiljada predmeta i prva ukazala na sličnost tih znakova sa mesopotamskim — teza koja je od tada bez prestanka u obrtu, i koja je i osnov kasnije rasprave o „vinčanskom pismu". Znaci postoje i zabeleženi su; ono što ne postoji jeste dokaz da su pismo, jer nema ponovljenih nizova dovoljne dužine ni dvojezičnih tekstova.',
+  descEn: 'The site that supplied the second half of the culture\'s name and the largest collection of objects with incised signs in the entire complex. From 1875 Zsófia Torma gathered several thousand objects and was the first to note the similarity of those signs to Mesopotamian ones — a thesis in continuous circulation ever since, and the basis of the later debate on the “Vinča script”. The signs exist and are recorded; what does not exist is proof that they are writing, for there are neither repeated sequences of sufficient length nor bilingual texts.',
   finds: [
     {
       fid: 'vin-101-a', title: 'Pločica sa urezanim znacima iz Turdaša', type: 'plocica',
@@ -81,6 +82,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a Transilvaniei, Cluj'],
   nfig: 20,
   desc: 'Najcitiranije i istovremeno najproblematičnije nalazište celog kruga. Vlassa je 1961. objavio tri glinene pločice sa urezanim znacima, nađene u jami zajedno sa ljudskim kostima i sa predmetima različitog datovanja — ali položaj nalaza nije dokumentovan ni fotografijom ni planom, a beleške su nepotpune. Zbog toga se pločice ne mogu sigurno pripisati nijednom sloju, iako se u popularnoj literaturi redovno navode kao „najstarije pismo na svetu". Nalazište je u bazi upravo zato: izostavljanje ga ne bi učinilo manje citiranim.',
+  descEn: 'The most cited and at the same time the most problematic site of the entire circle. In 1961 Vlassa published three clay tablets with incised signs, found in a pit together with human bones and with objects of different dating — but the find position was documented neither by photograph nor by plan, and the notes are incomplete. For that reason the tablets cannot be securely ascribed to any layer, although popular literature regularly cites them as the “oldest writing in the world”. The site is in the database precisely for that reason: omitting it would not make it less cited.',
   finds: [
     {
       fid: 'vin-102-a', title: 'Tărtărijska pločica — prva', type: 'plocica',
@@ -123,6 +125,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului, Timișoara'],
   nfig: 80,
   desc: 'Jedino nalazište celog vinčanskog kruga na kome je iskopana građevina koju struka bez većeg spora naziva svetilištem: prostorija sa monumentalnim glinenim oltarom i dvoglavom figurom u prirodnoj veličini, sa bikovskom glavom na jednoj i ljudskom na drugoj strani. Oltar je rekonstruisan i izložen u Temišvaru. Za katalog je važan zato što pokazuje da vinčanska kultura ima i monumentalnu plastiku, a ne samo sitnu — samo je izuzetno retka.',
+  descEn: 'The only site in the entire Vinča circle where a building that the profession without serious dispute calls a sanctuary has been excavated: a room with a monumental clay altar and a life-size two-headed figure, with a bull\'s head on one side and a human head on the other. The altar has been reconstructed and is exhibited in Timișoara. For the catalogue it matters because it shows that the Vinča culture also has monumental plastic art, not only small — it is simply exceptionally rare.',
   finds: [
     {
       fid: 'vin-103-a', title: 'Replika oltara iz svetilišta u Parți', type: 'zrtvenik',
@@ -162,6 +165,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului, Timișoara', 'Freie Universität Berlin, studijska zbirka'],
   nfig: 120,
   desc: 'Tel opkopan rovovima, istražen kombinacijom geomagnetnog snimanja i ciljanih iskopa — metodološki najsavremenije istraženo vinčansko nalazište uopšte. Objavljena je i najbolja serija radiokarbonskih datuma za poznu fazu kulture, kojom je razjašnjen kraj vinčanskog perioda u Banatu. Plastika je obrađena zajedno sa kontekstom, po objektima, i pokazuje jasnu koncentraciju u pojedinim kućama — što je jedan od retkih stvarnih argumenata u sporu o kućnim kultnim mestima.',
+  descEn: 'A tell enclosed by ditches, investigated by a combination of geomagnetic survey and targeted excavation — methodologically the most modernly researched Vinča site of all. The best radiocarbon series for the late phase of the culture has also been published, clarifying the end of the Vinča period in the Banat. Plastic art was treated together with context, by feature, and shows a clear concentration in certain houses — one of the few real arguments in the debate on household cult places.',
   src: [
     'Schier, W. i Draşovean, F. 2004. Vorbericht über die rumänisch-deutschen Ausgrabungen in Uivar. Prähistorische Zeitschrift 79',
     'Draşovean, F. i Schier, W. 2010. The Neolithic tell of Uivar. U: Beginnings — New Research in the Appearance of the Neolithic'
@@ -184,6 +188,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului, Timișoara', 'Muzeul Banatului Montan, Reșița'],
   nfig: 70,
   desc: 'Jedno od nalazišta na kojima je Lazarovici izgradio periodizaciju banatskog neolita, sa dobro definisanim horizontima i brojnom plastikom. Zbirka sadrži veliki broj glava sa maskom i nekoliko prozopomorfnih poklopaca, oblika koji vezuje banatska nalazišta sa srpskim Podunavljem.',
+  descEn: 'One of the sites on which Lazarovici built the periodisation of the Banat Neolithic, with well-defined horizons and numerous plastic art. The collection includes a large number of masked heads and several prosopomorphic lids, forms that link Banat sites with the Serbian Danube region.',
   src: [
     'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca',
     'Lazarovici, Gh. 1975. Așezarea neolitică de la Zorlențu Mare. Banatica 3'
@@ -206,6 +211,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului Montan, Reșița', 'Institutul de Arheologie „Vasile Pârvan", Bucureşti'],
   nfig: 130,
   desc: 'Naselje na rumunskoj obali Dunava naspram srpskog Đerdapa, sa jednom od najbogatijih zbirki vinčanske plastike u Rumuniji. Nalazište je važno i geografski: leži tačno na prostoru gde se vinčanska kultura naslanja na stariji đerdapski krug, pa daje uporednu građu za pitanje šta se dogodilo sa lepenskim naseljima posle dolaska poljodelstva.',
+  descEn: 'A settlement on the Romanian bank of the Danube opposite the Serbian Iron Gates, with one of the richest Vinča plastic-art collections in Romania. The site also matters geographically: it lies exactly where the Vinča culture abuts the older Iron Gates circle, and so supplies comparative material for what happened to Lepenski settlements after the arrival of farming.',
   src: [
     'Luca, S. A. 1998. Liubcova-Orniţa: monografie arheologică. Târgoviște',
     'Comșa, E. 1969. Considerații cu privire la cultura Vinča în Banat. Banatica 1'
@@ -228,6 +234,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a României, Bucureşti', 'Muzeul Olteniei, Craiova'],
   nfig: 100,
   desc: 'Nalazište sa jednom od najpoznatijih grupa vinčanskih figurina u Rumuniji: u kući je nađen skup od više figurina zajedno, sa modelima nameštaja i minijaturnim posudama. Dumitrescuova objava iz 1980. je za taj period bila neobično podrobna u opisu položaja svakog predmeta, pa je Rast jedan od retkih ranijih nalaza koji se i danas može koristiti za pitanje konteksta.',
+  descEn: 'A site with one of the best-known groups of Vinča figurines in Romania: in a house a set of several figurines was found together, with furniture models and miniature vessels. Dumitrescu\'s 1980 publication was for that period unusually thorough in describing the position of each object, so Rast is one of the rare earlier finds that can still be used for questions of context.',
   finds: [
     {
       fid: 'vin-107-a', title: 'Grupa figurina iz kuće u Rastu', type: 'antropomorfna',
@@ -259,6 +266,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului, Timișoara'],
   nfig: 45,
   desc: 'Poznovinčansko naselje u banatskoj ravnici, iskopavano u okviru programa istraživanja banatske kulture. Zbirka plastike je karakteristična za završnu fazu: pločasta tela, malo urezanog ornamenta i porast broja zoomorfnih primeraka. Uz naselje su nađeni i grobovi, što je za ovu kulturu neobično i navodi se u sporu o pogrebnim običajima.',
+  descEn: 'A Late Vinča settlement in the Banat plain, excavated within a research programme on Banat culture. The plastic-art collection is characteristic of the final phase: tablet-like bodies, little incised ornament and a rise in the number of zoomorphic examples. Burials were also found with the settlement, which is unusual for this culture and is cited in the debate on funerary customs.',
   src: [
     'Draşovean, F. i Mariş, A. 1998. Hodoni — locuirile neolitice târzii. Reşiţa',
     'Draşovean, F. 1996. Cultura Vinča târzie în Banat. Timișoara'
@@ -281,6 +289,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului, Timișoara'],
   nfig: 30,
   desc: 'Nalazište po kome je nazvana Foeni grupa, najranija faza vinčanskog kruga u Banatu, koja se u literaturi navodi kao dokaz da vinčanska kultura ne nastaje na mestu iz starčevačke nego dolazi kao nova celina. Plastika je malobrojna ali tipološki jasno vinčanska od prvog horizonta, bez prelaznih oblika — što je jedan od glavnih argumenata te teze.',
+  descEn: 'The site after which the Foeni group is named, the earliest phase of the Vinča circle in the Banat, cited in the literature as evidence that the Vinča culture does not arise in place from Starčevo but arrives as a new whole. Plastic art is sparse but typologically clearly Vinča from the first horizon, without transitional forms — one of the main arguments for that thesis.',
   src: [
     'Draşovean, F. 1997. Die Stufe Vinča A im Banat. U: Zwischen Karpaten und Ägäis',
     'Draşovean, F. 1996. Cultura Vinča târzie în Banat. Timișoara'
@@ -303,6 +312,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Banatului Montan, Reșița'],
   nfig: 60,
   desc: 'Đerdapsko naselje iskopano u velikoj zaštitnoj kampanji pred podizanje nivoa Dunava, kao i srpska nalazišta na drugoj obali. Deo lokaliteta je pod vodom. Zbirka plastike je objavljena zajedno sa građom drugih klisurskih nalazišta i sadrži i vinčanske figurine i starije, đerdapske oblike u nižim slojevima.',
+  descEn: 'An Iron Gates settlement excavated in a large rescue campaign before the raising of the Danube level, like the Serbian sites on the other bank. Part of the locality is under water. The plastic-art collection was published together with material from other gorge sites and includes both Vinča figurines and older Iron Gates forms in the lower layers.',
   src: [
     'Lazarovici, Gh. 1977. Gornea — preistorie. Reşiţa',
     'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca'
@@ -325,6 +335,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Județean de Etnografie și al Regimentului de Graniță, Caransebeș'],
   nfig: 50,
   desc: 'Naselje u gornjem toku Timiša, jedno od nalazišta koja definišu banatsku varijantu vinčanske kulture u brdskom pojasu. Zbirka sadrži veći broj figurina i žrtvenika, i objavljena je u okviru sinteze o banatskom neolitu.',
+  descEn: 'A settlement on the upper Timiș, one of the sites that define the Banat variant of the Vinča culture in the hill belt. The collection includes a larger number of figurines and altars, and was published within a synthesis on the Banat Neolithic.',
   src: [
     'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca',
     'Lazarovici, Gh. i Săcărin, C. 1979. Așezarea de la Balta Sărată. Banatica 5'

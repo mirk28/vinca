@@ -82,6 +82,8 @@
     // nazivi kultura i faza koji nisu srpske reči
     'cucuteni cucutenija cucutenijem hamangia hamangije hamangiji ' +
     'kodzadermen gumelnita gumelnitsa criș cris koros korosh ' +
+    'vucedol vucedola vucedolu vucedolske vucedolska vucedolski ' +
+    'vucedolskog vucedolskom vucedolskih ' +
     // nalazišta i mikrotoponimi u prozi
     'turdas tartaria tordos parta uivar hodoni foeni gornea liubcova ' +
     'zorlentu icoana razvrata schela cladovei ostrovul corbului banjica ' +
@@ -246,15 +248,21 @@
   }
 
   function postavi(novo, pamti) {
+    var jezikEn = window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en';
+    if (jezikEn) {
+      novo = 'lat';
+      pamti = false;
+    }
     pismo = novo === 'lat' ? 'lat' : 'cyr';
-    document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
+    if (jezikEn) document.documentElement.lang = 'en';
+    else document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
     primeni(document.body);
 
     // Naslov kartice u pregledaču nije u body-ju, pa se ažurira posebno.
     if (document.__latTitle === undefined) {
       document.__latTitle = document.title;
     }
-    document.title = pismo === 'cyr' ? uĆirilicu(document.__latTitle) : document.__latTitle;
+    document.title = (!jezikEn && pismo === 'cyr') ? uĆirilicu(document.__latTitle) : document.__latTitle;
 
     var dugmad = document.querySelectorAll('#pismo button[data-pismo]');
     for (var i = 0; i < dugmad.length; i++) {
@@ -268,15 +276,27 @@
 
     var sačuvano = null;
     try { sačuvano = localStorage.getItem(KEY); } catch (e) { /* privatni režim */ }
-    postavi(sačuvano || 'cyr', false);
+
+    if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') {
+      postavi('lat', false);
+    } else {
+      postavi(sačuvano || 'cyr', false);
+    }
 
     var prekidač = document.getElementById('pismo');
     if (prekidač) {
       prekidač.addEventListener('click', function (e) {
+        if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') return;
         var b = e.target.closest ? e.target.closest('button[data-pismo]') : null;
         if (b) postavi(b.getAttribute('data-pismo'), true);
       });
     }
+
+    document.addEventListener('vinca:lang', function (e) {
+      /* setLang u i18n.js već usklađuje pismo pre/posle događaja. */
+      var lang = e.detail && e.detail.lang;
+      if (lang === 'en' && pismo !== 'lat') postavi('lat', false);
+    });
 
     // Karta, galerija, tabele i detaljni panel se stalno iscrtavaju iznova, a
     // Leaflet sam pravi oblačiće nad markerima. Umesto kačenja na svaku od tih
@@ -284,7 +304,9 @@
     // childList događaj, pa se posmatrač ne može uhvatiti u petlju sa sobom.
     if (typeof MutationObserver === 'function') {
       new MutationObserver(function (izmene) {
+        if (window.__VINCA_MUTE_PISMO) return;
         if (pismo !== 'cyr') return;
+        if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') return;
         for (var i = 0; i < izmene.length; i++) {
           var dodati = izmene[i].addedNodes;
           for (var j = 0; j < dodati.length; j++) primeni(dodati[j]);
@@ -296,7 +318,8 @@
   window.VINCA_PISMO = {
     uĆirilicu: uĆirilicu,
     uLatinicu: uLatinicu,
-    tekuće: function () { return pismo; }
+    tekuće: function () { return pismo; },
+    postavi: postavi
   };
 
   // Skripta stoji na kraju body-ja, iza app.js, pa je prikaz već iscrtan i

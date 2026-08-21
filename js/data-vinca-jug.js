@@ -23,6 +23,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Kosova, Priština'],
   nfig: 150,
   desc: 'Nalazište sa najkrupnijom antropomorfnom plastikom celog vinčanskog kruga: monumentalne glave visoke do trideset centimetara, sa naglašenom maskom i urezanim ornamentom, i sedeća figura poznata kao „Boginja na tronu", koja je danas simbol grada Prištine. Kosovska varijanta se od podunavske razlikuje upravo veličinom i time što figurine češće imaju izrađen tron ili postolje. Nalazište je danas pod gradskom izgradnjom.',
+  descEn: 'The site with the largest anthropomorphic plastic art of the entire Vinča circle: monumental heads up to thirty centimetres high, with a pronounced mask and incised ornament, and a seated figure known as the “Goddess on the Throne”, today a symbol of the city of Priština. The Kosovo variant differs from the Danubian precisely in size and in that figurines more often have a modelled throne or base. The site is today under urban construction.',
   finds: [
     {
       fid: 'vin-201-a', title: '„Boginja na tronu" — sedeća antropomorfna figurina', type: 'antropomorfna',
@@ -105,6 +106,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Kosova, Priština', 'Narodni muzej u Beogradu'],
   nfig: 70,
   desc: 'Naselje u dolini Ibra, sa plastikom istog kosovskog tipa kao Predionica: krupne glave sa maskom i figurine sa izrađenim postoljem. Objavljeno je u okviru istraživanja kosovskih nalazišta pedesetih godina, kada je i definisana kosovska varijanta vinčanske kulture kao posebna celina.',
+  descEn: 'A settlement in the Ibar valley, with plastic art of the same Kosovo type as Predionica: large masked heads and figurines with a modelled base. It was published within research on Kosovo sites in the 1950s, when the Kosovo variant of the Vinča culture was also defined as a distinct unit.',
   src: [
     'Tasić, N. 1957. Praistorijska nalazišta na Kosovu. Glasnik Muzeja Kosova i Metohije 2',
     'Tasić, N. 1959. Valač — neolitsko naselje. Glasnik Muzeja Kosova i Metohije 4'
@@ -127,6 +129,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Kosova, Priština'],
   nfig: 90,
   desc: 'Dva naselja na istom potesu, iskopana kao zaštitna istraživanja pred izgradnju industrijskog kompleksa, po kome je nalazište i dobilo ime. Zbirka je jedna od većih na Kosovu i sadrži brojne figurine i prozopomorfne poklopce. Nalazište je posle iskopavanja uništeno gradnjom, pa je objavljena građa jedini preostali izvor.',
+  descEn: 'Two settlements on the same toponym, excavated as rescue investigations before construction of the industrial complex after which the site is named. The collection is one of the larger ones in Kosovo and includes numerous figurines and prosopomorphic lids. After excavation the site was destroyed by building, so the published material is the only remaining source.',
   src: [
     'Tasić, N. 1962. Fafos — naselje vinčanske grupe. Glasnik Muzeja Kosova i Metohije 6–7',
     'Garašanin, M. 1979. Centralnobalkanska zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
@@ -149,6 +152,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Kosova, Priština'],
   nfig: 40,
   desc: 'Jedno od najstarijih neolitskih nalazišta na Kosovu, sa starčevačkim slojem u podini i ranovinčanskim iznad njega. Poznato je i po nalazu koštane okarine, jednog od najstarijih muzičkih instrumenata u regionu. Plastika je zastupljena u oba horizonta, pa nalazište služi kao uporedni presek između starijeg i mlađeg neolita na jugu.',
+  descEn: 'One of the earliest Neolithic sites in Kosovo, with a Starčevo layer at the base and Early Vinča above it. It is also known for the find of a bone ocarina, one of the oldest musical instruments in the region. Plastic art is present in both horizons, so the site serves as a comparative section between the Early and Late Neolithic in the south.',
   src: [
     'Glišić, J. 1968. Rudnik kod Srbice — neolitsko naselje. Glasnik Muzeja Kosova 10',
     'Fidanoski, Lj. i dr. 2019. New research at Runik. Praehistorische Zeitschrift'
@@ -171,6 +175,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Kosova, Priština'],
   nfig: 25,
   desc: 'Višeslojno nalazište u Metohiji sa poznovinčanskim horizontom i eneolitskim slojevima nad njim. Za katalog je važno kao južna granica: ovde vinčanski tip plastike prelazi u oblike bliže egejskom i makedonskom krugu, pa se granica kulture ne vidi kao linija nego kao pojas mešanja.',
+  descEn: 'A multi-layered site in Metohija with a Late Vinča horizon and Eneolithic layers above it. For the catalogue it matters as a southern boundary: here the Vinča type of plastic art passes into forms closer to the Aegean and Macedonian circles, so the culture\'s boundary appears not as a line but as a zone of mixing.',
   src: [
     'Bulatović, A. 2007. Vranje — kulturna stratigrafija praistorijskih lokaliteta. Beograd',
     'Berisha, M. 2012. Arkeologjia e Kosovës. Prishtinë'
@@ -193,6 +198,7 @@ window.VINCA.sites.push(
   museum: ['Arheološki muzej na Makedonija, Skopje'],
   nfig: 45,
   desc: 'Najjužnije dobro istraženo naselje vinčanske kulture, u Skopskoj kotlini, sa slojem koji leži nad ranoneolitskim horizontom Anzabegovo–Vršnik grupe. Zbirka plastike pokazuje mešanje vinčanskih i egejskih odlika, pa se u literaturi navodi kao dokaz da je vinčanski uticaj do Vardara stigao kao pojas, a ne kao naseljavanje.',
+  descEn: 'The southernmost well-investigated settlement of the Vinča culture, in the Skopje basin, with a layer lying above the Early Neolithic Anzabegovo–Vršnik horizon. The plastic-art collection shows a mixing of Vinča and Aegean traits, and is cited in the literature as evidence that Vinča influence reached the Vardar as a zone, not as colonisation.',
   src: [
     'Garašanin, M. i Bilbija, N. 1988. Zelenikovo — neolitsko naselje. Macedoniae Acta Archaeologica 9',
     'Sanev, V. 1988. Neolitot vo Makedonija. Skopje'
@@ -215,6 +221,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo', 'Muzej istočne Bosne, Tuzla'],
   nfig: 35,
   desc: 'Višeslojno naselje sa neprekinutim nizom od ranog neolita do bronzanog doba, i najzapadnije nalazište sa nesumnjivim vinčanskim horizontom. Značaj je u tome što pokazuje granicu prema butmirskoj kulturi u centralnoj Bosni: dve savremene kulture sa jasno različitom plastikom, na sto pedeset kilometara razdaljine. Naselje je bilo vezano za izvore soli u Spreči, što je verovatno i razlog njegove dugovečnosti.',
+  descEn: 'A multi-layered settlement with an unbroken sequence from the Early Neolithic to the Bronze Age, and the westernmost site with an unambiguous Vinča horizon. Its importance is that it shows the boundary toward the Butmir culture in central Bosnia: two contemporary cultures with clearly different plastic art, a hundred and fifty kilometres apart. The settlement was tied to salt sources in the Spreča, which is probably also the reason for its longevity.',
   src: [
     'Čović, B. 1961. Rezultati sondiranja na praistorijskom naselju u Gornjoj Tuzli. Glasnik Zemaljskog muzeja 15–16',
     'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
@@ -237,6 +244,7 @@ window.VINCA.sites.push(
   museum: ['Muzej istočne Bosne, Tuzla'],
   nfig: 10,
   desc: 'Naselje u severoistočnoj Bosni sa vinčanskom keramikom i malobrojnom plastikom, poznato pretežno iz rekognosciranja. U bazi je sa izričitom napomenom o slabijoj dokumentaciji: pripadnost vinčanskoj kulturi je verovatna po keramici, ali stratigrafija nije objavljena, a položaj se navodi opisno pa je koordinata približna.',
+  descEn: 'A settlement in north-eastern Bosnia with Vinča pottery and sparse plastic art, known mainly from survey. It is in the database with an explicit note of weaker documentation: attribution to the Vinča culture is probable on ceramic grounds, but the stratigraphy is unpublished, and the position is given descriptively so the coordinate is approximate.',
   src: [
     'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo',
     'Čović, B. (ur.) 1988. Arheološki leksikon Bosne i Hercegovine. Sarajevo: Zemaljski muzej'

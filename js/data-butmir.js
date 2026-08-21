@@ -23,6 +23,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo', 'Naturhistorisches Museum, Wien'],
   nfig: 80,
   desc: 'Tipsko nalazište butmirske kulture i jedno od prvih neolitskih nalazišta Balkana koje je postalo poznato u evropskoj nauci: otkriveno je slučajno 1893. pri kopanju temelja, a već u avgustu 1894. su ga učesnici međunarodnog kongresa arheologa i antropologa u Sarajevu obišli na terenu. Objava Fiale i Hörnesa u dva toma dala je butmirskoj plastici mesto u svakom pregledu evropskog neolita. Figurine su realistične u licu — naglašen nos, udubljenja za oči, usta često nema — a telo je glatko i bez ornamenta, što je jasna razlika prema vinčanskim primercima istog vremena. Nalazište je danas pod naseljem i aerodromskim kompleksom.',
+  descEn: 'Type site of the Butmir culture and one of the first Neolithic sites of the Balkans to become known in European scholarship: discovered by chance in 1893 during foundation digging, and already in August 1894 visited in the field by participants of the international congress of archaeologists and anthropologists in Sarajevo. The publication by Fiala and Hörnes in two volumes gave Butmir plastic art a place in every survey of the European Neolithic. The figurines are realistic in the face — an emphasised nose, hollows for the eyes, often without a mouth — while the body is smooth and without ornament, a clear difference from Vinča examples of the same period. The site today lies beneath the settlement and the airport complex.',
   finds: [
     {
       fid: 'but-001-a', title: 'Idoli iz Butmira, tabla iz Munroa 1912', type: 'antropomorfna',
@@ -86,6 +87,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
   nfig: 120,
   desc: 'Najbolje stratifikovano butmirsko naselje i mesto na kome je dobijena prva pouzdana periodizacija kulture na tri faze. Zbirka plastike je najveća u butmirskom krugu i objavljena je u kontekstu, po slojevima, što je za tumačenje razvoja tipa važnije od pojedinačnih lepih primeraka. U istom mikroregionu je i rano-neolitsko Obre I (v. sta-014), pa se na jednom mestu vidi ceo neolitski niz centralne Bosne.',
+  descEn: 'The best-stratified Butmir settlement and the place where the first reliable periodisation of the culture into three phases was obtained. The assemblage of plastic art is the largest in the Butmir circle and was published in context, by layers, which for interpreting the development of the type is more important than individual fine specimens. In the same microregion there is also Early Neolithic Obre I (see sta-014), so that the entire Neolithic sequence of central Bosnia can be seen in one place.',
   src: [
     'Benac, A. 1973. Obre I i Obre II. Glasnik Zemaljskog muzeja 26–27',
     'Gimbutas, M. 1974. Obre, Yugoslavia: two Neolithic sites. Archaeology 27',
@@ -109,6 +111,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo', 'Univerzitet u Kilu, studijska zbirka'],
   nfig: 70,
   desc: 'Najbolje istraženo butmirsko naselje po savremenoj metodologiji: geomagnetna prospekcija je dala plan celog naselja sa oko sto pedeset kuća i sa odbrambenim jarcima, a iskopavanja seriju radiokarbonskih datuma. Zbog toga je Okolište danas hronološki repar butmirske kulture, a Butmir i Obre se datuju u odnosu na njega. Objavljena je i plastika, sa kontekstom nalaza po kućama.',
+  descEn: 'The best-investigated Butmir settlement by modern methodology: geomagnetic survey yielded a plan of the entire settlement with about one hundred and fifty houses and with defensive ditches, and the excavations a series of radiocarbon dates. For that reason Okolište is today the chronological benchmark of the Butmir culture, and Butmir and Obre are dated in relation to it. Plastic art has also been published, with find context by houses.',
   finds: [
     {
       fid: 'but-003-a', title: 'Neolitsko naselje Okolište, rekonstrukcija', type: 'model-kuce',
@@ -141,6 +144,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
   nfig: 45,
   desc: 'Naselje pozne butmirske faze, sa zbirkom plastike i sa najboljom butmirskom spiralnom keramikom. Benac je na Nebu prvi izdvojio treću fazu kulture, pa je nalazište ključno za njenu unutrašnju hronologiju. Figurine sa Neba pokazuju najizraženiji butmirski tip lica: dugačak i uzdignut nos, bez usta, sa udubljenjima za oči.',
+  descEn: 'Settlement of the late Butmir phase, with an assemblage of plastic art and with the finest Butmir spiral pottery. At Nebo Benac first distinguished the third phase of the culture, so the site is key to its internal chronology. Figurines from Nebo show the most pronounced Butmir facial type: a long and raised nose, without a mouth, with hollows for the eyes.',
   src: [
     'Benac, A. 1952. Prehistorijsko naselje Nebo i problem butmirske kulture. Ljubljana',
     'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
@@ -163,6 +167,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
   nfig: 15,
   desc: 'Nalazište na severnoj granici butmirskog prostora, gde se kultura sreće sa vinčanskim uticajima iz Posavine. Zbirka je mala i dokumentacija nejednaka, pa je koordinata približna. U bazi je zato što obeležava granični pojas dve kulture, a ne zato što je bogato.',
+  descEn: 'Site on the northern border of the Butmir territory, where the culture meets Vinča influences from the Posavina. The assemblage is small and the documentation uneven, so the coordinate is approximate. It is in the database because it marks the border zone of the two cultures, not because it is rich.',
   src: [
     'Benac, A. 1961. Studien zur Stein- und Kupferzeit im nordwestlichen Balkan. Bericht der RGK 42',
     'Čović, B. (ur.) 1988. Arheološki leksikon Bosne i Hercegovine. Sarajevo: Zemaljski muzej'
@@ -185,6 +190,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
   nfig: 20,
   desc: 'Naselje u istoj visočkoj kotlini kao Okolište, istraživano u okviru istog projekta radi poređenja naseljske strukture na malom prostoru. Za katalog je važno kao dokaz da su butmirska naselja stajala u gustoj mreži, na po nekoliko kilometara razdaljine, a ne kao izolovana mesta.',
+  descEn: 'Settlement in the same Visoko basin as Okolište, investigated within the same project in order to compare settlement structure over a small area. For the catalogue it is important as evidence that Butmir settlements stood in a dense network, a few kilometres apart, and not as isolated places.',
   src: [
     'Hofmann, R. i dr. 2006. Prospektionen und Ausgrabungen in Okolište und Donje Moštre. Bericht der RGK 87',
     'Müller, J. i dr. (ur.) 2013. Okolište 1. Bonn: Habelt'
@@ -207,6 +213,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
   nfig: 10,
   desc: 'Naselje u dolini Neretve, na putu između centralne Bosne i Adrijatika, sa keramikom u kojoj se mešaju butmirski i jadranski hvarski elementi. Plastike je malo. U bazi je kao granična tačka: pokazuje dokle butmirski obrazac ide prema jugu i gde ga zamenjuje jadranski neolit koji plastiku skoro ne poznaje.',
+  descEn: 'Settlement in the Neretva valley, on the route between central Bosnia and the Adriatic, with pottery in which Butmir and Adriatic Hvar elements are mixed. There is little plastic art. It is in the database as a border point: it shows how far the Butmir pattern extends southwards and where it is replaced by the Adriatic Neolithic, which scarcely knows plastic art.',
   src: [
     'Benac, A. 1958. Neolitsko naselje u Lisičićima kod Konjica. Sarajevo: Naučno društvo BiH',
     'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'

@@ -28,6 +28,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Zrenjanin'],
   nfig: 0,
   desc: 'Višeslojno nalazište na obali nekadašnjeg korita Malog Begeja, upisano u centralni registar kao spomenik od velikog značaja. Na njemu se prati neprekinut razvoj naselja od starčevačke, preko ranovinčanske, do pozne protopotiske i potiske kulture — otuda mu i mesto u ovom katalogu: pokazuje kako se vinčanski horizont u Banatu javlja kao deo dužeg niza, a ne kao zasebno naselje. Broj objavljenih figurina nije naveden. Koordinata je preuzeta iz registra nepokretnih kulturnih dobara.',
+  descEn: 'Multi-layered site on the bank of the former channel of the Mali Begej, entered in the central register as a monument of great importance. Continuous settlement development can be followed from Starčevo, through Early Vinča, to late Proto-Tisza and Tisza culture — hence its place in this catalogue: it shows how the Vinča horizon in the Banat appears as part of a longer sequence, not as a separate settlement. The number of published figurines is not stated. The coordinate is taken from the register of immovable cultural property.',
   src: [
     'Нађ, Ш. 1954. Матејски брод — праисторијско насеље. Рад војвођанских музеја 3',
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad',
@@ -51,6 +52,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Zrenjanin'],
   nfig: 0,
   desc: 'Jedno od prvih banatskih nalazišta pouzdano datovanih u vinčansku kulturu — Karapandžić je 1923. objavio nalaze koji su omogućili to opredeljenje. Dokumentacija starih iskopavanja je delom izgubljena, pa se ni obim naselja ni broj figurina ne mogu utvrditi, a faza nije određena. Koordinata je centar naselja Aradca, ne položaj nalazišta.',
+  descEn: 'One of the first Banat sites securely dated to the Vinča culture — Karapandžić published finds in 1923 that made that attribution possible. Documentation from the old excavations is partly lost, so neither the extent of the settlement nor the number of figurines can be established, and the phase has not been determined. The coordinate is the centre of the settlement of Aradac, not the position of the site.',
   src: [
     'Карапанџић, Д. 1923. Праисторијско налазиште у Арадцу. Старинар, нова серија 1',
     'Marinković, S. 2010. Neolitska naselja u srednjem Banatu. Zrenjanin: Narodni muzej Zrenjanin'
@@ -73,6 +75,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Zrenjanin'],
   nfig: 0,
   desc: 'Naselje opasano sa četiri do šest koncentričnih rovova, konstatovanih geofizičkim snimanjem. U literaturi se opredeljuje u vinčansku kulturu sa jakim uticajem regionalne banatske grupe — kombinacija koja je za severni obod vinčanskog prostora pravilo, a ne izuzetak. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar naselja, ne položaj nalazišta.',
+  descEn: 'Settlement enclosed by four to six concentric ditches, recorded by geophysical survey. In the literature it is attributed to the Vinča culture with a strong influence of the regional Banat group — a combination that is the rule, not the exception, on the northern edge of the Vinča area. Plastic art has not been published and the phase has not been determined. The coordinate is the settlement centre, not the position of the site.',
   src: [
     'Marinković, S. 2010. Neolitska naselja u srednjem Banatu. Zrenjanin: Narodni muzej Zrenjanin',
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad'
@@ -95,6 +98,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Pančevo'],
   nfig: 0,
   desc: 'Vinčansko naselje kod Pančeva, objavljeno u Glasniku muzeja Banata kao zasebna celina. Zbirka je u pančevačkom muzeju, ali broj figurina nije objavljen i faza nije utvrđena. Koordinata je centar Pančeva, a nalazište leži na salašarskom potesu izvan grada.',
+  descEn: 'Vinča settlement near Pančevo, published in Glasnik muzeja Banata as a separate unit. The collection is in the Pančevo museum, but the number of figurines has not been published and the phase has not been determined. The coordinate is the centre of Pančevo, while the site lies on a farmstead locality outside the town.',
   src: [
     'Јовић, С. Врањин салаш — насеље винчанске културе код Панчева. Гласник Музеја Баната',
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad'
@@ -117,6 +121,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Pančevo'],
   nfig: 0,
   desc: 'Naselje na izduženoj lesnoj gredi uz nekadašnji vodotok Slatine, na 81 m nadmorske visine. U najstarijem kulturnom sloju nađeni su ulomci starčevačke i vinčanske grnčarije; iznad njih leže kasnoantički i mlađi horizonti. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Omoljice, a nalazište leži oko pet kilometara severoistočno od sela.',
+  descEn: 'Settlement on an elongated loess ridge beside the former watercourse of Slatina, at 81 m above sea level. In the earliest cultural layer, fragments of Starčevo and Vinča pottery were found; above them lie Late Antique and later horizons. Plastic art has not been published and the phase has not been determined. The coordinate is the centre of Omoljica, while the site lies about five kilometres northeast of the village.',
   src: [
     'Народни музеј Панчево, извештаји о истраживањима локалитета Преко Слатине 2004–2006.',
     'Marinković, S. 2010. Neolitska naselja u srednjem Banatu. Zrenjanin: Narodni muzej Zrenjanin'
@@ -139,6 +144,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Pančevo'],
   nfig: 0,
   desc: 'U ataru Jabuke evidentirani su tragovi privremenog naseljavanja starčevačke i vinčanske kulture, uz mlađe badenske i halštatske horizonte. Izvor govori o privremenom a ne o stalnom naselju, pa je i tip nalazišta upisan po najbližoj raspoloživoj odrednici. Plastika nije poznata i faza nije utvrđena. Koordinata je centar sela.',
+  descEn: 'In the cadastral territory of Jabuka, traces of temporary occupation of the Starčevo and Vinča cultures were recorded, together with later Baden and Hallstatt horizons. The source speaks of temporary rather than permanent settlement, so the site type is entered by the nearest available designation. Plastic art is not known and the phase has not been determined. The coordinate is the village centre.',
   src: [
     'Marinković, S. 2010. Neolitska naselja u srednjem Banatu. Zrenjanin: Narodni muzej Zrenjanin',
     'Народни музеј Панчево, археолошка топографија јужног Баната'
@@ -161,6 +167,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Kikinda'],
   nfig: 0,
   desc: 'Višeslojno nalazište sedam kilometara severozapadno od Kikinde, poznato pre svega po utvrđenju s kraja bronzanog i početka gvozdenog doba. Ostaci neolitskog naselja konstatovani su na najvišoj tački: stariji sloj daje starčevačku i ranovinčansku keramiku, mlađi vinčansku. Plastika nije objavljena i broj primeraka nije poznat. Koordinata je iz registra nepokretnih kulturnih dobara, gde je nalazište upisano kao dobro od velikog značaja.',
+  descEn: 'Multi-layered site seven kilometres northwest of Kikinda, known chiefly for a fortification from the end of the Bronze Age and the beginning of the Iron Age. Remains of a Neolithic settlement were noted at the highest point: the older layer yields Starčevo and Early Vinča pottery, the younger Vinča. Plastic art has not been published and the number of specimens is unknown. The coordinate is from the register of immovable cultural property, where the site is entered as property of great importance.',
   src: [
     'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Археолошки локалитет „Градиште", Иђош (запис 116788)',
     'Благојевић, М. 1998. Градиште — Иђош. У: Споменичко наслеђе Србије, непокретна културна добра од изузетног и великог значаја. Београд, 25',
@@ -184,6 +191,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Vojvodine, Novi Sad'],
   nfig: 0,
   desc: 'Neolitski horizont u novosadskoj Klisi, u literaturi opredeljen u vinčansku kulturu. Nalazište je danas pod gradskom izgradnjom i nije zasebno objavljeno; plastika nije poznata i faza nije utvrđena. Koordinata je centar gradske četvrti, ne položaj nalazišta.',
+  descEn: 'Neolithic horizon in Novi Sad’s Klisa, attributed in the literature to the Vinča culture. The site today lies under urban development and has not been published separately; plastic art is not known and the phase has not been determined. The coordinate is the centre of the city quarter, not the position of the site.',
   src: [
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad',
     'Покрајински завод за заштиту споменика културе Нови Сад, локални регистар'
@@ -206,6 +214,7 @@ window.VINCA.sites.push(
   museum: ['Muzej grada Beograda'],
   nfig: 0,
   desc: 'U ataru Boljevaca prikupljeni su predmeti po kojima se najstarije naseljavanje vezuje za vinčansku kulturu. Reč je o površinskim nalazima, ne o istraženom naselju: obim i faza nisu utvrđeni, plastika nije poznata. Koordinata je centar sela.',
+  descEn: 'In the cadastral territory of Boljevci, objects were collected by which the earliest occupation is linked to the Vinča culture. These are surface finds, not an investigated settlement: extent and phase have not been determined; plastic art is not known. The coordinate is the village centre.',
   src: [
     'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet',
     'Todorović, J. 1981. Praistorijska nalazišta na teritoriji Beograda. Godišnjak grada Beograda 28'
@@ -228,6 +237,7 @@ window.VINCA.sites.push(
   museum: ['Muzej grada Beograda'],
   nfig: 0,
   desc: 'Na zemunskim lesnim uzvišicama utvrđeno je naseljavanje već u vreme starčevačke i vinčanske kulture. Neolitski sloj je poznat iz zaštitnih istraživanja pod kasnijom gradskom izgradnjom i nije zasebno objavljen; plastika nije poznata i faza nije utvrđena. Koordinata je sama uzvišica Gardoš.',
+  descEn: 'On the Zemun loess elevations, occupation was established already in the time of the Starčevo and Vinča cultures. The Neolithic layer is known from rescue investigations under later urban construction and has not been published separately; plastic art is not known and the phase has not been determined. The coordinate is the Gardoš elevation itself.',
   src: [
     'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet',
     'Todorović, J. 1981. Praistorijska nalazišta na teritoriji Beograda. Godišnjak grada Beograda 28'
@@ -250,6 +260,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Abraševićeva ulica br. 30, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Abraševićeva ulica br. 30, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.3, p. 209'
   ]
@@ -271,6 +282,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Cerovica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Cerovica, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.2, p. 124'
   ]
@@ -292,6 +304,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Đakov vrh, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Đakov vrh, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.5, p. 146'
   ]
@@ -313,6 +326,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Galgenklinge, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Galgenklinge, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.8, p. 214'
   ]
@@ -334,6 +348,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Kanal Mesić / Vašarište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Kanal Mesić / Vašarište, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.7, p. 151'
   ]
@@ -355,6 +370,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Kozluk, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Kozluk, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.8, p. 161'
   ]
@@ -376,6 +392,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Lokalitet At (1 i 2), sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Lokalitet At (1 i 2), with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.1, p. 109',
     'Булатовић, А., Капуран, А. и Јањић, Г., Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије'
@@ -398,6 +415,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Magarčevo brdo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Magarčevo brdo, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.7, p. 213'
   ]
@@ -419,6 +437,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Majdan, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Majdan, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.2, p. 208'
   ]
@@ -440,6 +459,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Maršala Tita 44, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Maršala Tita 44, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.10, p. 168'
   ]
@@ -461,6 +481,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Mršave livade, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Mršave livade, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.11, p. 218'
   ]
@@ -482,6 +503,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Nemački senjak, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Nemački senjak, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.6, p. 212'
   ]
@@ -503,6 +525,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Pavliš Beluca, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Pavliš Beluca, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.10, p. 168'
   ]
@@ -524,6 +547,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Potporanjska granica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Potporanjska granica, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.13, p. 185'
   ]
@@ -545,6 +569,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Ritine, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Ritine, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.5, p. 211'
   ]
@@ -566,6 +591,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Slatina, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Slatina, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.4, p. 210',
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
@@ -588,6 +614,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Stari Ludoš, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Stari Ludoš, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.15, p. 194'
   ]
@@ -609,6 +636,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Utrine, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture. Izvor navodi fazu: Vinča C.',
+  descEn: 'Vinča site at Utrine, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used. The source states the phase: Vinča C.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.17, p. 199'
   ]
@@ -630,6 +658,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod Vršački put, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site at Vršački put, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.12, p. 220'
   ]
@@ -651,6 +680,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Selište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Selište, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.19, p. 204'
   ]
@@ -672,6 +702,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Vinogradi, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Vinogradi, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.20, p. 206'
   ]
@@ -693,6 +724,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Carina, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Carina, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.3, p. 133'
   ]
@@ -714,6 +746,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Dolić, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Dolić, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.4, p. 143'
   ]
@@ -735,6 +768,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Kudeljište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Kudeljište, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.6, p. 148'
   ]
@@ -756,6 +790,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Livade, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Livade, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.13, p. 221'
   ]
@@ -777,6 +812,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Überland (Široka Bara), sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Überland (Široka Bara), with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.14, p. 222'
   ]
@@ -798,6 +834,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Poštanske zemlje, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Poštanske zemlje, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.9, p. 166'
   ]
@@ -819,6 +856,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu ul. Maršala Tita, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez ul. Maršala Tita, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.11, p. 171'
   ]
@@ -840,6 +878,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Crveni bunar, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Crveni bunar, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.14, p. 191'
   ]
@@ -861,6 +900,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Vinogradi, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Vinogradi, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.1, p. 207'
   ]
@@ -882,6 +922,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište na potezu Kruščica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  descEn: 'Vinča site on the potez Kruščica, with a coordinate from the published source. Plastic art has not been published in open form and the phase has not been determined, so the full span of the culture is used.',
   src: [
     'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.18, p. 201'
   ]
@@ -903,6 +944,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Baranda, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Baranda, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Baranda, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of the settlement of Baranda, not the position of the site itself.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -924,6 +966,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Laćarak, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Laćarak, ne položaj samog nalazišta.',
+  descEn: 'Vinča site near the settlement of Laćarak, known from survey and topographic registers. Plastic art has not been published and the phase within the Vinča culture has not been determined, so the full span of the culture is used. The coordinate is the centre of the settlement of Laćarak, not the position of the site itself.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]

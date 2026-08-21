@@ -6,8 +6,8 @@ modeli kuća, pločice sa znacima, posude, nakit, oruđe i grobni inventar — s
 unutar zapisa o nalazištu, sa slikom gde je slika slobodna i sa vezom ka izvoru
 gde nije.
 
-Trenutno stanje baze: **679 nalazišta** i **15 muzejskih zbirki** u **12 država**,
-**7 kultura**, **446 predmeta** u katalogu, od toga **434 sa slobodnom slikom**,
+Trenutno stanje baze: **686 nalazišta** i **15 muzejskih zbirki** u **13 država**,
+**8 kultura**, **448 predmeta** u katalogu, od toga **436 sa slobodnom slikom**,
 sve slike na lokalnom hostingu. Tačni brojevi posle svake izmene stoje u
 [IZVESTAJ.md](IZVESTAJ.md), koji se generiše iz baze.
 
@@ -49,7 +49,7 @@ npm run check      # lint + manifest slika + provera integriteta + smoke test
 
 ## Obim baze
 
-Sedam kultura. Vinčanska je jezgro; ostale su tu zato što se vinčanska plastika
+Osam kultura. Vinčanska je jezgro; ostale su tu zato što se vinčanska plastika
 ne može čitati sama — ono što je na njoj posebno vidi se jedino u poređenju.
 
 | Ključ | Kultura | Trajanje | Prostor |
@@ -61,6 +61,7 @@ ne može čitati sama — ono što je na njoj posebno vidi se jedino u poređenj
 | `ham` | Hamangia | 5250–4500. p.n.e. | Dobrudža, Rumunija i Bugarska |
 | `cuc` | Cucuteni–Tripolje | 5050–3500. p.n.e. | Rumunija, Moldavija, Ukrajina |
 | `kar` | Karanovo–Gumelnița–Kodžadermen | 4700–3900. p.n.e. | Bugarska, južna Rumunija |
+| `vuc` | Vučedol | 3000–2200. p.n.e. | Slavonija, Srem, zapadna Panonija, središnja Bosna, istočne Alpe |
 
 ## Shema zapisa
 
@@ -72,7 +73,7 @@ Puna dokumentacija polja stoji u komentaru na početku
   id: 'vin-001',                     // jedinstveno; prefiks je ključ kulture
   name: 'Vinča — Belo Brdo',         // oblik uobičajen u literaturi
   local: 'Винча — Бело брдо',        // izvorni oblik (opciono)
-  culture: 'vin',                    // vin | sta | lep | but | ham | cuc | kar
+  culture: 'vin',                    // vin | sta | lep | but | ham | cuc | kar | vuc
   phase: 'Vinča A–D',                // lokalna periodizacija
   from: -5400, to: -4500,            // apsolutni okvir, NEGATIVNE godine
   country: 'Srbija',

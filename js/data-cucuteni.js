@@ -23,6 +23,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal Național Moldova, Iași', 'Muzeul Cucuteni, Băiceni'],
   nfig: 200,
   desc: 'Tipsko nalazište kulture, na uzvišenju iznad doline, prvo prijavljeno 1884. a prvi put savremeno objavljeno u Šmitovoj monografiji iz 1932. koja je kulturu uvela u evropsku nauku. Odavde potiče periodizacija Cucuteni A–A/B–B, koja se i danas koristi za celu zapadnu polovinu kompleksa. Plastika je izrazito stilizovana: telo se svodi na romb i konus, ornament je urezan u pravilne pojaseve po bedrima i grudima, a lice se često svodi na uštinut nos bez očiju i usta.',
+  descEn: 'Type site of the culture, on a rise above the valley, first reported in 1884 and first published in modern form in Schmidt’s 1932 monograph, which introduced the culture into European scholarship. From here comes the Cucuteni A–A/B–B periodisation, still used today for the entire western half of the complex. The plastic art is markedly stylised: the body is reduced to a rhombus and a cone, ornament is incised in regular bands on the thighs and chest, and the face is often reduced to a pinched nose without eyes or mouth.',
   finds: [
     {
       fid: 'cuc-001-a', title: 'Žrtvenik iz zbirke Cucutenija', type: 'zrtvenik',
@@ -81,6 +82,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal „Iulian Antonescu", Bacău'],
   nfig: 300,
   desc: 'Nalazište sa najvećom zbirkom precucutenijske i rane cucutenijske plastike i sa najpoznatijim grupnim nalazom celog kruga: skupom od dvadeset jedne figurine i trinaest malih tronova, nađenim zajedno u posudi i u literaturi poznatim kao „Savet boginja". Grupni nalazi ovog tipa su glavni argument protiv tumačenja figurine kao slike jednog božanstva: dvadeset jedna figura različite veličine, sa tronovima, upućuje na scenu ili na skup, a ne na kult jedne prilike. Monahova monografija o plastici Cucutenija, objavljena 1997, i danas je osnovni katalog za celu kulturu.',
+  descEn: 'Site with the largest collection of Precucuteni and early Cucuteni plastic art and with the best-known group find of the whole circle: an assemblage of twenty-one figurines and thirteen small thrones, found together in a vessel and known in the literature as the “Council of Goddesses”. Group finds of this type are the main argument against reading the figurine as the image of a single deity: twenty-one figures of different sizes, with thrones, point to a scene or an assembly, not to the cult of a single instance. Monah’s monograph on Cucuteni plastic art, published in 1997, remains the basic catalogue for the entire culture.',
   src: [
     'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț',
     'Monah, D. i dr. 2003. Poduri-Dealul Ghindaru: o Troie în Subcarpații Moldovei. Piatra Neamț',
@@ -104,6 +106,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal Național Moldova, Iași'],
   nfig: 120,
   desc: 'Jedno od najbolje istraženih naselja faze Cucuteni A, sa velikom zbirkom slikane keramike i plastike i sa dobro dokumentovanim kontekstima. Odavde potiču i nosači posuda sa antropomorfnim predstavama — oblik na granici između posude i figurine, koji pokazuje da se u ovoj kulturi ljudska predstava seli i na upotrebne predmete.',
+  descEn: 'One of the best-investigated settlements of the Cucuteni A phase, with a large collection of painted pottery and plastic art and with well-documented contexts. From here also come vessel supports with anthropomorphic representations — a form on the boundary between vessel and figurine, which shows that in this culture the human image also moves onto utilitarian objects.',
   finds: [
     {
       fid: 'cuc-003-a', title: 'Nosač posude iz Skantejе, faza Cucuteni A', type: 'zrtvenik',
@@ -136,6 +139,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal Național Moldova, Iași'],
   nfig: 80,
   desc: 'Nalazište iz koga potiče drugi veliki grupni nalaz kulture: skup od dvadeset jedne figurine, dvadeset jednog malog trona i četrdeset dve glinene kuglice, nađen zajedno u posudi u kući. Poklapanje broja sa nalazom iz Podura nije slučajno i navodi na to da je grupa imala određen, ponovljiv sastav — što je jedan od retkih čvrstih tragova o načinu upotrebe figurina u celom evropskom neolitu.',
+  descEn: 'Site from which comes the culture’s second large group find: an assemblage of twenty-one figurines, twenty-one small thrones and forty-two clay balls, found together in a vessel in a house. The match in number with the Poduri find is not accidental and suggests that the group had a defined, repeatable composition — one of the rare firm traces of how figurines were used in the entire European Neolithic.',
   src: [
     'Ursulescu, N. i Tencariu, F. A. 2006. Religie și magie la est de Carpați acum 7000 de ani. Iași',
     'Ursulescu, N. i Cotiugă, V. 2005. Isaiia — Balta Popii. Cercetări arheologice. Iași'
@@ -158,6 +162,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal Național Moldova, Iași', 'Muzeul Național de Istorie a României, Bucureşti'],
   nfig: 60,
   desc: 'Naselje faze Cucuteni A sa spaljenim kućama i sa plastikom nađenom u zapunama gorevine. Za razumevanje kulture je važno zbog toga što spada u tzv. horizont spaljenih kuća — pojavu da se naselja periodično do temelja spaljuju, verovatno namerno, i podižu ponovo. Plastika u tim zapunama zato često nije odbačena nego zatečena u upotrebi.',
+  descEn: 'Settlement of the Cucuteni A phase with burnt houses and with plastic art found in the fill of the burnt debris. It is important for understanding the culture because it belongs to the so-called burnt-house horizon — the phenomenon that settlements are periodically burned to the ground, probably deliberately, and rebuilt. Plastic art in those fills is therefore often not discarded but caught in use.',
   src: [
     'Dumitrescu, H. 1933. La station préhistorique de Ruginoasa. Dacia 3–4',
     'Boghian, D. 2004. Comunităţile cucuteniene din bazinul Bahluiului. Suceava'
@@ -180,6 +185,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a României, Bucureşti'],
   nfig: 100,
   desc: 'Prvo cucutenijsko naselje iskopano u celini, sa planom svih objekata i sa odbrambenim jarkom, i prva rumunska monografska objava neolitskog naselja tog obima. Monografija iz 1954. je decenijama bila obrazac za objavu praistorijskog naselja u jugoistočnoj Evropi, i sadrži katalog cele zbirke plastike po objektima.',
+  descEn: 'The first Cucuteni settlement excavated in its entirety, with a plan of all structures and with a defensive ditch, and the first Romanian monograph publication of a Neolithic settlement of that scale. The 1954 monograph was for decades the model for publishing a prehistoric settlement in southeastern Europe, and it contains a catalogue of the entire plastic-art collection by structure.',
   src: [
     'Dumitrescu, V. i dr. 1954. Hăbășești — monografie arheologică. Bucureşti: Editura Academiei',
     'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
@@ -202,6 +208,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal Național Moldova, Iași'],
   nfig: 250,
   desc: 'Najveće u celini iskopano cucutenijsko naselje u Rumuniji, sa devedeset osam objekata i sa jednom od najvećih zbirki plastike u kulturi. Monografija iz 1999. objavljuje ceo materijal, pa je Trušešti najbolji pojedinačni izvor za statistiku tipova figurina u fazi Cucuteni A. Odavde potiče i niz zoomorfnih figurina i modela kuća.',
+  descEn: 'The largest Cucuteni settlement excavated in its entirety in Romania, with ninety-eight structures and with one of the largest plastic-art collections in the culture. The 1999 monograph publishes the whole material, so Trușești is the best single source for statistics on figurine types in the Cucuteni A phase. From here also comes a series of zoomorphic figurines and house models.',
   src: [
     'Petrescu-Dîmbovița, M., Florescu, M. i Florescu, A. 1999. Trușești — monografie arheologică. Bucureşti–Iași',
     'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
@@ -224,6 +231,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Județean Botoșani', 'Institutul de Arheologie „Vasile Pârvan", Bucureşti'],
   nfig: 150,
   desc: 'Naselje pozne faze Cucuteni A sa monografski objavljenom zbirkom, uključujući i arheozoološku analizu — retkost za rumunski neolit tog vremena. Plastika je brojna i pokazuje prelaz ka stilizovanijim oblicima faze A/B, sa telom svedenim na dva spojena konusa i sa ornamentom u vidu pojaseva urezanih linija.',
+  descEn: 'Settlement of the late Cucuteni A phase with a monographically published collection, including an archaeozoological analysis — a rarity for the Romanian Neolithic of that time. The plastic art is numerous and shows the transition toward more stylised forms of the A/B phase, with the body reduced to two joined cones and with ornament in the form of bands of incised lines.',
   src: [
     'Marinescu-Bîlcu, S. i Bolomey, A. 2000. Drăgușeni: a Cucutenian Community. Bucureşti–Tübingen',
     'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
@@ -246,6 +254,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal Național Neamț, Piatra Neamț'],
   nfig: 90,
   desc: 'Naselje pozne faze sa nekoliko grupnih nalaza figurina u kućama, koje je Cucoș objavio kao „ritualne komplekse": po četiri figurine postavljene u uglove i posuda u sredini. To je jedan od najjasnijih zabeleženih rasporeda figurina u prostoru u celom kompleksu, i osnovni argument da su služile u kućnim obredima a ne kao igračke ili ukras.',
+  descEn: 'Late-phase settlement with several group finds of figurines in houses, which Cucoș published as “ritual complexes”: four figurines each placed in the corners and a vessel in the centre. This is one of the clearest recorded spatial arrangements of figurines in the entire complex, and the basic argument that they served in household rites rather than as toys or decoration.',
   finds: [
     {
       fid: 'cuc-009-a', title: 'Grupa keramičkih figura, deo sa sedištima', type: 'antropomorfna',
@@ -286,6 +295,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național Secuiesc, Sfântu Gheorghe', 'Magyar Nemzeti Múzeum, Budapest'],
   nfig: 70,
   desc: 'Zapadni ogranak kompleksa, u Erdelju, sa najboljom slikanom keramikom u celoj kulturi i sa sopstvenim nazivom u literaturi — Ariușd ili Erősd. Lászlóva iskopavanja pre Prvog svetskog rata bila su za svoje vreme uzorna, sa dokumentovanim slojevima. Plastika je nešto realističnija od moldavske, što se tumači kao uticaj susednog vinčansko-turdaškog kruga.',
+  descEn: 'Western branch of the complex, in Transylvania, with the best painted pottery in the entire culture and with its own name in the literature — Ariușd or Erősd. László’s excavations before the First World War were exemplary for their time, with documented layers. The plastic art is somewhat more realistic than the Moldavian, which is read as influence from the neighbouring Vinča–Turdaş circle.',
   finds: [
     {
       fid: 'cuc-010-a', title: 'Predmeti kulture Cucuteni–Ariușd–Tripolje', type: 'antropomorfna',
@@ -318,6 +328,7 @@ window.VINCA.sites.push(
   museum: ['Complexul Muzeal „Iulian Antonescu", Bacău'],
   nfig: 40,
   desc: 'Naselje sa poznatom ostavom zlatnih i bakarnih predmeta, koja pokazuje da je u poznom Cucuteniju metal već u sistemskoj upotrebi. Za katalog plastike je važno zato što se u istoj kulturi paralelno javljaju glinena figurina i zlatni pločasti privesak — dakle dva materijala i dva reda vrednosti za sličnu vrstu predmeta.',
+  descEn: 'Settlement with a well-known hoard of gold and copper objects, which shows that in late Cucuteni metal was already in systemic use. For the plastic-art catalogue it matters because in the same culture clay figurines and gold sheet pendants appear in parallel — thus two materials and two orders of value for a similar kind of object.',
   finds: [
     {
       fid: 'cuc-011-a', title: 'Ostava iz Brada, kultura Cucuteni', type: 'nakit',
@@ -350,6 +361,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a Moldovei, Chișinău', 'Odeski arheološki muzej'],
   nfig: 50,
   desc: 'Veliko naselje severne Moldavije, jedno od prvih u kompleksu koje je iskopano i objavljeno, još 1902. Savremene geofizičke prospekcije pokazale su da je naselje imalo koncentričan raspored kuća na oko trideset hektara — dakle isti obrazac kao ukrajinska meganaselja, samo manjih razmera. Zbirka plastike je razneta po muzejima dveju država, pa je celina poznata pretežno iz starih objava.',
+  descEn: 'Large settlement of northern Moldova, one of the first in the complex to be excavated and published, as early as 1902. Modern geophysical surveys have shown that the settlement had a concentric arrangement of houses over about thirty hectares — thus the same pattern as the Ukrainian mega-sites, only on a smaller scale. The plastic-art collection is dispersed among museums of two states, so the whole is known mainly from older publications.',
   finds: [
     {
       fid: 'cuc-012-a', title: 'Naselje Petreni, rekonstrukcija plana', type: 'model-kuce',
@@ -382,6 +394,7 @@ window.VINCA.sites.push(
   museum: ['Nacionalni muzej istorije Ukrajine, Kijev', 'Muzej tripoljske kulture, Perejaslav'],
   nfig: 80,
   desc: 'Tipsko nalazište istočne polovine kompleksa, po kome kultura u Ukrajini i Rusiji nosi ime Tripolje. Hvojkina iskopavanja krajem devetnaestog veka su tekla nezavisno od rumunskih na Cucuteniju, pa je ista kultura dobila dva imena i tek se posle Drugog svetskog rata prepoznala kao jedna celina. Zbog toga se u literaturi i dalje sreću dve paralelne periodizacije.',
+  descEn: 'Type site of the eastern half of the complex, after which the culture in Ukraine and Russia bears the name Tripolye. Khvoika’s excavations at the end of the nineteenth century ran independently of the Romanian ones at Cucuteni, so the same culture received two names and was recognised as one whole only after the Second World War. For that reason two parallel periodisations are still encountered in the literature.',
   finds: [
     {
       fid: 'cuc-013-a', title: 'Tripoljski torzo figurine', type: 'antropomorfna',
@@ -414,6 +427,7 @@ window.VINCA.sites.push(
   museum: ['Institut arheologije NANU, Kijev', 'Muzej u Talnom'],
   nfig: 120,
   desc: 'Najveće poznato naselje evropske praistorije: oko 320 hektara i procenjeno između hiljadu i dve hiljade kuća, raspoređenih u koncentričnim prstenovima oko praznog središta. Za katalog figurina je važno pitanje razmere: naselje te veličine podrazumeva zajednicu od nekoliko hiljada ljudi, a plastika je i tu kućni predmet, u pojedinačnim domovima — dakle obred ostaje na nivou kuće i pri veličini koja bi drugde već zahtevala hram.',
+  descEn: 'The largest known settlement of European prehistory: about 320 hectares and an estimated one to two thousand houses, arranged in concentric rings around an empty centre. For the figurine catalogue the question of scale matters: a settlement of that size implies a community of several thousand people, yet the plastic art is still a household object, in individual dwellings — so ritual remains at the house level even at a size that elsewhere would already have required a temple.',
   finds: [
     {
       fid: 'cuc-014-a', title: 'Meganaselje Taljanki, rekonstrukcija', type: 'model-kuce',
@@ -454,6 +468,7 @@ window.VINCA.sites.push(
   museum: ['Institut arheologije NANU, Kijev', 'Univerzitet u Kilu, studijska zbirka'],
   nfig: 100,
   desc: 'Drugo po veličini megasaselje kulture i najbolje geofizički istraženo: magnetni plan pokazuje oko tri hiljade objekata u koncentričnim prstenovima. Nova nemačko-ukrajinska istraživanja dala su seriju datuma koja pokazuje da naselje nije trajalo vekovima nego jedan do dva veka, i da je broj istovremeno naseljenih kuća bio znatno manji od ukupnog broja objekata. To menja i procenu broja figurina u upotrebi u datom trenutku.',
+  descEn: 'The second-largest mega-settlement of the culture and the best investigated geophysically: the magnetic plan shows about three thousand structures in concentric rings. New German–Ukrainian research has yielded a series of dates showing that the settlement did not last for centuries but one to two centuries, and that the number of houses occupied at once was substantially smaller than the total number of structures. That also changes the estimate of how many figurines were in use at a given moment.',
   finds: [
     {
       fid: 'cuc-015-a', title: 'Majdanecko, magnetni plan naselja', type: 'model-kuce',
@@ -494,6 +509,7 @@ window.VINCA.sites.push(
   museum: ['Institut arheologije NANU, Kijev'],
   nfig: 60,
   desc: 'Megasaselje na oko 238 hektara, u kome je istražena i velika građevina od preko hiljadu kvadratnih metara koju su istraživači nazvali „hram" — jedini objekat te vrste u kulturi. U njemu su nađene figurine i posude, ali ne u broju koji bi jasno odvojio zgradu od stambenih objekata, pa je i njena namena ostala otvorena. Nalazište je važno i zbog eksperimenta u kome je jedna rekonstruisana kuća namerno spaljena, radi provere kako nastaje horizont spaljenih kuća.',
+  descEn: 'Mega-settlement of about 238 hectares, in which a large building of over a thousand square metres was also investigated, which the researchers called a “temple” — the only structure of that kind in the culture. Figurines and vessels were found in it, but not in numbers that would clearly separate the building from dwellings, so its function remains open. The site is also important for an experiment in which a reconstructed house was deliberately burned, to test how the burnt-house horizon forms.',
   src: [
     'Chapman, J., Gaydarska, B. i Nebbia, M. 2019. The origins of Trypillia megasites. Frontiers in Digital Humanities 6',
     'Gaydarska, B. (ur.) 2020. Early Urbanism in Europe: The Trypillia Megasites of the Ukrainian Forest-Steppe. Berlin: De Gruyter'
@@ -516,6 +532,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Borščiv', 'Arheološki muzej Krakov'],
   nfig: 40,
   desc: 'Gipsana pećina sa tripoljskim slojem, sa nalazima ljudskih ostataka, keramike i plastike, i jedno od retkih pećinskih nalazišta u celom ovom katalogu. Iz Vertebe potiču i najbolje sačuvani uzorci drevne DNK za tripoljsku populaciju, pa je nalazište danas poznato više po genetici nego po plastici. Namena pećine nije razjašnjena — tumači se i kao pribežište i kao mesto sahranjivanja.',
+  descEn: 'Gypsum cave with a Tripolye layer, with finds of human remains, pottery and plastic art, and one of the few cave sites in this entire catalogue. From Verteba also come the best-preserved ancient DNA samples for the Tripolye population, so the site is today better known for genetics than for plastic art. The function of the cave is unresolved — it is interpreted both as a refuge and as a burial place.',
   src: [
     'Kadrow, S. i Pokutta, D. 2016. The Verteba Cave: a subterranean sanctuary of the Trypillia culture. Baltic-Pontic Studies 21',
     'Nikitin, A. G. i dr. 2010. Comprehensive site chronology and ancient mitochondrial DNA from Verteba Cave. Interdisciplinaria Archaeologica 1'
@@ -538,6 +555,7 @@ window.VINCA.sites.push(
   museum: ['Naturhistorisches Museum, Wien', 'Černovački muzej'],
   nfig: 70,
   desc: 'Naselje severne Bukovine, iskopano u austrougarsko vreme i sa zbirkom koja je završila u Beču, gde je i danas. Šipenačke figurine su među prvim tripoljskim predmetima koji su dospeli u zapadne muzeje i po njima je kultura postala poznata u srednjoj Evropi pre nego po ukrajinskim iskopavanjima. Podaci o kontekstu nalaza su izgubljeni, pa je i koordinata približna.',
+  descEn: 'Settlement of northern Bukovina, excavated in the Austro-Hungarian period and with a collection that ended up in Vienna, where it remains. The Șipeniț figurines are among the first Tripolye objects to reach western museums, and through them the culture became known in Central Europe before the Ukrainian excavations. Data on find context are lost, so the coordinate is approximate.',
   finds: [
     {
       fid: 'cuc-018-a', title: 'Ljudske figure iz Šipenaca, iskopane 1890.', type: 'antropomorfna',
@@ -569,6 +587,7 @@ window.VINCA.sites.push(
   museum: ['Muzej cucutenske eneolitske umetnosti, Piatra Neamț'],
   nfig: 40,
   desc: 'Naselje sa punom precucutenskom sekvencom, ključno za pitanje odakle cucutenska kultura dolazi: Marinescu-Bîlcu je na Târpeștiju pokazala neprekinut razvoj od Precucutenija I do Cucutenija A, čime je kultura prestala da izgleda kao dolazak sa strane. Odatle je i „Mislilac iz Târpeștija", sedeća muška figura koja je rumunski pandan černavodskom Misliocu, i najstariji poznati komad neolitskog nameštaja u ovom krugu — glineni stočić iz 4750–4700. p.n.e.',
+  descEn: 'Settlement with a full Precucuteni sequence, key to the question of where the Cucuteni culture comes from: at Târpești, Marinescu-Bîlcu demonstrated uninterrupted development from Precucuteni I to Cucuteni A, so the culture ceased to look like an arrival from outside. From there also comes the “Thinker of Târpești”, a seated male figure that is the Romanian counterpart of the Cernavodă Thinker, and the earliest known piece of Neolithic furniture in this circle — a clay stool from 4750–4700 BCE.',
   src: [
     'Marinescu-Bîlcu, S. 1981. Tîrpești. From Prehistory to History in Eastern Romania. Oxford: BAR International Series 107',
     'Monah, D. i Cucoș, Ș. 1985. Așezările culturii Cucuteni din România. Iași: Junimea'
@@ -590,6 +609,7 @@ window.VINCA.sites.push(
   museum: ['Muzej cucutenske eneolitske umetnosti, Piatra Neamț'],
   nfig: 30,
   desc: 'Naselje koje je iskopao sveštenik i arheolog Constantin Matasă, osnivač muzeja u Piatra Neamțu, i po kome je nazvan jedan od najpoznatijih predmeta cele kulture — „Frumušičko kolo", visoki nosač posude čiju nogu čini šest stilizovanih ljudskih figura uhvaćenih u krug. Predmet je slikan crveno i belo, visok trideset šest i po centimetara, i pripada fazi Cucuteni A2. Frumušica je i primer kako je lokalni muzej u međuratnoj Rumuniji radio ozbiljno iskopavanje bez ikakve institucionalne podrške.',
+  descEn: 'Settlement excavated by the priest and archaeologist Constantin Matasă, founder of the museum in Piatra Neamț, and after which one of the best-known objects of the entire culture is named — the “Frumușica dance”, a tall vessel support whose leg is formed by six stylised human figures linked in a circle. The object is painted red and white, thirty-six and a half centimetres high, and belongs to the Cucuteni A2 phase. Frumușica is also an example of how a local museum in interwar Romania carried out serious excavation without any institutional support.',
   src: [
     'Matasă, C. 1946. Frumușica. Village préhistorique à céramique peinte dans la Moldavie du Nord. Bucureşti',
     'Monah, D. i Cucoș, Ș. 1985. Așezările culturii Cucuteni din România. Iași: Junimea'
@@ -612,6 +632,7 @@ window.VINCA.sites.push(
   museum: ['Muzej tripoljske kulture, Bilče-Zolote', 'Naturhistorisches Museum, Beč', 'Arheološki muzej, Krakov'],
   nfig: 50,
   desc: 'Naselje uz pećinu Vertebu, iskopavano od 1890-ih, jedno od prvih tripoljskih nalazišta uopšte poznatih nauci. Zbog rane godine iskopavanja materijal je rasut po muzejima Beča, Krakova i Lvova, a znatan deo nosi samo oznaku „Bilcze Złote" bez sloja i konteksta — što je tipično za praistorijsku arheologiju pre dvadesetog veka. Naselje se vodi odvojeno od pećine Vertebe, jer su to dva različita konteksta: otvoreno naselje i podzemni prostor koji se koristio i za stanovanje i za obredne radnje.',
+  descEn: 'Settlement beside the Verteba cave, excavated from the 1890s, one of the first Tripolye sites known to scholarship at all. Because of the early date of excavation the material is scattered among museums in Vienna, Kraków and Lviv, and a substantial part carries only the label “Bilcze Złote” without layer or context — typical of prehistoric archaeology before the twentieth century. The settlement is treated separately from the Verteba cave, because these are two different contexts: an open settlement and an underground space used both for dwelling and for ritual acts.',
   src: [
     'Kadrow, S. i dr. 2013. Bilcze Złote. Materials of the Tripolye Culture from the Werteba and the Ogród Sites. Kraków: Muzeum Archeologiczne',
     'Sohacki, M. 2003. Doslidžennja pečery Verteba. Ternopil'
@@ -634,6 +655,7 @@ window.VINCA.sites.push(
   museum: ['Nacionalni muzej istorije Ukrajine, Kijev'],
   nfig: 12,
   desc: 'Tripoljsko naselje u okolini Umanja, poznato po jednom predmetu: glinenoj figuri žene sa detetom u naručju, koja se u ukrajinskoj literaturi vodi kao „Madona iz Suškivke". Motiv majke sa detetom je u celom cucutensko-tripoljskom krugu izuzetno redak, i zato ovaj komad ulazi u svaki pregled tripoljske plastike, iako je samo naselje malo istraženo.',
+  descEn: 'Tripolye settlement in the Uman area, known for one object: a clay figure of a woman with a child in her arms, listed in Ukrainian literature as the “Madonna of Suškivka”. The mother-and-child motif is extremely rare in the entire Cucuteni–Tripolye circle, and for that reason this piece enters every survey of Tripolye plastic art, even though the settlement itself has been little investigated.',
   src: [
     'Bibikov, S. N. 1953. Rannetripolskoe selišče Luka-Vrublevecka. Moskva–Leningrad',
     'Videiko, M. Ju. (ur.) 2004. Enciklopedija tripiljskoj civilizaciji I–II. Kijev'

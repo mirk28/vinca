@@ -23,6 +23,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej u Beogradu', 'Narodni muzej Pančevo', 'Peabody Museum, Harvard'],
   nfig: 20,
   desc: 'Tipsko nalazište najstarije neolitske kulture centralnog Balkana, iskopano u jednoj od prvih međunarodnih arheoloških ekspedicija u Srbiji. Naselje se sastojalo od zemunica i plitkih objekata, bez nagomilanog kulturnog sloja kakav ima Vinča — što je i osnovna razlika između dve kulture i u načinu života. Plastike je vrlo malo i ona je stubasta, bez izrađenog lica; mnogo su češći žrtvenici na četiri noge, oblik koji je vinčanska kultura nasledila i zadržala. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor nalazišta na dunavskoj terasi, severno od sela.',
+  descEn: 'Type site of the earliest Neolithic culture of the central Balkans, excavated in one of the first international archaeological expeditions in Serbia. The settlement consisted of pit-houses and shallow structures, without the accumulated cultural layer that Vinča has — which is also the basic difference between the two cultures in way of life. There is very little plastic art, and it is columnar, without a modelled face; far more common are four-legged altars, a form that the Vinča culture inherited and retained. The coordinate is from the register of immovable cultural property and shows the protected area of the site on the Danube terrace, north of the village.',
   finds: [
     {
       fid: 'sta-001-a', title: 'Arheološko nalazište Starčevo — Grad', type: 'antropomorfna',
@@ -66,6 +67,7 @@ window.VINCA.sites.push(
   museum: ['Gradski muzej Odžaci', 'Narodni muzej u Beogradu'],
   nfig: 60,
   desc: 'Nalazište sa neobično bogatom ranoneolitskom plastikom za starčevački krug, uključujući i figurinu poznatu kao „Crvenokosa boginja" — jedan od najstarijih primeraka ljudske predstave sa sačuvanim ostacima crvene boje na glavi. Karmanski je nalazište kopao trideset tri godine, uglavnom sam, i objavio ga u nizu kataloga; dokumentacija je zato nejednaka, ali zbirka je izuzetno velika za tu fazu.',
+  descEn: 'Site with unusually rich Early Neolithic plastic art for the Starčevo circle, including the figurine known as the “Red-haired Goddess” — one of the earliest examples of a human representation with preserved traces of red paint on the head. Karmanski dug the site for thirty-three years, mostly alone, and published it in a series of catalogues; the documentation is therefore uneven, but the collection is exceptionally large for that phase.',
   finds: [
     {
       fid: 'sta-002-a', title: '„Crvenokosa boginja" — antropomorfna figurina', type: 'antropomorfna',
@@ -97,6 +99,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Vojvodine, Novi Sad'],
   nfig: 25,
   desc: 'Naselje na južnim obroncima Fruške gore, jedno od najbolje istraženih pozno-starčevačkih nalazišta u Vojvodini, sa dobro dokumentovanim objektima i zbirkom plastike. Za katalog je važno zato što pripada završnoj fazi starčevačke kulture — dakle vremenu neposredno pre pojave vinčanske — pa daje uporednu građu za pitanje da li između dve plastike postoji prelaz.',
+  descEn: 'Settlement on the southern slopes of Fruška Gora, one of the best-investigated Late Starčevo sites in Vojvodina, with well-documented structures and a plastic-art collection. It matters for the catalogue because it belongs to the final phase of the Starčevo culture — that is, the time immediately before the appearance of Vinča — and so provides comparative material for the question of whether there is a transition between the two plastic traditions.',
   src: [
     'Petrović, J. 1984. Naselje starčevačke kulture na Golokutu. Rad vojvođanskih muzeja 28',
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad'
@@ -119,6 +122,7 @@ window.VINCA.sites.push(
   museum: ['Arheološka zbirka Filozofskog fakulteta u Beogradu', 'Narodni muzej Kruševac'],
   nfig: 30,
   desc: 'Jedno od najranije datovanih neolitskih naselja u centralnoj Srbiji, sa nizom zemunica i sa zbirkom rane starčevačke plastike. Nalazište je važno zato što je iskopavano savremenom metodologijom u vreme kada je za rani neolit Srbije to bilo retko, pa su konteksti nalaza plastike dokumentovani. Zbirka sadrži i nekoliko zoomorfnih figurina i žrtvenika.',
+  descEn: 'One of the earliest-dated Neolithic settlements in central Serbia, with a series of pit-houses and with a collection of early Starčevo plastic art. The site matters because it was excavated with contemporary methodology at a time when that was rare for the Early Neolithic of Serbia, so the contexts of the plastic finds are documented. The collection also includes several zoomorphic figurines and altars.',
   src: [
     'Stanković, S. 1992. Blagotin — rezultati istraživanja. Glasnik Srpskog arheološkog društva 8',
     'Nikolić, D. (ur.) 2004. Neolit centralnog Balkana. Beograd: Narodni muzej'
@@ -141,6 +145,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Leskovac', 'Institut za arheologiju, Beograd'],
   nfig: 15,
   desc: 'Nalazište koje se trenutno kopa u srpsko-austrijskom projektu, sa ciljem da se razjasni najranija faza neolita na južnom Balkanu i put kojim je poljodelstvo stiglo iz Anatolije. Dobijena je serija radiokarbonskih datuma iz najstarijih slojeva i pronađena rana plastika, uključujući i privesak u obliku žabe. Zbirka je mala ali dobro datovana, što je za rani neolit vrednije od velike a nedatovane.',
+  descEn: 'Site currently being excavated in a Serbian–Austrian project, aimed at clarifying the earliest Neolithic phase in the southern Balkans and the route by which farming arrived from Anatolia. A series of radiocarbon dates from the oldest layers has been obtained, and early plastic art found, including a frog-shaped pendant. The collection is small but well dated, which for the Early Neolithic is more valuable than a large but undated one.',
   finds: [
     {
       fid: 'sta-005-a', title: 'Neolitska antropomorfna figurina', type: 'antropomorfna',
@@ -181,6 +186,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Kraljevo'],
   nfig: 12,
   desc: 'Rano-neolitsko naselje u Ibarskoj dolini, u istom mikroregionu kao vinčansko Divlje polje (v. vin-019), pa dva nalazišta zajedno pokazuju smenu kultura na istom prostoru. Zbirka je mala, ali sadrži dobro sačuvanu zoomorfnu figurinu, tip predmeta koji je u starčevačkoj kulturi češći od antropomorfnog.',
+  descEn: 'Early Neolithic settlement in the Ibar valley, in the same microregion as the Vinča site Divlje polje (see vin-019), so the two sites together show the succession of cultures in the same space. The collection is small, but it includes a well-preserved zoomorphic figurine, a type of object more common in the Starčevo culture than the anthropomorphic.',
   finds: [
     {
       fid: 'sta-006-a', title: 'Zoomorfna figurina iz Konareva', type: 'zoomorfna',
@@ -213,6 +219,7 @@ window.VINCA.sites.push(
   museum: ['Narodni muzej Šabac'],
   nfig: 15,
   desc: 'Naselje u Mačvi, na prostoru gde je neolitskih nalazišta poznato malo. Zbirka sadrži starčevačku keramiku sa slikanim ornamentom i malobrojnu plastiku. Nalazište je delom uništeno savremenom izgradnjom i eksploatacijom peska.',
+  descEn: 'Settlement in Mačva, in an area where few Neolithic sites are known. The collection includes Starčevo pottery with painted ornament and sparse plastic art. The site has been partly destroyed by modern construction and sand extraction.',
   src: [
     'Trbuhović, V. i Vasiljević, M. 1983. Najstarije zemljoradničke kulture u Podrinju. Šabac',
     'Arandjelović-Garašanin, D. 1954. Starčevačka kultura. Ljubljana'
@@ -235,6 +242,7 @@ window.VINCA.sites.push(
   museum: ['Gradski muzej Subotica'],
   nfig: 8,
   desc: 'Nalazište na severu Bačke koje pripada körös varijanti starčevačkog kompleksa, dakle onom delu koji se nastavlja u Mađarsku. Zbirka je mala, ali položaj je važan: ovde se vidi kako se ista kultura pod drugim imenom nastavlja preko današnje granice, što je i razlog da se u ovom katalogu vodi kao jedna celina Starčevo–Körös–Criș.',
+  descEn: 'Site in northern Bačka that belongs to the Körös variant of the Starčevo complex, that is, to the part that continues into Hungary. The collection is small, but the position matters: here one sees how the same culture under another name continues across today’s border, which is also why this catalogue treats Starčevo–Körös–Criș as one whole.',
   src: [
     'Szekeres, L. 1967. Praistorijska nalazišta u okolini Subotice. Subotica',
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad'
@@ -257,6 +265,7 @@ window.VINCA.sites.push(
   museum: ['Jósa András Múzeum, Nyíregyháza', 'Magyar Nemzeti Múzeum, Budapest'],
   nfig: 40,
   desc: 'Najsevernije nalazište körös kulture i, za rani neolit Karpatskog basena, neobično bogato plastikom: nađeno je više desetina figurina, što je za taj horizont izuzetak. Nalazište je zato ključni argument protiv pretpostavke da rani neolit uopšte ne poznaje razvijenu plastiku — poznaje je, ali retko i neravnomerno.',
+  descEn: 'The northernmost site of the Körös culture and, for the Early Neolithic of the Carpathian Basin, unusually rich in plastic art: several dozen figurines were found, which is exceptional for that horizon. The site is therefore a key argument against the assumption that the Early Neolithic does not know developed plastic art at all — it does, but rarely and unevenly.',
   src: [
     'Kalicz, N. i Makkay, J. 1977. Die Linienbandkeramik in der Großen Ungarischen Tiefebene. Budapest',
     'Makkay, J. 2007. The Excavations of the Early Neolithic Sites of the Körös Culture in the Körös Valley. Trieste'
@@ -279,6 +288,7 @@ window.VINCA.sites.push(
   museum: ['Munkácsy Mihály Múzeum, Békéscsaba'],
   nfig: 35,
   desc: 'Naselje u dolini Körösa sa značajnom zbirkom rane plastike, obrađenom u okviru šireg programa istraživanja körös kulture. Uz antropomorfne figurine nađeni su i zoomorfni sudovi i žrtvenici, pa nalazište dobro pokazuje da je repertoar ranog neolita drugačiji, a ne samo manji od kasnijeg.',
+  descEn: 'Settlement in the Körös valley with a substantial collection of early plastic art, studied within a broader research programme on the Körös culture. Alongside anthropomorphic figurines, zoomorphic vessels and altars were also found, so the site shows well that the Early Neolithic repertoire is different, not merely smaller than the later one.',
   src: [
     'Makkay, J. 2007. The Excavations of the Early Neolithic Sites of the Körös Culture in the Körös Valley. Trieste',
     'Hegedűs, K. 1982–1983. The settlement of the Neolithic Szakálhát group at Csanytelek. A Móra Ferenc Múzeum Évkönyve'
@@ -301,6 +311,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a Transilvaniei, Cluj'],
   nfig: 25,
   desc: 'Najstarije neolitsko naselje u Erdelju i jedno od najranijih u celoj Rumuniji, sa slojevima koji definišu početnu fazu criș kulture. Nađene su i kamene glave-figurine neobičnog tipa, koje se dovode u vezu sa anadolskim i tesalskim paralelama, pa nalazište stoji u središtu rasprave o putu neolitizacije Karpatskog basena.',
+  descEn: 'The earliest Neolithic settlement in Transylvania and one of the earliest in all of Romania, with layers that define the initial phase of the Criș culture. Stone head-figurines of an unusual type were also found, linked with Anatolian and Thessalian parallels, so the site stands at the centre of debate on the route of neolithisation of the Carpathian Basin.',
   src: [
     'Lazarovici, Gh. i Maxim, Z. 1995. Gura Baciului: monografie arheologică. Cluj-Napoca',
     'Vlassa, N. 1972. Cea mai veche fază a complexului cultural Starčevo-Criș. Acta Musei Napocensis 9'
@@ -323,6 +334,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Olteniei, Craiova'],
   nfig: 30,
   desc: 'Rano-neolitsko naselje u Olteniji, jedno od najstarijih u južnoj Rumuniji, sa zbirkom plastike koja pokazuje jasne veze sa tesalskim protosesklo krugom. Nica je nalazište koristio za definisanje najranije faze criș kulture u ovom delu Podunavlja.',
+  descEn: 'Early Neolithic settlement in Oltenia, one of the oldest in southern Romania, with a plastic-art collection that shows clear links with the Thessalian Protosesklo circle. Nica used the site to define the earliest Criș phase in this part of the Danube region.',
   src: [
     'Nica, M. 1977. Cârcea, cea mai veche așezare neolitică de la sud de Carpați. Studii și Cercetări de Istorie Veche 28',
     'Ursulescu, N. 1984. Evoluția culturii Starčevo-Criș pe teritoriul Moldovei. Suceava'
@@ -345,6 +357,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul „Vasile Pârvan", Bârlad'],
   nfig: 40,
   desc: 'Naselje u rumunskoj Moldaviji sa velikom zbirkom criș plastike, među najbogatijim za tu kulturu, i sa dobro dokumentovanim objektima. Za katalog je važno kao istočna granica starčevačkog kompleksa: odavde dalje na istok neolit ide drugim putem, ka onome što će postati Cucuteni–Tripolje.',
+  descEn: 'Settlement in Romanian Moldova with a large collection of Criș plastic art, among the richest for that culture, and with well-documented structures. For the catalogue it matters as the eastern boundary of the Starčevo complex: from here further east the Neolithic takes another path, toward what will become Cucuteni–Tripolye.',
   src: [
     'Popușoi, E. 2005. Trestiana — monografie arheologică. Bârlad',
     'Ursulescu, N. 1984. Evoluția culturii Starčevo-Criș pe teritoriul Moldovei. Suceava'
@@ -367,6 +380,7 @@ window.VINCA.sites.push(
   museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
   nfig: 20,
   desc: 'Rano-neolitski deo dvojnog nalazišta Obre, na kome je istražen prelaz od starčevačko-impresso horizonta ka kakanjskoj fazi; mlađi deo, Obre II, pripada butmirskoj kulturi (v. but-002). Time je Obre jedno od retkih mesta gde se u istom mikroregionu vidi ceo neolitski niz centralne Bosne. Rana plastika je malobrojna i stubasta, sasvim različita od butmirske koja će doći kasnije.',
+  descEn: 'Early Neolithic part of the twin site Obre, where the transition from the Starčevo–Impresso horizon to the Kakanj phase was investigated; the later part, Obre II, belongs to the Butmir culture (see but-002). Obre is thus one of the rare places where the entire Neolithic sequence of central Bosnia is visible in the same microregion. The early plastic art is sparse and columnar, quite different from the Butmir art that would come later.',
   src: [
     'Benac, A. 1973. Obre I i Obre II. Glasnik Zemaljskog muzeja 26–27',
     'Gimbutas, M. 1974. Obre, Yugoslavia: two Neolithic sites. Archaeology 27'
@@ -389,6 +403,7 @@ window.VINCA.sites.push(
   museum: ['Muzej Brodskog Posavlja, Slavonski Brod', 'Institut za arheologiju, Zagreb'],
   nfig: 25,
   desc: 'Najbolje istraženo starčevačko naselje u Hrvatskoj, iskopavano sistematski dve decenije, sa dokumentovanim zemunicama, radnim prostorima i ogradnim jarkom. Objavljena je i plastika, u kontekstu, i time je za slavonski deo starčevačke kulture dobijena uporediva građa. Nalazište pokriva zapadni domet kompleksa.',
+  descEn: 'The best-investigated Starčevo settlement in Croatia, excavated systematically for two decades, with documented pit-houses, work areas and an enclosure ditch. The plastic art has also been published, in context, and thus comparable material has been obtained for the Slavonian part of the Starčevo culture. The site covers the western reach of the complex.',
   src: [
     'Minichreiter, K. 2007. Slavonski Brod, Galovo — deset godina arheoloških istraživanja. Zagreb: Institut za arheologiju',
     'Minichreiter, K. 1992. Starčevačka kultura u sjevernoj Hrvatskoj. Zagreb'
@@ -411,6 +426,7 @@ window.VINCA.sites.push(
   museum: ['Arheološki muzej na Makedonija, Skopje', 'UCLA, studijska zbirka'],
   nfig: 70,
   desc: 'Tipsko nalazište Anzabegovo–Vršnik grupe, ranog neolita Makedonije, i jedno od najranije datovanih neolitskih naselja na Balkanu. Grupa je u ovom katalogu vođena u okviru starčevačkog kompleksa jer sa njim deli osnovni repertoar, ali se od njega razlikuje slikanom keramikom bliskom tesalskoj. Plastika je brojnija nego u severnom Starčevu i stilski bliža egejskoj.',
+  descEn: 'Type site of the Anzabegovo–Vršnik group, the Early Neolithic of Macedonia, and one of the earliest-dated Neolithic settlements in the Balkans. The group is treated in this catalogue within the Starčevo complex because it shares the basic repertoire, but it differs in painted pottery close to the Thessalian. The plastic art is more numerous than in northern Starčevo and stylistically closer to the Aegean.',
   src: [
     'Gimbutas, M. (ur.) 1976. Neolithic Macedonia as Reflected by Excavation at Anza. Los Angeles: UCLA',
     'Garašanin, M. 1979. Centralnobalkanska zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo',
@@ -434,6 +450,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Abri iznad Vernjikice — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Abri iznad Vernjikice — Zlot, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 29'
   ]
@@ -455,6 +472,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Abri iznad Zlotske, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Abri iznad Zlotske, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B28'
   ]
@@ -476,6 +494,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Adžijsko 1 — Donje Zuniće, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Adžijsko 1 — Donje Zuniće, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. K14'
   ]
@@ -497,6 +516,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Adžijsko 2 — Donje Zuniće, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Adžijsko 2 — Donje Zuniće, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. K15'
   ]
@@ -518,6 +538,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Arija Babi 2-Košobrdo — Boljetin, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Arija Babi 2-Košobrdo — Boljetin, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. M13'
   ]
@@ -539,6 +560,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Duvanište, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Asfaltna baza). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Duvanište iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Duvanište, known from the topographic register and archaeological materials (toponym/locality: Asfaltna baza). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Duvanište from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 116'
   ]
@@ -560,6 +582,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Banjevac — Turska karaula – Busija, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Banjevac — Turska karaula – Busija, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 2'
   ]
@@ -581,6 +604,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Jelenča, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Brest). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Jelenča iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Jelenča, known from the topographic register and archaeological materials (toponym/locality: Brest). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Jelenča from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 155'
   ]
@@ -602,6 +626,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Buban/Bubanj, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Buban/Bubanj, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 8'
   ]
@@ -623,6 +648,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Bubanj — Novo Selo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Bubanj — Novo Selo, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117365, preuzeto 2026-08-21'
   ]
@@ -644,6 +670,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Bukovče, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Bukovačka česma). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Bukovče iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Bukovče, known from the topographic register and archaeological materials (toponym/locality: Bukovačka česma). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Bukovče from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -665,6 +692,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Žujince, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Bunjište). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Žujince iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Žujince, known from the topographic register and archaeological materials (toponym/locality: Bunjište). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Žujince from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 5'
   ]
@@ -686,6 +714,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Caričin grad — Štulac, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique in the country, village not located), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Caričin grad — Štulac, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique in the country, village not located), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 89'
   ]
@@ -707,6 +736,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Cerova faca — Brestovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Cerova faca — Brestovac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B20'
   ]
@@ -728,6 +758,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Batalage, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Colova livada). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Batalage iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Batalage, known from the topographic register and archaeological materials (toponym/locality: Colova livada). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Batalage from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 16'
   ]
@@ -749,6 +780,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Noćaj, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Crkvina). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Noćaj iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Noćaj, known from the topographic register and archaeological materials (toponym/locality: Crkvina). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Noćaj from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 243'
   ]
@@ -770,6 +802,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Provo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Crkvina). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Provo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Provo, known from the topographic register and archaeological materials (toponym/locality: Crkvina). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Provo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 277'
   ]
@@ -791,6 +824,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Svetozarevo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Damjanov kladenac). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Svetozarevo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Svetozarevo, known from the topographic register and archaeological materials (toponym/locality: Damjanov kladenac). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Svetozarevo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -812,6 +846,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Đurđevo — Bela Bara, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique within the municipality), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Đurđevo — Bela Bara, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique within the municipality), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -833,6 +868,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Dobanovci, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique within the municipality), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Dobanovci, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique within the municipality), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -854,6 +890,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Dobanovci — Ciglana, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique within the municipality), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Dobanovci — Ciglana, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique within the municipality), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -875,6 +912,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Donja Branjevina — Deronje, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Donja Branjevina — Deronje, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117291, preuzeto 2026-08-21'
   ]
@@ -896,6 +934,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Donja Stopanja-R. Krcijević — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Donja Stopanja-R. Krcijević — Zlot, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B38'
   ]
@@ -917,6 +956,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Dubrava — Brestovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Dubrava — Brestovac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B18'
   ]
@@ -938,6 +978,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Fabrika superfosfata — Prahovo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Fabrika superfosfata — Prahovo, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. N16'
   ]
@@ -959,6 +1000,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Prahovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Ideće). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Prahovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Prahovo, known from the topographic register and archaeological materials (toponym/locality: Ideće). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Prahovo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 57'
   ]
@@ -980,6 +1022,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Igralište, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Igralište, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 13'
   ]
@@ -1001,6 +1044,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Imanje R. Krcijević — Donja Stopanja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Imanje R. Krcijević — Donja Stopanja, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 28'
   ]
@@ -1022,6 +1066,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Izvor Nestorovog potoka — Smolnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Izvor Nestorovog potoka — Smolnica, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B37'
   ]
@@ -1043,6 +1088,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Šabac, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Jela – Benska bara412). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Šabac iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Šabac, known from the topographic register and archaeological materials (toponym/locality: Jela – Benska bara412). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Šabac from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 360'
   ]
@@ -1064,6 +1110,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Kladovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Jerman). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Kladovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Kladovo, known from the topographic register and archaeological materials (toponym/locality: Jerman). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Kladovo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 20'
   ]
@@ -1085,6 +1132,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Kadijski Krst — Knjaževac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Kadijski Krst — Knjaževac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. K10'
   ]
@@ -1106,6 +1154,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Šabac, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Kanal - Kasarske livade). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Šabac iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Šabac, known from the topographic register and archaeological materials (toponym/locality: Kanal - Kasarske livade). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Šabac from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 362'
   ]
@@ -1127,6 +1176,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Kobila-Imanje I. Ursulovića — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Kobila-Imanje I. Ursulovića — Zlot, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B32'
   ]
@@ -1148,6 +1198,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Koševo–Krušar, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Koševo–Krušar, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 2'
   ]
@@ -1169,6 +1220,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Kot 1 — Metovnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Kot 1 — Metovnica, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B21'
   ]
@@ -1190,6 +1242,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Kučajna — Bor, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Kučajna — Bor, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B1'
   ]
@@ -1211,6 +1264,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište La Bunar — Šarbanovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site La Bunar — Šarbanovac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B24'
   ]
@@ -1232,6 +1286,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Livade, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Livade, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 6'
   ]
@@ -1253,6 +1308,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Zvečka, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Lug). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Zvečka iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Zvečka, known from the topographic register and archaeological materials (toponym/locality: Lug). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Zvečka from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -1274,6 +1330,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Maričević kod izvora — Kladovo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Maričević kod izvora — Kladovo, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. N27'
   ]
@@ -1295,6 +1352,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Svileuva, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Mićića njiva). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Svileuva iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Svileuva, known from the topographic register and archaeological materials (toponym/locality: Mićića njiva). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Svileuva from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 348'
   ]
@@ -1316,6 +1374,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Mokranjske stene-Kamenolom — Mokranje, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Mokranjske stene-Kamenolom — Mokranje, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. N6'
   ]
@@ -1337,6 +1396,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Muskol — Metovnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Muskol — Metovnica, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B22'
   ]
@@ -1358,6 +1418,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Velesnica, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Obala-donja strana). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Velesnica iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Velesnica, known from the topographic register and archaeological materials (toponym/locality: Obala-donja strana). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Velesnica from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 8'
   ]
@@ -1379,6 +1440,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Obala — Grabovica, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique in the country, village not located), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Obala — Grabovica, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique in the country, village not located), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 11'
   ]
@@ -1400,6 +1462,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Kopanjane, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Ogrački dol). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Kopanjane iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Kopanjane, known from the topographic register and archaeological materials (toponym/locality: Ogrački dol). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Kopanjane from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 9'
   ]
@@ -1421,6 +1484,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Pojate–Pojilo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Pojate–Pojilo, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 5'
   ]
@@ -1442,6 +1506,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Polje–Bujmir / Reka–Ključ, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Polje–Bujmir / Reka–Ključ, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 10'
   ]
@@ -1463,6 +1528,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Popčica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Popčica, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 17'
   ]
@@ -1484,6 +1550,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Prahovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Pored železničke pruge). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Prahovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Prahovo, known from the topographic register and archaeological materials (toponym/locality: Pored železničke pruge). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Prahovo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 58'
   ]
@@ -1505,6 +1572,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Praistorijsko naselje Kučajna — Bor, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Praistorijsko naselje Kučajna — Bor, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117273, preuzeto 2026-08-21'
   ]
@@ -1526,6 +1594,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Punđilov potok — Šarbanovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Punđilov potok — Šarbanovac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B23'
   ]
@@ -1547,6 +1616,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Reka–Groblje / Iznad groblja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Reka–Groblje / Iznad groblja, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 9'
   ]
@@ -1568,6 +1638,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Mesarci, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Sairi). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Mesarci iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Mesarci, known from the topographic register and archaeological materials (toponym/locality: Sairi). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Mesarci from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 224'
   ]
@@ -1589,6 +1660,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Šećerovac — Predvorica, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique near the named village), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Šećerovac — Predvorica, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique near the named village), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 269'
   ]
@@ -1610,6 +1682,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Selačka, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Selačka, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. Z42'
   ]
@@ -1631,6 +1704,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Selište – Bor- sko jezero — Brestovačka banja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Selište – Bor- sko jezero — Brestovačka banja, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 16'
   ]
@@ -1652,6 +1726,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Selište — Šarbanovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Selište — Šarbanovac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 69'
   ]
@@ -1673,6 +1748,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Gradnja, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Semensko drvo). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Gradnja iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Gradnja, known from the topographic register and archaeological materials (toponym/locality: Semensko drvo). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Gradnja from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 3'
   ]
@@ -1694,6 +1770,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Šetaće — Smolnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Šetaće — Smolnica, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 62'
   ]
@@ -1715,6 +1792,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Korbovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Školska gradina). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Korbovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Korbovo, known from the topographic register and archaeological materials (toponym/locality: Školska gradina). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Korbovo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 35'
   ]
@@ -1736,6 +1814,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Živkovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Šljivče). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Živkovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Živkovo, known from the topographic register and archaeological materials (toponym/locality: Šljivče). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Živkovo from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 106'
   ]
@@ -1757,6 +1836,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Dumača, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Šljunkara). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Dumača iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Dumača, known from the topographic register and archaeological materials (toponym/locality: Šljunkara). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Dumača from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -1778,6 +1858,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Sokina mehana — Štitar, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique near the named village), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  descEn: 'Starčevo site Sokina mehana — Štitar, known from registers and published surveys. The coordinate is taken from the gazetteer/register (retrieved:GeoNames:unique near the named village), so the location is approximate. The number of published figurines is not stated.',
   src: [
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 394'
   ]
@@ -1799,6 +1880,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Starčevo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Starčevo, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 116232, preuzeto 2026-08-21'
   ]
@@ -1820,6 +1902,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Hrtkovci, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Starčevo). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Hrtkovci iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Hrtkovci, known from the topographic register and archaeological materials (toponym/locality: Starčevo). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Hrtkovci from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -1841,6 +1924,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Todorčevo – Strna žita — Kragujevac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Todorčevo – Strna žita — Kragujevac, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 114664, preuzeto 2026-08-21'
   ]
@@ -1862,6 +1946,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Crnče, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Tranjina bara). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Crnče iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Crnče, known from the topographic register and archaeological materials (toponym/locality: Tranjina bara). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Crnče from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
@@ -1883,6 +1968,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Velike livade – Bare, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Velike livade – Bare, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 7'
   ]
@@ -1904,6 +1990,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Vernjikica — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Vernjikica — Zlot, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 30'
   ]
@@ -1925,6 +2012,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Više groblja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Više groblja, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 3'
   ]
@@ -1946,6 +2034,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Šetonje, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Vrbovac Nalazišta iz srednjeg). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Šetonje iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Šetonje, known from the topographic register and archaeological materials (toponym/locality: Vrbovac Nalazišta iz srednjeg). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Šetonje from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Стојић, М. и Јацановић, Д. 2008, Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије IV, Београд–Пожаревац, Карта 1, бр. 5'
   ]
@@ -1967,6 +2056,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište kod naselja Tamnič, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Železnička stanica). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Tamnič iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  descEn: 'Starčevo site near the settlement of Tamnič, known from the topographic register and archaeological materials (toponym/locality: Železnička stanica). The plastic art has not been published as a count of pieces, so nfig is left at zero. The coordinate is the centre of settlement Tamnič from the gazetteer, not the position of the site itself — the place name matches uniquely on the map.',
   src: [
     'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 67'
   ]
@@ -1988,6 +2078,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište Zvezdana–Ribnjak, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  descEn: 'Starčevo site Zvezdana–Ribnjak, with a published coordinate in the source. The plastic art was not counted in the source used for entry, so nfig = 0.',
   src: [
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 16'
   ]
@@ -2009,6 +2100,7 @@ window.VINCA.sites.push(
   museum: ['nije objavljeno'],
   nfig: 0,
   desc: 'Starčevačko nalazište na potezu Čaršija u Beljini (Barajevo), upisano u registar nepokretnih kulturnih dobara. Nije isto što i Čaršija Ripanj (v. vin-527). Plastika nije objavljena kao zbirka brojeva. Koordinata je iz registarskog sloja karte.',
+  descEn: 'Starčevo site on the Čaršija toponym in Beljina (Barajevo), entered in the register of immovable cultural property. It is not the same as Čaršija Ripanj (see vin-527). The plastic art has not been published as a count of pieces. The coordinate is from the register map layer.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 108777, preuzeto 2026-08-21'
   ]

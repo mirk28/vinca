@@ -14,25 +14,30 @@
 <body>
 
 <header id="topbar">
-  <button id="drawer-open" class="iconbtn" aria-label="Filteri i pretraga"
+  <button id="drawer-open" class="iconbtn" data-i18n-aria="aria.filters"
+          aria-label="Filteri i pretraga"
           aria-controls="sidebar" aria-expanded="false">
     <span aria-hidden="true">☰</span>
   </button>
   <div class="brand">
     <span class="brand-mark">◈</span>
     <div>
-      <h1>Vinča — koreni evropske civilizacije</h1>
-      <p>Neolitska nalazišta Balkana — <em data-lat>Vinča · Starčevo · Lepenski Vir · Butmir · Hamangia · Cucuteni · Karanovo</em></p>
+      <h1 data-i18n="brand.title">Vinča — koreni evropske civilizacije</h1>
+      <p>Neolitska nalazišta Balkana — <em data-lat>Vinča · Starčevo · Lepenski Vir · Butmir · Hamangia · Cucuteni · Karanovo · Vučedol</em></p>
     </div>
   </div>
   <div class="topright">
     <div class="viewswitch" role="tablist">
-      <button id="tab-map" class="active" role="tab">Karta</button>
-      <button id="tab-gallery" role="tab">Galerija</button>
-      <button id="tab-table" role="tab">Tabele</button>
-      <button id="tab-about" role="tab">Metodologija</button>
+      <button id="tab-map" class="active" role="tab" data-i18n="tab.map">Karta</button>
+      <button id="tab-gallery" role="tab" data-i18n="tab.gallery">Galerija</button>
+      <button id="tab-table" role="tab" data-i18n="tab.table">Tabele</button>
+      <button id="tab-about" role="tab" data-i18n="tab.about">Metodologija</button>
     </div>
-    <div id="pismo" class="viewswitch scriptswitch" data-lat role="group" aria-label="Pismo">
+    <div id="jezik" class="viewswitch scriptswitch langswitch" data-lat role="group" data-i18n-aria="lang.aria" aria-label="Jezik">
+      <button type="button" data-lang="sr" class="active" title="Srpski">SR</button>
+      <button type="button" data-lang="en" lang="en" title="English">EN</button>
+    </div>
+    <div id="pismo" class="viewswitch scriptswitch" data-lat role="group" data-i18n-aria="script.aria" aria-label="Pismo">
       <button type="button" data-pismo="cyr" lang="sr-Cyrl" title="Ћирилица">Ћир</button>
       <button type="button" data-pismo="lat" lang="sr-Latn" title="Latinica">Lat</button>
     </div>
@@ -41,43 +46,44 @@
 
 <div id="layout">
 
-  <aside id="sidebar" aria-label="Filteri i pretraga">
+  <aside id="sidebar" data-i18n-aria="aria.filters" aria-label="Filteri i pretraga">
     <div class="drawer-head">
-      <span class="fieldlabel">Filteri</span>
-      <button id="drawer-close" class="iconbtn" aria-label="Zatvori filtere">
+      <span class="fieldlabel" data-i18n="filter.heading">Filteri</span>
+      <button id="drawer-close" class="iconbtn" data-i18n-aria="aria.close_filters" aria-label="Zatvori filtere">
         <span aria-hidden="true">×</span>
       </button>
     </div>
 
     <div class="panel">
-      <label class="fieldlabel" for="q">Pretraga</label>
-      <input id="q" type="search" placeholder="nalazište, predmet, muzej, literatura…" autocomplete="off">
+      <label class="fieldlabel" for="q" data-i18n="filter.search">Pretraga</label>
+      <input id="q" type="search" data-i18n-placeholder="filter.search_ph"
+             placeholder="nalazište, predmet, muzej, literatura…" autocomplete="off">
       <div id="resultcount" class="resultcount"></div>
     </div>
 
     <div class="panel">
       <div class="panel-head">
-        <span class="fieldlabel">Kultura</span>
-        <button class="mini" data-all="culture">sve</button>
+        <span class="fieldlabel" data-i18n="filter.culture">Kultura</span>
+        <button class="mini" data-all="culture" data-i18n="filter.all">sve</button>
       </div>
       <div id="f-culture" class="chips"></div>
     </div>
 
     <div class="panel">
       <div class="panel-head">
-        <span class="fieldlabel">Savremene države</span>
-        <button class="mini" data-all="country">sve</button>
+        <span class="fieldlabel" data-i18n="filter.countries">Savremene države</span>
+        <button class="mini" data-all="country" data-i18n="filter.all">sve</button>
       </div>
       <div id="f-country" class="chips scrollbox"></div>
     </div>
 
     <div class="panel">
-      <span class="fieldlabel">Hronologija (godine p.n.e.)</span>
+      <span class="fieldlabel" data-i18n="filter.chrono">Hronologija (godine p.n.e.)</span>
       <div class="rangebox">
         <div class="dualrange" id="dualrange">
           <div class="dualrange-rail" aria-hidden="true"><i id="rangespan-bar"></i></div>
-          <input id="r-from" type="range" step="50" aria-label="Od (p.n.e.)">
-          <input id="r-to" type="range" step="50" aria-label="Do (p.n.e.)">
+          <input id="r-from" type="range" step="50" data-i18n-aria="aria.range_from" aria-label="Od (p.n.e.)">
+          <input id="r-to" type="range" step="50" data-i18n-aria="aria.range_to" aria-label="Do (p.n.e.)">
         </div>
         <div class="dualrange-ends" aria-hidden="true">
           <span id="range-bound-from"></span>
@@ -85,56 +91,56 @@
         </div>
         <div id="rangeout" class="rangeout"></div>
       </div>
-      <p class="panel-note">Nalazište ulazi u izbor ako se njegovo trajanje makar delimično poklapa sa izabranim opsegom. Granice klizača prate ostale filtere.</p>
+      <p class="panel-note" data-i18n="filter.chrono_note">Nalazište ulazi u izbor ako se njegovo trajanje makar delimično poklapa sa izabranim opsegom. Granice klizača prate ostale filtere.</p>
     </div>
 
     <div class="panel">
       <div class="panel-head">
-        <span class="fieldlabel">Tip predmeta</span>
-        <button class="mini" data-all="findtype">sve</button>
+        <span class="fieldlabel" data-i18n="filter.findtype">Tip predmeta</span>
+        <button class="mini" data-all="findtype" data-i18n="filter.all">sve</button>
       </div>
       <div id="f-findtype" class="chips"></div>
       <label class="switchrow">
         <input id="only-img" type="checkbox">
-        <span>samo nalazišta sa slikom</span>
+        <span data-i18n="filter.only_img">samo nalazišta sa slikom</span>
       </label>
     </div>
 
     <div class="panel">
       <div class="panel-head">
-        <span class="fieldlabel">Tip nalazišta</span>
-        <button class="mini" data-all="sitetype">sve</button>
+        <span class="fieldlabel" data-i18n="filter.sitetype">Tip nalazišta</span>
+        <button class="mini" data-all="sitetype" data-i18n="filter.all">sve</button>
       </div>
       <div id="f-sitetype" class="chips"></div>
     </div>
 
     <div class="panel">
       <div class="panel-head">
-        <span class="fieldlabel">Muzej i zbirka</span>
-        <button class="mini" data-all="museum">sve</button>
+        <span class="fieldlabel" data-i18n="filter.museum">Muzej i zbirka</span>
+        <button class="mini" data-all="museum" data-i18n="filter.all">sve</button>
       </div>
       <div id="f-museum" class="chips scrollbox"></div>
     </div>
 
     <div class="panel">
-      <span class="fieldlabel">Podloga</span>
+      <span class="fieldlabel" data-i18n="filter.basemap">Podloga</span>
       <select id="basemap">
-        <option value="carto">Tamna (CartoDB)</option>
-        <option value="osm">OpenStreetMap</option>
-        <option value="topo">Topografska (OpenTopoMap)</option>
-        <option value="light">Svetla (CartoDB Positron)</option>
+        <option value="carto" data-i18n="basemap.carto">Tamna (CartoDB)</option>
+        <option value="osm" data-i18n="basemap.osm">OpenStreetMap</option>
+        <option value="topo" data-i18n="basemap.topo">Topografska (OpenTopoMap)</option>
+        <option value="light" data-i18n="basemap.light">Svetla (CartoDB Positron)</option>
       </select>
     </div>
 
     <div class="panel export">
-      <span class="fieldlabel">Izvoz filtriranog skupa</span>
+      <span class="fieldlabel" data-i18n="filter.export">Izvoz filtriranog skupa</span>
       <div class="btnrow" data-lat>
         <button id="exp-csv">CSV</button>
         <button id="exp-json">JSON</button>
         <button id="exp-geojson">GeoJSON</button>
       </div>
     </div>
-    <button id="drawer-apply" type="button">Prikaži rezultate</button>
+    <button id="drawer-apply" type="button" data-i18n="filter.apply">Prikaži rezultate</button>
   </aside>
   <div id="scrim" hidden></div>
 
@@ -167,14 +173,14 @@
   </main>
 
   <aside id="detail" aria-live="polite">
-    <button id="detail-close" aria-label="Zatvori">×</button>
+    <button id="detail-close" data-i18n-aria="aria.close" aria-label="Zatvori">×</button>
     <div id="detail-body"></div>
   </aside>
 
 </div>
 
 <div id="lightbox" hidden>
-  <button id="lightbox-close" aria-label="Zatvori sliku">×</button>
+  <button id="lightbox-close" data-i18n-aria="aria.close_image" aria-label="Zatvori sliku">×</button>
   <figure>
     <img id="lightbox-img" alt="">
     <figcaption id="lightbox-cap"></figcaption>
@@ -184,6 +190,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/data-vinca-srbija.js"></script>
 <script src="js/data-vinca-srbija-podunavlje.js"></script>
 <script src="js/data-vinca-srbija-pomoravlje.js"></script>
@@ -198,6 +205,7 @@
 <script src="js/data-hamangia.js"></script>
 <script src="js/data-cucuteni.js"></script>
 <script src="js/data-karanovo.js"></script>
+<script src="js/data-vucedol.js"></script>
 <script src="js/data-zbirke.js"></script>
 <script src="js/data-images.js"></script>
 <script src="js/app.js"></script>

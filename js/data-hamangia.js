@@ -22,6 +22,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Național de Istorie a României, Bucureşti', 'Muzeul de Istorie Națională și Arheologie Constanța'],
   nfig: 30,
   desc: 'Nekropola sa oko četiri stotine grobova, iz koje potiče najpoznatiji pojedinačni predmet evropskog neolita: par figurina poznat kao „Mislilac" i „Sedeća žena", nađen zajedno u jednom grobu 1956. godine. Mislilac sedi na niskom stolčiću sa laktovima na kolenima i licem u rukama; žena sedi na zemlji sa rukom na kolenu. Par je jedini nalaz te vrste u celom neolitskom Balkanu i postao je vizuelni simbol epohe — u Rumuniji je bio i na novčanici od dvesta leja. Za razliku od vinčanske plastike, hamangijska je grobni inventar, statična, bez ornamenta i sa telom svedenim na geometrijske mase.',
+  descEn: 'A necropolis with about four hundred graves, from which comes the best-known single object of the European Neolithic: a pair of figurines known as "The Thinker" and "The Sitting Woman," found together in one grave in 1956. The Thinker sits on a low stool with elbows on the knees and face in the hands; the woman sits on the ground with a hand on the knee. The pair is the only find of its kind in the entire Neolithic Balkans and became a visual symbol of the epoch — in Romania it also appeared on the two-hundred-leu banknote. Unlike Vinča plastic art, Hamangia plastic art is grave inventory, static, without ornament, and with the body reduced to geometric masses.',
   finds: [
     {
       fid: 'ham-001-a', title: '„Mislilac" i „Sedeća žena" iz Černavode', type: 'antropomorfna',
@@ -80,6 +81,7 @@ window.VINCA.sites.push(
   museum: ['Institutul de Cercetări Eco-Muzeale, Tulcea'],
   nfig: 25,
   desc: 'Tipsko nalazište po kome kultura nosi ime, na obali dobrudžanskih laguna. Naselje je definisalo osnovnu periodizaciju kulture na četiri faze i dalo prve serije keramike sa urezanim i utisnutim ornamentom, koja je i osnovni argument za anadolsko-egejsko poreklo Hamangije, a ne za balkansko.',
+  descEn: 'Type site after which the culture is named, on the shore of the Dobruja lagoons. The settlement defined the basic periodisation of the culture into four phases and yielded the first series of pottery with incised and impressed ornament, which is also the main argument for an Anatolian–Aegean origin of Hamangia, rather than a Balkan one.',
   src: [
     'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
     'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
@@ -102,6 +104,7 @@ window.VINCA.sites.push(
   museum: ['Institutul de Cercetări Eco-Muzeale, Tulcea', 'Muzeul Național de Istorie a României, Bucureşti'],
   nfig: 20,
   desc: 'Naselje rane faze kulture, u istom lagunskom pojasu kao tipsko nalazište, sa plastikom koja pokazuje početni oblik hamangijskog tipa: stojeća figura sa rukama svedenim na kratke izraštaje i sa glavom bez izrađenih crta lica. Poređenje sa poznim primercima iz Černavode pokazuje da je sedeća figura razvijeni, a ne izvorni oblik.',
+  descEn: 'Settlement of the early phase of the culture, in the same lagoon belt as the type site, with plastic art that shows the initial form of the Hamangia type: a standing figure with arms reduced to short projections and a head without worked facial features. Comparison with late specimens from Cernavodă shows that the seated figure is a developed, not an original, form.',
   src: [
     'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
     'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
@@ -124,6 +127,7 @@ window.VINCA.sites.push(
   museum: ['Regionalen istoričeski muzej Dobrič', 'Arheologičeski muzej Varna', 'NAIM, Sofija'],
   nfig: 150,
   desc: 'Najveće i najbolje istraženo hamangijsko nalazište, sa naseljem na ostrvu u jezeru i sa nekropolom od preko hiljadu dvesta grobova — najvećom praistorijskom nekropolom Evrope. Todorova je ovde istražila neprekinut niz od rane Hamangije do eneolitskih kultura, pa je Durankulak hronološki i tipološki repar za celu istočnu obalu. Za katalog je najvažnije to što je plastika nalažena u grobovima sa poznatim polom i uzrastom pokojnika, pa je jedino ovde moguće pitanje o vezi figurine i pokojnika postaviti statistički, a ne nagađanjem.',
+  descEn: 'The largest and best-investigated Hamangia site, with a settlement on an island in the lake and a necropolis of over one thousand two hundred graves — the largest prehistoric necropolis in Europe. Todorova investigated here an unbroken sequence from early Hamangia to Eneolithic cultures, so Durankulak is a chronological and typological benchmark for the entire eastern coast. For the catalogue the most important point is that plastic art was found in graves with known sex and age of the deceased, so only here can the question of the relationship between figurine and deceased be posed statistically, not by conjecture.',
   finds: [
     {
       fid: 'ham-004-a', title: 'Nekropola u Durankulaku', type: 'antropomorfna',
@@ -189,6 +193,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul Cetatea Histria', 'Muzeul de Istorie Națională și Arheologie Constanța'],
   nfig: 10,
   desc: 'Neolitsko nalazište u neposrednoj blizini antičke Histrije, poznato pretežno iz manjih iskopavanja vođenih uz rad na grčkom gradu. Zbirka je mala, a položaj se navodi opisno, pa je koordinata pretpostavljena. U bazi je zato što pokazuje da je hamangijska naseljenost lagunskog pojasa bila gusta, a ne svedena na tri poznata nalazišta.',
+  descEn: 'Neolithic site in the immediate vicinity of ancient Histria, known mainly from smaller excavations conducted alongside work on the Greek city. The assemblage is small, and the position is given descriptively, so the coordinate is assumed. It is in the database because it shows that Hamangia settlement of the lagoon belt was dense, not limited to three known sites.',
   finds: [
     {
       fid: 'ham-005-a', title: 'Hamangijski predmeti u muzeju Histrije', type: 'antropomorfna',
@@ -221,6 +226,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul de Istorie Națională și Arheologie Constanța'],
   nfig: 20,
   desc: 'Nekropola pozne faze kulture, sa figurinama u grobovima, u središnjoj Dobrudži gde je Hamangija najgušće naseljena. Nalazište je jedno od retkih iskopanih posle Bercijuove generacije, pa je dokumentacija bolja i podaci o kontekstu upotrebljivi za poređenje sa Durankulakom.',
+  descEn: 'Necropolis of the late phase of the culture, with figurines in the graves, in central Dobruja where Hamangia is most densely settled. The site is one of the few excavated after Berciu\'s generation, so the documentation is better and contextual data are usable for comparison with Durankulak.',
   src: [
     'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța',
     'Haşotti, P. 1988. Consideraţii asupra culturii Hamangia. Pontica 21–22'
@@ -243,6 +249,7 @@ window.VINCA.sites.push(
   museum: ['Muzeul de Istorie Națională și Arheologie Constanța'],
   nfig: 15,
   desc: 'Rano-hamangijsko naselje na obali slanog jezera, sa keramikom koja je jedan od glavnih argumenata za vezu Hamangije sa anadolskim krugom. Plastike je malo i pripada najstarijem tipu — stojeća figura bez izrađenog lica. Deo nalazišta je odnela erozija obale.',
+  descEn: 'Early Hamangia settlement on the shore of a salt lake, with pottery that is one of the main arguments for the link between Hamangia and the Anatolian circle. There is little plastic art and it belongs to the oldest type — a standing figure without a worked face. Part of the site has been lost to shoreline erosion.',
   src: [
     'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
     'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
