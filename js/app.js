@@ -79,10 +79,12 @@
     lista.forEach(function (f) {
       var lic = licenseOf(f);
       var lokalna = f.img && f.img.indexOf('img/') === 0 ? f.img : '';
+      var druga = (!lokalna && f.img) ? f.img : '';
       f._free = !!lic.free;
       f._lic = lic;
-      f._puna = lokalna || (lic.free ? (f.img || (f.commons ? commonsThumb(f.commons, 1200) : '')) : '');
-      f._mala = lokalna || (lic.free ? (f.img || (f.commons ? commonsThumb(f.commons, 480) : '')) : '');
+      f._puna = lokalna || (lic.free ? (druga || (f.commons ? commonsThumb(f.commons, 1200) : '')) : '');
+      f._mala = lokalna || (lic.free ? (druga || (f.commons ? commonsThumb(f.commons, 480) : '')) : '');
+      f._preview = lokalna || (lic.free ? (druga || (f.commons ? commonsThumb(f.commons, 200) : '')) : '') || f._mala;
       f._izvor = f.srcUrl || (f.commons ? commonsPage(f.commons) : '');
       f._site = s;
     });
@@ -663,6 +665,11 @@
     $('#drawer-apply').innerHTML = t('filter.apply_n', { n: state.filtered.length });
     renderTable();
     renderGallery();
+    if (window.VINCA_STATS) {
+      try { window.VINCA_STATS.render(state.filtered); } catch (err) {
+        console.warn('VINCA_STATS.render', err);
+      }
+    }
     } finally {
       window.__VINCA_MUTE_PISMO = false;
       if (window.VINCA_PISMO && window.VINCA_PISMO.tekuće() === 'cyr' &&
@@ -704,10 +711,13 @@
       var ft = META.findtypes[f.type] || { label: f.type, icon: '·' };
       var tip = ftLabel(f.type);
       var mere = [f.material, f.h ? f.h + ' cm' : ''].filter(Boolean).join(' · ');
+      var thumb = f._preview || f._mala;
       return '<div class="gal-card" data-fid="' + esc(f.fid) + '" data-site="' + esc(f._site.id) + '">' +
-        (f._mala
-          ? '<img src="' + esc(f._mala) + '" alt="' + esc(f.title) + '" loading="lazy">'
-          : '<div class="noimg"><span>' + ft.icon + '</span><span>' + t('gal.noimg') + '</span></div>') +
+        (thumb
+          ? '<img src="' + esc(thumb) + '" alt="' + esc(f.title) + '" loading="lazy">'
+          : '<div class="noimg" style="background:' + cu.color + '18;color:' + cu.color + '">' +
+              '<span class="noimg-icon" aria-hidden="true">' + ft.icon + '</span>' +
+              '<span class="noimg-label">' + t('gal.noimg') + '</span></div>') +
         '<div class="gal-body">' +
           '<h3 data-lat>' + esc(f.title) + '</h3>' +
           '<div class="site" data-lat>' + esc(f._site.name) + '</div>' +
@@ -718,7 +728,8 @@
           '<span class="gal-tag" style="background:' + cu.color + '22;color:' + cu.color + '">' + esc(cu.short) + '</span>' +
           '<div class="lic">' + (f._free
             ? t('gal.photo') + '<span data-lat>' + esc(f.credit) + '</span> · <span data-lat>' + esc(f.license) + '</span>'
-            : t('gal.protected')) + '</div>' +
+            : t('gal.protected')) +
+            (f._izvor ? '<br><span class="gal-src">' + t('gal.open_source') + '</span>' : '') + '</div>' +
         '</div></div>';
     }).join('') + '</div>';
 
@@ -727,8 +738,11 @@
       k.addEventListener('click', function () {
         var f = nadjiPredmet(k.dataset.site, k.dataset.fid);
         if (!f) return;
-        if (f._puna) otvoriSliku(f);
-        else openDetail(f._site);
+        if (f._izvor) {
+          window.open(f._izvor, '_blank', 'noopener,noreferrer');
+          return;
+        }
+        openDetail(f._site);
       });
     });
   }
@@ -1081,7 +1095,8 @@
 
   var tabs = {
     '#tab-map': '#view-map', '#tab-gallery': '#view-gallery',
-    '#tab-table': '#view-table', '#tab-about': '#view-about'
+    '#tab-table': '#view-table', '#tab-stats': '#view-stats',
+    '#tab-about': '#view-about'
   };
   Object.keys(tabs).forEach(function (t) {
     $(t).addEventListener('click', function () {
@@ -1090,6 +1105,14 @@
         $(tabs[x]).classList.toggle('active', x === t);
       });
       if (t === '#tab-map') setTimeout(function () { map.invalidateSize(); }, 30);
+      if (t === '#tab-stats' && window.VINCA_STATS) {
+        try { window.VINCA_STATS.render(state.filtered, true); } catch (err) {
+          console.warn('VINCA_STATS', err);
+        }
+        setTimeout(function () {
+          try { window.VINCA_STATS.resize(); } catch (err) { /* ignore */ }
+        }, 40);
+      }
       if (uzak.matches) zatvoriFioku();
     });
   });

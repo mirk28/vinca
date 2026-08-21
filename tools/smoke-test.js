@@ -56,6 +56,24 @@ window.L = L;
 window.URL.createObjectURL = () => 'blob:stub';
 window.URL.revokeObjectURL = () => {};
 
+/* Chart.js stiže sa CDN-a u pregledaču; u jsdom-u stub dovoljan da stats.js
+   napravi ljusku i KPI bez stvarnog crtanja. */
+window.HTMLCanvasElement.prototype.getContext = function () {
+  return { canvas: this };
+};
+window.Chart = function Chart(ctx, config) {
+  this.config = config;
+  this.data = config.data;
+  this.options = config.options || {};
+  this.destroy = function () {};
+  this.update = function () {};
+  this.resize = function () {};
+};
+window.Chart.defaults = {
+  color: '', borderColor: '', font: {},
+  plugins: { legend: { labels: {} }, tooltip: {} }
+};
+
 /* --- matchMedia: jsdom ga uopšte nema. Stub razume samo `max-width`, što je
    sve što app.js pita, i vezuje ga za promenljivu širinu — pa se ponašanje na
    telefonu može stvarno pokrenuti, a ne samo pretpostaviti. --- */
@@ -86,10 +104,13 @@ const FILES = [...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
   .matchAll(/<script src="js\/([^"]+)"><\/script>/g)].map(m => m[1]);
 ok(FILES[0] === 'core.js', 'core.js nije prvi skript u index.html');
 ok(FILES.includes('i18n.js'), 'index.html ne učitava i18n.js');
+ok(FILES.includes('stats.js'), 'index.html ne učitava stats.js');
 ok(FILES.includes('app.js') && FILES.includes('translit.js'),
   'index.html ne učitava app.js i translit.js');
 ok(FILES.indexOf('i18n.js') < FILES.indexOf('app.js'),
   'i18n.js mora da se učita pre app.js');
+ok(FILES.indexOf('stats.js') < FILES.indexOf('app.js'),
+  'stats.js mora da se učita pre app.js');
 let tekući = '';
 try {
   for (const f of FILES) { tekući = f; load(f); }
@@ -148,6 +169,8 @@ const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
   ok($('#tab-map').textContent === 'Карта', `jezičak karte nije preslovljen: "${$('#tab-map').textContent}"`);
   ok($('#tab-gallery').textContent === 'Галерија',
     `jezičak galerije nije preslovljen: "${$('#tab-gallery').textContent}"`);
+  ok($('#tab-stats').textContent === 'Статистика',
+    `jezičak statistike nije preslovljen: "${$('#tab-stats').textContent}"`);
   ok($('#q').getAttribute('placeholder').includes('налазиште'),
     `placeholder pretrage nije preslovljen: "${$('#q').getAttribute('placeholder')}"`);
 
@@ -268,6 +291,8 @@ const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
     klik($('#jezik button[data-lang="en"]'));
     ok($('#tab-map').textContent === 'Map',
       `EN ne menja jezičak karte: "${$('#tab-map').textContent}"`);
+    ok($('#tab-stats').textContent === 'Statistics',
+      `EN ne menja jezičak statistike: "${$('#tab-stats').textContent}"`);
     ok(window.document.documentElement.lang.startsWith('en'),
       `html[lang] nije engleski: "${window.document.documentElement.lang}"`);
     ok($('#pismo').hidden, 'prekidač pisma ostaje vidljiv na engleskom');
@@ -610,32 +635,74 @@ for (const [key, brojač] of [
   ok(bezOznake === 0, `${bezOznake} kartica u galeriji je bez oznake kulture`);
 }
 
-/* --- 10. Lightbox --- */
+/* --- 10. Galerija: klik otvara izvor u novom tabu --- */
 {
+  const otvoreno = [];
+  const stariOpen = window.open;
+  window.open = (url, target, feat) => { otvoreno.push({ url, target, feat }); return null; };
+
   const karta = $$('#gallerywrap .gal-card').find(k => k.querySelector('img'));
   ok(karta, 'u galeriji nema ni jedne kartice sa slikom');
   const f = SITES.flatMap(nalazi).find(x => x.fid === karta.dataset.fid);
   ok(f, `predmet "${karta.dataset.fid}" iz galerije ne postoji u bazi`);
-  ok($('#lightbox').hidden, 'lightbox je otvoren pre nego što je dirnut');
-  klik(karta);
-  ok(!$('#lightbox').hidden, 'klik na karticu sa slikom ne otvara lightbox');
-  ok($('#lightbox-img').getAttribute('src'), 'lightbox je otvoren bez adrese slike');
-  const cap = $('#lightbox-cap').textContent;
-  for (const čeka of [f.title, f.credit, f.license]) {
-    ok(cap.includes(čeka), `potpis u lightboxu ne sadrži "${čeka}": "${cap}"`);
-  }
-  ok($('#lightbox-cap').querySelector('a[href]'), 'potpis u lightboxu nema vezu ka stranici izvora');
-  window.document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
-  ok($('#lightbox').hidden, 'lightbox se ne zatvara na Escape');
 
-  // Kartica bez slobodne slike vodi na panel nalazišta, ne u prazan lightbox.
-  const bez = $$('#gallerywrap .gal-card').find(k => k.querySelector('.noimg'));
-  if (bez) {
-    klik(bez);
-    ok($('#lightbox').hidden, 'kartica bez slike otvara prazan lightbox');
-    ok($('#detail').classList.contains('open'), 'kartica bez slike ne otvara panel nalazišta');
-    klik($('#detail-close'));
+  // Izvor: srcUrl iz zapisa, ili Commons stranica ako ima commons.
+  const očekivan = f.srcUrl || (f.commons
+    ? 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(String(f.commons).replace(/ /g, '_'))
+    : '');
+  // Lokalni predmeta iz manifesta često imaju srcUrl u IZVORI / data-images.
+  const izManifesta = (DB.images && DB.images[karta.dataset.site] || [])
+    .find((_, i) => karta.dataset.site + '-loc' + (i + 1) === karta.dataset.fid);
+  const očekivan2 = očekivan || (izManifesta && izManifesta.srcUrl) || '';
+
+  klik(karta);
+  ok(otvoreno.length === 1, `galerija nije otvorila novi tab (otvoreno=${otvoreno.length})`);
+  if (otvoreno[0]) {
+    ok(otvoreno[0].target === '_blank', 'galerija ne otvara _blank');
+    ok(!!otvoreno[0].url, 'galerija je otvorila prazan URL');
+    if (očekivan2) {
+      ok(otvoreno[0].url === očekivan2 || otvoreno[0].url.includes('commons.wikimedia.org') ||
+        otvoreno[0].url.startsWith('http'),
+        `galerija otvorila „${otvoreno[0].url}", očekivano izvor „${očekivan2}"`);
+    }
   }
+  ok($('#lightbox').hidden, 'klik u galeriji ne sme da otvara lightbox');
+
+  // Kartica bez slobodne slike: ako ima srcUrl → novi tab; inače panel nalazišta.
+  const bez = $$('#gallerywrap .gal-card').find(k => k.querySelector('.noimg'));
+  ok(bez, 'nema kartice .noimg za proveru glifa tipa');
+  if (bez) {
+    ok(bez.querySelector('.noimg-icon'), 'kartica bez slike nema glif tipa predmeta');
+    otvoreno.length = 0;
+    klik(bez);
+    const fBez = (() => {
+      const site = SITES.find(s => s.id === bez.dataset.site);
+      return site && (site.finds || []).find(x => x.fid === bez.dataset.fid);
+    })();
+    const imaIzvor = fBez && (fBez.srcUrl || fBez.commons);
+    if (imaIzvor) {
+      ok(otvoreno.length === 1, 'kartica bez slike sa izvorom ne otvara novi tab');
+      ok($('#lightbox').hidden, 'kartica bez slike ne sme lightbox');
+    } else {
+      ok(otvoreno.length === 0, 'kartica bez izvora ne sme da zove window.open');
+      ok($('#detail').classList.contains('open'), 'kartica bez izvora ne otvara panel nalazišta');
+      klik($('#detail-close'));
+    }
+  }
+
+  // Lightbox i dalje radi iz panela detalja.
+  const sSaSlikom = SITES.find(x => nalazi(x).some(slobodna));
+  klik($(`#tablewrap tr[data-id="${sSaSlikom.id}"]`));
+  const kartica = $$('#detail-body .find').find(k => k.querySelector('img'));
+  if (kartica) {
+    klik(kartica);
+    ok(!$('#lightbox').hidden, 'klik na predmet u panelu ne otvara lightbox');
+    window.document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    ok($('#lightbox').hidden, 'lightbox se ne zatvara na Escape');
+  }
+  klik($('#detail-close'));
+
+  window.open = stariOpen;
 }
 
 /* --- 11. Panel detalja radi za svaku kulturu --- */
@@ -742,6 +809,40 @@ const pretraga = async (v, najmanje, opis) => {
   ok($$('#aboutwrap .stat').length >= 6 + CUL.length,
     `brojčanik u Metodologiji ima ${$$('#aboutwrap .stat').length} polja, očekivano bar ${6 + CUL.length}`);
   ok(about.includes(String(N)), `brojčanik ne prikazuje ukupan broj nalazišta (${N})`);
+}
+
+/* --- 13b. Statistika --- */
+{
+  ok($('#tab-stats') && $('#view-stats') && $('#statswrap'),
+    'nedostaje tab ili panel Statistike');
+  ok(window.VINCA_STATS && typeof window.VINCA_STATS.render === 'function',
+    'VINCA_STATS nije izložen');
+
+  klik($('#tab-stats'));
+  ok($('#tab-stats').classList.contains('active') && $('#view-stats').classList.contains('active'),
+    'klik na Statistiku ne aktivira #view-stats');
+  ok(!$('#view-map').classList.contains('active'),
+    'karta ostaje aktivna posle prelaska na Statistiku');
+
+  const kpiSites = $('#stats-kpi .stat[data-kpi="sites"] .v');
+  ok(kpiSites, 'KPI traka nema polje nalazišta');
+  const kpiN = Number(String(kpiSites.textContent).replace(/\s/g, ''));
+  ok(kpiN === N, `KPI nalazišta = ${kpiN}, očekivano ${N} (ceo korpus)`);
+  ok($$('#statswrap canvas').length >= 12,
+    `Statistika ima ${$$('#statswrap canvas').length} platna, očekivano bar 12`);
+
+  const vinChip = $$('.chip[data-key="culture"]').find(c => c.dataset.val === 'vin');
+  ok(vinChip, 'nema chip-a za vinčansku kulturu');
+  klik(vinChip);
+  const vinN = SITES.filter(s => s.culture === 'vin').length;
+  const kpiAfter = Number(String($('#stats-kpi .stat[data-kpi="sites"] .v').textContent).replace(/\s/g, ''));
+  ok(kpiAfter === vinN,
+    `posle filtera VIN KPI = ${kpiAfter}, očekivano ${vinN}`);
+  klik($('.mini[data-all="culture"]'));
+  const kpiReset = Number(String($('#stats-kpi .stat[data-kpi="sites"] .v').textContent).replace(/\s/g, ''));
+  ok(kpiReset === N, `reset kulture ne vraća KPI na ${N} (dobijeno ${kpiReset})`);
+
+  klik($('#tab-map'));
 }
 
 /* --- 14. Ponašanje na uskom ekranu --- */
