@@ -325,18 +325,20 @@ window.VINCA.sites.push(
   phase: 'Vinča B–C',
   from: -5300, to: -4650,
   country: 'Srbija',
-  region: 'Braničevski okrug, Veliko Laole kod Petrovca na Mlavi',
-  lat: 44.3833, lon: 21.5167,
-  conf: 'srednja',
+  region: 'Braničevski okrug, Petrovac na Mlavi, Veliko Laole',
+  lat: 44.311585, lon: 21.401431,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Dušan Šljivar i Dragan Jacanović 1994–2011; Miljana Radivojević i Thilo Rehren, projekat metalurgije, od 2012.',
   museum: ['Narodni muzej u Beogradu', 'Narodni muzej Požarevac'],
   nfig: 55,
-  desc: 'Nalazište sa najstarijim nesumnjivim dokazom topljenja bakarne rude u Evropi — troska i tragovi visoke temperature datovani oko 5000. p.n.e., objavljeni 2010. i time pomereni pola milenijuma pre dotad prihvaćene granice. Za ovaj katalog je važno i po tome što se plastika ovde nalazi u istim kućama kao i metalurški otpad, pa nema osnova za pretpostavku o odvojenim „radnim" i „kultnim" prostorima.',
+  desc: 'Nalazište sa najstarijim nesumnjivim dokazom topljenja bakarne rude u Evropi — troska i tragovi visoke temperature datovani oko 5000. p.n.e., objavljeni 2010. i time pomereni pola milenijuma pre dotad prihvaćene granice. Za ovaj katalog je važno i po tome što se plastika ovde nalazi u istim kućama kao i metalurški otpad, pa nema osnova za pretpostavku o odvojenim „radnim" i „kultnim" prostorima. Koordinata je iz registra nepokretnih kulturnih dobara (zapis 117213) i pokazuje potes Belovode u ataru Velikog Laola; Milanovićev registar naselja daje istu tačku.',
   src: [
     'Radivojević, M. i dr. 2010. On the origins of extractive metallurgy: new evidence from Europe. Journal of Archaeological Science 37',
     'Šljivar, D. i Jacanović, D. 1996. Veliko Laole, Belovode — naselje vinčanske kulture. Starinar 47',
-    'Radivojević, M. i dr. (ur.) 2021. The Rise of Metallurgy in Eurasia. Oxford: Archaeopress'
+    'Radivojević, M. i dr. (ur.) 2021. The Rise of Metallurgy in Eurasia. Oxford: Archaeopress',
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117213',
+    'Milanovic, D. 2019. Insight into the regional distribution and geographic setting of the Vinca and Bubanj-Salcuta-Krivodol settlements in the Central Balkans. Starinar 69, prilog, unos LN 24'
   ]
 },
 

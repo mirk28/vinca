@@ -1237,16 +1237,17 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Ribari',
-  lat: 44.70961, lon: 19.42472,
-  conf: 'niska',
+  region: 'Mačvanski okrug, Mačva, Ribari, Krkovača',
+  lat: 44.70167, lon: 19.40694,
+  conf: 'srednja',
   sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Ribari, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ribari, ne položaj samog nalazišta.',
+  desc: 'Naselje na potesu Krkovača u ataru Ribara. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Krkovača iz gazetira GeoNames, jedini toponim tog imena u zemlji, oko 1,7 km od centra sela; položaj nalazišta unutar potesa nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 174'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 174',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 305'
   ]
 },
 
@@ -1968,16 +1969,17 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Pocerina, Vukošić',
-  lat: 44.65404, lon: 19.71671,
-  conf: 'niska',
+  region: 'Mačvanski okrug, Pocerina, Vukošić, Lipovica',
+  lat: 44.65695, lon: 19.67678,
+  conf: 'srednja',
   sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Vukošić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Vukošić, ne položaj samog nalazišta.',
+  desc: 'Naselje na potesu Lipovica u ataru Vukošića. Topografski prilog iz 2023. položaj ocenjuje kao veoma približno poznat, pa pouzdanost ostaje srednja i uz imenovan toponim. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Lipovica iz gazetira GeoNames, jedini toponim tog imena u okolini sela, oko 3,2 km od centra; položaj nalazišta unutar potesa nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 194'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 194',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 435'
   ]
 },
 
@@ -5019,14 +5021,14 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Posavina, Provo',
-  lat: 44.66957, lon: 19.91043,
+  region: 'Mačvanski okrug, Posavina, Provo, Duboka mala',
+  lat: 44.65111, lon: 19.94639,
   conf: 'niska',
   sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar zaseoka po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Crkvina Duboka mala). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište na potesu Crkvina u zaseoku Duboka mala, u ataru Prova, poznato iz topografskog registra. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar zaseoka Duboka mala iz gazetira (GeoNames 3216990), ne položaj samog nalazišta — zaseok se imenom poklapa jednoznačno, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 266',
     'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 277'
@@ -5469,7 +5471,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Pomijača, poznato iz topografskog registra (potes/lokalitet: Mali Bračinac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Pomijača iz gazetira (GeoNames 3216896), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Pomijača, poznato iz topografskog registra (potes/lokalitet: Mali Bračinac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Pomijača iz gazetira (GeoNames 3216896), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen. Objavljena GPS tačka iz lozničkog toma Arheološke građe Srbije pripada susednom potesu Veliki Bračinac (v. vin-8114) i nije preneta ovamo.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 316'
   ]
@@ -5490,7 +5492,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kik III). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kik III). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen. Registarska koordinata brežuljka Kik vodi se kao poseban zapis (v. vin-803) i pokazuje samo brežuljak, pa nije preneta na ovaj zapis kao da je njegov položaj.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 298'
   ]
