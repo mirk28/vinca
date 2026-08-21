@@ -15,14 +15,14 @@ window.VINCA.sites.push(
   phase: 'Starčevo I–IV (tipsko nalazište)',
   from: -6100, to: -5400,
   country: 'Srbija',
-  region: 'Južnobanatski okrug, Pančevo, leva obala Dunava',
-  lat: 44.8058, lon: 20.6947,
+  region: 'Južnobanatski okrug, grad Pančevo, Starčevo na levoj obali Dunava',
+  lat: 44.8216, lon: 20.6874,
   conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Miodrag Grbić 1928; Vladimir Fewkes, Hetty Goldman i Robert Ehrich 1931–1932 (harvardsko-jugoslovenska ekspedicija)',
   museum: ['Narodni muzej u Beogradu', 'Narodni muzej Pančevo', 'Peabody Museum, Harvard'],
   nfig: 20,
-  desc: 'Tipsko nalazište najstarije neolitske kulture centralnog Balkana, iskopano u jednoj od prvih međunarodnih arheoloških ekspedicija u Srbiji. Naselje se sastojalo od zemunica i plitkih objekata, bez nagomilanog kulturnog sloja kakav ima Vinča — što je i osnovna razlika između dve kulture i u načinu života. Plastike je vrlo malo i ona je stubasta, bez izrađenog lica; mnogo su češći žrtvenici na četiri noge, oblik koji je vinčanska kultura nasledila i zadržala.',
+  desc: 'Tipsko nalazište najstarije neolitske kulture centralnog Balkana, iskopano u jednoj od prvih međunarodnih arheoloških ekspedicija u Srbiji. Naselje se sastojalo od zemunica i plitkih objekata, bez nagomilanog kulturnog sloja kakav ima Vinča — što je i osnovna razlika između dve kulture i u načinu života. Plastike je vrlo malo i ona je stubasta, bez izrađenog lica; mnogo su češći žrtvenici na četiri noge, oblik koji je vinčanska kultura nasledila i zadržala. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor nalazišta na dunavskoj terasi, severno od sela.',
   finds: [
     {
       fid: 'sta-001-a', title: 'Arheološko nalazište Starčevo — Grad', type: 'antropomorfna',
@@ -44,7 +44,8 @@ window.VINCA.sites.push(
   src: [
     'Fewkes, V. J., Goldman, H. i Ehrich, R. W. 1933. Excavations at Starčevo. Bulletin of the American School of Prehistoric Research 9',
     'Arandjelović-Garašanin, D. 1954. Starčevačka kultura. Ljubljana',
-    'Grbić, M. 1929. Starčevo, praistorijsko naselje. Beograd'
+    'Grbić, M. 1929. Starčevo, praistorijsko naselje. Beograd',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Старчево (запис 116232)'
   ],
   wiki: 'https://sr.wikipedia.org/wiki/Старчевачка_култура'
 },

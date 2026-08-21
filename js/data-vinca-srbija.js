@@ -94,14 +94,14 @@ window.VINCA.sites.push(
   phase: 'Vinča B2–C',
   from: -5300, to: -4600,
   country: 'Srbija',
-  region: 'Toplički okrug, Prokuplje, dolina Toplice',
-  lat: 43.1750, lon: 21.4361,
+  region: 'Toplički okrug, Prokuplje, Pločnik u dolini Toplice',
+  lat: 43.2106, lon: 21.3645,
   conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Miodrag Grbić 1927; Blagoje Stalio 1960-ih; Julka Kuzmanović-Cvetković od 1996.',
   museum: ['Narodni muzej Toplice, Prokuplje', 'Narodni muzej u Beogradu'],
   nfig: 90,
-  desc: 'Naselje na oko 120 hektara, jedno od najvećih vinčanskih, i najvažnije nalazište za pitanje najranije metalurgije bakra: ostave bakarnih alatki i tragovi topljenja stavljaju Pločnik u isti krug sa Belovodama. Plastika je brojna i tipološki bogata, sa nizom figurina sa detaljno urezanom odećom i nakitom, i sa nekoliko prozopomorfnih poklopaca. Nalazište je otkriveno slučajno, pri izgradnji železničke pruge 1927.',
+  desc: 'Naselje na oko 120 hektara, jedno od najvećih vinčanskih, i najvažnije nalazište za pitanje najranije metalurgije bakra: ostave bakarnih alatki i tragovi topljenja stavljaju Pločnik u isti krug sa Belovodama. Plastika je brojna i tipološki bogata, sa nizom figurina sa detaljno urezanom odećom i nakitom, i sa nekoliko prozopomorfnih poklopaca. Nalazište je otkriveno slučajno, pri izgradnji železničke pruge 1927. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor nalazišta u ataru Pločnika.',
   finds: [
     {
       fid: 'vin-002-a', title: 'Bakarne sekire sa savremenim replikama', type: 'nakit',
@@ -122,7 +122,8 @@ window.VINCA.sites.push(
   src: [
     'Grbić, M. 1929. Pločnik, aeneolithische Ansiedlung. Beograd',
     'Kuzmanović-Cvetković, J. 1998. Pločnik — naselje vinčanske kulture. Prokuplje',
-    'Radivojević, M. i dr. 2010. On the origins of extractive metallurgy: new evidence from Europe. Journal of Archaeological Science 37'
+    'Radivojević, M. i dr. 2010. On the origins of extractive metallurgy: new evidence from Europe. Journal of Archaeological Science 37',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Локалитет Плочник код Прокупља (запис 117177)'
   ]
 },
 
@@ -156,17 +157,18 @@ window.VINCA.sites.push(
   phase: 'Starčevo (Divostin I) i Vinča B–C (Divostin II)',
   from: -5300, to: -4600,
   country: 'Srbija',
-  region: 'Šumadijski okrug, Kragujevac',
-  lat: 43.9975, lon: 20.8397,
-  conf: 'srednja',
+  region: 'Šumadijski okrug, grad Kragujevac, Divostin',
+  lat: 44.0314, lon: 20.8307,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Alan McPherron i Dragoslav Srejović 1968–1970 (jugoslovensko-američki projekat)',
   museum: ['Narodni muzej Kragujevac', 'Narodni muzej u Beogradu'],
   nfig: 180,
-  desc: 'Naselje sa dva jasno razdvojena horizonta — starčevačkim i vinčanskim — što ga čini ključnim za pitanje odnosa dve kulture. Objavljena je i velika serija radiokarbonskih datuma, jedna od prvih za centralni Balkan. Plastika vinčanskog horizonta je brojna i uključuje veliki broj glava sa maskom, kao i zoomorfne figurine goveda i ovaca; kroz njih se najbolje vidi razlika prema starčevačkom sloju, gde plastike gotovo nema.',
+  desc: 'Naselje sa dva jasno razdvojena horizonta — starčevačkim i vinčanskim — što ga čini ključnim za pitanje odnosa dve kulture. Objavljena je i velika serija radiokarbonskih datuma, jedna od prvih za centralni Balkan. Plastika vinčanskog horizonta je brojna i uključuje veliki broj glava sa maskom, kao i zoomorfne figurine goveda i ovaca; kroz njih se najbolje vidi razlika prema starčevačkom sloju, gde plastike gotovo nema. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor nalazišta severno od sela.',
   src: [
     'McPherron, A. i Srejović, D. (ur.) 1988. Divostin and the Neolithic of Central Serbia. Pittsburgh: University of Pittsburgh',
-    'Bogdanović, M. 1988. Architecture and structural features at Divostin. U: Divostin and the Neolithic of Central Serbia'
+    'Bogdanović, M. 1988. Architecture and structural features at Divostin. U: Divostin and the Neolithic of Central Serbia',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Праисторијско насеље у Дивостину (запис 117306)'
   ]
 },
 
@@ -178,14 +180,14 @@ window.VINCA.sites.push(
   phase: 'Vinča C–D (Gomolava I) i mlađi slojevi do gvozdenog doba',
   from: -5000, to: -4500,
   country: 'Srbija',
-  region: 'Južnobački okrug, Hrtkovci, leva obala Save',
-  lat: 44.9089, lon: 19.7864,
+  region: 'Sremski okrug, Ruma, Hrtkovci na levoj obali Save',
+  lat: 44.8885, lon: 19.7482,
   conf: 'visoka',
   sitetype: 'tel',
   digs: 'Rastko Rašajski 1953–1957; Bogdan Brukner i Borislav Jovanović 1965–1985',
   museum: ['Muzej Vojvodine, Novi Sad', 'Zavičajni muzej Ruma'],
   nfig: 150,
-  desc: 'Najpoznatiji višeslojni tel u Vojvodini, sa neprekinutim nizom od pozne vinčanske kulture do sarmatskog perioda — otuda i njegova posebna vrednost za hronologiju. U poznovinčanskom horizontu nađeni su ostaci spaljenih kuća sa celim inventarima, a uz njih i grobovi unutar naselja, što je za vinčansku kulturu neobično. Plastika je uglavnom poznovinčanska, sa jako shematizovanim telom i ravnom, pločastom glavom.',
+  desc: 'Najpoznatiji višeslojni tel u Vojvodini, sa neprekinutim nizom od pozne vinčanske kulture do sarmatskog perioda — otuda i njegova posebna vrednost za hronologiju. U poznovinčanskom horizontu nađeni su ostaci spaljenih kuća sa celim inventarima, a uz njih i grobovi unutar naselja, što je za vinčansku kulturu neobično. Plastika je uglavnom poznovinčanska, sa jako shematizovanim telom i ravnom, pločastom glavom. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje sam tel na savskoj terasi kod Hrtkovaca.',
   finds: [
     {
       fid: 'vin-005-a', title: 'Eksponati vinčanske kulture u Muzeju Vojvodine', type: 'antropomorfna',
@@ -199,7 +201,8 @@ window.VINCA.sites.push(
   src: [
     'Brukner, B. 1980. Naselje vinčanske grupe na Gomolavi. Rad vojvođanskih muzeja 26',
     'Petrović, J. i Jovanović, B. 2002. Gomolava — naselja poznog eneolita. Novi Sad: Muzej Vojvodine',
-    'Borić, D. 2009. Absolute dating of metallurgical innovations in the Vinča culture. U: Metals and Societies'
+    'Borić, D. 2009. Absolute dating of metallurgical innovations in the Vinča culture. U: Metals and Societies',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Гомолава, Хртковци (запис 116189)'
   ]
 },
 
@@ -276,17 +279,18 @@ window.VINCA.sites.push(
   phase: 'Starčevo i Vinča A–C',
   from: -5400, to: -4650,
   country: 'Srbija',
-  region: 'Pomoravski okrug, Paraćin, dolina Velike Morave',
-  lat: 43.8756, lon: 21.4092,
-  conf: 'srednja',
+  region: 'Pomoravski okrug, Paraćin, Drenovac u dolini Velike Morave',
+  lat: 43.7818, lon: 21.4392,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Dragoslav Srejović 1968–1971; Slaviša Perić od 2004 (Institut za arheologiju)',
   museum: ['Institut za arheologiju, Beograd', 'Zavičajni muzej Paraćin'],
   nfig: 130,
-  desc: 'Jedno od retkih vinčanskih naselja koje se i danas sistematski kopa, uz primenu geofizike i celovitog uzorkovanja. Kulturni sloj je debeo do šest metara, sa nizom spaljenih kuća čiji su inventari ostali na mestu — što je izuzetno pogodno za proučavanje položaja figurina unutar kuće. Nalazi pokazuju da plastika nije koncentrisana u posebnim prostorijama, čime se dodatno slabi tumačenje kuće kao svetilišta.',
+  desc: 'Jedno od retkih vinčanskih naselja koje se i danas sistematski kopa, uz primenu geofizike i celovitog uzorkovanja. Kulturni sloj je debeo do šest metara, sa nizom spaljenih kuća čiji su inventari ostali na mestu — što je izuzetno pogodno za proučavanje položaja figurina unutar kuće. Nalazi pokazuju da plastika nije koncentrisana u posebnim prostorijama, čime se dodatno slabi tumačenje kuće kao svetilišta. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje nalazište na moravskoj terasi severoistočno od Drenovca.',
   src: [
     'Perić, S. (ur.) 2009. Slatina-Turska česma, Drenovac. Beograd: Institut za arheologiju',
-    'Perić, S. i Obradović, Đ. 2019. Drenovac — a Neolithic settlement in the Middle Morava Valley. Beograd'
+    'Perić, S. i Obradović, Đ. 2019. Drenovac — a Neolithic settlement in the Middle Morava Valley. Beograd',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Локалитет Слатина-Турска чесма у Дреновцу (запис 116482)'
   ]
 },
 
@@ -298,17 +302,18 @@ window.VINCA.sites.push(
   phase: 'Starčevo i Vinča A–B',
   from: -5400, to: -4800,
   country: 'Srbija',
-  region: 'Pomoravski okrug, Paraćin, dolina Velike Morave',
-  lat: 43.8642, lon: 21.4022,
-  conf: 'srednja',
+  region: 'Pomoravski okrug, Paraćin, Glavica u dolini Velike Morave',
+  lat: 43.8623, lon: 21.4457,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Slaviša Perić i saradnici, od 2004.',
   museum: ['Institut za arheologiju, Beograd'],
   nfig: 45,
-  desc: 'Naselje uz Drenovac (v. vin-009), u istom mikroregionu Velike Morave, koje sa njim čini par pogodan za poređenje: dva savremena naselja na nekoliko stotina metara razdaljine, sa različitim odnosom starčevačkog i vinčanskog sloja. Plastika je manje brojna, ali dobro kontekstualizovana, jer je nalazište kopano po savremenoj metodologiji od početka.',
+  desc: 'Naselje u istom mikroregionu Velike Morave kao Drenovac (v. vin-009), devet kilometara severno od njega, koje sa njim čini par pogodan za poređenje: dva savremena naselja sa različitim odnosom starčevačkog i vinčanskog sloja, istraživana istom metodologijom i od istog tima. Plastika je manje brojna, ali dobro kontekstualizovana, jer je nalazište kopano po savremenoj metodologiji od početka. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor nalazišta u ataru Glavice.',
   src: [
     'Perić, S. (ur.) 2009. Slatina-Turska česma, Drenovac. Beograd: Institut za arheologiju',
-    'Perić, S. 2017. The Neolithic settlement at Motel Slatina. Starinar 67'
+    'Perić, S. 2017. The Neolithic settlement at Motel Slatina. Starinar 67',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Локалитет Мотел Слатина код Параћина (запис 114989)'
   ]
 },
 
@@ -343,17 +348,18 @@ window.VINCA.sites.push(
   phase: 'Vinča B–C',
   from: -5200, to: -4650,
   country: 'Srbija',
-  region: 'Borski okrug, Majdanpek, istočna Srbija',
-  lat: 44.3311, lon: 22.0169,
+  region: 'Borski okrug, Majdanpek, Rudna Glava u istočnoj Srbiji',
+  lat: 44.3395, lon: 22.0876,
   conf: 'visoka',
   sitetype: 'ostava',
   digs: 'Borislav Jovanović 1968–1986',
   museum: ['Narodni muzej u Beogradu', 'Muzej u Majdanpeku'],
   nfig: 0,
-  desc: 'Najstariji poznati rudnik bakra u Evropi: preko četrdeset vertikalnih rudarskih okana ukopanih duž žica malahita, sa vinčanskom keramikom na dnu. Figurina nema — i to je nalaz, ne praznina. Ono što je nađeno jesu ostave keramičkih posuda i rudarskih alatki od jelenskog roga ostavljene na dnu okna, po tumačenju kao prinos pri zatvaranju rudarskog mesta. Rudna Glava je zato u bazi kao kontrolni primer: kultno postupanje u vinčanskoj kulturi ne mora imati nikakvu vezu sa plastikom.',
+  desc: 'Najstariji poznati rudnik bakra u Evropi: preko četrdeset vertikalnih rudarskih okana ukopanih duž žica malahita, sa vinčanskom keramikom na dnu. Figurina nema — i to je nalaz, ne praznina. Ono što je nađeno jesu ostave keramičkih posuda i rudarskih alatki od jelenskog roga ostavljene na dnu okna, po tumačenju kao prinos pri zatvaranju rudarskog mesta. Rudna Glava je zato u bazi kao kontrolni primer: kultno postupanje u vinčanskoj kulturi ne mora imati nikakvu vezu sa plastikom. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor rudnika severno od sela.',
   src: [
     'Jovanović, B. 1982. Rudna Glava — najstarije rudarstvo bakra na centralnom Balkanu. Bor–Beograd',
-    'Radivojević, M. i Rehren, T. 2016. Paint it black: the rise of metallurgy in the Balkans. Journal of Archaeological Method and Theory 23'
+    'Radivojević, M. i Rehren, T. 2016. Paint it black: the rise of metallurgy in the Balkans. Journal of Archaeological Method and Theory 23',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Рудна Глава (запис 116292)'
   ]
 },
 
@@ -365,14 +371,14 @@ window.VINCA.sites.push(
   phase: 'Vinča C–D',
   from: -4700, to: -4550,
   country: 'Srbija',
-  region: 'Grad Beograd, Obrenovac, Posavina',
-  lat: 44.5219, lon: 20.1189,
-  conf: 'srednja',
+  region: 'Grad Beograd, Obrenovac, Stubline u Posavini',
+  lat: 44.5638, lon: 20.1258,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Muzej grada Beograda, Adam Crnobrnja i saradnici, od 2006.',
   museum: ['Muzej grada Beograda'],
   nfig: 60,
-  desc: 'Nalazište jedne od najvažnijih grupa figurina evropskog neolita: 2008. je u zapuni spaljene kuće nađeno četrdeset tri antropomorfne figurine sa jedanaest minijaturnih alatki, poređane u grupu. Nalaz je važan zato što je in situ i zato što je celovit — po prvi put se ne tumači pojedinačna figurina nego odnos među njima, njihova različita veličina i položaj. Geomagnetno snimanje pokazalo je da je naselje imalo preko dvesta kuća u pravilnim redovima.',
+  desc: 'Nalazište jedne od najvažnijih grupa figurina evropskog neolita: 2008. je u zapuni spaljene kuće nađeno četrdeset tri antropomorfne figurine sa jedanaest minijaturnih alatki, poređane u grupu. Nalaz je važan zato što je in situ i zato što je celovit — po prvi put se ne tumači pojedinačna figurina nego odnos među njima, njihova različita veličina i položaj. Geomagnetno snimanje pokazalo je da je naselje imalo preko dvesta kuća u pravilnim redovima. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor nalazišta u ataru Stublina.',
   finds: [
     {
       fid: 'vin-013-a', title: 'Grupa od 43 figurine sa minijaturnim alatkama', type: 'antropomorfna',
@@ -384,7 +390,8 @@ window.VINCA.sites.push(
   ],
   src: [
     'Crnobrnja, A., Simić, Z. i Janković, M. 2009. Late Vinča culture settlement at Crkvine in Stubline. Starinar 59',
-    'Crnobrnja, A. 2011. Arrangement of Vinča culture figurines: a study of social structure and organisation. Documenta Praehistorica 38'
+    'Crnobrnja, A. 2011. Arrangement of Vinča culture figurines: a study of social structure and organisation. Documenta Praehistorica 38',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Локалитет Црквине у Стублинама (запис 117384)'
   ]
 },
 
@@ -471,17 +478,18 @@ window.VINCA.sites.push(
   phase: 'Starčevo i Vinča A–B',
   from: -5400, to: -4800,
   country: 'Srbija',
-  region: 'Južnobanatski okrug, Vršac, podnožje Vršačkih planina',
-  lat: 45.1000, lon: 21.2000,
-  conf: 'niska',
+  region: 'Južnobanatski okrug, grad Vršac, Potporanj u podnožju Vršačkih planina',
+  lat: 45.0218, lon: 21.2469,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Feliks Milleker početkom XX veka; Rastko Rašajski 1950-ih',
   museum: ['Narodni muzej Vršac'],
   nfig: 30,
-  desc: 'Jedno od nalazišta koja je vršački muzej istraživao još u vreme Millekera, sa građom prikupljanom decenijama i zato nejednake dokumentacije. Zbirka sadrži i starčevačku i ranovinčansku plastiku, pa je pogodna za poređenje dva tipa na istom mestu. Položaj se u literaturi navodi po potesu Kremenjak, bez plana iskopa, i koordinata je približna.',
+  desc: 'Jedno od nalazišta koja je vršački muzej istraživao još u vreme Millekera, sa građom prikupljanom decenijama i zato nejednake dokumentacije. Zbirka sadrži i starčevačku i ranovinčansku plastiku, pa je pogodna za poređenje dva tipa na istom mestu. Plan iskopa nije objavljen, ali je Marićev katalog vršačkog kraja dao mrežnu koordinatu potesa Kremenjak u metarskoj tačnosti, i ona je ovde uzeta.',
   src: [
     'Milleker, F. 1938. Vorgeschichte des Banats. Starinar 13',
-    'Rašajski, R. 1958. Arheološka nalazišta u Banatu. Rad vojvođanskih muzeja 7'
+    'Rašajski, R. 1958. Arheološka nalazišta u Banatu. Rad vojvođanskih muzeja 7',
+    'Marić, M. 2016. Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti. Doktorska disertacija, Filozofski fakultet u Beogradu, 173'
   ]
 },
 
@@ -674,17 +682,18 @@ window.VINCA.sites.push(
   phase: 'Vinča C–D',
   from: -4900, to: -4550,
   country: 'Srbija',
-  region: 'Južnobački okrug, Obrež kod Pećinaca, Srem',
-  lat: 44.8256, lon: 19.9531,
-  conf: 'niska',
+  region: 'Sremski okrug, Pećinci, Obrež u Sremu',
+  lat: 44.7271, lon: 19.9216,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Bogdan Brukner 1959–1962',
   museum: ['Muzej Vojvodine, Novi Sad'],
   nfig: 25,
-  desc: 'Sremsko naselje poznovinčanske faze, iskopavano u okviru šireg programa istraživanja neolita Vojvodine šezdesetih godina. Građa je u Muzeju Vojvodine i objavljena je zbirno, u okviru sinteze o neolitu Vojvodine, pa pojedinačni konteksti nalaza plastike nisu poznati. Položaj se navodi po potesu i koordinata je približna.',
+  desc: 'Sremsko naselje poznovinčanske faze, iskopavano u okviru šireg programa istraživanja neolita Vojvodine šezdesetih godina. Građa je u Muzeju Vojvodine i objavljena je zbirno, u okviru sinteze o neolitu Vojvodine, pa pojedinačni konteksti nalaza plastike nisu poznati. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje zaštićeni prostor potesa Beletinci.',
   src: [
     'Brukner, B. 1962. Praistorijsko naselje na potesu Beletinci kod Obreža. Rad vojvođanskih muzeja 11',
-    'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad'
+    'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Археолошки локалитет Белетинци, Обреж (запис 113074)'
   ]
 }
 
