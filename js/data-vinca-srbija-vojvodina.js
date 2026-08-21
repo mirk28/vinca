@@ -232,6 +232,700 @@ window.VINCA.sites.push(
     'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet',
     'Todorović, J. 1981. Praistorijska nalazišta na teritoriji Beograda. Godišnjak grada Beograda 28'
   ]
-}
+},
 
+{
+  id: 'vin-711',
+  name: 'Abraševićeva ulica br. 30',
+  local: 'Абрашевићева улица бр. 30',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.121192, lon: 21.306082,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Abraševićeva ulica br. 30, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.3, p. 209'
+  ]
+},
+
+{
+  id: 'vin-712',
+  name: 'Cerovica',
+  local: 'Церовица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 44.950948, lon: 21.361664,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Cerovica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.2, p. 124'
+  ]
+},
+
+{
+  id: 'vin-713',
+  name: 'Đakov vrh',
+  local: 'Ђаков врх',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.135674, lon: 21.335665,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Đakov vrh, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.5, p. 146'
+  ]
+},
+
+{
+  id: 'vin-714',
+  name: 'Galgenklinge',
+  local: 'Галгенклинге',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.100185, lon: 21.349095,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Galgenklinge, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.8, p. 214'
+  ]
+},
+
+{
+  id: 'vin-715',
+  name: 'Kanal Mesić / Vašarište',
+  local: 'Канал Месић / Вашариште',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.128673, lon: 21.284949,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Kanal Mesić / Vašarište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.7, p. 151'
+  ]
+},
+
+{
+  id: 'vin-716',
+  name: 'Kozluk',
+  local: 'Козлук',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.139407, lon: 21.339515,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Kozluk, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.8, p. 161'
+  ]
+},
+
+{
+  id: 'vin-717',
+  name: 'Lokalitet At (1 i 2)',
+  local: 'Локалитет Ат (1 и 2)',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.134802, lon: 21.281825,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Lokalitet At (1 i 2), sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.1, p. 109',
+    'Булатовић, А., Капуран, А. и Јањић, Г., Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије'
+  ]
+},
+
+{
+  id: 'vin-718',
+  name: 'Magarčevo brdo',
+  local: 'Магарчево брдо',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.109482, lon: 21.343647,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Magarčevo brdo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.7, p. 213'
+  ]
+},
+
+{
+  id: 'vin-719',
+  name: 'Majdan',
+  local: 'Мајдан',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.157818, lon: 21.376088,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Majdan, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.2, p. 208'
+  ]
+},
+
+{
+  id: 'vin-720',
+  name: 'Maršala Tita 44',
+  local: 'Маршала Тита 44',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.106656, lon: 21.241658,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Maršala Tita 44, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.10, p. 168'
+  ]
+},
+
+{
+  id: 'vin-721',
+  name: 'Mršave livade',
+  local: 'Мршаве ливаде',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.069696, lon: 21.283779,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Mršave livade, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.11, p. 218'
+  ]
+},
+
+{
+  id: 'vin-722',
+  name: 'Nemački senjak',
+  local: 'Немачки сењак',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.101774, lon: 21.289403,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Nemački senjak, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.6, p. 212'
+  ]
+},
+
+{
+  id: 'vin-723',
+  name: 'Pavliš Beluca',
+  local: 'Павлиш Белуца',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.110361, lon: 21.247191,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Pavliš Beluca, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.10, p. 168'
+  ]
+},
+
+{
+  id: 'vin-724',
+  name: 'Potporanjska granica',
+  local: 'Потпорањска граница',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.017185, lon: 21.285258,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Potporanjska granica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.13, p. 185'
+  ]
+},
+
+{
+  id: 'vin-725',
+  name: 'Ritine',
+  local: 'Ритине',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.116902, lon: 21.235993,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Ritine, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.5, p. 211'
+  ]
+},
+
+{
+  id: 'vin-726',
+  name: 'Slatina',
+  local: 'Слатина',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.135976, lon: 21.244936,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Slatina, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.4, p. 210',
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'vin-727',
+  name: 'Stari Ludoš',
+  local: 'Стари Лудош',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.176575, lon: 21.354372,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Stari Ludoš, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.15, p. 194'
+  ]
+},
+
+{
+  id: 'vin-728',
+  name: 'Utrine',
+  local: 'Утрине',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.207163, lon: 21.300952,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Utrine, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture. Izvor navodi fazu: Vinča C.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.17, p. 199'
+  ]
+},
+
+{
+  id: 'vin-729',
+  name: 'Vršački put',
+  local: 'Вршачки пут',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac',
+  lat: 45.036371, lon: 21.203897,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod Vršački put, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.12, p. 220'
+  ]
+},
+
+{
+  id: 'vin-730',
+  name: 'Selište — Banatska Subotica',
+  local: 'Селиште — Банатска Суботица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Banatska Subotica',
+  lat: 44.974659, lon: 21.338351,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Selište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.19, p. 204'
+  ]
+},
+
+{
+  id: 'vin-731',
+  name: 'Vinogradi — Banatska Subotica',
+  local: 'Виногради — Банатска Суботица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Banatska Subotica',
+  lat: 44.933001, lon: 21.34035,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Vinogradi, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.20, p. 206'
+  ]
+},
+
+{
+  id: 'vin-732',
+  name: 'Carina — Crvena Crkva',
+  local: 'Царина — Црвена Црква',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Crvena Crkva',
+  lat: 44.891918, lon: 21.356963,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Carina, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.3, p. 133'
+  ]
+},
+
+{
+  id: 'vin-733',
+  name: 'Dolić — Crvena Crkva',
+  local: 'Долић — Црвена Црква',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Crvena Crkva',
+  lat: 44.916233, lon: 21.362726,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Dolić, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.4, p. 143'
+  ]
+},
+
+{
+  id: 'vin-734',
+  name: 'Kudeljište — Dobričevo',
+  local: 'Кудељиште — Добричево',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Dobričevo',
+  lat: 44.993127, lon: 21.351451,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Kudeljište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.6, p. 148'
+  ]
+},
+
+{
+  id: 'vin-735',
+  name: 'Livade — Jasenovo',
+  local: 'Ливаде — Јасеново',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Jasenovo',
+  lat: 44.945407, lon: 21.311256,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Livade, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.13, p. 221'
+  ]
+},
+
+{
+  id: 'vin-736',
+  name: 'Überland (Široka Bara) — Jasenovo',
+  local: 'Überland (Широка Бара) — Јасеново',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Jasenovo',
+  lat: 44.948731, lon: 21.317004,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Überland (Široka Bara), sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.14, p. 222'
+  ]
+},
+
+{
+  id: 'vin-737',
+  name: 'Poštanske zemlje — Markovac',
+  local: 'Поштанске земље — Марковац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Markovac',
+  lat: 45.154688, lon: 21.461306,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Poštanske zemlje, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.9, p. 166'
+  ]
+},
+
+{
+  id: 'vin-738',
+  name: 'ul. Maršala Tita — Plandište',
+  local: 'ул. Маршала Тита — Пландиште',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Plandište',
+  lat: 45.229718, lon: 21.122599,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu ul. Maršala Tita, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.11, p. 171'
+  ]
+},
+
+{
+  id: 'vin-739',
+  name: 'Crveni bunar — Selište',
+  local: 'Црвени бунар — Селиште',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Selište',
+  lat: 45.18032, lon: 21.293785,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Crveni bunar, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.14, p. 191'
+  ]
+},
+
+{
+  id: 'vin-740',
+  name: 'Vinogradi — Vatin',
+  local: 'Виногради — Ватин',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Vatin',
+  lat: 45.23384, lon: 21.21924,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Vinogradi, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.2.1, p. 207'
+  ]
+},
+
+{
+  id: 'vin-741',
+  name: 'Kruščica — Veliko Središte',
+  local: 'Крушчица — Велико Средиште',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Veliko Središte',
+  lat: 45.193424, lon: 21.374731,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Kruščica, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Marić, M. 2016, Geografski informacioni sistemi u istraživanju naselja vinčanske kulture: modelovanje predvidljivosti, PhD thesis, University of Belgrade, Faculty of Philosophy, ch. 5.4, entry 5.4.1.18, p. 201'
+  ]
+},
+
+{
+  id: 'vin-742',
+  name: 'Trnovača — Baranda',
+  local: 'Трновача — Баранда',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Baranda',
+  lat: 45.08459, lon: 20.44264,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Baranda, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Baranda, ne položaj samog nalazišta.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'vin-743',
+  name: 'Mala Strana — Laćarak',
+  local: 'Мала Страна — Лаћарак',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Laćarak',
+  lat: 44.99703, lon: 19.56987,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Laćarak, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Laćarak, ne položaj samog nalazišta.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
 );

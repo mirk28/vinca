@@ -297,16 +297,17 @@ window.VINCA.sites.push(
   from: -5400, to: -4500,
   country: 'Srbija',
   region: 'Nišavski okrug, Ražanj, zaseok Šetka u dolini Južne Morave',
-  lat: 43.7217, lon: 21.5527,
-  conf: 'niska',
+  lat: 43.7212, lon: 21.5513,
+  conf: 'srednja',
   sitetype: 'naselje',
   digs: 'Položaj snimljen ručnim GPS uređajem pri rekognosciranju (Milanović 2019); sistematskih iskopavanja nema',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Padinsko naselje između 230 i 258 m nadmorske visine, u istom mikroregionu kao Crnokalačka bara (v. vin-006). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar zaseoka Šetka, po kome nalazište nosi ime, a ne položaj samog nalazišta.',
+  desc: 'Padinsko naselje između 230 i 258 m nadmorske visine, u istom mikroregionu kao Crnokalačka bara (v. vin-006). Plastika nije objavljena i faza nije utvrđena. Koordinata je zaseok Šetka po kome nalazište nosi ime, isto mesto u dva nezavisna gazetira, pet i po kilometara od Ražnja: obeležava potes, ne položaj naselja unutar njega.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
-    'GeoNames, gazetir Republike Srbije — заселак Шетка код Ражња'
+    'GeoNames, gazetir Republike Srbije — заселак Шетка код Ражња',
+    'OpenStreetMap — Шетка (node/3444901400)'
   ]
 },
 
@@ -398,6 +399,89 @@ window.VINCA.sites.push(
   src: [
     'Bogosavljević-Petrović, V. 1992. Neolitska naselja na području Kraljeva. Novopazarski zbornik 16'
   ]
-}
+},
 
+{
+  id: 'vin-619',
+  name: 'Brdo — Kusovac',
+  local: 'Брдо — Кусовац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Južnobanatski okrug, grad Vršac, Kusovac',
+  lat: 43.96017, lon: 20.66798,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Kusovac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Kusovac, ne položaj samog nalazišta.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'vin-620',
+  name: 'Trnati Laz — Lukar',
+  local: 'Трнати Лаз — Лукар',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, grad Jagodina, Lukar',
+  lat: 43.88945, lon: 21.14698,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Lukar, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lukar, ne položaj samog nalazišta.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'vin-621',
+  name: 'Crkvine — Lozovik',
+  local: 'Црквине — Лозовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'gornji tok Velike Morave i donji tok Zapadne Morave, Lozovik',
+  lat: 43.9593, lon: 21.13716,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Lozovik, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lozovik, ne položaj samog nalazišta. Izvor navodi fazu: vinčanska kultura (pozni neolit).',
+  src: [
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
+
+{
+  id: 'vin-622',
+  name: 'Jaruge — Lozovik',
+  local: 'Јаруге — Лозовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'gornji tok Velike Morave i donji tok Zapadne Morave, Lozovik',
+  lat: 43.9593, lon: 21.13716,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Lozovik, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lozovik, ne položaj samog nalazišta. Izvor navodi fazu: vinčanska kultura (pozni neolit).',
+  src: [
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
 );

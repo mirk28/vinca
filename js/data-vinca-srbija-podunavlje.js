@@ -207,17 +207,18 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Grad Beograd, Mladenovac, dolina Jasenice',
-  lat: 44.4092, lon: 20.6893,
-  conf: 'niska',
+  region: 'Grad Beograd, Mladenovac, Međulužje u dolini Jasenice',
+  lat: 44.4129, lon: 20.7074,
+  conf: 'srednja',
   sitetype: 'naselje',
   digs: 'Bez novijih sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Naselje na padinama i uzdignutim platoima između 250 i 300 m nadmorske visine, jedno od većih u slivu Jasenice. Poznato je iz starije literature i iz rekognosciranja; plastika nije objavljena po kontekstima i faza nije utvrđena. Koordinata je centar sela Međulužja, ne položaj nalazišta.',
+  desc: 'Naselje na padinama i uzdignutim platoima između 250 i 300 m nadmorske visine, jedno od većih u slivu Jasenice. Poznato je iz starije literature i iz rekognosciranja; plastika nije objavljena po kontekstima i faza nije utvrđena. Koordinata je tok Jablanice iz gazetira GeoNames, jedinog toponima tog imena u ataru Međulužja — obeležava potes po kome je nalazište nazvano, a ne sam položaj naselja, i za vodotok je to tačka na liniji.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
-    'Garašanin, M. i Garašanin, D. 1951. Arheološka nalazišta u Srbiji. Beograd: Prosveta'
+    'Garašanin, M. i Garašanin, D. 1951. Arheološka nalazišta u Srbiji. Beograd: Prosveta',
+    'GeoNames, gazetir Republike Srbije — водоток Јабланица код Међулужја (GeoNames 834865)'
   ]
 },
 
@@ -271,16 +272,17 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Šumadijski okrug, grad Kragujevac, dolina Lepenice',
-  lat: 44.0648, lon: 20.7964,
-  conf: 'niska',
+  region: 'Šumadijski okrug, grad Kragujevac, Donje Grbice u dolini Lepenice',
+  lat: 44.0833, lon: 20.8167,
+  conf: 'srednja',
   sitetype: 'naselje',
   digs: 'Bez sistematskih iskopavanja; položaj preuzet iz objavljenih topografskih opisa (Milanović 2019)',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Padinsko naselje na oko 250 m nadmorske visine u slivu Lepenice, u istom širem području kao Divostin (v. vin-004) i Grivac (v. vin-008). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Donjih Grbica, ne položaj nalazišta.',
+  desc: 'Padinsko naselje na oko 250 m nadmorske visine u slivu Lepenice, u istom širem području kao Divostin (v. vin-004) i Grivac (v. vin-008). Plastika nije objavljena i faza nije utvrđena. Koordinata je greben Rajac iz gazetira GeoNames, jedini toponim tog imena u okolini Donjih Grbica, dva i po kilometra od sela: naselje je po opisu na padini tog grebena, ali sam položaj nije objavljen.',
   src: [
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'GeoNames, gazetir Republike Srbije — гребен Рајац код Доњих Грбица (GeoNames RDGE)'
   ]
 },
 
@@ -590,6 +592,173 @@ window.VINCA.sites.push(
     'Todorović, J. 1981. Praistorijska nalazišta na teritoriji Beograda. Godišnjak grada Beograda 28',
     'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet'
   ]
-}
+},
 
+{
+  id: 'vin-527',
+  name: 'Čaršija Ripanj — Beograd',
+  local: 'Чаршија Рипањ — Београд',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Voždovac, Beograd',
+  lat: 44.631275, lon: 20.524546,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Čaršija Ripanj, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 115467, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'vin-528',
+  name: 'Usek — Beograd',
+  local: 'Усек — Београд',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Voždovac, Beograd',
+  lat: 44.755385, lon: 20.480852,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Usek, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117368, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'vin-529',
+  name: 'Ušće reke Vukodraže — Ušće',
+  local: 'Ушће реке Вукодраже — Ушће',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Obrenovac, Ušće',
+  lat: 44.63996, lon: 19.988009,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Ušće reke Vukodraže, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117383, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'vin-530',
+  name: 'U selu — Klenovnik',
+  local: 'У селу — Кленовник',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Klenovnik',
+  lat: 44.69345, lon: 21.18616,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Klenovnik, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Klenovnik, ne položaj samog nalazišta.',
+  src: [
+    'Стојић, М. и Јацановић, Д., Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије, katalog br. 44'
+  ]
+},
+
+{
+  id: 'vin-531',
+  name: 'Brdo – Izvor — Lučica',
+  local: 'Брдо – Извор — Лучица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Lučica',
+  lat: 44.5741, lon: 21.17923,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Lučica, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lučica, ne položaj samog nalazišta.',
+  src: [
+    'Стојић, М. и Јацановић, Д., Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије, katalog br. 73'
+  ]
+},
+
+{
+  id: 'vin-532',
+  name: 'Toplik — Malo Crniće',
+  local: 'Топлик — Мало Црниће',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Malo Crniće',
+  lat: 44.55611, lon: 21.28556,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Malo Crniće, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Malo Crniće, ne položaj samog nalazišta.',
+  src: [
+    'Стојић, М. и Јацановић, Д., Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије, katalog br. 79'
+  ]
+},
+
+{
+  id: 'vin-533',
+  name: 'Kod škole I — Ranovac',
+  local: 'Код школе I — Рановац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Ranovac',
+  lat: 44.44405, lon: 21.47622,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Ranovac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ranovac, ne položaj samog nalazišta.',
+  src: [
+    'Стојић, М. и Јацановић, Д., Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије, katalog br. 118'
+  ]
+},
+
+{
+  id: 'vin-534',
+  name: 'Ive — Kusadak',
+  local: 'Иве — Кусадак',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'donji tok Velike Morave i tok Mlave, Kusadak',
+  lat: 44.40021, lon: 20.805,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod naselja Kusadak, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Kusadak, ne položaj samog nalazišta. Izvor navodi fazu: vinčanska kultura (pozni neolit).',
+  src: [
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
 );

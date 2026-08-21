@@ -856,6 +856,90 @@ window.VINCA.sites.push(
     'Tasić, N. 1958. Žitkovac — naselje vinčanske grupe. Glasnik Muzeja Kosova i Metohije 3',
     'Garašanin, M. 1979. Centralnobalkanska zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
   ]
-}
+},
 
+{
+  id: 'vin-940',
+  name: 'Velika Humska Čuka — Hum',
+  local: 'Велика Хумска Чука — Хум',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Nišavski okrug, Crveni Krst, Hum',
+  lat: 43.378591, lon: 21.898139,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Velika Humska Čuka, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117089, preuzeto 2026-08-21',
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+  ]
+},
+
+{
+  id: 'vin-941',
+  name: 'Piskavica-Lasovo — Zaječar',
+  local: 'Пискавица-Ласово — Зајечар',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'north-eastern Serbia (Bor, Majdanpek, Negotin, Kladovo, Zaječar), Zaječar',
+  lat: 43.780939, lon: 22.139781,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Piskavica-Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. Z32'
+  ]
+},
+
+{
+  id: 'vin-942',
+  name: 'Šumlatica-Lasovo — Zaječar',
+  local: 'Шумлатица-Ласово — Зајечар',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'north-eastern Serbia (Bor, Majdanpek, Negotin, Kladovo, Zaječar), Zaječar',
+  lat: 43.793114, lon: 22.108675,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Šumlatica-Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta'
+  ]
+},
+
+{
+  id: 'vin-943',
+  name: 'Hisar — Leskovac',
+  local: 'Хисар — Лесковац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Jablanički okrug, grad Leskovac, Leskovac',
+  lat: 42.991372, lon: 21.937814,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Hisar, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117369, preuzeto 2026-08-21'
+  ]
+},
 );
