@@ -1,0 +1,397 @@
+/* VIN · Vinčanska kultura — Srbija, dopunski popis: Velika i Zapadna Morava,
+ * Levač, Resava i Rasina. Blok vin-600..vin-699.
+ * Šema identifikatora i pravila unosa: js/data-vinca-srbija-podunavlje.js
+ */
+window.VINCA = window.VINCA || { sites: [], images: {} };
+
+window.VINCA.sites.push(
+
+{
+  id: 'vin-601',
+  name: 'Čuka — Cikot',
+  local: 'Чука — Цикот',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Rekovac, Levač',
+  lat: 43.8992, lon: 21.0901,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na dominantnom uzdignutom platou od 356 m nadmorske visine, u levačkom pobrđu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Cikota, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21'
+  ]
+},
+
+{
+  id: 'vin-602',
+  name: 'Batal njive — Medojevac',
+  local: 'Батал њиве — Медојевац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Rekovac, Levač',
+  lat: 43.8724, lon: 21.2010,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Ravničarsko naselje na 170 m nadmorske visine u ataru Medojevca. Plastika nije objavljena, faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21'
+  ]
+},
+
+{
+  id: 'vin-603',
+  name: 'Gradina — Loćika',
+  local: 'Градина — Лоћика',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Rekovac, Levač',
+  lat: 43.8584, lon: 21.1867,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na uzdignutom platou između 195 i 200 m nadmorske visine. Toponim Gradina, čest za utvrđene položaje, ne mora značiti da je i vinčanski horizont bio branjen — tip naselja na dominantnom uzvišenju javlja se tek u poznim fazama kulture. Plastika nije objavljena, faza nije utvrđena. Koordinata je centar sela Loćike.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21'
+  ]
+},
+
+{
+  id: 'vin-604',
+  name: 'Ciganski potok — Tečić',
+  local: 'Цигански поток — Течић',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Rekovac, Levač',
+  lat: 43.8344, lon: 21.1248,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje u ataru Tečića; izvor ne navodi ni topografski tip položaja ni nadmorsku visinu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-605',
+  name: 'Livade i Sastavci — Svojnovo',
+  local: 'Ливаде и Саставци — Својново',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Paraćin, dolina Velike Morave',
+  lat: 43.7993, lon: 21.3063,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Padinsko naselje između 145 i 157 m nadmorske visine, u ataru Svojnova, koje u istom ataru ima i drugo vinčansko nalazište (v. vin-606). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-606',
+  name: 'An — Svojnovo',
+  local: 'Ан — Својново',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Paraćin, dolina Velike Morave',
+  lat: 43.7993, lon: 21.3063,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Ravničarsko naselje na 127 m nadmorske visine, niže od susednih Livada i Sastavaka (v. vin-605). Plastika nije objavljena, faza nije utvrđena. Koordinata je centar sela Svojnova — oba svojnovska zapisa stoje na istoj tački jer izvor ne daje razdvojene položaje.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-607',
+  name: 'Selište — Varvarin',
+  local: 'Селиште — Варварин',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Rasinski okrug, Varvarin, ušće Zapadne Morave u Veliku Moravu',
+  lat: 43.7240, lon: 21.3624,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj rekonstruisan sa topografske karte po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Ravničarsko naselje na 140 m nadmorske visine, kod ušća Zapadne u Veliku Moravu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Varvarina, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-608',
+  name: 'Šljivik — Stragari',
+  local: 'Шљивик — Страгари',
+  culture: 'vin',
+  phase: 'Vinča B–C',
+  from: -5200, to: -4600,
+  country: 'Srbija',
+  region: 'Rasinski okrug, Trstenik, dolina Zapadne Morave',
+  lat: 43.6536, lon: 21.1384,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Iskopavanja Zavičajnog muzeja Trstenik i Svetozara Stankovića; nalazište je proglašeno nepokretnim kulturnim dobrom',
+  museum: ['Zavičajni muzej Trstenik'],
+  nfig: 0,
+  desc: 'Naselje na uzdignutom platou između 190 i 200 m nadmorske visine, jedno od retkih u ovom bloku sa objavljenom plastikom: zbirka trsteničkog muzeja sadrži antropomorfne i zoomorfne figurine, žrtvenike i prozopomorfne poklopce sa ovog položaja. Broj primeraka nije objavljen kao ukupan zbir. Koordinata je centar sela Stragara, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Завичајни музеј Трстеник, каталог археолошке збирке — локалитет Страгари',
+    'Републички завод за заштиту споменика културе, Праисторијско насеље у Страгарима — непокретно културно добро'
+  ]
+},
+
+{
+  id: 'vin-609',
+  name: 'Lazarev grad — Kruševac',
+  local: 'Лазарев град — Крушевац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Rasinski okrug, Kruševac, dolina Rasine',
+  lat: 43.5806, lon: 21.3283,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Neolitski horizont konstatovan pri istraživanju srednjovekovnog utvrđenja; bez zasebnih iskopavanja',
+  museum: ['Narodni muzej Kruševac'],
+  nfig: 0,
+  desc: 'Vinčanski horizont na platou od 161 m nadmorske visine, ispod srednjovekovnog Lazarevog grada u središtu Kruševca. Neolitski sloj je konstatovan uz istraživanja utvrđenja i nije zasebno objavljen; plastika nije poznata i faza nije utvrđena. Koordinata je sam prostor utvrđenja, ali obim neolitskog naselja nije poznat.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-610',
+  name: 'Vitkovačko polje',
+  local: 'Витковачко поље',
+  culture: 'vin',
+  phase: 'Vinča C–D',
+  from: -4900, to: -4500,
+  country: 'Srbija',
+  region: 'Rasinski okrug, Aleksandrovac, Župa',
+  lat: 43.4545, lon: 21.0912,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Zaštitna i sondažna iskopavanja Zavičajnog muzeja Župe; nalaz „Župske venere" leta 2019.',
+  museum: ['Zavičajni muzej Župe, Aleksandrovac'],
+  nfig: 4,
+  desc: 'Naselje na padinama Vitkovačkog polja, u atarima Vitkova i Venčaca, tri kilometra od Aleksandrovca; prostire se na desetak hektara. Iskopavanjima su otkriveni stambeni objekat i jama. Zavičajni muzej Župe drži četiri figurine sa ovog nalazišta, a 2019. je nađen i primerak viši od trideset centimetara, u lokalnoj štampi nazvan „Župska venera". Koordinata je centar sela Vitkova, dok se nalazište prostire i preko atara susednog Venčaca.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Завичајни музеј Жупе, Александровац — археолошка збирка, локалитет Витковачко поље'
+  ]
+},
+
+{
+  id: 'vin-611',
+  name: 'Kraljevo polje — Ivankovac',
+  local: 'Краљево поље — Иванковац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Ćuprija, dolina Velike Morave',
+  lat: 43.9734, lon: 21.4353,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj preuzet iz objavljenih topografskih opisa (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Padinsko naselje na 150 m nadmorske visine u ataru Ivankovca. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-612',
+  name: 'Briketnica — Ćuprija',
+  local: 'Брикетница — Ћуприја',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Pomoravski okrug, Ćuprija, dolina Velike Morave',
+  lat: 43.9275, lon: 21.3700,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj preuzet iz objavljenih topografskih opisa (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Ravničarsko naselje između 120 i 125 m nadmorske visine, u ćuprijskom industrijskom pojasu, u istom mikroregionu kao Supska (v. vin-022). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Ćuprije, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-613',
+  name: 'Lukićki breg — Vitoševac',
+  local: 'Лукићки брег — Витошевац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Nišavski okrug, Ražanj, podnožje Bukovika',
+  lat: 43.7471, lon: 21.5815,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Istraživanje 1960; položaj naknadno snimljen ručnim GPS uređajem pri rekognosciranju (Milanović 2019)',
+  museum: ['Narodni muzej u Beogradu', 'Narodni muzej Niš'],
+  nfig: 0,
+  desc: 'Padinsko naselje između 230 i 260 m nadmorske visine. Istraživanjem 1960. sa ovog nalazišta potiče statueta vinčanske kulture, koja se danas čuva u beogradskom i niškom muzeju; ukupan broj objavljenih figurina nije poznat i faza nije utvrđena. Koordinata je centar sela Vitoševca, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Garašanin, M. i Garašanin, D. 1951. Arheološka nalazišta u Srbiji. Beograd: Prosveta'
+  ]
+},
+
+{
+  id: 'vin-614',
+  name: 'Šetka — Ražanj',
+  local: 'Шетка — Ражањ',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Nišavski okrug, Ražanj, dolina Južne Morave',
+  lat: 43.6722, lon: 21.5494,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Položaj snimljen ručnim GPS uređajem pri rekognosciranju (Milanović 2019); sistematskih iskopavanja nema',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Padinsko naselje između 230 i 258 m nadmorske visine, u istom mikroregionu kao Crnokalačka bara (v. vin-006). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Ražnja, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-615',
+  name: 'Lađarište — Vrnjci',
+  local: 'Лађариште — Врњци',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Raški okrug, Vrnjačka Banja, dolina Zapadne Morave',
+  lat: 43.6138, lon: 20.8781,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Iskopavanja 1987–1990.',
+  museum: ['Zamak kulture Belimarković, Vrnjačka Banja'],
+  nfig: 0,
+  desc: 'Neolitsko naselje otkriveno 1987. i kopano do 1990: nađeni su ostaci kuća, radionica za izradu kamenog oruđa i keramika. Najstariji je dokaz naseljenosti vrnjačkog kraja i deo građe je izložen u Zamku kulture Belimarković. Broj objavljenih figurina nije naveden i faza nije utvrđena. Koordinata je centar sela Vrnjci, ne položaj nalazišta.',
+  src: [
+    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21',
+    'Замак културе Белимарковић, изложба „Лађариште — праисторија Врњаца"'
+  ]
+},
+
+{
+  id: 'vin-616',
+  name: 'Okruglica — Čukojevac',
+  local: 'Округлица — Чукојевац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Raški okrug, grad Kraljevo, dolina Zapadne Morave',
+  lat: 43.7111, lon: 20.8362,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje i sondiranje Narodnog muzeja Kraljevo',
+  museum: ['Narodni muzej Kraljevo'],
+  nfig: 0,
+  desc: 'Nalazište sa građom starčevačke i vinčanske kulture; objavljeno je da vinčanski nalazi po odlikama podsećaju na materijal sa Divljeg polja u Ratini (v. vin-019), petnaestak kilometara zapadno. Plastika nije objavljena po broju primeraka i faza nije utvrđena. Koordinata je centar sela Čukojevca, ne položaj nalazišta.',
+  src: [
+    'Bogosavljević-Petrović, V. 1992. Neolitska naselja na području Kraljeva. Novopazarski zbornik 16',
+    'Народни музеј Краљево, археолошка збирка — локалитет Округлица у Чукојевцу'
+  ]
+},
+
+{
+  id: 'vin-617',
+  name: 'Šupljaja — Poljna',
+  local: 'Шупљаја — Пољна',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Rasinski okrug, Trstenik, padine Juhora',
+  lat: 43.7101, lon: 21.1072,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Sondažna istraživanja Zavičajnog muzeja Trstenik; nalazište je nepokretno kulturno dobro',
+  museum: ['Zavičajni muzej Trstenik'],
+  nfig: 0,
+  desc: 'Prostrano višeslojno naselje na severnom ulazu u selo, na padinama Juhora uz Riljački potok. Najstariji horizont pripada starčevačkoj kulturi, a u zapadnom delu naselja utvrđen je sloj vinčanske kulture sa grubom keramikom i zdelama sa kanelovanim obodom i urezanim ornamentom. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar naselja Poljne.',
+  src: [
+    'Републички завод за заштиту споменика културе, локалитет „Шупљаја" — непокретно културно добро',
+    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21'
+  ]
+},
+
+{
+  id: 'vin-618',
+  name: 'Lazac',
+  local: 'Лазац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Raški okrug, grad Kraljevo, Ibarska dolina',
+  lat: 43.7411, lon: 20.4792,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; nalazi prikupljeni rekognosciranjem',
+  museum: ['Narodni muzej Kraljevo'],
+  nfig: 0,
+  desc: 'Nalazi keramike koji po odlikama pripadaju starčevačkoj i vinčanskoj kulturi, prikupljeni u ataru Lasca. Ovo je zapis o površinskom nalazu, ne o istraženom naselju: obim, tip i faza nisu utvrđeni, plastika nije poznata. Koordinata je centar sela.',
+  src: [
+    'Bogosavljević-Petrović, V. 1992. Neolitska naselja na području Kraljeva. Novopazarski zbornik 16'
+  ]
+}
+
+);

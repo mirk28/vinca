@@ -6,7 +6,7 @@ modeli kuća, pločice sa znacima, posude, nakit, oruđe i grobni inventar — s
 unutar zapisa o nalazištu, sa slikom gde je slika slobodna i sa vezom ka izvoru
 gde nije.
 
-Trenutno stanje baze: **130 nalazišta** i **15 muzejskih zbirki** u **12 država**,
+Trenutno stanje baze: **231 nalazište** i **15 muzejskih zbirki** u **12 država**,
 **7 kultura**, **446 predmeta** u katalogu, od toga **434 sa slobodnom slikom**,
 sve slike na lokalnom hostingu. Tačni brojevi posle svake izmene stoje u
 [IZVESTAJ.md](IZVESTAJ.md), koji se generiše iz baze.
@@ -168,7 +168,12 @@ sopstvenim rokom zaštite.
    dopiši ga u `index.html` **pre** `js/data-images.js`.
 2. Dodaj zapis po shemi iznad. Identifikator ide u nastavku niza; blokovi po
    stotinama razdvajaju regione unutar kulture (`vin-0xx` Srbija, `vin-1xx`
-   Rumunija, `vin-2xx` jug i zapad).
+   Rumunija, `vin-2xx` jug i zapad). Blok `vin-0xx` je popunjen, pa dopunski
+   popis srpskih nalazišta ide od `vin-500` naviše, po slivovima: `vin-5xx`
+   Podunavlje, Braničevo, Beograd i severna Šumadija; `vin-6xx` Velika i
+   Zapadna Morava; `vin-7xx` Vojvodina; `vin-8xx` Podrinje i Kolubara;
+   `vin-9xx` Južna Morava, Timok, istočna Srbija i Kosovo. Postojeći
+   identifikatori se ne pomeraju.
 3. Ako se u opisu poziva na drugo nalazište, navedi ga kao `(v. vin-101)` —
    `build-report.js` proverava da takav identifikator postoji.
 4. Pokreni `npm run check`. Alat proverava jedinstvenost identifikatora, poznate
@@ -210,10 +215,17 @@ je približan i preuzet iz objavljenih izveštaja, koji su međusobno neuporediv
 kriterijumima — Vasić je početkom XX veka beležio plastiku zajedno sa tegovima i
 kalemovima, savremene objave razdvajaju kategorije. Koordinate nisu merene na
 terenu; polje `conf` kaže koliko su pouzdane. Pripisivanje predmeta fazi unutar
-kulture prati objavu i nije proveravano nezavisno. Nekoliko nalazišta poznato je
-samo iz rekognosciranja i pripadnost kulturi im je verovatna, ne dokazana — to
-stoji u opisu zbirke. Puna metodološka napomena je u prikazu **Metodologija** u
-samoj aplikaciji.
+kulture prati objavu i nije proveravano nezavisno. Puna metodološka napomena je u
+prikazu **Metodologija** u samoj aplikaciji.
+
+Većina nalazišta u dopunskom popisu (`vin-5xx` i naviše) poznata je isključivo iz
+rekognosciranja: bez iskopavanja, bez objavljene plastike i, što je za kartu
+najvažnije, bez objavljene koordinate. Za njih je uzeta koordinata sela, `conf`
+je `niska`, a u opisu izričito stoji da tačka nije položaj nalazišta. Takav zapis
+kaže „ovde negde u ovom ataru", ne „ovde". Kandidati za koje ni selo nije bilo
+moguće jednoznačno odrediti nisu unošeni. Polje `museum` nosi vrednost
+„nije objavljeno" tamo gde izvor ne kaže gde je prikupljena građa deponovana —
+i to je podatak, ne popuna.
 
 Oko četvrtine predmeta nema ni datovanje ni inventarski broj, jer je fotografija
 sve što o njima postoji. Ušli su namerno, pošto je alternativa bila izostaviti
