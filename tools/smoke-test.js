@@ -125,6 +125,9 @@ const slobodna = f => {
   return !!(lic && lic.free && (f.img || f.commons));
 };
 const saSlikom = s => nalazi(s).some(slobodna);
+/* Filter po državi grupiše po normalizovanoj vrednosti iz core.js (Kosovo ide
+   pod Srbiju), a zapis zadržava izvorno polje `country`. */
+const drzava = s => META.countryGroups[s.country] || s.country;
 const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
 
 /* --- 0. Preslovljavanje --- */
@@ -147,6 +150,14 @@ const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
     `spisak kultura u zaglavlju je preslovljen: "${$('.brand p em').textContent}"`);
   ok($$('.chip[data-key="culture"]').every(c => !/[\u0400-\u04FF]/.test(c.textContent)),
     'oznake kultura u filteru su preslovljene, a to su latinične skraćenice');
+
+  // Nazivi savremenih država su obične srpske reči i moraju preći u ćirilicu.
+  {
+    const latinične = $$('.chip[data-key="country"]').filter(c => /[A-Za-z]/.test(c.textContent));
+    ok(latinične.length === 0,
+      'nazivi država u filteru nisu preslovljeni: ' +
+        latinične.map(c => c.textContent.trim()).join(', '));
+  }
 
   // Naziv nalazišta u tabeli mora stajati doslovno kao u bazi.
   const poId = new Map(SITES.map(s => [s.id, s]));
@@ -285,11 +296,11 @@ ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva na
     `redosled kultura u tabeli je ${actual.join(', ')}, očekivano ${CUL.join(', ')}`);
 }
 
-/* --- 5. Boja markera: po kulturi, pa po obimu zbirke --- */
+/* --- 5. Boja i veličina markera --- */
 {
   const culColors = CUL.map(k => META.cultures[k].color);
   const poKulturi = created.markers.filter(m => culColors.some(c => m.icon.html.includes(c))).length;
-  ok(poKulturi === N, `${poKulturi}/${N} markera koristi boju kulture u podrazumevanom režimu`);
+  ok(poKulturi === N, `${poKulturi}/${N} markera koristi boju kulture`);
   ok(created.markers.some(m => m.icon.html.includes('hollow')),
     'nijedan marker nije šupalj — nalazište bez objavljenog broja figurina se ne raspoznaje');
   for (const k of CUL) {
@@ -303,22 +314,8 @@ ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva na
   const veličine = new Set(created.markers.map(m => m.icon.size[0]));
   ok(veličine.size >= 3, `markeri imaju ${veličine.size} različitih veličina, očekivano bar 3`);
 
-  klik($('#colormode').querySelector('button[data-mode="nfig"]'));
-  const bandColors = META.nfigBands.map(b => b.color);
-  const poObimu = created.markers.filter(m => bandColors.some(c => m.icon.html.includes(c))).length;
-  ok(poObimu === N, `posle prebacivanja ${poObimu}/${N} markera koristi boju obima zbirke`);
-  ok(!created.markers.some(m => m.icon.html.includes('hollow')),
-    'šupljih markera ne sme biti u režimu po obimu zbirke');
-  ok($('#legend-title').textContent.includes('obim'),
-    `legenda nije promenjena: "${$('#legend-title').textContent}"`);
-  for (const b of META.nfigBands) {
-    ok($('#legend-list').textContent.includes(b.label), `legenda ne prikazuje opseg "${b.label}"`);
-  }
-  ok(created.clusterLayers.length === N,
-    `klaster nije ponovo izgrađen posle promene boje (${created.clusterLayers.length}/${N})`);
-
-  klik($('#colormode').querySelector('button[data-mode="culture"]'));
-  ok($('#legend-title').textContent.includes('kultur'), 'legenda se ne vraća na režim po kulturi');
+  ok($('#legend-title').textContent.includes('kultur'),
+    `legenda ne najavljuje kulturu: "${$('#legend-title').textContent}"`);
   const legendOrder = [...$('#legend-list').querySelectorAll('li')]
     .map(li => li.textContent.trim())
     .filter(t => !t.startsWith('šupalj'));
@@ -327,10 +324,10 @@ ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva na
     `redosled legende je ${legendOrder.join(' | ')}, očekivano ${wanted.join(' | ')}`);
 }
 
-/* --- 6. Ostali filteri: tip nalazišta, tip predmeta, država, muzej --- */
+/* --- 6. Ostali filteri: tip nalazišta, savremena država, tip predmeta, muzej --- */
 for (const [key, brojač] of [
   ['sitetype', v => SITES.filter(s => s.sitetype === v).length],
-  ['country', v => SITES.filter(s => s.country === v).length],
+  ['country', v => SITES.filter(s => drzava(s) === v).length],
   ['findtype', v => SITES.filter(s => nalazi(s).some(f => f.type === v)).length],
   ['museum', v => SITES.filter(s => s.museum.includes(v)).length]
 ]) {
@@ -367,6 +364,91 @@ for (const [key, brojač] of [
   ok(created.markers.length === N, 'dugme „sve" ne poništava filter države');
   ok(!$$('.chip[data-key="country"]').some(c => c.classList.contains('on')),
     'dugme „sve" ne skida oznaku sa dugmadi');
+}
+
+/* --- 6a. Savremene države: prva grupa u panelu, Kosovo pod Srbijom --- */
+{
+  const grupe = [...$('#sidebar').querySelectorAll('.chips')].map(el => el.id);
+  ok(grupe.length === 5, `panel ima ${grupe.length} grupa dugmadi, očekivano 5`);
+  ok(grupe[0] === 'f-country', `prva grupa filtera je „${grupe[0]}", očekivano f-country`);
+
+  const dugmad = $$('.chip[data-key="country"]');
+  const uBazi = new Set(SITES.map(drzava));
+  ok(!dugmad.some(c => c.dataset.val === 'Kosovo'),
+    'Kosovo ima sopstveno dugme, a mora ući pod Srbiju');
+  ok(dugmad.length === uBazi.size,
+    `filter nudi ${dugmad.length} država, a normalizovanih ih je ${uBazi.size}`);
+
+  const srbija = dugmad.find(c => c.dataset.val === 'Srbija');
+  const očekivano = SITES.filter(s => drzava(s) === 'Srbija').length;
+  ok(očekivano > SITES.filter(s => s.country === 'Srbija').length,
+    'nijedan kosovski zapis nije ušao pod Srbiju — provera je besmislena');
+  ok(srbija && Number(srbija.querySelector('.n').textContent) === očekivano,
+    `dugme „Srbija" prikazuje "${srbija && srbija.textContent.trim()}", očekivano ${očekivano}`);
+
+  // Zapis i dalje mora da dokumentuje ono što u njemu piše.
+  const kos = SITES.find(s => s.country === 'Kosovo');
+  klik(srbija);
+  ok(created.markers.length === očekivano,
+    `filter „Srbija": na karti ${created.markers.length}, očekivano ${očekivano}`);
+  const red = $(`#tablewrap tr[data-id="${kos.id}"]`);
+  ok(red, `kosovsko nalazište "${kos.id}" ne ulazi pod Srbiju u tabeli`);
+  if (red) {
+    klik(red);
+    ok($('#detail').textContent.includes(kos.country),
+      `panel detalja ne prikazuje izvornu državu zapisa "${kos.country}"`);
+    klik($('#detail-close'));
+  }
+  klik(srbija);
+  ok(created.markers.length === N, 'poništavanje filtera države ne vraća sva nalazišta');
+}
+
+/* --- 6b. Grupe filtera se međusobno sužavaju --- */
+{
+  const broj = c => Number(c.querySelector('.n').textContent);
+  const drugi = ['country', 'sitetype', 'findtype', 'museum']
+    .flatMap(k => $$(`.chip[data-key="${k}"]`));
+  const kulture = $$('.chip[data-key="culture"]');
+  const preDrugi = new Map(drugi.map(c => [c, broj(c)]));
+  const preKulture = new Map(kulture.map(c => [c, broj(c)]));
+
+  const lep = kulture.find(c => c.dataset.val === 'lep');
+  klik(lep);
+  ok(drugi.some(c => broj(c) < preDrugi.get(c)),
+    'izbor kulture ne menja brojeve u ostalim grupama');
+  ok(drugi.some(c => c.classList.contains('off')),
+    'nijedno dugme nije postalo nedostupno, iako kombinacija nema nijedan zapis');
+  ok(drugi.every(c => !c.classList.contains('off') || broj(c) === 0),
+    'nedostupno je dugme koje i dalje ima zapisa');
+  ok(!lep.classList.contains('off'), 'izabrano dugme je postalo nedostupno');
+  // ILI unutar grupe: sopstvena grupa se ne broji protiv sebe.
+  ok(kulture.every(c => broj(c) === preKulture.get(c)),
+    'izbor kulture je promenio brojeve u sopstvenoj grupi');
+
+  const nedostupno = drugi.find(c => c.classList.contains('off'));
+  const bilo = created.markers.length;
+  klik(nedostupno);
+  ok(created.markers.length === bilo && !nedostupno.classList.contains('on'),
+    'nedostupno dugme i dalje menja izbor');
+
+  // Klizači u oba smera: izbor pokazuje svoj raspon na traci, a ručke ostaju gde jesu.
+  const odLep = Math.min(...SITES.filter(s => s.culture === 'lep').map(s => s.from));
+  ok($('#rangecover').textContent.includes(String(Math.abs(odLep))),
+    `traka ne pokazuje raspon izabrane kulture: "${$('#rangecover').textContent}"`);
+  ok(Number($('#r-from').value) === META.span.from && Number($('#r-to').value) === META.span.to,
+    'izbor kulture je pomerio ručke hronoloških klizača');
+  klik(lep);
+
+  const rTo = $('#r-to');
+  rTo.value = -5000;
+  rTo.dispatchEvent(new window.Event('input', { bubbles: true }));
+  ok(drugi.some(c => broj(c) < preDrugi.get(c)),
+    'hronološki opseg ne sužava brojeve na dugmadima');
+  rTo.value = META.span.to;
+  rTo.dispatchEvent(new window.Event('input', { bubbles: true }));
+  ok(drugi.every(c => broj(c) === preDrugi.get(c)),
+    'vraćanje klizača ne vraća brojeve na dugmadima');
+  ok(!drugi.some(c => c.classList.contains('off')), 'nedostupno dugme je ostalo bez razloga');
 }
 
 /* --- 7. Hronološki klizači --- */
@@ -646,6 +728,7 @@ function izveštaj() {
     process.exit(1);
   }
   console.log(`Smoke test: prošao — ${N} nalazišta, ${predmetaU(SITES)} predmeta, ${CUL.length} kultura, ` +
-    'oba režima boje, pet grupa filtera, hronološki klizači, galerija i lightbox, tabele, ' +
+    'boja markera po kulturi, pet grupa filtera koje se međusobno sužavaju (savremene ' +
+    'države prve), hronološki klizači, galerija i lightbox, tabele, ' +
     `panel detalja, oba pisma (${N} naziva ostalo nepromenjeno u ćirilici) i fioka na uskom ekranu.`);
 }

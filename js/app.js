@@ -76,6 +76,10 @@
   }
   ALL.forEach(pripremiPredmete);
 
+  // Filter grupiše po normalizovanoj državi (v. META.countryGroups); prikaz,
+  // tabela i izvoz i dalje čitaju izvorno polje `country`.
+  ALL.forEach(function (s) { s._drzava = META.countryGroups[s.country] || s.country; });
+
   function band(n) {
     for (var i = 0; i < META.nfigBands.length; i++) {
       if (n <= META.nfigBands[i].max) return META.nfigBands[i];
@@ -93,7 +97,6 @@
     country: new Set(), museum: new Set(),
     from: META.span.from, to: META.span.to,
     onlyImg: false,
-    colorMode: 'culture',
     filtered: ALL
   };
 
@@ -136,18 +139,15 @@
   }
   function coordText(s) { return s.lat.toFixed(4) + ', ' + s.lon.toFixed(4); }
 
-  // U režimu „po kulturi" boja nosi kulturu, a šupalj marker označava
-  // nalazište bez ijedne objavljene figurine — tako su obe ose vidljive
-  // istovremeno. Veličina uvek nosi obim zbirke.
-  function pinColor(s) {
-    return state.colorMode === 'nfig' ? band(s.nfig).color : META.cultures[s.culture].color;
-  }
+  // Boja nosi kulturu, veličina obim zbirke, a šupalj marker označava
+  // nalazište bez ijedne objavljene figurine — tri ose odjednom.
+  function pinColor(s) { return META.cultures[s.culture].color; }
   function pinSize(s) { return band(s.nfig).size; }
 
   function pinHtml(s) {
     var color = pinColor(s);
     var d = pinSize(s);
-    var hollow = state.colorMode === 'culture' && !s.nfig;
+    var hollow = !s.nfig;
     var oblik = s.sitetype;
     // Tel i svetilište su isečeni clip-path-om pa nemaju ivicu koja bi nosila
     // „šuplji" prikaz; za njih se homonim prazne zbirke označava prozirnom
@@ -336,6 +336,8 @@
     return counts;
   }
 
+  var dugmad = {};
+
   function buildChips(containerId, key, entries) {
     var el = $(containerId);
     el.innerHTML = entries.map(function (e) {
@@ -344,9 +346,10 @@
         (e.color ? '<span class="dot" style="background:' + e.color + '"></span>' : '') +
         esc(e.label) + ' <span class="n">' + e.n + '</span></span>';
     }).join('');
+    dugmad[key] = [].slice.call(el.querySelectorAll('.chip'));
     el.addEventListener('click', function (ev) {
       var chip = ev.target.closest('.chip');
-      if (!chip) return;
+      if (!chip || chip.classList.contains('off')) return;
       var v = chip.dataset.val, set = state[key];
       if (set.has(v)) set.delete(v); else set.add(v);
       chip.classList.toggle('on');
@@ -354,7 +357,7 @@
     });
   }
 
-  var culCounts = facet('culture'), stCounts = facet('sitetype'), ctryCounts = facet('country');
+  var culCounts = facet('culture'), stCounts = facet('sitetype'), ctryCounts = facet('_drzava');
   var ftCounts = facetList(function (s) { return s._tipovi; });
   var muCounts = facetList(function (s) { return s.museum; });
 
@@ -430,15 +433,30 @@
     }, 160);
   });
 
-  function matches(s) {
-    if (state.culture.size && !state.culture.has(s.culture)) return false;
-    if (state.sitetype.size && !state.sitetype.has(s.sitetype)) return false;
-    if (state.country.size && !state.country.has(s.country)) return false;
-    if (state.museum.size && !s.museum.some(function (m) { return state.museum.has(m); })) return false;
-    if (state.findtype.size && !s._tipovi.some(function (t) { return state.findtype.has(t); })) return false;
-    // Poklapanje opsega, ne obuhvatanje: nalazište koje traje 5400–4500 mora
-    // izaći i kad je izabrano 5000–4900.
-    if (s.to < state.from || s.from > state.to) return false;
+  /* Grupa dugmadi propušta nalazište ako nosi bar jednu izabranu vrednost te
+     grupe (ILI unutar grupe), a grupe se slažu jedna na drugu (I među
+     grupama). Isti spisak služi i za brojeve na dugmadima. */
+  var GRUPE = [
+    { key: 'culture',  vred: function (s) { return [s.culture]; } },
+    { key: 'sitetype', vred: function (s) { return [s.sitetype]; } },
+    { key: 'country',  vred: function (s) { return [s._drzava]; } },
+    { key: 'findtype', vred: function (s) { return s._tipovi; } },
+    { key: 'museum',   vred: function (s) { return s.museum; } }
+  ];
+
+  function uGrupi(g, s) {
+    var izbor = state[g.key];
+    if (!izbor.size) return true;
+    var v = g.vred(s);
+    for (var i = 0; i < v.length; i++) { if (izbor.has(v[i])) return true; }
+    return false;
+  }
+
+  // Poklapanje opsega, ne obuhvatanje: nalazište koje traje 5400–4500 mora
+  // izaći i kad je izabrano 5000–4900.
+  function uOpsegu(s) { return !(s.to < state.from || s.from > state.to); }
+
+  function vanGrupa(s) {
     if (state.onlyImg && !s._slike.length) return false;
     if (state.q) {
       var hay = [s.name, s.local, s.phase, s.country, s.region, s.desc, s.digs,
@@ -452,8 +470,77 @@
     return true;
   }
 
+  function matches(s) {
+    if (!vanGrupa(s) || !uOpsegu(s)) return false;
+    for (var i = 0; i < GRUPE.length; i++) { if (!uGrupi(GRUPE[i], s)) return false; }
+    return true;
+  }
+
+  /* Brojevi na dugmadima se računaju prema zapisima koji prolaze SVE OSTALE
+     filtere, pa dugme unapred kaže koliko bi ostalo ako se pritisne, i nijedna
+     kombinacija ne završi nečujno u praznom. Jedan prolaz kroz bazu daje sve
+     grupe odjednom: zapis koji pada na više od jedne grupe ne ulazi nigde, a
+     zapis koji pada na tačno jednu ulazi samo u nju. Isti prolaz meri i
+     pokrivenost hronološke trake, jer klizači zovu ovo pri svakom pomeraju. */
+  function osveziPanel() {
+    var brojevi = GRUPE.map(function () { return {}; });
+    var od = null, doo = null;
+
+    ALL.forEach(function (s) {
+      if (!vanGrupa(s)) return;
+      var i, palo = 0, pala = -1;
+      for (i = 0; i < GRUPE.length; i++) {
+        if (!uGrupi(GRUPE[i], s)) { palo++; pala = i; }
+      }
+      if (!palo) {
+        if (od === null || s.from < od) od = s.from;
+        if (doo === null || s.to > doo) doo = s.to;
+      }
+      if (palo > 1 || !uOpsegu(s)) return;
+      for (i = 0; i < GRUPE.length; i++) {
+        if (palo && i !== pala) continue;
+        var v = GRUPE[i].vred(s), vidjeno = {};
+        for (var j = 0; j < v.length; j++) {
+          if (!v[j] || vidjeno[v[j]]) continue;
+          vidjeno[v[j]] = 1;
+          brojevi[i][v[j]] = (brojevi[i][v[j]] || 0) + 1;
+        }
+      }
+    });
+
+    GRUPE.forEach(function (g, i) {
+      (dugmad[g.key] || []).forEach(function (chip) {
+        var n = brojevi[i][chip.dataset.val] || 0;
+        chip.querySelector('.n').textContent = n;
+        // Izabrano dugme ne sme da postane nedostupno, inače korisnik ne bi
+        // mogao da poništi sopstveni izbor.
+        chip.classList.toggle('off', !n && !chip.classList.contains('on'));
+      });
+    });
+
+    pokrivenost(od, doo);
+  }
+
+  /* Traka pokazuje koliki hronološki raspon uopšte nose zapisi koji prolaze
+     ostale filtere — da se vidi da je uz Lepenski Vir upotrebljiv opseg mnogo
+     stariji. Ručke se ne pomeraju: izbor opsega je korisnikov. */
+  function pokrivenost(od, doo) {
+    var raspon = META.span.to - META.span.from;
+    var traka = $('#rangespan-bar');
+    if (od === null) {
+      traka.style.left = '0';
+      traka.style.width = '0';
+      $('#rangecover').textContent = 'izbor ne pokriva nijedno nalazište';
+      return;
+    }
+    traka.style.left = ((od - META.span.from) / raspon * 100) + '%';
+    traka.style.width = ((doo - od) / raspon * 100) + '%';
+    $('#rangecover').textContent = 'izbor pokriva ' + opseg(od, doo);
+  }
+
   function apply() {
     state.filtered = ALL.filter(matches);
+    osveziPanel();
     cluster.clearLayers();
     cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
     var predmeta = state.filtered.reduce(function (n, s) { return n + s._finds.length; }, 0);
@@ -906,39 +993,15 @@
   /* ============================ INIT ============================ */
 
   function renderLegend() {
-    var poKulturi = state.colorMode === 'culture';
-    $('#legend-title').textContent = poKulturi ? 'Legenda — kultura' : 'Legenda — obim zbirke';
-    var stavke = poKulturi
-      ? CUL_KEYS.map(function (k) { return { color: META.cultures[k].color, label: META.cultures[k].label }; })
-      : META.nfigBands.map(function (b) { return { color: b.color, label: b.label }; });
-    $('#legend-list').innerHTML = stavke.map(function (x) {
-      return '<li><span class="dot" style="background:' + x.color + '"></span>' + x.label + '</li>';
-    }).join('') + (poKulturi
-      ? '<li><span class="dot" style="background:transparent;border:2px solid var(--fg-dim)"></span>šupalj marker = broj figurina nije objavljen</li>'
-      : '');
-    $('#legend-note').textContent = poKulturi
-      ? 'Oblik markera označava tip nalazišta, a veličina obim zbirke figurina. Pređite mišem za brzi pregled, kliknite za predmete i izvore.'
-      : 'Boja i veličina prikazuju broj objavljenih figurina. Oblik markera označava tip nalazišta.';
+    $('#legend-title').textContent = 'Legenda — kultura';
+    $('#legend-list').innerHTML = CUL_KEYS.map(function (k) {
+      var cu = META.cultures[k];
+      return '<li><span class="dot" style="background:' + cu.color + '"></span>' + cu.label + '</li>';
+    }).join('') +
+      '<li><span class="dot" style="background:transparent;border:2px solid var(--fg-dim)"></span>šupalj marker = broj figurina nije objavljen</li>';
+    $('#legend-note').textContent =
+      'Oblik markera označava tip nalazišta, a veličina obim zbirke figurina. Pređite mišem za brzi pregled, kliknite za predmete i izvore.';
   }
-
-  // setIcon ne dopire do markera koji su trenutno sakriveni unutar klastera,
-  // pa posle izmene ikona klaster mora da se ponovo izgradi.
-  function refreshIcons() {
-    ALL.forEach(function (s) { markerIndex[s.id].setIcon(ikona(s)); });
-    cluster.clearLayers();
-    cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
-  }
-
-  $('#colormode').addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-mode]');
-    if (!b || b.dataset.mode === state.colorMode) return;
-    state.colorMode = b.dataset.mode;
-    $('#colormode').querySelectorAll('button').forEach(function (x) {
-      x.classList.toggle('active', x === b);
-    });
-    refreshIcons();
-    renderLegend();
-  });
 
   ispisiOpseg();
   renderLegend();

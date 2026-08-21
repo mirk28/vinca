@@ -57,18 +57,18 @@
 
     <div class="panel">
       <div class="panel-head">
+        <span class="fieldlabel">Savremene države</span>
+        <button class="mini" data-all="country">sve</button>
+      </div>
+      <div id="f-country" class="chips scrollbox"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
         <span class="fieldlabel">Kultura</span>
         <button class="mini" data-all="culture">sve</button>
       </div>
       <div id="f-culture" class="chips"></div>
-    </div>
-
-    <div class="panel">
-      <span class="fieldlabel">Boja markera</span>
-      <div class="segmented" id="colormode">
-        <button data-mode="culture" class="active">po kulturi</button>
-        <button data-mode="nfig">po obimu zbirke</button>
-      </div>
     </div>
 
     <div class="panel">
@@ -82,7 +82,9 @@
           <span>do</span>
           <input id="r-to" type="range" step="50">
         </label>
+        <div class="rangespan" aria-hidden="true"><i id="rangespan-bar"></i></div>
         <div id="rangeout" class="rangeout"></div>
+        <div id="rangecover" class="rangecover"></div>
       </div>
       <p class="panel-note">Nalazište ulazi u izbor ako se njegovo trajanje makar delimično poklapa sa izabranim opsegom.</p>
     </div>
@@ -105,14 +107,6 @@
         <button class="mini" data-all="sitetype">sve</button>
       </div>
       <div id="f-sitetype" class="chips"></div>
-    </div>
-
-    <div class="panel">
-      <div class="panel-head">
-        <span class="fieldlabel">Država</span>
-        <button class="mini" data-all="country">sve</button>
-      </div>
-      <div id="f-country" class="chips scrollbox"></div>
     </div>
 
     <div class="panel">
@@ -150,7 +144,7 @@
       <div id="map"></div>
       <div id="legend">
         <button id="legend-toggle" type="button" aria-controls="legend-body" aria-expanded="true">
-          <strong id="legend-title">Legenda — boja markera</strong>
+          <strong id="legend-title">Legenda — kultura</strong>
           <span class="chev" aria-hidden="true"></span>
         </button>
         <div id="legend-body">

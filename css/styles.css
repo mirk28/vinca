@@ -135,6 +135,9 @@ html, body {
 }
 .chip:hover { border-color: #3d4657; color: var(--fg); }
 .chip.on { background: #262c37; color: var(--fg); border-color: #444d5c; }
+/* Vrednost koja uz ostale filtere ne bi dala nijedno nalazište. Dugme ostaje
+   na svom mestu da panel ne poskakuje dok se bira, ali se ne može pritisnuti. */
+.chip.off { opacity: .34; cursor: default; pointer-events: none; }
 .chip .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 8px; }
 .chip .n { font-family: var(--mono); font-size: 10px; opacity: .65; }
 
@@ -153,6 +156,14 @@ html, body {
   font-family: var(--mono); font-size: 11.5px; color: var(--accent);
   text-align: center; padding-top: 2px;
 }
+/* Raspon koji trenutni izbor uopšte pokriva; ručke klizača ostaju gde ih je
+   korisnik ostavio. */
+.rangespan {
+  position: relative; height: 3px; margin: 2px 0 5px;
+  border-radius: 2px; background: #14181f;
+}
+.rangespan i { position: absolute; top: 0; bottom: 0; background: var(--accent2); border-radius: 2px; }
+.rangecover { font-size: 10.5px; color: var(--fg-dim); text-align: center; padding-top: 3px; }
 
 .switchrow {
   display: flex; align-items: center; gap: 8px; margin-top: 10px;
@@ -392,15 +403,6 @@ html, body {
 .ctry-head .count { font-family: var(--mono); font-size: 12px; color: var(--fg-dim); }
 .ctry-head .bar { width: 4px; height: 22px; border-radius: 2px; }
 
-.segmented { display: flex; gap: 4px; margin-top: 8px; }
-.segmented button {
-  flex: 1; padding: 6px 8px; font: inherit; font-size: 11.5px; cursor: pointer;
-  background: #1a1f28; color: var(--fg-dim);
-  border: 1px solid var(--line); border-radius: 5px;
-}
-.segmented button:hover { border-color: #3d4657; color: var(--fg); }
-.segmented button.active { background: #262c37; color: var(--fg); border-color: #444d5c; }
-
 table.db { width: 100%; border-collapse: collapse; font-size: 12.5px; }
 table.db th {
   text-align: left; padding: 8px 9px; background: var(--bg3);
@@ -585,7 +587,6 @@ td.ds { color: var(--fg-dim); max-width: 44ch; }
   /* „sve" je uska reč; negativna margina zadržava poravnanje uz ivicu panela
      dok se meta širi na obe strane. */
   .mini { padding: 8px 10px; margin: -8px -10px 0 0; font-size: 11.5px; }
-  .segmented button { padding: 11px 8px; }
   .btnrow button { padding: 12px 8px; }
   .d-links a { padding: 11px 14px; }
   .switchrow { padding: 8px 0; font-size: 12.5px; }

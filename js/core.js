@@ -178,9 +178,16 @@ window.VINCA.meta = {
     ostaci:         { label: 'Životinjski ostaci i sirovina', icon: '❋' }
   },
 
-  /* Obim zbirke figurina po nalazištu. Druga analitička osa boje markera i
-   * osnov za veličinu markera: nalazište sa tri figurine i nalazište sa
-   * hiljadu ne mogu izgledati isto. */
+  /* Grupisanje za filter „savremene države". Zapisi sa Kosova ulaze pod Srbiju.
+   * Polje `country` u zapisu se ne dira: panel, tabela, izveštaj i izvoz uvek
+   * daju ono što u zapisu piše — grupiše se samo filter. */
+  countryGroups: {
+    'Kosovo': 'Srbija'
+  },
+
+  /* Obim zbirke figurina po nalazištu. Osnov za veličinu markera i za oznaku
+   * u oblačiću i panelu: nalazište sa tri figurine i nalazište sa hiljadu ne
+   * mogu izgledati isto. */
   nfigBands: [
     { max: 0,        label: 'obim neobjavljen', color: '#6d7686', size: 11 },
     { max: 9,        label: '1–9 figurina',     color: '#4a90d9', size: 13 },
