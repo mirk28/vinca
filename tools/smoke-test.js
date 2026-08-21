@@ -550,6 +550,16 @@ for (const [key, brojač] of [
 }
 
 /* --- 11. Panel detalja radi za svaku kulturu --- */
+/* Slike prvo: galerija predmeta mora stajati pod oznakama, a pre opisa i polja.
+   Redosled se čita iz same kompozicije panela, jer je to ono što korisnik vidi. */
+const redomUPanelu = () => {
+  const deca = [...$('#detail-body').children];
+  const gde = sel => deca.findIndex(el => el.matches(sel));
+  return {
+    oznake: gde('.d-badges'), predmeti: gde('.finds'), opis: gde('.d-desc'), polja: gde('.d-grid'),
+    prviNaslov: (deca.find(el => el.matches('.d-section-title')) || {}).textContent
+  };
+};
 for (const k of CUL) {
   const s = SITES.find(x => x.culture === k && nalazi(x).length) || SITES.find(x => x.culture === k);
   const row = $(`#tablewrap tr[data-id="${s.id}"]`);
@@ -562,11 +572,38 @@ for (const k of CUL) {
   ok(d.includes(META.sitetypes[s.sitetype].label), `panel detalja ne prikazuje tip nalazišta za "${s.name}"`);
   ok(d.includes(s.src[0]), `panel detalja ne prikazuje prvi izvor za "${s.name}"`);
   ok($('#detail').querySelector('.d-links a[href*="openstreetmap"]'), 'panel detalja nema vezu ka OSM-u');
+  const red = redomUPanelu();
+  ok(red.oznake >= 0 && red.opis > red.oznake && red.polja > red.opis,
+    `redosled panela za "${s.name}" nije oznake → opis → polja: ` +
+    `oznake ${red.oznake}, opis ${red.opis}, polja ${red.polja}`);
   if (nalazi(s).length) {
     ok($$('#detail-body .find').length === nalazi(s).length,
       `panel za "${s.name}" prikazuje ${$$('#detail-body .find').length} predmeta, ` +
       `očekivano ${nalazi(s).length}`);
+    ok(red.predmeti > red.oznake && red.predmeti < red.opis && red.predmeti < red.polja,
+      `predmeti u panelu za "${s.name}" ne stoje pre opisa (${red.opis}) i polja (${red.polja}), ` +
+      `nego na ${red.predmeti}`);
+    ok(/Predmeti u katalogu/.test(red.prviNaslov || ''),
+      `prvi naslov u panelu za "${s.name}" nije odeljak predmeta nego „${red.prviNaslov}"`);
   }
+}
+
+/* Nalazište bez predmeta ne sme da otvori prazan odeljak na vrhu panela. */
+{
+  const s = SITES.find(x => !nalazi(x).length);
+  ok(s, 'nema nalazišta bez predmeta — provera praznog odeljka je besmislena');
+  klik($(`#tablewrap tr[data-id="${s.id}"]`));
+  ok($$('#detail-body .finds').length === 0,
+    `panel za "${s.name}" iscrtava mrežu predmeta iako ih nema`);
+  ok(!$('#detail-body').textContent.includes('Predmeti u katalogu'),
+    `panel za "${s.name}" najavljuje predmete kojih nema`);
+  const red = redomUPanelu();
+  ok(/Zbirka figurina/.test(red.prviNaslov || ''),
+    `bez predmeta prvi naslov u panelu nije opis nego „${red.prviNaslov}"`);
+  ok(red.opis > red.oznake && red.polja > red.opis,
+    `bez predmeta redosled panela nije oznake → opis → polja: ` +
+    `oznake ${red.oznake}, opis ${red.opis}, polja ${red.polja}`);
+  klik($('#detail-close'));
 }
 
 /* Klik na predmet u panelu otvara istu sliku kao iz galerije. */
@@ -730,5 +767,6 @@ function izveštaj() {
   console.log(`Smoke test: prošao — ${N} nalazišta, ${predmetaU(SITES)} predmeta, ${CUL.length} kultura, ` +
     'boja markera po kulturi, pet grupa filtera koje se međusobno sužavaju (savremene ' +
     'države prve), hronološki klizači, galerija i lightbox, tabele, ' +
-    `panel detalja, oba pisma (${N} naziva ostalo nepromenjeno u ćirilici) i fioka na uskom ekranu.`);
+    `panel detalja sa slikama na vrhu, oba pisma (${N} naziva ostalo nepromenjeno u ćirilici) ` +
+    'i fioka na uskom ekranu.');
 }

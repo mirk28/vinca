@@ -273,6 +273,13 @@
         '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(st.short) + '</span>' +
         '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(META.conf[s.conf].label) + '</span>' +
       '</div>' +
+      // Slike prvo: predmeti stoje odmah pod oznakama, pre opisa i pre polja.
+      (s._finds.length
+        ? '<div class="d-section-title">Predmeti u katalogu (' + s._finds.length + ')</div>' +
+          '<div class="finds">' + s._finds.map(function (f) { return findCard(f, 'find'); }).join('') + '</div>'
+        : '') +
+      '<div class="d-section-title">Zbirka figurina i kontekst nalaza</div>' +
+      '<p class="d-desc">' + esc(s.desc) + '</p>' +
       '<dl class="d-grid">' +
         '<dt>Kultura i faza</dt><dd>' + esc(cu.label) + '<br><span data-lat style="color:var(--fg-dim)">' + esc(s.phase) + '</span></dd>' +
         '<dt>Trajanje</dt><dd>' + opseg(s.from, s.to) + '</dd>' +
@@ -283,12 +290,6 @@
         '<dt>Građa se čuva</dt><dd data-lat>' + esc(s.museum.join('; ')) + '</dd>' +
         '<dt>Obim zbirke</dt><dd>' + (s.nfig ? '<b>' + s.nfig + '</b> figurina (približno, po objavljenoj građi)' : '<em style="color:var(--fg-dim)">broj nije objavljen</em>') + '</dd>' +
       '</dl>' +
-      '<div class="d-section-title">Zbirka figurina i kontekst nalaza</div>' +
-      '<p class="d-desc">' + esc(s.desc) + '</p>' +
-      (s._finds.length
-        ? '<div class="d-section-title">Predmeti u katalogu (' + s._finds.length + ')</div>' +
-          '<div class="finds">' + s._finds.map(function (f) { return findCard(f, 'find'); }).join('') + '</div>'
-        : '') +
       '<div class="d-section-title">Izvori i literatura</div>' +
       '<ul class="d-src" data-lat>' + s.src.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
       '<div class="d-links">' +
