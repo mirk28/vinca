@@ -555,17 +555,18 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Grad Beograd, Obrenovac, Posavina',
-  lat: 44.5748, lon: 20.1348,
-  conf: 'niska',
+  region: 'Grad Beograd, Obrenovac, potes Novo Selo u ataru Stublina',
+  lat: 44.5997, lon: 20.1376,
+  conf: 'srednja',
   sitetype: 'naselje',
   digs: 'Rekognosciranje Muzeja grada Beograda uz istraživanja Crkvina; bez sistematskih iskopavanja',
   museum: ['Muzej grada Beograda'],
   nfig: 0,
-  desc: 'Drugo vinčansko nalazište u ataru Stublina, uz Crkvine (v. vin-013) sa kojima čini isti naseobinski mikroregion. Poznato je samo iz rekognosciranja; plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela, ne položaj nalazišta.',
+  desc: 'Drugo vinčansko nalazište u ataru Stublina, uz Crkvine (v. vin-013) sa kojima čini isti naseobinski mikroregion. Poznato je samo iz rekognosciranja; plastika nije objavljena i faza nije utvrđena. Koordinata je potes Novo Selo iz gazetira GeoNames, jedini toponim tog imena u ataru sela; položaj naselja unutar potesa nije objavljen.',
   src: [
     'Crnobrnja, A., Simić, Z. i Janković, M. 2009. Late Vinča culture settlement at Crkvine in Stubline. Starinar 59',
-    'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet'
+    'Nikolić, D. (ur.) 2008. Vinčanska kultura na području Beograda. Beograd: Filozofski fakultet',
+    'GeoNames, gazetir Republike Srbije — потес Ново Село код Стублина'
   ]
 },
 

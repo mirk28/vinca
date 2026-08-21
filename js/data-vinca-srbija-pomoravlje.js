@@ -164,18 +164,19 @@ window.VINCA.sites.push(
   phase: 'Vinča B–C',
   from: -5200, to: -4600,
   country: 'Srbija',
-  region: 'Rasinski okrug, Trstenik, dolina Zapadne Morave',
-  lat: 43.6536, lon: 21.1384,
-  conf: 'niska',
+  region: 'Rasinski okrug, Trstenik, Stragari u dolini Zapadne Morave',
+  lat: 43.6459, lon: 21.1377,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Iskopavanja Zavičajnog muzeja Trstenik i Svetozara Stankovića; nalazište je proglašeno nepokretnim kulturnim dobrom',
   museum: ['Zavičajni muzej Trstenik'],
   nfig: 0,
-  desc: 'Naselje na uzdignutom platou između 190 i 200 m nadmorske visine, jedno od retkih u ovom bloku sa objavljenom plastikom: zbirka trsteničkog muzeja sadrži antropomorfne i zoomorfne figurine, žrtvenike i prozopomorfne poklopce sa ovog položaja. Broj primeraka nije objavljen kao ukupan zbir. Koordinata je centar sela Stragara, ne položaj nalazišta.',
+  desc: 'Naselje na uzdignutom platou između 190 i 200 m nadmorske visine, jedno od retkih u ovom bloku sa objavljenom plastikom: zbirka trsteničkog muzeja sadrži antropomorfne i zoomorfne figurine, žrtvenike i prozopomorfne poklopce sa ovog položaja. Broj primeraka nije objavljen kao ukupan zbir. Koordinata je iz registra nepokretnih kulturnih dobara, iz zapisa o praistorijskom naselju u Stragarima — jedinom praistorijskom naselju koje registar u ovom selu vodi.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
     'Завичајни музеј Трстеник, каталог археолошке збирке — локалитет Страгари',
-    'Републички завод за заштиту споменика културе, Праисторијско насеље у Страгарима — непокретно културно добро'
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Праисторијско насеље у Страгарима (запис 117193)',
+    'Станковић, С. 1988. Неолитско насеље у Страгарима. Београд: Центар за археолошка истраживања Филозофског факултета'
   ]
 },
 
@@ -208,17 +209,18 @@ window.VINCA.sites.push(
   phase: 'Vinča C–D',
   from: -4900, to: -4500,
   country: 'Srbija',
-  region: 'Rasinski okrug, Aleksandrovac, Župa',
-  lat: 43.4545, lon: 21.0912,
-  conf: 'srednja',
+  region: 'Rasinski okrug, Aleksandrovac, Vitkovo u Župi',
+  lat: 43.4555, lon: 21.1049,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Zaštitna i sondažna iskopavanja Zavičajnog muzeja Župe; nalaz „Župske venere" leta 2019.',
   museum: ['Zavičajni muzej Župe, Aleksandrovac'],
   nfig: 4,
-  desc: 'Naselje na padinama Vitkovačkog polja, u atarima Vitkova i Venčaca, tri kilometra od Aleksandrovca; prostire se na desetak hektara. Iskopavanjima su otkriveni stambeni objekat i jama. Zavičajni muzej Župe drži četiri figurine sa ovog nalazišta, a 2019. je nađen i primerak viši od trideset centimetara, u lokalnoj štampi nazvan „Župska venera". Koordinata je centar sela Vitkova, dok se nalazište prostire i preko atara susednog Venčaca.',
+  desc: 'Naselje na padinama Vitkovačkog polja, u atarima Vitkova i Venčaca, tri kilometra od Aleksandrovca; prostire se na desetak hektara. Iskopavanjima su otkriveni stambeni objekat i jama. Zavičajni muzej Župe drži četiri figurine sa ovog nalazišta, a 2019. je nađen i primerak viši od trideset centimetara, u lokalnoj štampi nazvan „Župska venera". Koordinata je iz registra nepokretnih kulturnih dobara, iz zapisa o lokalitetu u Vitkovu; nalazište se prostire i preko atara susednog Venčaca.',
   src: [
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
-    'Завичајни музеј Жупе, Александровац — археолошка збирка, локалитет Витковачко поље'
+    'Завичајни музеј Жупе, Александровац — археолошка збирка, локалитет Витковачко поље',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Локалитет у Виткову (запис 114888)'
   ]
 },
 
@@ -294,16 +296,17 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Nišavski okrug, Ražanj, dolina Južne Morave',
-  lat: 43.6722, lon: 21.5494,
+  region: 'Nišavski okrug, Ražanj, zaseok Šetka u dolini Južne Morave',
+  lat: 43.7217, lon: 21.5527,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Položaj snimljen ručnim GPS uređajem pri rekognosciranju (Milanović 2019); sistematskih iskopavanja nema',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Padinsko naselje između 230 i 258 m nadmorske visine, u istom mikroregionu kao Crnokalačka bara (v. vin-006). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar Ražnja, ne položaj nalazišta.',
+  desc: 'Padinsko naselje između 230 i 258 m nadmorske visine, u istom mikroregionu kao Crnokalačka bara (v. vin-006). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar zaseoka Šetka, po kome nalazište nosi ime, a ne položaj samog nalazišta.',
   src: [
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'GeoNames, gazetir Republike Srbije — заселак Шетка код Ражња'
   ]
 },
 
@@ -315,17 +318,19 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Raški okrug, Vrnjačka Banja, dolina Zapadne Morave',
-  lat: 43.6138, lon: 20.8781,
-  conf: 'niska',
+  region: 'Raški okrug, Vrnjačka Banja, Vrnjci u dolini Zapadne Morave',
+  lat: 43.6446, lon: 20.9229,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Iskopavanja 1987–1990.',
   museum: ['Zamak kulture Belimarković, Vrnjačka Banja'],
   nfig: 0,
-  desc: 'Neolitsko naselje otkriveno 1987. i kopano do 1990: nađeni su ostaci kuća, radionica za izradu kamenog oruđa i keramika. Najstariji je dokaz naseljenosti vrnjačkog kraja i deo građe je izložen u Zamku kulture Belimarković. Broj objavljenih figurina nije naveden i faza nije utvrđena. Koordinata je centar sela Vrnjci, ne položaj nalazišta.',
+  desc: 'Neolitsko naselje otkriveno 1987. i kopano do 1990: nađeni su ostaci kuća, radionica za izradu kamenog oruđa i keramika. Najstariji je dokaz naseljenosti vrnjačkog kraja i deo građe je izložen u Zamku kulture Belimarković. Broj objavljenih figurina nije naveden i faza nije utvrđena. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje samo nalazište.',
   src: [
     'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21',
-    'Замак културе Белимарковић, изложба „Лађариште — праисторија Врњаца"'
+    'Замак културе Белимарковић, изложба „Лађариште — праисторија Врњаца"',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Неолитско насеље Лађариште (запис 117396)',
+    'Боровић-Димић, Ј. и Станковић, С. 1987. Ископавање праисторијског насеља на локалитету Лађариште у Врњцима. Гласник Српског археолошког друштва 4, 46–47'
   ]
 },
 
@@ -359,17 +364,18 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Rasinski okrug, Trstenik, padine Juhora',
-  lat: 43.7101, lon: 21.1072,
-  conf: 'niska',
+  region: 'Rasinski okrug, Trstenik, Poljna na padinama Juhora',
+  lat: 43.7229, lon: 21.0967,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Sondažna istraživanja Zavičajnog muzeja Trstenik; nalazište je nepokretno kulturno dobro',
   museum: ['Zavičajni muzej Trstenik'],
   nfig: 0,
-  desc: 'Prostrano višeslojno naselje na severnom ulazu u selo, na padinama Juhora uz Riljački potok. Najstariji horizont pripada starčevačkoj kulturi, a u zapadnom delu naselja utvrđen je sloj vinčanske kulture sa grubom keramikom i zdelama sa kanelovanim obodom i urezanim ornamentom. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar naselja Poljne.',
+  desc: 'Prostrano višeslojno naselje na severnom ulazu u selo, na padinama Juhora uz Riljački potok. Najstariji horizont pripada starčevačkoj kulturi, a u zapadnom delu naselja utvrđen je sloj vinčanske kulture sa grubom keramikom i zdelama sa kanelovanim obodom i urezanim ornamentom. Plastika nije objavljena i faza nije utvrđena. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje samo nalazište.',
   src: [
-    'Републички завод за заштиту споменика културе, локалитет „Шупљаја" — непокретно културно добро',
-    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21'
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Локалитет „Шупљаја" (запис 117267)',
+    'Ристић-Опачић, Ј. 2005. Топографско-хронолошке карактеристике насеља винчанске културе на територији Србије. Гласник Српског археолошког друштва 21',
+    'Станковић, С. и Рунић, Д. 1990. Вишеслојно праисторијско насеље у Пољни: ископавања 1989. Гласник Српског археолошког друштва 6, 64–67'
   ]
 },
 

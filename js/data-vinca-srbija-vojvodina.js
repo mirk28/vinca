@@ -153,16 +153,17 @@ window.VINCA.sites.push(
   phase: 'rana vinčanska faza i mlađi vinčanski horizont',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Severnobanatski okrug, grad Kikinda, severni Banat',
-  lat: 45.8265, lon: 20.3179,
-  conf: 'niska',
+  region: 'Severnobanatski okrug, grad Kikinda, Iđoš u severnom Banatu',
+  lat: 45.8541, lon: 20.3909,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Sistematska iskopavanja 1947–1949.',
   museum: ['Narodni muzej Kikinda'],
   nfig: 0,
-  desc: 'Višeslojno nalazište sedam kilometara severozapadno od Kikinde, poznato pre svega po utvrđenju s kraja bronzanog i početka gvozdenog doba. Ostaci neolitskog naselja konstatovani su na najvišoj tački: stariji sloj daje starčevačku i ranovinčansku keramiku, mlađi vinčansku. Plastika nije objavljena i broj primeraka nije poznat. Koordinata je centar naselja Iđoš, dok nalazište leži izvan sela.',
+  desc: 'Višeslojno nalazište sedam kilometara severozapadno od Kikinde, poznato pre svega po utvrđenju s kraja bronzanog i početka gvozdenog doba. Ostaci neolitskog naselja konstatovani su na najvišoj tački: stariji sloj daje starčevačku i ranovinčansku keramiku, mlađi vinčansku. Plastika nije objavljena i broj primeraka nije poznat. Koordinata je iz registra nepokretnih kulturnih dobara, gde je nalazište upisano kao dobro od velikog značaja.',
   src: [
-    'Покрајински завод за заштиту споменика културе, централни регистар — Градиште, Иђош',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Археолошки локалитет „Градиште", Иђош (запис 116788)',
+    'Благојевић, М. 1998. Градиште — Иђош. У: Споменичко наслеђе Србије, непокретна културна добра од изузетног и великог значаја. Београд, 25',
     'Brukner, B. 1968. Neolit u Vojvodini. Beograd–Novi Sad'
   ]
 },

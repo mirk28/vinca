@@ -19,16 +19,17 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Nišavski okrug, Aleksinac, dolina Južne Morave',
-  lat: 43.6176, lon: 21.6464,
-  conf: 'niska',
+  region: 'Nišavski okrug, Aleksinac, potes Srednje polje u ataru Bradarca',
+  lat: 43.6364, lon: 21.6581,
+  conf: 'srednja',
   sitetype: 'naselje',
   digs: 'Položaj snimljen ručnim GPS uređajem pri rekognosciranju (Milanović 2019); sistematskih iskopavanja nema',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Padinsko naselje između 203 i 210 m nadmorske visine. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Bradarca u aleksinačkoj opštini — istoimeno selo postoji i kod Požarevca, a razlikuju se po nadmorskoj visini navedenoj u izvoru.',
+  desc: 'Padinsko naselje između 203 i 210 m nadmorske visine. Plastika nije objavljena i faza nije utvrđena. Koordinata je potes Srednje polje iz gazetira GeoNames, jedini toponim tog imena u ataru aleksinačkog Bradarca — istoimeno selo postoji i kod Požarevca, a razlikuju se po nadmorskoj visini navedenoj u izvoru. Sam položaj naselja unutar potesa nije objavljen.',
   src: [
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'GeoNames, gazetir Republike Srbije — потес Средње Поље код Брадарца'
   ]
 },
 
@@ -733,14 +734,14 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Pčinjski okrug, grad Vranje, Vranjska kotlina',
-  lat: 42.5514, lon: 21.9003,
+  region: 'Pčinjski okrug, grad Vranje, Donje Vranje u Vranjskoj kotlini',
+  lat: 42.5374, lon: 21.9040,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Položaj snimljen ručnim GPS uređajem pri rekognosciranju (Milanović 2019); sistematskih iskopavanja nema',
   museum: ['Narodni muzej Vranje'],
   nfig: 0,
-  desc: 'Padinsko naselje na 383 m nadmorske visine, drugi vinčanski položaj u gradskom ataru Vranja (v. vin-933). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar grada — oba vranjska zapisa stoje na istoj tački jer razdvojeni položaji nisu objavljeni.',
+  desc: 'Padinsko naselje na 383 m nadmorske visine, drugi vinčanski položaj u gradskom ataru Vranja (v. vin-933). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar naselja Donje Vranje, po kome nalazište i nosi ime, a ne položaj samog nalazišta.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
     'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'

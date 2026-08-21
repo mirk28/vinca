@@ -564,16 +564,17 @@ window.VINCA.sites.push(
   from: -5000, to: -4700,
   country: 'Srbija',
   region: 'Jablanički okrug, Zlokućane kod Leskovca, ušće Jašunjske reke u Južnu Moravu',
-  lat: 43.0605, lon: 21.9890,
-  conf: 'niska',
+  lat: 43.0615, lon: 21.9793,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Miloje Vasić 1909; kasnija revizijska istraživanja',
   museum: ['Narodni muzej u Beogradu', 'Narodni muzej Leskovac'],
   nfig: 30,
-  desc: 'Nalazište po kome je nazvana gradačka faza vinčanske kulture, dakle jedan od pojmova bez kojih se literatura o ovom materijalu ne može čitati. Vasić ga je kopao godinu posle početka rada u Vinči, a građa je i danas osnov za definiciju faze Vinča C. Naselje je zbijenog tipa, na uzvišenju od 264 m ograničenom stenama, sa suhozidom i palisadom sa južne strane i zgradama poređanim po terasama; gornji slojevi pripadaju bubanjsko-humskoj grupi. Zbirka plastike je manja, ali tipološki karakteristična, sa fragmentovanom terakotom koja spaja ljudske crte lica i jelenske rogove. Koordinata je centar sela Zlokućana, ne položaj uzvišenja.',
+  desc: 'Nalazište po kome je nazvana gradačka faza vinčanske kulture, dakle jedan od pojmova bez kojih se literatura o ovom materijalu ne može čitati. Vasić ga je kopao godinu posle početka rada u Vinči, a građa je i danas osnov za definiciju faze Vinča C. Naselje je zbijenog tipa, na uzvišenju od 264 m ograničenom stenama, sa suhozidom i palisadom sa južne strane i zgradama poređanim po terasama; gornji slojevi pripadaju bubanjsko-humskoj grupi. Zbirka plastike je manja, ali tipološki karakteristična, sa fragmentovanom terakotom koja spaja ljudske crte lica i jelenske rogove. Koordinata je iz registra nepokretnih kulturnih dobara i pokazuje samo uzvišenje.',
   src: [
     'Vasić, M. 1911. Gradac — praistorijsko nalazište. Starinar 6',
-    'Garašanin, M. 1951. Hronologija vinčanske grupe. Ljubljana'
+    'Garašanin, M. 1951. Hronologija vinčanske grupe. Ljubljana',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Градац, Злокућане (запис 111910)'
   ]
 },
 
