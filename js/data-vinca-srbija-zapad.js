@@ -5664,4 +5664,138 @@ window.VINCA.sites.push(
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 291'
   ]
 }
+,
+{
+  id: 'vin-8296',
+  name: 'Preseka — Noćaj',
+  local: 'Пресека — Ноћај',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Noćaj, Preseka',
+  lat: 44.93065, lon: 19.51022,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim potesa iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Preseka u ataru Noćaja, u mačvanskom delu opštine Sremska Mitrovica. Vinčanskim ga vode Trbuhović i Vasiljević, a topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je potes Preseka iz gazetira GeoNames, jedini toponim tog imena u okolini sela, oko 3,2 km od centra; položaj nalazišta unutar potesa nije objavljen.',
+  src: [
+    'Trbuhović, V. i Vasiljević, M. 1983. Najstarije zemljoradničke kulture u Podrinju. Šabac: Narodni muzej Šabac',
+    'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 15',
+    'GeoNames, gazetir Republike Srbije — потес Пресека код Ноћаја (GeoNames 3316704)'
+  ]
+},
+
+{
+  id: 'vin-8297',
+  name: 'Glavica — Krasava',
+  local: 'Главица — Красава',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, Krupanj, Krasava, Glavica',
+  lat: 44.42972, lon: 19.42139,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim uzvišenja iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na uzvišenju Glavica u ataru Krasave, drugo vinčansko nalazište u tom selu pored Matića (v. vin-8117) i Proseka (v. vin-820). Loznička sveska Arheološke građe Srbije nosi ga na karti rasprostiranja, a topografski prilog iz 2023. položaj ocenjuje kao približno poznat. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je uzvišenje Glavica iz gazetira GeoNames, jedini toponim tog imena kod sela, oko 0,9 km od centra.',
+  src: [
+    'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, Карта 1, бр. 50',
+    'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 360',
+    'GeoNames, gazetir Republike Srbije — узвишење Главица код Красаве (GeoNames 3239740)'
+  ]
+},
+
+{
+  id: 'vin-8298',
+  name: 'Ostenjak — Likodra',
+  local: 'Остењак — Ликодра',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, Krupanj, Likodra, Ostenjak',
+  lat: 44.39303, lon: 19.44422,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata objavljena uz nalazište u katalogu izvora',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Gradinsko naselje na Ostenjaku u Likodri, sa vinčanskim i vučedolskim horizontom. Nalazište vode Trbuhović i Vasiljević, šabačka i loznička sveska Arheološke građe Srbije i topografski prilog iz 2023, a loznička sveska uz njega objavljuje i GPS očitavanje. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 59',
+    'Стојић, М. и Церовић, М. 2011. Шабац: културна стратиграфија праисторијских локалитета у Подрињу. Археолошка грађа Србије VII. Београд–Шабац, кат. бр. 173',
+    'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 362'
+  ]
+},
+
+{
+  id: 'vin-8299',
+  name: 'Anatema — Balinović',
+  local: 'Анатема — Балиновић',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Kolubarski okrug, grad Valjevo, Balinović, Anatema',
+  lat: 44.26166, lon: 19.75392,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je toponim uzvišenja iz gazetira',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na uzvišenju Anatema u ataru Balinovića, u valjevskom delu Podgorine. Topografski prilog iz 2023. položaj ocenjuje kao precizno poznat, ali koordinatu ne štampa. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je vrh Anatema iz OpenStreetMap-a, jedini toponim tog imena kod sela, oko 0,4 km od centra.',
+  src: [
+    'Milanović, D., Antonijević, M. i Živanović, S. 2023. The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia. Studia Praehistorica 17, 35–102, prilog br. 364',
+    'OpenStreetMap — врх Анатема код Балиновића (OSM node/7608861329)'
+  ]
+},
+
+{
+  id: 'vin-8300',
+  name: 'Paulje — Brezjak',
+  local: 'Пауље — Брезјак',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, grad Loznica, Brezjak, Paulje',
+  lat: 44.51077, lon: 19.37112,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata objavljena uz nalazište u katalogu izvora',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčanski horizont na Paulju u Brezjaku, potesu poznatijem po bronzanodobnoj nekropoli. Loznička sveska Arheološke građe Srbije vodi ga kao vinčansko nalazište i uz njega objavljuje GPS očitavanje. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 10'
+  ]
+},
+
+{
+  id: 'vin-8301',
+  name: 'Nemić — Donja Bukovica',
+  local: 'Немић — Доња Буковица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Mačvanski okrug, Ljubovija, Donja Bukovica, Nemić',
+  lat: 44.17913, lon: 19.43585,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata objavljena uz nalazište u katalogu izvora',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na potesu Nemić u Donjoj Bukovici, u Azbukovici. Nose ga i šabačka i loznička sveska Arheološke građe Srbije, a loznička uz nalazište objavljuje GPS očitavanje. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Булатовић, А., Филиповић, В. и Глигорић, Р. Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици. Археолошка грађа Србије, кат. бр. 28',
+    'Стојић, М. и Церовић, М. 2011. Шабац: културна стратиграфија праисторијских локалитета у Подрињу. Археолошка грађа Србије VII. Београд–Шабац, кат. бр. 89'
+  ]
+}
 );

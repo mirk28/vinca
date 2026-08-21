@@ -803,4 +803,25 @@ window.VINCA.sites.push(
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 7'
   ]
 }
+,
+{
+  id: 'vin-537',
+  name: 'Agino brdo — Grocka',
+  local: 'Агино брдо — Гроцка',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Agino brdo',
+  lat: 44.67050, lon: 20.72096,
+  conf: 'visoka',
+  sitetype: 'nekropola',
+  digs: 'Nije objavljeno; nalazište je pod zaštitom kao nepokretno kulturno dobro',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na Aginom brdu u Grockoj, upisano u registar nepokretnih kulturnih dobara, koji ga vodi kao nekropolu. Koordinata je iz registarskog sloja karte. Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  src: [
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Агино брдо, Гроцка (запис 115059)'
+  ]
+}
 );

@@ -638,17 +638,19 @@ window.VINCA.sites.push(
   phase: 'Vinča B–C',
   from: -5200, to: -4650,
   country: 'Srbija',
-  region: 'Podunavski okrug, Smederevska Palanka',
-  lat: 44.3583, lon: 20.9139,
-  conf: 'niska',
+  region: 'Podunavski okrug, Smederevska Palanka, Grčac, Medvednjak',
+  lat: 44.39760, lon: 20.96142,
+  conf: 'srednja',
   sitetype: 'naselje',
   digs: 'Radoslav Galović 1960-ih; zaštitna iskopavanja kasnije',
   museum: ['Narodni muzej u Beogradu', 'Muzej u Smederevskoj Palanci'],
   nfig: 65,
-  desc: 'Naselje u istom mikroregionu kao Selevac (v. vin-003), poznato po velikoj zbirci figurina i po nalazima prozopomorfnih poklopaca. Objava je nepotpuna i deo građe je poznat samo iz preliminarnih izveštaja, pa je i broj figurina okvir a ne prebrojan podatak. Položaj se navodi opisno, po potesu, pa je koordinata približna.',
+  desc: 'Naselje u istom mikroregionu kao Selevac (v. vin-003), poznato po velikoj zbirci figurina i po nalazima prozopomorfnih poklopaca. Objava je nepotpuna i deo građe je poznat samo iz preliminarnih izveštaja, pa je i broj figurina okvir a ne prebrojan podatak. Milanovićev registar naselja iz 2019. nalazište vodi na potesu Medvednjak u ataru Grčca, pa je marker prenet na taj toponim iz gazetira; položaj naselja unutar potesa nije objavljen, zato je pouzdanost srednja.',
   src: [
     'Galović, R. 1968. Medvednjak — vinčansko naselje. Starinar 19',
-    'Nikolić, D. 2004. Vinčanska kultura u Podunavlju. Beograd'
+    'Nikolić, D. 2004. Vinčanska kultura u Podunavlju. Beograd',
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications. Starinar LXIX, 61–84, прилог LN 9',
+    'GeoNames, gazetir Republike Srbije — потес Медведњак код Грчца (GeoNames 834609)'
   ]
 },
 
@@ -660,17 +662,18 @@ window.VINCA.sites.push(
   phase: 'Vinča B–C',
   from: -5200, to: -4650,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Valjevo, dolina Kolubare',
-  lat: 44.2589, lon: 19.9319,
-  conf: 'srednja',
+  region: 'Kolubarski okrug, grad Valjevo, Petnica',
+  lat: 44.24552, lon: 19.93570,
+  conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Istraživačka stanica Petnica i Narodni muzej Valjevo, od 1980-ih',
   museum: ['Narodni muzej Valjevo'],
   nfig: 20,
-  desc: 'Nalazište u zapadnoj Srbiji, oblasti u kojoj je vinčanskih naselja poznato malo — ne zato što ih nije bilo, nego zato što sistematskog rekognosciranja nije bilo. Petnica je zato u bazi i kao podatak i kao ilustracija: gustina tačaka na karti ovog kataloga u velikoj meri prati istoriju istraživanja, a ne gustinu neolitskog naseljavanja.',
+  desc: 'Nalazište u zapadnoj Srbiji, oblasti u kojoj je vinčanskih naselja poznato malo — ne zato što ih nije bilo, nego zato što sistematskog rekognosciranja nije bilo. Petnica je zato u bazi i kao podatak i kao ilustracija: gustina tačaka na karti ovog kataloga u velikoj meri prati istoriju istraživanja, a ne gustinu neolitskog naseljavanja. Koordinata je sa registarskog sloja karte nepokretnih kulturnih dobara, gde je nalazište upisano kao arheološki teren kod sela Petnice.',
   src: [
     'Blagojević, M. 1990. Neolitska naselja u dolini Kolubare. Valjevo',
-    'Zbornik Istraživačke stanice Petnica, arheološki radovi'
+    'Zbornik Istraživačke stanice Petnica, arheološki radovi',
+    'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — археолошки терен код села Петнице (запис 113864)'
   ]
 },
 
