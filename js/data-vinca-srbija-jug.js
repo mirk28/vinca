@@ -199,7 +199,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Pećinsko nalazište na 700 m nadmorske visine u Svrljiškim planinama, jedno od dva pećinska vinčanska položaja u ovom popisu (v. vin-908). Za razliku od Petrlaške, ovde se nalazi vezuju za samu pećinu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Prekonoge, a pećina je u planini iznad sela.',
   src: [
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 56'
   ]
 },
 
@@ -678,7 +679,8 @@ window.VINCA.sites.push(
   desc: 'Padinsko naselje na 880 m nadmorske visine, drugo po visini u ovom popisu (v. vin-929). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Tesovišta.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 15'
   ]
 },
 
@@ -700,7 +702,8 @@ window.VINCA.sites.push(
   desc: 'Naselje na dominantnom uzdignutom platou između 420 i 425 m nadmorske visine, u Vranjskoj kotlini. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Ranutovca.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 14'
   ]
 },
 
@@ -832,7 +835,8 @@ window.VINCA.sites.push(
   desc: 'Padinsko naselje na 520 m nadmorske visine, najjužnija tačka vinčanskog popisa u dolini Južne Morave pre prelaska u prostor koji pripada drugim neolitskim grupama. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Klinovca.',
   src: [
     'Булатовић, А. 2007. Врање — културна стратиграфија праисторијских локалитета у Врањској регији. Београд–Врање: Археолошки институт и Народни музеј Врање',
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 28'
   ]
 },
 
@@ -876,26 +880,26 @@ window.VINCA.sites.push(
   desc: 'Vinčansko nalazište na potezu Velika Humska Čuka, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117089, preuzeto 2026-08-21',
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry EE 7'
   ]
 },
 
 {
   id: 'vin-941',
-  name: 'Piskavica-Lasovo — Zaječar',
-  local: 'Пискавица-Ласово — Зајечар',
+  name: 'Piskavica — Lasovo',
+  local: 'Пискавица — Ласово',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'north-eastern Serbia (Bor, Majdanpek, Negotin, Kladovo, Zaječar), Zaječar',
+  region: 'Zaječarski okrug, grad Zaječar, Lasovo',
   lat: 43.780939, lon: 22.139781,
   conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište na potezu Piskavica-Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  desc: 'Vinčansko nalazište na potezu Piskavica kod sela Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. Z32'
   ]
@@ -903,20 +907,20 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-942',
-  name: 'Šumlatica-Lasovo — Zaječar',
-  local: 'Шумлатица-Ласово — Зајечар',
+  name: 'Šumlatica — Lasovo',
+  local: 'Шумлатица — Ласово',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'north-eastern Serbia (Bor, Majdanpek, Negotin, Kladovo, Zaječar), Zaječar',
+  region: 'Zaječarski okrug, Boljevac, Lasovo',
   lat: 43.793114, lon: 22.108675,
   conf: 'visoka',
   sitetype: 'naselje',
   digs: 'Koordinata objavljena uz nalazište (GPS / mrežna referenca); sistematska iskopavanja po izvoru nisu navedena ili su lokalna',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište na potezu Šumlatica-Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  desc: 'Vinčansko nalazište na potezu Šumlatica kod sela Lasovo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
   src: [
     'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta'
   ]
@@ -972,7 +976,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'donji tok Južne Morave i tok Nišave, Dimitrovgrad',
+  region: 'Pirotski okrug, Dimitrovgrad',
   lat: 43.01417, lon: 22.77556,
   conf: 'niska',
   sitetype: 'naselje',
@@ -981,7 +985,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Dimitrovgrad, poznato iz topografskog registra (potes/lokalitet: Petrlaška Pećina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Dimitrovgrad iz gazetira (GeoNames 791487), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 55'
   ]
 },
 
@@ -993,7 +997,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'gornji tok Velike Morave i donji tok Zapadne Morave, Supska',
+  region: 'Pomoravski okrug, Ćuprija, Supska',
   lat: 43.97483, lon: 21.36783,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1002,49 +1006,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Supska, poznato iz topografskog registra (potes/lokalitet: Stublina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Supska iz gazetira (GeoNames 785291), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
-  ]
-},
-
-{
-  id: 'vin-947',
-  name: 'Livade and Sastavci — Svojnovo',
-  local: 'Ливаде анд Саставци — Својново',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'gornji tok Velike Morave i donji tok Zapadne Morave, Svojnovo',
-  lat: 43.79927, lon: 21.30632,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Svojnovo, poznato iz topografskog registra (potes/lokalitet: Livade and Sastavci). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svojnovo iz gazetira (GeoNames 785169), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
-  ]
-},
-
-{
-  id: 'vin-948',
-  name: 'Prekonoška Pećina — Prekonoga',
-  local: 'Преконошка Пећина — Преконога',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'istočna Srbija, Prekonoga',
-  lat: 43.39547, lon: 22.10302,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Prekonoga, poznato iz topografskog registra (potes/lokalitet: Prekonoška Pećina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Prekonoga iz gazetira (GeoNames 786795), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 39'
   ]
 },
 
@@ -1056,7 +1018,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Babičko',
+  region: 'Jablanički okrug, grad Leskovac, Babičko',
   lat: 43.138, lon: 22.00013,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1077,7 +1039,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Donja Slatina',
+  region: 'Jablanički okrug, grad Leskovac, Donja Slatina',
   lat: 43.02088, lon: 22.02453,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1098,7 +1060,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Gornja Slatina',
+  region: 'Jablanički okrug, grad Leskovac, Gornja Slatina',
   lat: 43.03218, lon: 22.03582,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1119,7 +1081,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Grajevce',
+  region: 'Jablanički okrug, grad Leskovac, Grajevce',
   lat: 43.0459, lon: 21.99665,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1140,7 +1102,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Kaštavar',
+  region: 'Jablanički okrug, grad Leskovac, Kaštavar',
   lat: 43.07333, lon: 21.89972,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1156,12 +1118,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-954',
   name: 'Selište — Kaštavar',
-  local: 'Селиште — Kaštavar',
+  local: 'Селиште — Каштавар',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Kaštavar',
+  region: 'Jablanički okrug, grad Leskovac, Kaštavar',
   lat: 43.07333, lon: 21.89972,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1182,7 +1144,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Lece',
+  region: 'Jablanički okrug, Medveđa, Lece',
   lat: 42.90435, lon: 21.52525,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1203,7 +1165,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Mijajlica',
+  region: 'Jablanički okrug, Bojnik, Mijajlica',
   lat: 42.96923, lon: 21.65309,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1224,7 +1186,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Podrimce',
+  region: 'Jablanički okrug, grad Leskovac, Podrimce',
   lat: 43.05329, lon: 21.86432,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1245,7 +1207,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Strojkovce',
+  region: 'Jablanički okrug, grad Leskovac, Strojkovce',
   lat: 42.90389, lon: 21.92194,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1266,7 +1228,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Leskovac region (Jablanica, Veternica and the middle Južna Morava), Vlasotince',
+  region: 'Jablanički okrug, Vlasotince',
   lat: 42.96697, lon: 22.13402,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1280,30 +1242,9 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-960',
-  name: 'Julka Kuzmanović-Cvetković — Pločnik',
-  local: 'Јулка Кузмановић-Цветковић — Плочник',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Toplički okrug, grad Prokuplje, Pločnik',
-  lat: 43.20333, lon: 21.35917,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Pločnik, poznato iz topografskog registra (potes/lokalitet: Julka Kuzmanović-Cvetković). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Pločnik iz gazetira (GeoNames 786984), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
-  ]
-},
-
-{
   id: 'vin-961',
   name: 'Šanac — Pločnik',
-  local: 'Šanac — Плочник',
+  local: 'Шанац — Плочник',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1322,48 +1263,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-962',
-  name: 'Slatina - Kačamačke njive, tzv. gradačka faza vinčan- ske kulture, (55) — Klinovac',
-  local: 'Слатина - Качамачке њиве, тзв. градачка фаза винчан- ске културе, (55) — Клиновац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Vranje region (upper Južna Morava, Pčinja, Vlasina), Klinovac',
-  lat: 42.41915, lon: 21.87219,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Klinovac, poznato iz topografskog registra (potes/lokalitet: Slatina - Kačamačke njive, tzv. gradačka faza vinčan- ske kulture, (55)). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Klinovac iz gazetira (GeoNames 789449), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 28'
-  ]
-},
-
-{
-  id: 'vin-963',
-  name: 'Slatina - Kačamačke njive, tzv. gradačka faza vinčans- ke kulture (T. LXIX), (55) Karta 2. Map 2 — Klinovac',
-  local: 'Слатина - Качамачке њиве, тзв. градачка фаза винчанс- ке културе (Т. ЛXИX), (55) Карта 2. Мап 2 — Клиновац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Vranje region (upper Južna Morava, Pčinja, Vlasina), Klinovac',
-  lat: 42.41915, lon: 21.87219,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Klinovac, poznato iz topografskog registra (potes/lokalitet: Slatina - Kačamačke njive, tzv. gradačka faza vinčans- ke kulture (T. LXIX), (55) Karta 2. Map 2). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Klinovac iz gazetira (GeoNames 789449), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 8'
-  ]
-},
-
-{
   id: 'vin-964',
   name: 'Rupe - Gramadišta — Prekodolce',
   local: 'Рупе - Грамадишта — Прекодолце',
@@ -1371,7 +1270,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Vranje region (upper Južna Morava, Pčinja, Vlasina), Prekodolce',
+  region: 'Pčinjski okrug, Vladičin Han, Prekodolce',
   lat: 42.71002, lon: 22.09013,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1382,47 +1281,5 @@ window.VINCA.sites.push(
   src: [
     'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 12'
   ]
-},
-
-{
-  id: 'vin-965',
-  name: 'Čuka – Dva brata, tzv. gradačka faza — Ranutovac',
-  local: 'Чука – Два брата, тзв. градачка фаза — Ранутовац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Vranje region (upper Južna Morava, Pčinja, Vlasina), Ranutovac',
-  lat: 42.56445, lon: 21.95322,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Ranutovac, poznato iz topografskog registra (potes/lokalitet: Čuka – Dva brata, tzv. gradačka faza). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ranutovac iz gazetira (GeoNames 786475), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 14'
-  ]
-},
-
-{
-  id: 'vin-966',
-  name: 'Goleme livade, tzv. gradačka faza — Tesovište',
-  local: 'Големе ливаде, тзв. градачка фаза — Тесовиште',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Vranje region (upper Južna Morava, Pčinja, Vlasina), Tesovište',
-  lat: 42.61781, lon: 21.94353,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Tesovište, poznato iz topografskog registra (potes/lokalitet: Goleme livade, tzv. gradačka faza). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Tesovište iz gazetira (GeoNames 785084), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 15'
-  ]
-},
+}
 );

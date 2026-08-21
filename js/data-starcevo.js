@@ -106,7 +106,7 @@ window.VINCA.sites.push(
 {
   id: 'sta-004',
   name: 'Blagotin — Poljna',
-  local: 'Благотин — Поljна',
+  local: 'Благотин — Пољна',
   culture: 'sta',
   phase: 'Starčevo I–II',
   from: -6100, to: -5700,

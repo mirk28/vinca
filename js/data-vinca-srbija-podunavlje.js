@@ -665,7 +665,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Klenovnik',
+  region: 'Braničevski okrug, grad Požarevac, Klenovnik',
   lat: 44.69345, lon: 21.18616,
   conf: 'niska',
   sitetype: 'naselje',
@@ -686,7 +686,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Lučica',
+  region: 'Braničevski okrug, grad Požarevac, Lučica',
   lat: 44.5741, lon: 21.17923,
   conf: 'niska',
   sitetype: 'naselje',
@@ -707,7 +707,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Malo Crniće',
+  region: 'Braničevski okrug, Malo Crniće',
   lat: 44.55611, lon: 21.28556,
   conf: 'niska',
   sitetype: 'naselje',
@@ -728,7 +728,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Ranovac',
+  region: 'Braničevski okrug, Petrovac na Mlavi, Ranovac',
   lat: 44.44405, lon: 21.47622,
   conf: 'niska',
   sitetype: 'naselje',
@@ -749,7 +749,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'donji tok Velike Morave i tok Mlave, Kusadak',
+  region: 'Podunavski okrug, Smederevska Palanka, Kusadak',
   lat: 44.40021, lon: 20.805,
   conf: 'niska',
   sitetype: 'naselje',
@@ -758,7 +758,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Kusadak, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Kusadak, ne položaj samog nalazišta. Izvor navodi fazu: vinčanska kultura (pozni neolit).',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 11'
   ]
 },
 
@@ -770,7 +770,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'donji tok Velike Morave i tok Mlave, Požarevac',
+  region: 'Braničevski okrug, grad Požarevac, Požarevac',
   lat: 44.62133, lon: 21.18782,
   conf: 'niska',
   sitetype: 'naselje',
@@ -779,7 +779,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Požarevac, poznato iz topografskog registra (potes/lokalitet: Poljana). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Požarevac iz gazetira (GeoNames 786827), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 19'
   ]
 },
 
@@ -791,7 +791,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'donji tok Velike Morave i tok Mlave, Smederevo',
+  region: 'Podunavski okrug, grad Smederevo, Smederevo',
   lat: 44.66436, lon: 20.92763,
   conf: 'niska',
   sitetype: 'naselje',
@@ -800,7 +800,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Smederevo, poznato iz topografskog registra (potes/lokalitet: Lipe). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Smederevo iz gazetira (GeoNames 785756), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 7'
   ]
-},
+}
 );

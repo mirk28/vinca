@@ -77,7 +77,8 @@ window.VINCA.sites.push(
   src: [
     'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Брежуљак „Кик" код села Свилеуве (запис 111988)',
     'Арсић, Р. 2006. Кик. У: Споменичко наслеђе Колубарског и Мачванског округа. Ваљево: Завод за заштиту споменика културе Ваљево, 114',
-    'Blagojević, M. 1990. Neolitska naselja u dolini Kolubare. Valjevo: Narodni muzej Valjevo'
+    'Blagojević, M. 1990. Neolitska naselja u dolini Kolubare. Valjevo: Narodni muzej Valjevo',
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 111988, preuzeto 2026-08-21'
   ]
 },
 
@@ -214,8 +215,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-810',
-  name: 'Teren "Ilića Brdo" — Čučuge',
-  local: 'Терен "Илића Брдо" — Чучуге',
+  name: 'Ilića brdo — Čučuge',
+  local: 'Илића брдо — Чучуге',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -227,7 +228,7 @@ window.VINCA.sites.push(
   digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište na potezu Teren "Ilića Brdo", sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  desc: 'Vinčansko nalazište na potezu Ilića brdo, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 106734, preuzeto 2026-08-21'
   ]
@@ -235,8 +236,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-811',
-  name: 'Teren "Panađurište" kod sela Komirića — Komirić',
-  local: 'Терен "Панађуриште" код села Комирића — Комирић',
+  name: 'Panađurište — Komirić',
+  local: 'Панађуриште — Комирић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -248,30 +249,9 @@ window.VINCA.sites.push(
   digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište na potezu Teren "Panađurište" kod sela Komirića, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
+  desc: 'Vinčansko nalazište na potezu Panađurište, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
   src: [
     'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 113736, preuzeto 2026-08-21'
-  ]
-},
-
-{
-  id: 'vin-812',
-  name: 'Brežuljak "Kik" kod sela Svileuve — Svileuva',
-  local: 'Брежуљак "Кик" код села Свилеуве — Свилеува',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Koceljeva, Svileuva',
-  lat: 44.539245, lon: 19.856989,
-  conf: 'visoka',
-  sitetype: 'naselje',
-  digs: 'Koordinata iz registra nepokretnih kulturnih dobara ili objavljenog kataloga; sistematska iskopavanja po izvoru nisu uvek navedena',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište na potezu Brežuljak "Kik" kod sela Svileuve, sa koordinatom iz objavljenog izvora. Plastika nije objavljena u slobodnom obliku i faza nije utvrđena, pa je uzet ceo raspon kulture.',
-  src: [
-    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 111988, preuzeto 2026-08-21'
   ]
 },
 
@@ -388,7 +368,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-818',
   name: 'Ante — Jadranska Lešnica',
-  local: 'Ante — Јадранска Лешница',
+  local: 'Анте — Јадранска Лешница',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -672,27 +652,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-831',
-  name: 'Likićka suma — Bogosavac',
-  local: 'Ликићка сума — Богосавац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Bogosavac',
-  lat: 44.71799, lon: 19.59533,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 70'
-  ]
-},
-
-{
   id: 'vin-832',
   name: 'Stari Bogosavac — Bogosavac',
   local: 'Стари Богосавац — Богосавац',
@@ -716,8 +675,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-833',
-  name: 'Lug in Rubnjača — Crna bara',
-  local: 'Луг in Рубњача — Црна бара',
+  name: 'Lug u Rubnjači — Crna bara',
+  local: 'Луг у Рубњачи — Црна бара',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -800,27 +759,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-837',
-  name: 'Selište — Duvanište',
-  local: 'Селиште — Дуваниште',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Duvanište',
-  lat: 44.74113, lon: 19.52388,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 124'
-  ]
-},
-
-{
   id: 'vin-838',
   name: 'Češljuška Bitva — Glušci',
   local: 'Чешљушка Битва — Глушци',
@@ -888,8 +826,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-841',
-  name: 'Spomenik on Bubanja — Glušci',
-  local: 'Споменик он Бубања — Глушци',
+  name: 'Spomenik na Bubanji — Glušci',
+  local: 'Споменик на Бубањи — Глушци',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -937,7 +875,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Gornja Zasavica',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Gornja Zasavica',
   lat: 44.95448, lon: 19.48938,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1100,8 +1038,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-851',
-  name: 'Panjevi in Kutovi — Mačvanski Pričinović',
-  local: 'Пањеви in Кутови — Мачвански Причиновић',
+  name: 'Panjevi u Kutovima — Mačvanski Pričinović',
+  local: 'Пањеви у Кутовима — Мачвански Причиновић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1121,8 +1059,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-852',
-  name: 'Ruma in Ratkovica — Mačvanski Pričinović',
-  local: 'Рума in Ратковица — Мачвански Причиновић',
+  name: 'Ruma u Ratkovici — Mačvanski Pričinović',
+  local: 'Рума у Ратковици — Мачвански Причиновић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1212,7 +1150,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Radenković',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Radenković',
   lat: 44.92191, lon: 19.49543,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1233,7 +1171,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Radenković',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Radenković',
   lat: 44.92191, lon: 19.49543,
   conf: 'niska',
   sitetype: 'naselje',
@@ -1313,8 +1251,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-861',
-  name: 'Kućište at Lug — Ribari',
-  local: 'Кућиште ат Луг — Рибари',
+  name: 'Kućište u Lugu — Ribari',
+  local: 'Кућиште у Лугу — Рибари',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1500,56 +1438,15 @@ window.VINCA.sites.push(
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević, ne položaj samog nalazišta.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 136',
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 338'
-  ]
-},
-
-{
-  id: 'vin-870',
-  name: 'Vrtine in Crvena bara — Slepčević',
-  local: 'Вртине in Црвена бара — Слепчевић',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Slepčević',
-  lat: 44.75236, lon: 19.56695,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 134'
-  ]
-},
-
-{
-  id: 'vin-871',
-  name: 'Janjići in Bogojevača — Uzveće',
-  local: 'Јањићи in Богојевача — Узвеће',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Uzveće',
-  lat: 44.87861, lon: 19.60356,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Uzveće, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Uzveće, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 26'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 338',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 107'
   ]
 },
 
 {
   id: 'vin-872',
-  name: 'Jasenik in Anovača — Uzveće',
-  local: 'Јасеник in Ановача — Узвеће',
+  name: 'Jasenik u Anovači — Uzveće',
+  local: 'Јасеник у Ановачи — Узвеће',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1675,27 +1572,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-878',
-  name: 'Gaj in Rečanska mala — Bojić',
-  local: 'Гај in Речанска мала — Бојић',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Pocerina, Bojić',
-  lat: 44.62576, lon: 19.63264,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Bojić, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bojić, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 203'
-  ]
-},
-
-{
   id: 'vin-879',
   name: 'Svinjčine — Čokešina',
   local: 'Свињчине — Чокешина',
@@ -1799,7 +1675,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Gornja Vranjska, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Vranjska, ne položaj samog nalazišta.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 192'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 192',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 430'
   ]
 },
 
@@ -1934,8 +1811,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-890',
-  name: 'Đurićevka in Stojica — Nakučani',
-  local: 'Ђурићевка in Стојица — Накучани',
+  name: 'Đurićevka u Stojici — Nakučani',
+  local: 'Ђурићевка у Стојици — Накучани',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1955,8 +1832,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-891',
-  name: 'Krčevine in Stojica mala — Nakučani',
-  local: 'Крчевине in Стојица мала — Накучани',
+  name: 'Krčevine u Stojića mali — Nakučani',
+  local: 'Крчевине у Стојића мали — Накучани',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -1971,27 +1848,6 @@ window.VINCA.sites.push(
   desc: 'Vinčansko nalazište kod naselja Nakučani, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Nakučani, ne položaj samog nalazišta.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 198'
-  ]
-},
-
-{
-  id: 'vin-892',
-  name: 'Šančina — Petkovica',
-  local: 'Шанчина — Петковица',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Pocerina, Petkovica',
-  lat: 44.66627, lon: 19.43923,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Petkovica, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petkovica, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 219'
   ]
 },
 
@@ -2082,27 +1938,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-897',
-  name: 'Kitog I and II — Varna',
-  local: 'Китог I and II — Varna',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Pocerina, Varna',
-  lat: 44.67914, lon: 19.6515,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Varna, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 190'
-  ]
-},
-
-{
   id: 'vin-898',
   name: 'Krušik — Vladimirci',
   local: 'Крушик — Владимирци',
@@ -2147,8 +1982,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8101',
-  name: 'Brdo in Mirkovača — Cerovac',
-  local: 'Брдо in Мирковача — Церовац',
+  name: 'Brdo u Mirkovači — Cerovac',
+  local: 'Брдо у Мирковачи — Церовац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2168,8 +2003,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8102',
-  name: 'ŠanacŠancina — Gornja Vranjska',
-  local: 'ШанацШанцина — Горња Врањска',
+  name: 'Šanac—Šančina — Gornja Vranjska',
+  local: 'Шанац—Шанчина — Горња Врањска',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2316,27 +2151,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8109',
-  name: 'Kućiste/ Utrine — Orid',
-  local: 'Кућисте/ Утрине — Орид',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Posavina, Orid',
-  lat: 44.71026, lon: 19.79975,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; položaj preuzet iz topografskog registra',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Orid, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Orid, ne položaj samog nalazišta.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 253'
-  ]
-},
-
-{
   id: 'vin-8110',
   name: 'Groblje — Žabar',
   local: 'Гробље — Жабар',
@@ -2366,7 +2180,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Bukor',
+  region: 'Mačvanski okrug, grad Šabac, Bukor',
   lat: 44.49523, lon: 19.57116,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2388,7 +2202,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Gornja Sipulja',
+  region: 'Mačvanski okrug, grad Loznica, Gornja Sipulja',
   lat: 44.51362, lon: 19.55457,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2409,7 +2223,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Gradojević',
+  region: 'Mačvanski okrug, Koceljeva, Gradojević',
   lat: 44.50265, lon: 19.62826,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2430,7 +2244,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Pomijača',
+  region: 'Mačvanski okrug, grad Loznica, Pomijača',
   lat: 44.52972, lon: 19.54981,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2465,30 +2279,9 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8116',
-  name: 'Cave Radašnica — Donja Trešnjica',
-  local: 'Cave Radašnica — Доња Трешњица',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Azbukovica i Rađevina, Donja Trešnjica',
-  lat: 44.34423, lon: 19.173,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Donja Trešnjica, poznato iz topografskog registra (potes/lokalitet: Cave Radašnica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Donja Trešnjica iz gazetira (GeoNames 3201608), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 353'
-  ]
-},
-
-{
   id: 'vin-8117',
   name: 'Matići — Krasava',
-  local: 'Matići — Красава',
+  local: 'Матићи — Красава',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2502,7 +2295,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Krasava, poznato iz topografskog registra (potes/lokalitet: Matići). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Krasava iz gazetira (GeoNames 3197358), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 359'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 359',
+    'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 51'
   ]
 },
 
@@ -2556,7 +2350,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Salakovac',
+  region: 'Braničevski okrug, Malo Crniće, Salakovac',
   lat: 44.58735, lon: 21.27306,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2577,7 +2371,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Vinci',
+  region: 'Braničevski okrug, Golubac, Vinci',
   lat: 44.71099, lon: 21.60613,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2598,7 +2392,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Braničevo: Požarevačko Pomoravlje, Podunavlje with Stig, Zvižd and Homolje, Vinci',
+  region: 'Braničevski okrug, Golubac, Vinci',
   lat: 44.71099, lon: 21.60613,
   conf: 'niska',
   sitetype: 'naselje',
@@ -2781,8 +2575,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8131',
-  name: 'Ševarine at Đukanovica — Trbosilje',
-  local: 'Ševarine at Đukanovica — Трбосиље',
+  name: 'Ševarine u Đukanovači — Trbosilje',
+  local: 'Шеварине у Ђукановачи — Трбосиље',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2794,7 +2588,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Trbosilje, poznato iz topografskog registra (potes/lokalitet: Ševarine at Đukanovica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Trbosilje iz gazetira (GeoNames 3188918), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Trbosilje, poznato iz topografskog registra (potes/lokalitet: Ševarine u Đukanovači). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Trbosilje iz gazetira (GeoNames 3188918), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 322'
   ]
@@ -2822,69 +2616,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8133',
-  name: 'Glavica, opština Krupanj Ravničarsko naselje — Krasava',
-  local: 'Glavica, opština Krupanj Ravničarsko naselje — Красава',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Jadar, Rađevina and Azbukovica, Krasava',
-  lat: 44.42151, lon: 19.42315,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Krasava, poznato iz topografskog registra (potes/lokalitet: Glavica, opština Krupanj Ravničarsko naselje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Krasava iz gazetira (GeoNames 3197358), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 50'
-  ]
-},
-
-{
-  id: 'vin-8134',
-  name: 'Matići, opština Krupanj Ravničarsko naselje — Krasava',
-  local: 'Matići, opština Krupanj Ravničarsko naselje — Красава',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Jadar, Rađevina and Azbukovica, Krasava',
-  lat: 44.42151, lon: 19.42315,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Krasava, poznato iz topografskog registra (potes/lokalitet: Matići, opština Krupanj Ravničarsko naselje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Krasava iz gazetira (GeoNames 3197358), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 51'
-  ]
-},
-
-{
-  id: 'vin-8135',
-  name: 'Vodenična — tekeriš',
-  local: 'Воденична — текериш',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Jadar, Rađevina and Azbukovica, tekeriš',
-  lat: 44.55726, lon: 19.5297,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja tekeriš, poznato iz topografskog registra (potes/lokalitet: Vodenična). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja tekeriš iz gazetira (GeoNames 3189175), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 87'
-  ]
-},
-
-{
   id: 'vin-8136',
   name: 'Žurica greda — Banovo polje',
   local: 'Журица греда — Баново поље',
@@ -2908,7 +2639,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8137',
   name: 'Kućište I — Duvanište',
-  local: 'Kućište I — Дуваниште',
+  local: 'Кућиште I — Дуваниште',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2922,14 +2653,15 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Kućište I). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 9'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 9',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 117'
   ]
 },
 
 {
   id: 'vin-8138',
-  name: 'Kucište II — Duvanište',
-  local: 'Kucište II — Дуваниште',
+  name: 'Kućište II — Duvanište',
+  local: 'Кућиште II — Дуваниште',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2941,7 +2673,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Kucište II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Kućište II). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 121'
   ]
@@ -2949,8 +2681,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8139',
-  name: 'Obrovac at Duvanište — Duvanište',
-  local: 'Obrovac at Duvanište — Дуваниште',
+  name: 'Obrovac — Duvanište',
+  local: 'Обровац — Дуваниште',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2962,7 +2694,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Obrovac at Duvanište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Obrovac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 122'
   ]
@@ -2971,7 +2703,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8140',
   name: 'Borina — Lipolist',
-  local: 'Borina — Липолист',
+  local: 'Борина — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -2992,7 +2724,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8141',
   name: 'Brdanjak/ Bradnjak — Lipolist',
-  local: 'Brdanjak/ Bradnjak — Липолист',
+  local: 'Брдањак/ Брадњак — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3012,8 +2744,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8142',
-  name: 'Breg in Milačka — Lipolist',
-  local: 'Breg in Milačka — Липолист',
+  name: 'Breg u Milački — Lipolist',
+  local: 'Брег у Милачки — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3025,37 +2757,16 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Breg in Milačka). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Breg u Milački). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 163'
   ]
 },
 
 {
-  id: 'vin-8143',
-  name: 'Kućište 1 — Lipolist',
-  local: 'Kućište 1 — Липолист',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Lipolist',
-  lat: 44.69783, lon: 19.50101,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Kućište 1). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 160'
-  ]
-},
-
-{
   id: 'vin-8144',
   name: 'Kućni plac Janka Topalovica — Lipolist',
-  local: 'Kućni plac Janka Topalovica — Липолист',
+  local: 'Кућни плац Јанка Топаловица — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3075,8 +2786,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8145',
-  name: 'Obrovac at Milačka — Lipolist',
-  local: 'Obrovac at Milačka — Липолист',
+  name: 'Obrovac u Milački — Lipolist',
+  local: 'Обровац у Милачки — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3088,7 +2799,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Obrovac at Milačka). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Obrovac u Milački). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 162'
   ]
@@ -3097,7 +2808,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8146',
   name: 'Poljanice — Lipolist',
-  local: 'Poljanice — Липолист',
+  local: 'Пољанице — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3118,7 +2829,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8147',
   name: 'Segedin — Lipolist',
-  local: 'Segedin — Липолист',
+  local: 'Сегедин — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3139,7 +2850,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8148',
   name: 'Stamenića Kućište (III) — Lipolist',
-  local: 'Stamenića Kućište (III) — Липолист',
+  local: 'Стаменића Кућиште (III) — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3160,7 +2871,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8149',
   name: 'Utrina — Lipolist',
-  local: 'Utrina — Липолист',
+  local: 'Утрина — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3181,7 +2892,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8150',
   name: 'Vučje polje — Lipolist',
-  local: 'Vučje polje — Липолист',
+  local: 'Вучје поље — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3265,7 +2976,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8154',
   name: 'Bara Veljača — Mačvanski Pričinović',
-  local: 'Bara Veljača — Мачвански Причиновић',
+  local: 'Бара Вељача — Мачвански Причиновић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3285,8 +2996,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8155',
-  name: 'Vrtlog in Tolić — Mačvanski Pričinović',
-  local: 'Vrtlog in Tolić — Мачвански Причиновић',
+  name: 'Vrtlog u Toliću — Mačvanski Pričinović',
+  local: 'Вртлог у Толићу — Мачвански Причиновић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3298,7 +3009,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz topografskog registra (potes/lokalitet: Vrtlog in Tolić). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović iz gazetira (GeoNames 3195961), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz topografskog registra (potes/lokalitet: Vrtlog u Toliću). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović iz gazetira (GeoNames 3195961), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 33'
   ]
@@ -3312,7 +3023,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Noćaj',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Noćaj',
   lat: 44.92677, lon: 19.55041,
   conf: 'niska',
   sitetype: 'naselje',
@@ -3328,12 +3039,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8157',
   name: 'Jelensko brdo — Radenković',
-  local: 'Jelensko brdo — Раденковић',
+  local: 'Јеленско брдо — Раденковић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Radenković',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Radenković',
   lat: 44.92191, lon: 19.49543,
   conf: 'niska',
   sitetype: 'naselje',
@@ -3349,12 +3060,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8158',
   name: 'Runjića brdo — Radenković',
-  local: 'Runjića brdo — Раденковић',
+  local: 'Руњића брдо — Раденковић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Radenković',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Radenković',
   lat: 44.92191, lon: 19.49543,
   conf: 'niska',
   sitetype: 'naselje',
@@ -3370,12 +3081,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8159',
   name: 'Skelica — Radenković',
-  local: 'Skelica — Раденковић',
+  local: 'Скелица — Раденковић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Radenković',
+  region: 'Sremski okrug, grad Sremska Mitrovica, Radenković',
   lat: 44.92191, lon: 19.49543,
   conf: 'niska',
   sitetype: 'naselje',
@@ -3410,30 +3121,9 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8161',
-  name: 'Bair-etivaža — Šabac',
-  local: 'Баир-етиважа — Шабац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Šabac',
-  lat: 44.74667, lon: 19.69,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Bair-etivaža). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 144'
-  ]
-},
-
-{
   id: 'vin-8162',
-  name: 'Benske bare/ Jela — Šabac',
-  local: 'Бенске баре/ Јела — Шабац',
+  name: 'Benske bare — Šabac',
+  local: 'Бенске баре — Шабац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3445,9 +3135,10 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Benske bare/ Jela). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Benske bare). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 147'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 147',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 360'
   ]
 },
 
@@ -3536,27 +3227,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8167',
-  name: 'Kanal at kasarske livade — Šabac',
-  local: 'Канал ат касарске ливаде — Шабац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Šabac',
-  lat: 44.74667, lon: 19.69,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Kanal at kasarske livade). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 143'
-  ]
-},
-
-{
   id: 'vin-8168',
   name: 'Ulica Janka Veselinovića — Šabac',
   local: 'Улица Јанка Веселиновића — Шабац',
@@ -3601,7 +3271,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8170',
   name: 'Krivača 1 — Skrađani',
-  local: 'Krivača 1 — Скрађани',
+  local: 'Кривача 1 — Скрађани',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3622,7 +3292,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8171',
   name: 'Krivača 2 — Skrađani',
-  local: 'Krivača 2 — Скрађани',
+  local: 'Кривача 2 — Скрађани',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3643,7 +3313,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8172',
   name: 'Stari Skrađani — Skrađani',
-  local: 'Stari Skrađani — Скрађани',
+  local: 'Стари Скрађани — Скрађани',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3664,7 +3334,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8173',
   name: 'Krušik — Slepčević',
-  local: 'Krušik — Слепчевић',
+  local: 'Крушик — Слепчевић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3683,30 +3353,9 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8174',
-  name: 'Obrovac - Kućište — Slepčević',
-  local: 'Obrovac - Kućište — Слепчевић',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Slepčević',
-  lat: 44.75236, lon: 19.56695,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Obrovac - Kućište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 132'
-  ]
-},
-
-{
   id: 'vin-8175',
   name: 'Osredak — Slepčević',
-  local: 'Osredak — Слепчевић',
+  local: 'Осредак — Слепчевић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3725,30 +3374,9 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8176',
-  name: 'Slepčević',
-  local: 'Слепчевић',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Mačva, Slepčević',
-  lat: 44.75236, lon: 19.56695,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Slepčević). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 107'
-  ]
-},
-
-{
   id: 'vin-8177',
   name: 'Crna bara — Štitar',
-  local: 'Црна бара — Štitar',
+  local: 'Црна бара — Штитар',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3915,8 +3543,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8185',
-  name: 'Šargića brdo in Kalem — Štitar',
-  local: 'Шаргића брдо ин Калем — Штитар',
+  name: 'Šargića brdo u Kalemu — Štitar',
+  local: 'Шаргића брдо у Калему — Штитар',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -3928,7 +3556,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Šargića brdo in Kalem). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Štitar, poznato iz topografskog registra (potes/lokalitet: Šargića brdo u Kalemu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Štitar iz gazetira (GeoNames 3189859), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 89'
   ]
@@ -4000,7 +3628,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8189',
   name: 'Vranovača I — Zminjak',
-  local: 'Vranovača I — Змињак',
+  local: 'Врановача I — Змињак',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4021,7 +3649,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8190',
   name: 'Vranovača II — Zminjak',
-  local: 'Vranovača II — Змињак',
+  local: 'Врановача II — Змињак',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4042,7 +3670,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8191',
   name: 'Krčevnine — Bogosavac',
-  local: 'Krčevnine — Богосавац',
+  local: 'Крчевнине — Богосавац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4063,7 +3691,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8192',
   name: 'Okno — Bogosavac',
-  local: 'Okno — Богосавац',
+  local: 'Окно — Богосавац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4105,7 +3733,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8194',
   name: 'Dvorište Ekonomije — Dobrić',
-  local: 'Dvorište Ekonomije — Добрић',
+  local: 'Двориште Економије — Добрић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4125,8 +3753,8 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8195',
-  name: 'Logor at Crveno brdo — Lipolist',
-  local: 'Logor at Crveno brdo — Липолист',
+  name: 'Logor na Crvenom brdu — Lipolist',
+  local: 'Логор на Црвеном брду — Липолист',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4138,7 +3766,7 @@ window.VINCA.sites.push(
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Logor at Crveno brdo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Lipolist, poznato iz topografskog registra (potes/lokalitet: Logor na Crvenom brdu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lipolist iz gazetira (GeoNames 3196511), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 217'
   ]
@@ -4168,7 +3796,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8197',
   name: 'Bus — Maovi',
-  local: 'Bus — Маови',
+  local: 'Бус — Маови',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4231,7 +3859,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8200',
   name: 'Belo brdo — Petkovica',
-  local: 'Belo brdo — Петковица',
+  local: 'Бело брдо — Петковица',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4252,7 +3880,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8201',
   name: 'Gradište — Petkovica',
-  local: 'Gradište — Петковица',
+  local: 'Градиште — Петковица',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4273,7 +3901,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8202',
   name: 'Granik — Petkovica',
-  local: 'Granik — Петковица',
+  local: 'Граник — Петковица',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -4404,7 +4032,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva, Badovinci',
+  region: 'Mačvanski okrug, Bogatić, Badovinci',
   lat: 44.78534, lon: 19.37146,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4425,7 +4053,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Badovinci',
+  region: 'Mačvanski okrug, Bogatić, Badovinci',
   lat: 44.78534, lon: 19.37146,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4446,7 +4074,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Badovinci',
+  region: 'Mačvanski okrug, Bogatić, Badovinci',
   lat: 44.78534, lon: 19.37146,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4467,7 +4095,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Badovinci',
+  region: 'Mačvanski okrug, Bogatić, Badovinci',
   lat: 44.78534, lon: 19.37146,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4488,7 +4116,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Badovinci',
+  region: 'Mačvanski okrug, Bogatić, Badovinci',
   lat: 44.78534, lon: 19.37146,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4509,7 +4137,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Badovinci',
+  region: 'Mačvanski okrug, Bogatić, Badovinci',
   lat: 44.78534, lon: 19.37146,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4530,7 +4158,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Beljin',
+  region: 'Mačvanski okrug, Vladimirci, Beljin',
   lat: 44.6271, lon: 19.96167,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4544,56 +4172,36 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8215',
-  name: 'Gradušina - Bair — Beljin',
-  local: 'Градушина - Баир — Бељин',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Beljin',
-  lat: 44.6271, lon: 19.96167,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Gradušina - Bair). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 38'
-  ]
-},
-
-{
   id: 'vin-8216',
-  name: 'Beljevina – Likića šuma — Bogosavac',
-  local: 'Beljevina – Likića šuma — Богосавац',
+  name: 'Beljevina i Likića šuma — Bogosavac',
+  local: 'Бељевина и Ликића шума — Богосавац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Bogosavac',
+  region: 'Mačvanski okrug, grad Šabac, Bogosavac',
   lat: 44.71799, lon: 19.59533,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz topografskog registra (potes/lokalitet: Beljevina – Likića šuma). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac iz gazetira (GeoNames 3203817), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Bogosavac, poznato iz topografskog registra (potes/lokalitet: Beljevina i Likića šuma). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bogosavac iz gazetira (GeoNames 3203817), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 54'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 54',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 70'
   ]
 },
 
 {
   id: 'vin-8217',
   name: 'Krčevine — Bogosavac',
-  local: 'Krčevine — Богосавац',
+  local: 'Крчевине — Богосавац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Bogosavac',
+  region: 'Mačvanski okrug, grad Šabac, Bogosavac',
   lat: 44.71799, lon: 19.59533,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4609,12 +4217,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8218',
   name: 'Gaj u Rečanskoj mali — Bojić',
-  local: 'Gaj u Rečanskoj mali — Бојић',
+  local: 'Гај у Речанској мали — Бојић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Bojić',
+  region: 'Mačvanski okrug, grad Šabac, Bojić',
   lat: 44.62576, lon: 19.63264,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4623,7 +4231,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Bojić, poznato iz topografskog registra (potes/lokalitet: Gaj u Rečanskoj mali). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Bojić iz gazetira (GeoNames 3203795), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 59'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 59',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 203'
   ]
 },
 
@@ -4635,7 +4244,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Ćukovine',
+  region: 'Mačvanski okrug, Koceljeva, Ćukovine',
   lat: 44.50785, lon: 19.67207,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4644,7 +4253,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Ćukovine, poznato iz topografskog registra (potes/lokalitet: Ušće Klenovice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ćukovine iz gazetira (GeoNames 3216878), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 81'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 81',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 307'
   ]
 },
 
@@ -4656,7 +4266,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Culjković',
+  region: 'Mačvanski okrug, grad Šabac, Culjković',
   lat: 44.66595, lon: 19.54562,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4677,7 +4287,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Debrc',
+  region: 'Mačvanski okrug, Vladimirci, Debrc',
   lat: 44.62271, lon: 19.9027,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4686,7 +4296,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Debrc, poznato iz topografskog registra (potes/lokalitet: Gradužine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Debrc iz gazetira (GeoNames 3202130), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 82'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 82',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 264'
   ]
 },
 
@@ -4698,7 +4309,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Debrc',
+  region: 'Mačvanski okrug, Vladimirci, Debrc',
   lat: 44.62271, lon: 19.9027,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4714,12 +4325,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8223',
   name: 'Pećina Radašnica — Donja Trešnjica',
-  local: 'Pećina Radašnica — Доња Трешњица',
+  local: 'Пећина Радашница — Доња Трешњица',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Donja Trešnjica',
+  region: 'Mačvanski okrug, Mali Zvornik, Donja Trešnjica',
   lat: 44.34423, lon: 19.173,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4728,70 +4339,30 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Donja Trešnjica, poznato iz topografskog registra (potes/lokalitet: Pećina Radašnica). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Donja Trešnjica iz gazetira (GeoNames 3201608), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 90'
-  ]
-},
-
-{
-  id: 'vin-8224',
-  name: 'Kućište — Duvanište',
-  local: 'Kućište — Дуваниште',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Duvanište',
-  lat: 44.74113, lon: 19.52388,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Kućište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 117'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 90',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 353'
   ]
 },
 
 {
   id: 'vin-8225',
-  name: 'Staro selo – Selište — Duvanište',
-  local: 'Staro selo – Selište — Дуваниште',
+  name: 'Staro selo i Selište — Duvanište',
+  local: 'Старо село и Селиште — Дуваниште',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Duvanište',
+  region: 'Mačvanski okrug, grad Šabac, Duvanište',
   lat: 44.74113, lon: 19.52388,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Staro selo – Selište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Duvanište, poznato iz topografskog registra (potes/lokalitet: Staro selo i Selište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Duvanište iz gazetira (GeoNames 3200932), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 119'
-  ]
-},
-
-{
-  id: 'vin-8226',
-  name: 'Potes — Gornja Zasavica',
-  local: 'Potes — Горња Засавица',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Gornja Zasavica',
-  lat: 44.95448, lon: 19.48938,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Gornja Zasavica, poznato iz topografskog registra (potes/lokalitet: Potes). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Gornja Zasavica iz gazetira (GeoNames 3186754), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 142'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 119',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 124'
   ]
 },
 
@@ -4803,7 +4374,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Jazovnik',
+  region: 'Mačvanski okrug, Vladimirci, Jazovnik',
   lat: 44.56399, lon: 19.87116,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4824,7 +4395,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Mačvanski Metković',
+  region: 'Mačvanski okrug, Bogatić, Mačvanski Metković',
   lat: 44.85617, lon: 19.54654,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4838,27 +4409,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8229',
-  name: 'Preko puta lokaliteta Kutovi — Mačvanski Pričinović',
-  local: 'Preko puta lokaliteta Kutovi — Мачвански Причиновић',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Mačvanski Pričinović',
-  lat: 44.84974, lon: 19.63113,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Mačvanski Pričinović, poznato iz topografskog registra (potes/lokalitet: Preko puta lokaliteta Kutovi). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Mačvanski Pričinović iz gazetira (GeoNames 3195961), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 204'
-  ]
-},
-
-{
   id: 'vin-8230',
   name: 'Dumača – Šljunkara — Mišar',
   local: 'Думача – Шљункара — Мишар',
@@ -4866,7 +4416,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Mišar',
+  region: 'Mačvanski okrug, grad Šabac, Mišar',
   lat: 44.73456, lon: 19.75471,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4882,12 +4432,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8231',
   name: 'Kućište — Orid',
-  local: 'Kućište — Орид',
+  local: 'Кућиште — Орид',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Orid',
+  region: 'Mačvanski okrug, grad Šabac, Orid',
   lat: 44.71026, lon: 19.79975,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4896,19 +4446,20 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Orid, poznato iz topografskog registra (potes/lokalitet: Kućište). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Orid iz gazetira (GeoNames 3194012), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 254'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 254',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 253'
   ]
 },
 
 {
   id: 'vin-8232',
   name: 'Šančine — Petkovica',
-  local: 'Šančine — Петковица',
+  local: 'Шанчине — Петковица',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Petkovica',
+  region: 'Mačvanski okrug, grad Šabac, Petkovica',
   lat: 44.66627, lon: 19.43923,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4917,7 +4468,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Petkovica, poznato iz topografskog registra (potes/lokalitet: Šančine). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Petkovica iz gazetira (GeoNames 3193437), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 258'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 258',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 219'
   ]
 },
 
@@ -4929,7 +4481,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Provo',
+  region: 'Mačvanski okrug, Vladimirci, Provo',
   lat: 44.66957, lon: 19.91043,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4943,27 +4495,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8234',
-  name: 'Crkvina — Provo',
-  local: 'Црквина — Прово',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Provo',
-  lat: 44.66957, lon: 19.91043,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Crkvina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 277'
-  ]
-},
-
-{
   id: 'vin-8235',
   name: 'Brestovi — Ravnaja',
   local: 'Брестови — Равнаја',
@@ -4971,7 +4502,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Ravnaja',
+  region: 'Mačvanski okrug, Krupanj, Ravnaja',
   lat: 44.4275, lon: 19.51056,
   conf: 'niska',
   sitetype: 'naselje',
@@ -4992,7 +4523,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Šabac',
+  region: 'Mačvanski okrug, grad Šabac, Šabac',
   lat: 44.74667, lon: 19.69,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5001,7 +4532,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Bair). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 351'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 351',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 144'
   ]
 },
 
@@ -5013,7 +4545,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Šabac',
+  region: 'Mačvanski okrug, grad Šabac, Šabac',
   lat: 44.74667, lon: 19.69,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5027,56 +4559,36 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8238',
-  name: 'Jela – Benska bara412 — Šabac',
-  local: 'Јела – Бенска бара412 — Шабац',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Šabac',
-  lat: 44.74667, lon: 19.69,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Jela – Benska bara412). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 360'
-  ]
-},
-
-{
   id: 'vin-8239',
-  name: 'Kanal - Kasarske livade — Šabac',
-  local: 'Канал - Касарске ливаде — Шабац',
+  name: 'Kanal na Kasarskim livadama — Šabac',
+  local: 'Канал на Касарским ливадама — Шабац',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Šabac',
+  region: 'Mačvanski okrug, grad Šabac, Šabac',
   lat: 44.74667, lon: 19.69,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Kanal - Kasarske livade). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Šabac, poznato iz topografskog registra (potes/lokalitet: Kanal na Kasarskim livadama). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Šabac iz gazetira (GeoNames 3191376), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 362'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 362',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 143'
   ]
 },
 
 {
   id: 'vin-8240',
   name: 'Obrovac na Kućištu — Slepčević',
-  local: 'Obrovac na Kućištu — Слепчевић',
+  local: 'Обровац на Кућишту — Слепчевић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Slepčević',
+  region: 'Mačvanski okrug, grad Šabac, Slepčević',
   lat: 44.75236, lon: 19.56695,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5085,19 +4597,20 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Obrovac na Kućištu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 334'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 334',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 132'
   ]
 },
 
 {
   id: 'vin-8241',
   name: 'Vrtine u Crvenoj bari — Slepčević',
-  local: 'Vrtine u Crvenoj bari — Слепчевић',
+  local: 'Вртине у Црвеној бари — Слепчевић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Slepčević',
+  region: 'Mačvanski okrug, grad Šabac, Slepčević',
   lat: 44.75236, lon: 19.56695,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5106,7 +4619,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Slepčević, poznato iz topografskog registra (potes/lokalitet: Vrtine u Crvenoj bari). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Slepčević iz gazetira (GeoNames 3190578), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 340'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 340',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 134'
   ]
 },
 
@@ -5118,7 +4632,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Suvo Selo',
+  region: 'Mačvanski okrug, Vladimirci, Suvo Selo',
   lat: 44.57852, lon: 19.93602,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5127,19 +4641,20 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Suvo Selo, poznato iz topografskog registra (potes/lokalitet: Mađarsko groblje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Suvo Selo iz gazetira (GeoNames 3189413), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 345'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 345',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 274'
   ]
 },
 
 {
   id: 'vin-8243',
   name: 'Kusanje — Svileuva',
-  local: 'Kusanje — Свилеува',
+  local: 'Кусање — Свилеува',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Svileuva',
+  region: 'Mačvanski okrug, Koceljeva, Svileuva',
   lat: 44.52152, lon: 19.82792,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5155,12 +4670,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8244',
   name: 'Janjići u Bogojevači — Uzveće',
-  local: 'Janjići u Bogojevači — Узвеће',
+  local: 'Јањићи у Богојевачи — Узвеће',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Uzveće',
+  region: 'Mačvanski okrug, Bogatić, Uzveće',
   lat: 44.87861, lon: 19.60356,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5169,28 +4684,30 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Uzveće, poznato iz topografskog registra (potes/lokalitet: Janjići u Bogojevači). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Uzveće iz gazetira (GeoNames 3188429), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 419'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 419',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 26'
   ]
 },
 
 {
   id: 'vin-8245',
-  name: 'Gaćićevka u Kitogu - Kitog I — Varna',
-  local: 'Гаћићевка у Китогу - Китог И — Варна',
+  name: 'Gaćićevka u Kitogu — Varna',
+  local: 'Гаћићевка у Китогу — Варна',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Varna',
+  region: 'Mačvanski okrug, grad Šabac, Varna',
   lat: 44.67914, lon: 19.6515,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Varna, poznato iz topografskog registra (potes/lokalitet: Gaćićevka u Kitogu - Kitog I). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna iz gazetira (GeoNames 3188361), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Varna, poznato iz topografskog registra (potes/lokalitet: Gaćićevka u Kitogu). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Varna iz gazetira (GeoNames 3188361), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 426'
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 426',
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 190'
   ]
 },
 
@@ -5202,7 +4719,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Varna',
+  region: 'Mačvanski okrug, grad Šabac, Varna',
   lat: 44.67914, lon: 19.6515,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5216,35 +4733,14 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8247',
-  name: 'Jusupovac — Velika Vranjska',
-  local: 'Јусуповац — Велика Врањска',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Velika Vranjska',
-  lat: 44.69111, lon: 19.69333,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Velika Vranjska, poznato iz topografskog registra (potes/lokalitet: Jusupovac). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Velika Vranjska iz gazetira (GeoNames 3200155), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 430'
-  ]
-},
-
-{
   id: 'vin-8248',
   name: 'Prosje — Vukošić',
-  local: 'Prosje — Вукошић',
+  local: 'Просје — Вукошић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Vukošić',
+  region: 'Mačvanski okrug, Vladimirci, Vukošić',
   lat: 44.65404, lon: 19.71671,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5260,12 +4756,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8249',
   name: 'Požar — Zminjak',
-  local: 'Požar — Змињак',
+  local: 'Пожар — Змињак',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Zminjak',
+  region: 'Mačvanski okrug, grad Šabac, Zminjak',
   lat: 44.75711, lon: 19.4707,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5286,7 +4782,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Podrinje and Mačva (Šabac, Bogatić, Vladimirci, Koceljeva, Krupanj, Ljubovija, Loznica, Mali Zvornik, Osečina, Ub), Zminjak',
+  region: 'Mačvanski okrug, grad Šabac, Zminjak',
   lat: 44.75711, lon: 19.4707,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5316,7 +4812,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Beljin, poznato iz topografskog registra (potes/lokalitet: Bair). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Beljin iz gazetira (GeoNames 3204315), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 272'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 272',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 38'
   ]
 },
 
@@ -5405,27 +4902,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8256',
-  name: 'Gradužina — Debrc',
-  local: 'Градужина — Дебрц',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Posavina, Debrc',
-  lat: 44.62271, lon: 19.9027,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Debrc, poznato iz topografskog registra (potes/lokalitet: Gradužina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Debrc iz gazetira (GeoNames 3202130), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 264'
-  ]
-},
-
-{
   id: 'vin-8257',
   name: 'Kisela voda — Krnić',
   local: 'Кисела вода — Крнић',
@@ -5470,7 +4946,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8259',
   name: 'Svračjak (B) — Miokus',
-  local: 'Svračjak (B) — Миокус',
+  local: 'Сврачјак (Б) — Миокус',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -5568,7 +5044,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Provo, poznato iz topografskog registra (potes/lokalitet: Crkvina Duboka mala). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Provo iz gazetira (GeoNames 3192281), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 266'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 266',
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 277'
   ]
 },
 
@@ -5596,7 +5073,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8265',
   name: 'Selište — Provo',
-  local: 'Селиште — Provo',
+  local: 'Селиште — Прово',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -5678,27 +5155,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8269',
-  name: 'Mađar groblje — Suvo selo',
-  local: 'Мађар гробље — Суво село',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Mačvanski okrug, Posavina, Suvo selo',
-  lat: 44.57852, lon: 19.93602,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Suvo selo, poznato iz topografskog registra (potes/lokalitet: Mađar groblje). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Suvo selo iz gazetira (GeoNames 3189413), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 274'
-  ]
-},
-
-{
   id: 'vin-8270',
   name: 'Petkovac — Vlasanica',
   local: 'Петковац — Власаница',
@@ -5722,7 +5178,7 @@ window.VINCA.sites.push(
 {
   id: 'vin-8271',
   name: 'Utrina — Orid',
-  local: 'Utrina — Орид',
+  local: 'Утрина — Орид',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
@@ -5748,7 +5204,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Batalage',
+  region: 'Mačvanski okrug, Koceljeva, Batalage',
   lat: 44.52266, lon: 19.86402,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5769,7 +5225,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Batalage',
+  region: 'Mačvanski okrug, Koceljeva, Batalage',
   lat: 44.52266, lon: 19.86402,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5783,27 +5239,6 @@ window.VINCA.sites.push(
 },
 
 {
-  id: 'vin-8274',
-  name: 'ĆukovineKlenovica or Ćukovine Ušće Klenovice — Ćukovine',
-  local: 'ЋуковинеКленовица ор Ћуковине Ушће Кленовице — Ћуковине',
-  culture: 'vin',
-  phase: 'nije utvrđena',
-  from: -5400, to: -4500,
-  country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Ćukovine',
-  lat: 44.50785, lon: 19.67207,
-  conf: 'niska',
-  sitetype: 'naselje',
-  digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
-  museum: ['nije objavljeno'],
-  nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Ćukovine, poznato iz topografskog registra (potes/lokalitet: ĆukovineKlenovica or Ćukovine Ušće Klenovice). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Ćukovine iz gazetira (GeoNames 3216878), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
-  src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 307'
-  ]
-},
-
-{
   id: 'vin-8275',
   name: 'Bodnjik Obodnjik — Družetić',
   local: 'Бодњик Ободњик — Дружетић',
@@ -5811,7 +5246,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Družetić',
+  region: 'Mačvanski okrug, Koceljeva, Družetić',
   lat: 44.42409, lon: 19.8582,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5832,7 +5267,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Družetić',
+  region: 'Mačvanski okrug, Koceljeva, Družetić',
   lat: 44.42409, lon: 19.8582,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5853,7 +5288,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Galović',
+  region: 'Mačvanski okrug, Koceljeva, Galović',
   lat: 44.47935, lon: 19.59974,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5869,12 +5304,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8278',
   name: 'Rimsko groblje — Gornja Sipulja',
-  local: 'Rimsko groblje — Горња Сипуља',
+  local: 'Римско гробље — Горња Сипуља',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Gornja Sipulja',
+  region: 'Mačvanski okrug, grad Loznica, Gornja Sipulja',
   lat: 44.51362, lon: 19.55457,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5890,12 +5325,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8279',
   name: 'Grad II — Gradojević',
-  local: 'Grad II — Градојевић',
+  local: 'Град II — Градојевић',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Gradojević',
+  region: 'Mačvanski okrug, Koceljeva, Gradojević',
   lat: 44.50265, lon: 19.62826,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5916,7 +5351,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Koceljeva',
+  region: 'Mačvanski okrug, Koceljeva',
   lat: 44.47361, lon: 19.81167,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5937,7 +5372,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Koceljeva',
+  region: 'Mačvanski okrug, Koceljeva',
   lat: 44.47361, lon: 19.81167,
   conf: 'niska',
   sitetype: 'naselje',
@@ -5958,7 +5393,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Koceljeva',
+  region: 'Mačvanski okrug, Koceljeva',
   lat: 44.47361, lon: 19.81167,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6037,12 +5472,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8286',
   name: 'Mali Bračinac — Pomijača',
-  local: 'Mali Bračinac — Помијача',
+  local: 'Мали Брачинац — Помијача',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Pomijača',
+  region: 'Mačvanski okrug, grad Loznica, Pomijača',
   lat: 44.52972, lon: 19.54981,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6058,12 +5493,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8287',
   name: 'Kik III — Svileuva',
-  local: 'Kik III — Свилеува',
+  local: 'Кик III — Свилеува',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Svileuva',
+  region: 'Mačvanski okrug, Koceljeva, Svileuva',
   lat: 44.52152, lon: 19.82792,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6078,20 +5513,20 @@ window.VINCA.sites.push(
 
 {
   id: 'vin-8288',
-  name: 'Kućerine II at Ristivojčevića mala — Svileuva',
-  local: 'Kućerine II at Ristivojčevića mala — Свилеува',
+  name: 'Kućerine II u Ristivojčevića mali — Svileuva',
+  local: 'Кућерине II у Ристивојчевића мали — Свилеува',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Svileuva',
+  region: 'Mačvanski okrug, Koceljeva, Svileuva',
   lat: 44.52152, lon: 19.82792,
   conf: 'niska',
   sitetype: 'naselje',
   digs: 'Bez sistematskih iskopavanja ili samo rekognosciranje; koordinata je centar naselja po jednoznačnom poklapanju imena u gazetiru',
   museum: ['nije objavljeno'],
   nfig: 0,
-  desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kućerine II at Ristivojčevića mala). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
+  desc: 'Vinčansko nalazište kod naselja Svileuva, poznato iz topografskog registra (potes/lokalitet: Kućerine II u Ristivojčevića mali). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Svileuva iz gazetira (GeoNames 3189254), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 300'
   ]
@@ -6100,12 +5535,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8289',
   name: 'Puretići — Svileuva',
-  local: 'Puretići — Свилеува',
+  local: 'Пуретићи — Свилеува',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Svileuva',
+  region: 'Mačvanski okrug, Koceljeva, Svileuva',
   lat: 44.52152, lon: 19.82792,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6121,12 +5556,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8290',
   name: 'Rtovi — Svileuva',
-  local: 'Rtovi — Свилеува',
+  local: 'Ртови — Свилеува',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Svileuva',
+  region: 'Mačvanski okrug, Koceljeva, Svileuva',
   lat: 44.52152, lon: 19.82792,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6142,12 +5577,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8291',
   name: 'Šarampov — Tekeriš',
-  local: 'Šarampov — Текериш',
+  local: 'Шарампов — Текериш',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Tekeriš',
+  region: 'Mačvanski okrug, grad Loznica, Tekeriš',
   lat: 44.55726, lon: 19.5297,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6163,12 +5598,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8292',
   name: 'Srebrne rupe — Tekeriš',
-  local: 'Srebrne rupe — Текериш',
+  local: 'Сребрне рупе — Текериш',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Tekeriš',
+  region: 'Mačvanski okrug, grad Loznica, Tekeriš',
   lat: 44.55726, lon: 19.5297,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6184,12 +5619,12 @@ window.VINCA.sites.push(
 {
   id: 'vin-8293',
   name: 'Vodenčina — Tekeriš',
-  local: 'Vodenčina — Текериш',
+  local: 'Воденчина — Текериш',
   culture: 'vin',
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Tekeriš',
+  region: 'Mačvanski okrug, grad Loznica, Tekeriš',
   lat: 44.55726, lon: 19.5297,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6198,7 +5633,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Tekeriš, poznato iz topografskog registra (potes/lokalitet: Vodenčina). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Tekeriš iz gazetira (GeoNames 3189175), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 319'
+    'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 319',
+    'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, Карта 1, бр. 87'
   ]
 },
 
@@ -6231,7 +5667,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Kolubarski okrug, Tamnava i Kolubara, Zukve',
+  region: 'Mačvanski okrug, Koceljeva, Zukve',
   lat: 44.47219, lon: 19.85267,
   conf: 'niska',
   sitetype: 'naselje',
@@ -6242,5 +5678,5 @@ window.VINCA.sites.push(
   src: [
     'Milanović, D., Antonijević, M., Živanović, S. 2023, „The transition from the Late Neolithic to the Early Eneolithic in northwestern Serbia: Reconsideration and suggestions for future work“, Studia Praehistorica 17, 35–102; Appendix, pp. 75–102, site No 291'
   ]
-},
+}
 );

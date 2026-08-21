@@ -110,7 +110,8 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Padinsko naselje između 145 i 157 m nadmorske visine, u ataru Svojnova, koje u istom ataru ima i drugo vinčansko nalazište (v. vin-606). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela.',
   src: [
-    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+    'Milanović, D. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69',
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 33'
   ]
 },
 
@@ -409,7 +410,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'Južnobanatski okrug, grad Vršac, Kusovac',
+  region: 'Šumadijski okrug, Knić, Kusovac',
   lat: 43.96017, lon: 20.66798,
   conf: 'niska',
   sitetype: 'naselje',
@@ -451,7 +452,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'gornji tok Velike Morave i donji tok Zapadne Morave, Lozovik',
+  region: 'Pomoravski okrug, grad Jagodina, Lozovik',
   lat: 43.9593, lon: 21.13716,
   conf: 'niska',
   sitetype: 'naselje',
@@ -460,7 +461,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lozovik, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lozovik, ne položaj samog nalazišta. Izvor navodi fazu: vinčanska kultura (pozni neolit).',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 28'
   ]
 },
 
@@ -472,7 +473,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'gornji tok Velike Morave i donji tok Zapadne Morave, Lozovik',
+  region: 'Pomoravski okrug, grad Jagodina, Lozovik',
   lat: 43.9593, lon: 21.13716,
   conf: 'niska',
   sitetype: 'naselje',
@@ -481,7 +482,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Lozovik, poznato iz rekognosciranja i topografskih registara. Plastika nije objavljena i faza unutar vinčanske kulture nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Lozovik, ne položaj samog nalazišta. Izvor navodi fazu: vinčanska kultura (pozni neolit).',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 27'
   ]
 },
 
@@ -493,7 +494,7 @@ window.VINCA.sites.push(
   phase: 'nije utvrđena',
   from: -5400, to: -4500,
   country: 'Srbija',
-  region: 'donji tok Velike Morave i tok Mlave, Selevac',
+  region: 'Podunavski okrug, Smederevska Palanka, Selevac',
   lat: 44.49776, lon: 20.87153,
   conf: 'niska',
   sitetype: 'naselje',
@@ -502,7 +503,7 @@ window.VINCA.sites.push(
   nfig: 0,
   desc: 'Vinčansko nalazište kod naselja Selevac, poznato iz topografskog registra (potes/lokalitet: Staro Selo). Plastika nije objavljena i faza nije utvrđena, pa je uzet ceo raspon kulture. Koordinata je centar naselja Selevac iz gazetira (GeoNames 786000), ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti, a tačan nalazni položaj nije objavljen.',
   src: [
-    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which …'
+    'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 8'
   ]
-},
+}
 );

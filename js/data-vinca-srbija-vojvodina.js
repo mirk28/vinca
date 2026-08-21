@@ -927,5 +927,5 @@ window.VINCA.sites.push(
   src: [
     'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
   ]
-},
+}
 );
