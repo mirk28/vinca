@@ -343,7 +343,9 @@
     var el = $(containerId);
     el.innerHTML = entries.map(function (e) {
       return '<span class="chip" data-key="' + key + '" data-val="' + esc(e.val) + '"' +
-        (e.lat ? ' data-lat' : '') + '>' +
+        (e.lat ? ' data-lat' : '') +
+        (e.title ? ' title="' + esc(e.title) + '"' : '') + '>' +
+        (e.flag ? '<span class="flag" aria-hidden="true">' + e.flag + '</span>' : '') +
         (e.color ? '<span class="dot" style="background:' + e.color + '"></span>' : '') +
         esc(e.label) + ' <span class="n">' + e.n + '</span></span>';
     }).join('');
@@ -364,7 +366,7 @@
 
   buildChips('#f-culture', 'culture', CUL_KEYS.map(function (k) {
     return { val: k, label: META.cultures[k].short, n: culCounts[k] || 0,
-             color: META.cultures[k].color, lat: true };
+             color: META.cultures[k].color, title: META.cultures[k].label, lat: true };
   }));
   buildChips('#f-sitetype', 'sitetype', Object.keys(META.sitetypes).map(function (k) {
     return { val: k, label: META.sitetypes[k].icon + ' ' + META.sitetypes[k].short, n: stCounts[k] || 0 };
@@ -372,10 +374,27 @@
   buildChips('#f-findtype', 'findtype', Object.keys(META.findtypes).map(function (k) {
     return { val: k, label: META.findtypes[k].icon + ' ' + k.replace(/-/g, ' '), n: ftCounts[k] || 0 };
   }).filter(function (e) { return e.n; }));
-  buildChips('#f-country', 'country', Object.keys(ctryCounts).sort(function (a, b) {
-    return a.localeCompare(b, 'sr');
+  /* Države koje u bazi imaju samo muzejske zbirke (bez nalazišta) ne ulaze u
+     filter — markeri zbirki ostaju na karti, ali lista ne nudi prazan izbor
+     „država bez nalazišta". */
+  var drzaveSaNalazistem = {};
+  ALL.forEach(function (s) {
+    if (s.sitetype !== 'zbirka') drzaveSaNalazistem[s._drzava] = 1;
+  });
+  buildChips('#f-country', 'country', Object.keys(ctryCounts).filter(function (k) {
+    return drzaveSaNalazistem[k];
+  }).sort(function (a, b) {
+    return (ctryCounts[b] - ctryCounts[a]) || a.localeCompare(b, 'sr');
   }).map(function (k) {
-    return { val: k, label: k, n: ctryCounts[k] };
+    var meta = META.countries[k] || {};
+    return {
+      val: k,
+      label: meta.short || k,
+      flag: meta.flag || '',
+      title: k,
+      n: ctryCounts[k],
+      lat: true
+    };
   }));
   buildChips('#f-museum', 'museum', Object.keys(muCounts).sort(function (a, b) {
     return (muCounts[b] - muCounts[a]) || a.localeCompare(b, 'sr');
@@ -392,26 +411,79 @@
     });
   });
 
-  /* Hronologija: dva klizača umesto jednog dvostrukog, jer dvostruki na dodir
-     traži pogađanje koju od dve ručke si uhvatio. Vrednosti su negativne
-     godine, pa je „od" uvek manji broj. */
+  /* Hronologija: jedna traka, dve ručke. Granice (min/max) prate raspon
+     zapisa koji prolaze ostale filtere; ručke se same poravnaju na taj raspon
+     kad se filteri promene, a korisnik i dalje može da suzi unutar njega. */
   var rFrom = $('#r-from'), rTo = $('#r-to');
-  [rFrom, rTo].forEach(function (r) {
-    r.min = META.span.from; r.max = META.span.to;
-  });
-  rFrom.value = META.span.from; rTo.value = META.span.to;
+  var KORAK = 50;
+  var bounds = { from: META.span.from, to: META.span.to };
+
+  function zaokružiDole(n) { return Math.floor(n / KORAK) * KORAK; }
+  function zaokružiGore(n) { return Math.ceil(n / KORAK) * KORAK; }
+
+  function postaviGranice(od, doo) {
+    if (od === null || doo === null || od > doo) {
+      od = META.span.from; doo = META.span.to;
+    }
+    od = Math.max(META.span.from, zaokružiDole(od));
+    doo = Math.min(META.span.to, zaokružiGore(doo));
+    if (doo < od) doo = od;
+    bounds.from = od; bounds.to = doo;
+    [rFrom, rTo].forEach(function (r) { r.min = od; r.max = doo; });
+    $('#range-bound-from').textContent = Math.abs(od);
+    $('#range-bound-to').textContent = Math.abs(doo);
+  }
 
   function ispisiOpseg() {
-    $('#rangeout').textContent = state.from === META.span.from && state.to === META.span.to
-      ? 'ceo obuhvat: ' + opseg(state.from, state.to)
-      : opseg(state.from, state.to);
+    var ceo = state.from === bounds.from && state.to === bounds.to;
+    $('#rangeout').textContent = (ceo ? 'ceo obuhvat: ' : 'od–do: ') + opseg(state.from, state.to);
   }
+
+  function trakaIzbora() {
+    var raspon = bounds.to - bounds.from || 1;
+    var traka = $('#rangespan-bar');
+    traka.style.left = ((state.from - bounds.from) / raspon * 100) + '%';
+    traka.style.width = ((state.to - state.from) / raspon * 100) + '%';
+  }
+
+  function poravnajRucke(od, doo, forsiran) {
+    var a = Number(rFrom.value), b = Number(rTo.value);
+    var ceo = a === Number(rFrom.min) && b === Number(rTo.max);
+    postaviGranice(od, doo);
+    if (forsiran || ceo || a < bounds.from || b > bounds.to || a > b) {
+      rFrom.value = bounds.from;
+      rTo.value = bounds.to;
+    } else {
+      if (a < bounds.from) rFrom.value = bounds.from;
+      if (b > bounds.to) rTo.value = bounds.to;
+      if (Number(rFrom.value) > Number(rTo.value)) rFrom.value = rTo.value;
+    }
+    state.from = Number(rFrom.value);
+    state.to = Number(rTo.value);
+    ispisiOpseg();
+    trakaIzbora();
+  }
+
+  postaviGranice(META.span.from, META.span.to);
+  rFrom.value = META.span.from;
+  rTo.value = META.span.to;
+  state.from = META.span.from;
+  state.to = META.span.to;
+  ispisiOpseg();
+  trakaIzbora();
+
   function hronologija() {
     var a = Number(rFrom.value), b = Number(rTo.value);
-    if (a > b) { if (this === rFrom) { b = a; rTo.value = b; } else { a = b; rFrom.value = a; } }
+    if (a > b) {
+      if (this === rFrom) { b = a; rTo.value = b; }
+      else { a = b; rFrom.value = a; }
+    }
+    // Gornja ručka ispred: da se može uhvatiti i kad su blizu.
+    rTo.style.zIndex = a > (bounds.from + bounds.to) / 2 ? 4 : 3;
     state.from = a; state.to = b;
     ispisiOpseg();
-    apply();
+    trakaIzbora();
+    apply(true);
   }
   rFrom.addEventListener('input', hronologija);
   rTo.addEventListener('input', hronologija);
@@ -457,6 +529,15 @@
   // izaći i kad je izabrano 5000–4900.
   function uOpsegu(s) { return !(s.to < state.from || s.from > state.to); }
 
+  // Brojevi na dugmadima: dok su ručke na celom obuhvatu trenutnih granica,
+  // hronologija se ne računa protiv njih — inače bi izbor Lepenskog Vira
+  // ugasio mlađe kulture jer im se rasponi ne poklapaju, a ILI u grupi
+  // kultura mora ostati prohodan.
+  function uOpseguZaBroj(s) {
+    if (state.from === bounds.from && state.to === bounds.to) return true;
+    return uOpsegu(s);
+  }
+
   function vanGrupa(s) {
     if (state.onlyImg && !s._slike.length) return false;
     if (state.q) {
@@ -482,10 +563,29 @@
      kombinacija ne završi nečujno u praznom. Jedan prolaz kroz bazu daje sve
      grupe odjednom: zapis koji pada na više od jedne grupe ne ulazi nigde, a
      zapis koji pada na tačno jednu ulazi samo u nju. Isti prolaz meri i
-     pokrivenost hronološke trake, jer klizači zovu ovo pri svakom pomeraju. */
+     hronološki raspon za granice klizača. */
+  function rasponOstalih() {
+    var imaFilter = state.onlyImg || !!state.q;
+    for (var g = 0; g < GRUPE.length; g++) {
+      if (state[GRUPE[g].key].size) { imaFilter = true; break; }
+    }
+    // Bez drugih filtera traka drži ceo katalogski okvir iz META.span.
+    if (!imaFilter) return { od: META.span.from, doo: META.span.to };
+
+    var od = null, doo = null;
+    ALL.forEach(function (s) {
+      if (!vanGrupa(s)) return;
+      for (var i = 0; i < GRUPE.length; i++) {
+        if (!uGrupi(GRUPE[i], s)) return;
+      }
+      if (od === null || s.from < od) od = s.from;
+      if (doo === null || s.to > doo) doo = s.to;
+    });
+    return { od: od, doo: doo };
+  }
+
   function osveziPanel() {
     var brojevi = GRUPE.map(function () { return {}; });
-    var od = null, doo = null;
 
     ALL.forEach(function (s) {
       if (!vanGrupa(s)) return;
@@ -493,11 +593,7 @@
       for (i = 0; i < GRUPE.length; i++) {
         if (!uGrupi(GRUPE[i], s)) { palo++; pala = i; }
       }
-      if (!palo) {
-        if (od === null || s.from < od) od = s.from;
-        if (doo === null || s.to > doo) doo = s.to;
-      }
-      if (palo > 1 || !uOpsegu(s)) return;
+      if (palo > 1 || !uOpseguZaBroj(s)) return;
       for (i = 0; i < GRUPE.length; i++) {
         if (palo && i !== pala) continue;
         var v = GRUPE[i].vred(s), vidjeno = {};
@@ -518,28 +614,14 @@
         chip.classList.toggle('off', !n && !chip.classList.contains('on'));
       });
     });
-
-    pokrivenost(od, doo);
   }
 
-  /* Traka pokazuje koliki hronološki raspon uopšte nose zapisi koji prolaze
-     ostale filtere — da se vidi da je uz Lepenski Vir upotrebljiv opseg mnogo
-     stariji. Ručke se ne pomeraju: izbor opsega je korisnikov. */
-  function pokrivenost(od, doo) {
-    var raspon = META.span.to - META.span.from;
-    var traka = $('#rangespan-bar');
-    if (od === null) {
-      traka.style.left = '0';
-      traka.style.width = '0';
-      $('#rangecover').textContent = 'izbor ne pokriva nijedno nalazište';
-      return;
-    }
-    traka.style.left = ((od - META.span.from) / raspon * 100) + '%';
-    traka.style.width = ((doo - od) / raspon * 100) + '%';
-    $('#rangecover').textContent = 'izbor pokriva ' + opseg(od, doo);
-  }
+  function apply(izKlizaca) {
+    // Granice klizača prate ostale filtere. Ručke se poravnaju na ceo novi
+    // raspon kad se filteri promene; pomeranje samih ručaka ne resetuje izbor.
+    var r = rasponOstalih();
+    poravnajRucke(r.od, r.doo, !izKlizaca);
 
-  function apply() {
     state.filtered = ALL.filter(matches);
     osveziPanel();
     cluster.clearLayers();
@@ -944,30 +1026,67 @@
         $(tabs[x]).classList.toggle('active', x === t);
       });
       if (t === '#tab-map') setTimeout(function () { map.invalidateSize(); }, 30);
-      zatvoriFioku();
+      if (uzak.matches) zatvoriFioku();
     });
   });
 
-  /* ======================= FIOKA I LEGENDA (uži ekrani) ======================= */
+  /* ======================= FIOKA I LEGENDA ======================= */
 
   var uzak = window.matchMedia('(max-width: 900px)');
   var telefon = window.matchMedia('(max-width: 700px)');
 
+  function osveziKartu() {
+    setTimeout(function () { map.invalidateSize(); }, 220);
+  }
+
   function otvoriFioku() {
+    document.body.classList.remove('filters-closed');
     $('#sidebar').classList.add('open');
-    $('#scrim').hidden = false;
     $('#drawer-open').setAttribute('aria-expanded', 'true');
-    $('#drawer-close').focus();
+    if (uzak.matches) {
+      $('#scrim').hidden = false;
+      $('#drawer-close').focus();
+    } else {
+      osveziKartu();
+    }
   }
   function zatvoriFioku(vratiFokus) {
-    if (!$('#sidebar').classList.contains('open')) return;
+    var zatvorena = document.body.classList.contains('filters-closed') &&
+      !$('#sidebar').classList.contains('open');
+    if (zatvorena) return;
+    document.body.classList.add('filters-closed');
     $('#sidebar').classList.remove('open');
     $('#scrim').hidden = true;
     $('#drawer-open').setAttribute('aria-expanded', 'false');
     if (vratiFokus) $('#drawer-open').focus();
+    if (!uzak.matches) osveziKartu();
   }
 
-  $('#drawer-open').addEventListener('click', otvoriFioku);
+  function uskladiFiokuSaSirinom() {
+    if (uzak.matches) {
+      // Telefon/tablet: fioka je preko sadržaja i počinje zatvorena.
+      document.body.classList.add('filters-closed');
+      $('#sidebar').classList.remove('open');
+      $('#scrim').hidden = true;
+      $('#drawer-open').setAttribute('aria-expanded', 'false');
+    } else {
+      // Sto: traka je kolona; podrazumevano otvorena, bez zastora.
+      document.body.classList.remove('filters-closed');
+      $('#sidebar').classList.remove('open');
+      $('#scrim').hidden = true;
+      $('#drawer-open').setAttribute('aria-expanded', 'true');
+      osveziKartu();
+    }
+  }
+
+  $('#drawer-open').addEventListener('click', function () {
+    if (document.body.classList.contains('filters-closed') ||
+        (uzak.matches && !$('#sidebar').classList.contains('open'))) {
+      otvoriFioku();
+    } else {
+      zatvoriFioku(true);
+    }
+  });
   $('#drawer-close').addEventListener('click', function () { zatvoriFioku(true); });
   $('#drawer-apply').addEventListener('click', function () { zatvoriFioku(true); });
   $('#scrim').addEventListener('click', function () { zatvoriFioku(true); });
@@ -975,9 +1094,8 @@
     if (e.key === 'Escape' && $('#lightbox').hidden) zatvoriFioku(true);
   });
 
-  // Kad se prozor proširi, bočna traka opet postaje stalna kolona; zaostalo
-  // stanje „otvoreno" bi tada ostavilo zastor preko celog sadržaja.
-  uzak.addEventListener('change', function (e) { if (!e.matches) zatvoriFioku(); });
+  uzak.addEventListener('change', uskladiFiokuSaSirinom);
+  uskladiFiokuSaSirinom();
 
   var legToggle = $('#legend-toggle');
   legToggle.addEventListener('click', function () {

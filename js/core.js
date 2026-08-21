@@ -185,6 +185,23 @@ window.VINCA.meta = {
     'Kosovo': 'Srbija'
   },
 
+  /* Skraćenice i zastave na dugmadima filtera. `val` u filteru ostaje pun
+   * naziv države (kao u bazi); na dugmetu stoji zastava + međunarodna
+   * oznaka sa tablica (RO, BG, SRB…), ne ISO alpha-3 (ROU, BGR…). */
+  countries: {
+    'Srbija':              { short: 'SRB', flag: '🇷🇸' },
+    'Rumunija':            { short: 'RO',  flag: '🇷🇴' },
+    'Bugarska':            { short: 'BG',  flag: '🇧🇬' },
+    'Bosna i Hercegovina': { short: 'BIH', flag: '🇧🇦' },
+    'Ukrajina':            { short: 'UA',  flag: '🇺🇦' },
+    'Mađarska':            { short: 'H',   flag: '🇭🇺' },
+    'Moldavija':           { short: 'MD',  flag: '🇲🇩' },
+    'Severna Makedonija':  { short: 'NMK', flag: '🇲🇰' },
+    'Hrvatska':            { short: 'HR',  flag: '🇭🇷' },
+    'Austrija':            { short: 'A',   flag: '🇦🇹' },
+    'Sjedinjene Države':   { short: 'USA', flag: '🇺🇸' }
+  },
+
   /* Obim zbirke figurina po nalazištu. Osnov za veličinu markera i za oznaku
    * u oblačiću i panelu: nalazište sa tri figurine i nalazište sa hiljadu ne
    * mogu izgledati isto. */

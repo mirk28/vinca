@@ -40,8 +40,7 @@ html, body {
   padding-top: max(10px, env(safe-area-inset-top));
 }
 
-/* Kvadratna dugmad za dodir (hamburger, zatvaranje). Na širokom ekranu ih
-   nema — tamo je bočna traka stalno vidljiva. */
+/* Kvadratna dugmad za otvaranje/zatvaranje filtera. */
 .iconbtn {
   display: none; align-items: center; justify-content: center;
   width: 42px; height: 42px; flex: 0 0 42px;
@@ -50,10 +49,12 @@ html, body {
   font-family: inherit; padding: 0;
 }
 .iconbtn:hover { border-color: var(--accent); }
+#drawer-open { display: inline-flex; }
+#drawer-open[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .brand-mark { color: var(--accent); font-size: 26px; line-height: 1; }
 .brand h1 {
-  margin: 0; font-size: 17px; letter-spacing: .16em; font-weight: 600;
+  margin: 0; font-size: 16px; letter-spacing: .02em; font-weight: 600;
   font-family: var(--serif);
 }
 .brand p {
@@ -81,11 +82,22 @@ html, body {
 }
 
 #sidebar {
-  width: 272px; flex: 0 0 272px; overflow-y: auto;
+  width: 272px; flex: 0 0 272px; overflow-y: auto; overflow-x: hidden;
   background: var(--bg2); border-right: 1px solid var(--line);
   padding: 12px;
+  transition: flex-basis .2s ease, width .2s ease, padding .2s ease, border-color .2s ease;
 }
-.drawer-head { display: none; }
+body.filters-closed #sidebar {
+  width: 0; flex-basis: 0; padding-left: 0; padding-right: 0;
+  border-right-color: transparent; overflow: hidden;
+  pointer-events: none;
+}
+.drawer-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+}
+.drawer-head .fieldlabel { margin: 0; }
+.drawer-head .iconbtn { display: inline-flex; width: 34px; height: 34px; flex-basis: 34px; font-size: 18px; }
 #drawer-apply { display: none; }
 #scrim { display: none; }
 #stage { flex: 1; position: relative; min-width: 0; }
@@ -139,31 +151,58 @@ html, body {
    na svom mestu da panel ne poskakuje dok se bira, ali se ne može pritisnuti. */
 .chip.off { opacity: .34; cursor: default; pointer-events: none; }
 .chip .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 8px; }
+.chip .flag { font-size: 13px; line-height: 1; flex: 0 0 auto; }
 .chip .n { font-family: var(--mono); font-size: 10px; opacity: .65; }
 
-/* ---------- HRONOLOŠKI KLIZAČI ---------- */
-.rangebox { background: var(--bg3); border: 1px solid var(--line); border-radius: 6px; padding: 9px 10px; }
-.rangerow { display: flex; align-items: center; gap: 9px; margin-bottom: 6px; }
-.rangerow span {
-  width: 18px; flex: 0 0 18px; font-size: 10.5px; color: var(--fg-dim);
-  text-transform: uppercase; letter-spacing: .08em;
+/* ---------- HRONOLOŠKI KLIZAČ (jedna traka, dve ručke) ---------- */
+.rangebox { background: var(--bg3); border: 1px solid var(--line); border-radius: 6px; padding: 10px 10px 8px; }
+.dualrange {
+  position: relative;
+  height: 28px;
+  margin: 2px 0 0;
 }
-.rangerow input[type=range] {
-  flex: 1; min-width: 0; height: 18px; margin: 0;
-  accent-color: var(--accent); background: transparent; cursor: pointer;
+.dualrange-rail {
+  position: absolute; left: 0; right: 0; top: 12px; height: 4px;
+  border-radius: 2px; background: #14181f; pointer-events: none;
+}
+.dualrange-rail i {
+  position: absolute; top: 0; bottom: 0;
+  background: var(--accent); border-radius: 2px;
+}
+.dualrange input[type=range] {
+  position: absolute; left: 0; top: 0; width: 100%; height: 28px; margin: 0;
+  background: transparent; pointer-events: none; appearance: none; -webkit-appearance: none;
+  accent-color: var(--accent); cursor: pointer;
+}
+.dualrange input[type=range]::-webkit-slider-runnable-track {
+  height: 4px; background: transparent; border: none;
+}
+.dualrange input[type=range]::-moz-range-track {
+  height: 4px; background: transparent; border: none;
+}
+.dualrange input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  pointer-events: auto; position: relative; z-index: 2;
+  width: 16px; height: 16px; margin-top: -6px;
+  border-radius: 50%; border: 2px solid var(--bg);
+  background: var(--accent); box-shadow: 0 0 0 1px #0006; cursor: grab;
+}
+.dualrange input[type=range]::-moz-range-thumb {
+  pointer-events: auto; position: relative; z-index: 2;
+  width: 16px; height: 16px;
+  border-radius: 50%; border: 2px solid var(--bg);
+  background: var(--accent); box-shadow: 0 0 0 1px #0006; cursor: grab;
+}
+.dualrange input#r-to { z-index: 3; }
+.dualrange-ends {
+  display: flex; justify-content: space-between;
+  font-family: var(--mono); font-size: 10px; color: var(--fg-dim);
+  margin-top: 2px;
 }
 .rangeout {
   font-family: var(--mono); font-size: 11.5px; color: var(--accent);
-  text-align: center; padding-top: 2px;
+  text-align: center; padding-top: 4px;
 }
-/* Raspon koji trenutni izbor uopšte pokriva; ručke klizača ostaju gde ih je
-   korisnik ostavio. */
-.rangespan {
-  position: relative; height: 3px; margin: 2px 0 5px;
-  border-radius: 2px; background: #14181f;
-}
-.rangespan i { position: absolute; top: 0; bottom: 0; background: var(--accent2); border-radius: 2px; }
-.rangecover { font-size: 10.5px; color: var(--fg-dim); text-align: center; padding-top: 3px; }
 
 .switchrow {
   display: flex; align-items: center; gap: 8px; margin-top: 10px;
@@ -462,11 +501,17 @@ td.ds { color: var(--fg-dim); max-width: 44ch; }
 @media (max-width: 900px) {
   .iconbtn { display: inline-flex; }
   .brand p { display: none; }
-  .brand h1 { font-size: 15px; letter-spacing: .1em; }
+  .brand h1 { font-size: 14px; letter-spacing: .01em; }
   #topbar { gap: 10px; padding-left: 12px; padding-right: 12px; }
 
   /* Fioka se kači za prozor, ne za raspored, pa prekriva i zaglavlje —
      zato ima sopstveno zaglavlje sa dugmetom za zatvaranje. */
+  body.filters-closed #sidebar {
+    width: min(330px, 88vw); flex-basis: auto;
+    padding: max(12px, env(safe-area-inset-top)) 14px 14px;
+    border-right: 1px solid var(--line);
+    pointer-events: auto;
+  }
   #sidebar {
     position: fixed; top: 0; left: 0; bottom: 0; z-index: 1200;
     width: min(330px, 88vw); flex-basis: auto;
@@ -594,7 +639,10 @@ td.ds { color: var(--fg-dim); max-width: 44ch; }
   .btnrow button { padding: 12px 8px; }
   .d-links a { padding: 11px 14px; }
   .switchrow { padding: 8px 0; font-size: 12.5px; }
-  .rangerow input[type=range] { height: 30px; }
+  .dualrange { height: 34px; }
+  .dualrange input[type=range] { height: 34px; }
+  .dualrange input[type=range]::-webkit-slider-thumb { width: 20px; height: 20px; margin-top: -8px; }
+  .dualrange input[type=range]::-moz-range-thumb { width: 20px; height: 20px; }
   table.db th { padding: 12px 9px; }
   #lightbox-close { width: 46px; height: 46px; top: 6px; right: 8px; }
   .leaflet-touch .leaflet-bar a { width: 38px; height: 38px; line-height: 38px; }

@@ -416,6 +416,1580 @@ window.VINCA.sites.push(
     'Garašanin, M. 1979. Centralnobalkanska zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo',
     'Sanev, V. 1988. Neolitot vo Makedonija. Skopje'
   ]
-}
+},
 
+{
+  id: 'sta-017',
+  name: 'Abri iznad Vernjikice — Zlot',
+  local: 'Абри изнад Верњикице — Злот',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Zlot',
+  lat: 44.027154, lon: 21.955923,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Abri iznad Vernjikice — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 29'
+  ]
+},
+
+{
+  id: 'sta-018',
+  name: 'Abri iznad Zlotske',
+  local: 'Абри изнад Злотске',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 44.027154, lon: 21.955923,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Abri iznad Zlotske, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B28'
+  ]
+},
+
+{
+  id: 'sta-019',
+  name: 'Adžijsko 1 — Donje Zuniće',
+  local: 'Аџијско 1 — Доње Зуниће',
+  culture: 'sta',
+  phase: 'Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Donje Zuniće',
+  lat: 43.616655, lon: 22.281206,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Adžijsko 1 — Donje Zuniće, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. K14'
+  ]
+},
+
+{
+  id: 'sta-020',
+  name: 'Adžijsko 2 — Donje Zuniće',
+  local: 'Аџијско 2 — Доње Зуниће',
+  culture: 'sta',
+  phase: 'Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Donje Zuniće',
+  lat: 43.613384, lon: 22.28157,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Adžijsko 2 — Donje Zuniće, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. K15'
+  ]
+},
+
+{
+  id: 'sta-021',
+  name: 'Arija Babi 2-Košobrdo — Boljetin',
+  local: 'Арија Баби 2-Кошобрдо — Бољетин',
+  culture: 'sta',
+  phase: 'Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Boljetin',
+  lat: 44.9169, lon: 22.040219,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Arija Babi 2-Košobrdo — Boljetin, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. M13'
+  ]
+},
+
+{
+  id: 'sta-022',
+  name: 'Asfaltna baza — Duvanište',
+  local: 'Асфалтна база — Дуваниште',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Duvanište',
+  lat: 44.74113, lon: 19.52388,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Duvanište, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Asfaltna baza). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Duvanište iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 116'
+  ]
+},
+
+{
+  id: 'sta-023',
+  name: 'Banjevac — Turska karaula – Busija',
+  local: 'Бањевац — Турска караула – Бусија',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Turska karaula – Busija',
+  lat: 44.363183, lon: 19.401367,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Banjevac — Turska karaula – Busija, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Булатовић, А., Филиповић, В. и Глигорић, Р., Лозница: културна стратиграфија праисторијских локалитета у Јадру, Рађевини и Азбуковици, Археолошка грађа Србије, kat. br. 2'
+  ]
+},
+
+{
+  id: 'sta-024',
+  name: 'Brest — Jelenča',
+  local: 'Брест — Јеленча',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Jelenča',
+  lat: 44.727, lon: 19.735,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Jelenča, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Brest). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Jelenča iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 155'
+  ]
+},
+
+{
+  id: 'sta-025',
+  name: 'Buban/Bubanj',
+  local: 'Бубан/Бубањ',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.941449, lon: 21.163474,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Buban/Bubanj, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 8'
+  ]
+},
+
+{
+  id: 'sta-026',
+  name: 'Bubanj — Novo Selo',
+  local: 'Бубањ — Ново Село',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Niš, Novo Selo',
+  lat: 43.320765, lon: 21.828666,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Bubanj — Novo Selo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117365, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'sta-027',
+  name: 'Bukovačka česma — Bukovče',
+  local: 'Буковачка чесма — Буковче',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Jagodina, Bukovče',
+  lat: 44.00627, lon: 21.23222,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Bukovče, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Bukovačka česma). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Bukovče iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-028',
+  name: 'Bunjište — Žujince',
+  local: 'Буњиште — Жујинце',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Žujince',
+  lat: 42.31568, lon: 21.70212,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Žujince, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Bunjište). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Žujince iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 5'
+  ]
+},
+
+{
+  id: 'sta-029',
+  name: 'Caričin grad — Štulac',
+  local: 'Царичин град — Штулац',
+  culture: 'sta',
+  phase: 'vinčanska kultura, starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Štulac',
+  lat: 42.95917, lon: 21.68222,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Caričin grad — Štulac, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique in the country, village not located), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 89'
+  ]
+},
+
+{
+  id: 'sta-030',
+  name: 'Cerova faca — Brestovac',
+  local: 'Церова фаца — Брестовац',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Brestovac',
+  lat: 44.001734, lon: 22.09185,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Cerova faca — Brestovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B20'
+  ]
+},
+
+{
+  id: 'sta-031',
+  name: 'Colova livada — Batalage',
+  local: 'Цолова ливада — Баталаге',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Batalage',
+  lat: 44.52266, lon: 19.86402,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Batalage, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Colova livada). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Batalage iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 16'
+  ]
+},
+
+{
+  id: 'sta-032',
+  name: 'Crkvina — Noćaj',
+  local: 'Црквина — Ноћај',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Noćaj',
+  lat: 44.92677, lon: 19.55041,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Noćaj, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Crkvina). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Noćaj iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 243'
+  ]
+},
+
+{
+  id: 'sta-033',
+  name: 'Crkvina — Provo',
+  local: 'Црквина — Прово',
+  culture: 'sta',
+  phase: 'starčevačka kultura, vinčanska kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Provo',
+  lat: 44.66957, lon: 19.91043,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Provo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Crkvina). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Provo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 277'
+  ]
+},
+
+{
+  id: 'sta-034',
+  name: 'Damjanov kladenac — Svetozarevo',
+  local: 'Дамјанов кладенац — Светозарево',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Svetozarevo',
+  lat: 43.97713, lon: 21.26121,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Svetozarevo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Damjanov kladenac). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Svetozarevo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-035',
+  name: 'Đurđevo — Bela Bara',
+  local: 'Ђурђево — Бела Бара',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Žabalj, Bela Bara',
+  lat: 45.32591, lon: 20.06532,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Đurđevo — Bela Bara, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique within the municipality), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-036',
+  name: 'Dobanovci',
+  local: 'Добановци',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Surčin',
+  lat: 44.82631, lon: 20.22487,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Dobanovci, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique within the municipality), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-037',
+  name: 'Dobanovci — Ciglana',
+  local: 'Добановци — Циглана',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Zemun, Ciglana',
+  lat: 44.82631, lon: 20.22487,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Dobanovci — Ciglana, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique within the municipality), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-038',
+  name: 'Donja Branjevina — Deronje',
+  local: 'Доња Брањевина — Дероње',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Odžaci, Deronje',
+  lat: 45.456167, lon: 19.138459,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Donja Branjevina — Deronje, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117291, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'sta-039',
+  name: 'Donja Stopanja-R. Krcijević — Zlot',
+  local: 'Доња Стопања-Р. Крцијевић — Злот',
+  culture: 'sta',
+  phase: 'vinčanska kultura, Bubanj–Salkuca–Krivodol, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Zlot',
+  lat: 43.979543, lon: 22.990487,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Donja Stopanja-R. Krcijević — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B38'
+  ]
+},
+
+{
+  id: 'sta-040',
+  name: 'Dubrava — Brestovac',
+  local: 'Дубрава — Брестовац',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Brestovac',
+  lat: 44.010139, lon: 22.10964,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Dubrava — Brestovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B18'
+  ]
+},
+
+{
+  id: 'sta-041',
+  name: 'Fabrika superfosfata — Prahovo',
+  local: 'Фабрика суперфосфата — Прахово',
+  culture: 'sta',
+  phase: 'Bubanj–Salkuca–Krivodol, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Prahovo',
+  lat: 44.486978, lon: 23.016981,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Fabrika superfosfata — Prahovo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. N16'
+  ]
+},
+
+{
+  id: 'sta-042',
+  name: 'Ideće — Prahovo',
+  local: 'Идеће — Прахово',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Prahovo',
+  lat: 44.29365, lon: 22.58307,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Prahovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Ideće). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Prahovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 57'
+  ]
+},
+
+{
+  id: 'sta-043',
+  name: 'Igralište',
+  local: 'Игралиште',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.936255, lon: 21.135702,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Igralište, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 13'
+  ]
+},
+
+{
+  id: 'sta-044',
+  name: 'Imanje R. Krcijević — Donja Stopanja',
+  local: 'Имање Р. Крцијевић — Доња Стопања',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Donja Stopanja',
+  lat: 43.979543, lon: 22.990487,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Imanje R. Krcijević — Donja Stopanja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 28'
+  ]
+},
+
+{
+  id: 'sta-045',
+  name: 'Izvor Nestorovog potoka — Smolnica',
+  local: 'Извор Несторовог потока — Смолница',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Smolnica',
+  lat: 44.995266, lon: 22.04919,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Izvor Nestorovog potoka — Smolnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B37'
+  ]
+},
+
+{
+  id: 'sta-046',
+  name: 'Jela – Benska bara412 — Šabac',
+  local: 'Јела – Бенска бара412 — Шабац',
+  culture: 'sta',
+  phase: 'badenska kultura, starčevačka kultura, vinčanska kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šabac',
+  lat: 44.74667, lon: 19.69,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Šabac, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Jela – Benska bara412). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Šabac iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 360'
+  ]
+},
+
+{
+  id: 'sta-047',
+  name: 'Jerman — Kladovo',
+  local: 'Јерман — Кладово',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Kladovo',
+  lat: 44.61147, lon: 22.60955,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Kladovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Jerman). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Kladovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 20'
+  ]
+},
+
+{
+  id: 'sta-048',
+  name: 'Kadijski Krst — Knjaževac',
+  local: 'Кадијски Крст — Књажевац',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Knjaževac',
+  lat: 43.558124, lon: 22.250378,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Kadijski Krst — Knjaževac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. K10'
+  ]
+},
+
+{
+  id: 'sta-049',
+  name: 'Kanal - Kasarske livade — Šabac',
+  local: 'Канал - Касарске ливаде — Шабац',
+  culture: 'sta',
+  phase: 'starčevačka kultura, vinčanska kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šabac',
+  lat: 44.74667, lon: 19.69,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Šabac, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Kanal - Kasarske livade). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Šabac iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 362'
+  ]
+},
+
+{
+  id: 'sta-050',
+  name: 'Kobila-Imanje I. Ursulovića — Zlot',
+  local: 'Кобила-Имање И. Урсуловића — Злот',
+  culture: 'sta',
+  phase: 'Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Zlot',
+  lat: 44.043562, lon: 22.010278,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Kobila-Imanje I. Ursulovića — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B32'
+  ]
+},
+
+{
+  id: 'sta-051',
+  name: 'Koševo–Krušar',
+  local: 'Кошево–Крушар',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.954456, lon: 21.131318,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Koševo–Krušar, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 2'
+  ]
+},
+
+{
+  id: 'sta-052',
+  name: 'Kot 1 — Metovnica',
+  local: 'Кот 1 — Метовница',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Metovnica',
+  lat: 43.923715, lon: 22.144818,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Kot 1 — Metovnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B21'
+  ]
+},
+
+{
+  id: 'sta-053',
+  name: 'Kučajna — Bor',
+  local: 'Кучајна — Бор',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Bor',
+  lat: 44.049737, lon: 22.101245,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Kučajna — Bor, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B1'
+  ]
+},
+
+{
+  id: 'sta-054',
+  name: 'La Bunar — Šarbanovac',
+  local: 'Ла Бунар — Шарбановац',
+  culture: 'sta',
+  phase: 'Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šarbanovac',
+  lat: 43.951481, lon: 22.069281,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište La Bunar — Šarbanovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B24'
+  ]
+},
+
+{
+  id: 'sta-055',
+  name: 'Livade',
+  local: 'Ливаде',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.935856, lon: 21.143094,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Livade, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 6'
+  ]
+},
+
+{
+  id: 'sta-056',
+  name: 'Lug — Zvečka',
+  local: 'Луг — Звечка',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Obrenovac, Zvečka',
+  lat: 44.64025, lon: 20.16432,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Zvečka, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Lug). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Zvečka iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-057',
+  name: 'Maričević kod izvora — Kladovo',
+  local: 'Маричевић код извора — Кладово',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Kladovo',
+  lat: 45.029147, lon: 23.01285,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Maričević kod izvora — Kladovo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. N27'
+  ]
+},
+
+{
+  id: 'sta-058',
+  name: 'Mićića njiva — Svileuva',
+  local: 'Мићића њива — Свилеува',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Svileuva',
+  lat: 44.52152, lon: 19.82792,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Svileuva, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Mićića njiva). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Svileuva iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 348'
+  ]
+},
+
+{
+  id: 'sta-059',
+  name: 'Mokranjske stene-Kamenolom — Mokranje',
+  local: 'Мокрањске стене-Каменолом — Мокрање',
+  culture: 'sta',
+  phase: 'Bubanj–Salkuca–Krivodol, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Mokranje',
+  lat: 44.281106, lon: 22.887811,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Mokranjske stene-Kamenolom — Mokranje, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. N6'
+  ]
+},
+
+{
+  id: 'sta-060',
+  name: 'Muskol — Metovnica',
+  local: 'Мускол — Метовница',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Metovnica',
+  lat: 43.918389, lon: 22.131197,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Muskol — Metovnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B22'
+  ]
+},
+
+{
+  id: 'sta-061',
+  name: 'Obala-donja strana — Velesnica',
+  local: 'Обала-доња страна — Велесница',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Velesnica',
+  lat: 44.51885, lon: 22.55222,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Velesnica, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Obala-donja strana). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Velesnica iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 8'
+  ]
+},
+
+{
+  id: 'sta-062',
+  name: 'Obala — Grabovica',
+  local: 'Обала — Грабовица',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Grabovica',
+  lat: 44.77361, lon: 20.53944,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Obala — Grabovica, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique in the country, village not located), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 11'
+  ]
+},
+
+{
+  id: 'sta-063',
+  name: 'Ogrački dol — Kopanjane',
+  local: 'Ограчки дол — Копањане',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Kopanjane',
+  lat: 42.42862, lon: 21.96188,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Kopanjane, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Ogrački dol). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Kopanjane iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 9'
+  ]
+},
+
+{
+  id: 'sta-064',
+  name: 'Pojate–Pojilo',
+  local: 'Појате–Појило',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.939325, lon: 21.137074,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Pojate–Pojilo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 5'
+  ]
+},
+
+{
+  id: 'sta-065',
+  name: 'Polje–Bujmir / Reka–Ključ',
+  local: 'Поље–Бујмир / Река–Кључ',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.925221, lon: 21.160665,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Polje–Bujmir / Reka–Ključ, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 10'
+  ]
+},
+
+{
+  id: 'sta-066',
+  name: 'Popčica',
+  local: 'Попчица',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.919107, lon: 21.166512,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Popčica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 17'
+  ]
+},
+
+{
+  id: 'sta-067',
+  name: 'Pored železničke pruge — Prahovo',
+  local: 'Поред железничке пруге — Прахово',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Prahovo',
+  lat: 44.29365, lon: 22.58307,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Prahovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Pored železničke pruge). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Prahovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 58'
+  ]
+},
+
+{
+  id: 'sta-068',
+  name: 'Praistorijsko naselje Kučajna — Bor',
+  local: 'Праисторијско насеље Кучајна — Бор',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Bor',
+  lat: 44.059398, lon: 22.090029,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Praistorijsko naselje Kučajna — Bor, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 117273, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'sta-069',
+  name: 'Punđilov potok — Šarbanovac',
+  local: 'Пунђилов поток — Шарбановац',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šarbanovac',
+  lat: 43.934065, lon: 22.117417,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Punđilov potok — Šarbanovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. B23'
+  ]
+},
+
+{
+  id: 'sta-070',
+  name: 'Reka–Groblje / Iznad groblja',
+  local: 'Река–Гробље / Изнад гробља',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.927801, lon: 21.155219,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Reka–Groblje / Iznad groblja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 9'
+  ]
+},
+
+{
+  id: 'sta-071',
+  name: 'Sairi — Mesarci',
+  local: 'Саири — Месарци',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Mesarci',
+  lat: 44.61735, lon: 19.93168,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Mesarci, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Sairi). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Mesarci iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 224'
+  ]
+},
+
+{
+  id: 'sta-072',
+  name: 'Šećerovac — Predvorica',
+  local: 'Шећеровац — Предворица',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Predvorica',
+  lat: 44.7, lon: 19.79111,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Šećerovac — Predvorica, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique near the named village), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 269'
+  ]
+},
+
+{
+  id: 'sta-073',
+  name: 'Selačka',
+  local: 'Селачка',
+  culture: 'sta',
+  phase: 'Bubanj–Salkuca–Krivodol, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.697875, lon: 22.353838,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Selačka, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Праисторијски локалитети у североисточној Србији (од раног неолита до доласка Римљана), Археолошки институт, Београд, поглавље Katalog nalazišta, kat. br. Z42'
+  ]
+},
+
+{
+  id: 'sta-074',
+  name: 'Selište – Bor- sko jezero — Brestovačka banja',
+  local: 'Селиште – Бор- ско језеро — Брестовачка бања',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Brestovačka banja',
+  lat: 44.097991, lon: 22.01689,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Selište – Bor- sko jezero — Brestovačka banja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 16'
+  ]
+},
+
+{
+  id: 'sta-075',
+  name: 'Selište — Šarbanovac',
+  local: 'Селиште — Шарбановац',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šarbanovac',
+  lat: 43.923938, lon: 22.092143,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Selište — Šarbanovac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 69'
+  ]
+},
+
+{
+  id: 'sta-076',
+  name: 'Semensko drvo — Gradnja',
+  local: 'Семенско дрво — Градња',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Gradnja',
+  lat: 42.70237, lon: 21.88888,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Gradnja, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Semensko drvo). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Gradnja iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 3'
+  ]
+},
+
+{
+  id: 'sta-077',
+  name: 'Šetaće — Smolnica',
+  local: 'Шетаће — Смолница',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Smolnica',
+  lat: 44.029551, lon: 22.035143,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Šetaće — Smolnica, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 62'
+  ]
+},
+
+{
+  id: 'sta-078',
+  name: 'Školska gradina — Korbovo',
+  local: 'Школска градина — Корбово',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Korbovo',
+  lat: 44.52366, lon: 22.70728,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Korbovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Školska gradina). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Korbovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 35'
+  ]
+},
+
+{
+  id: 'sta-079',
+  name: 'Šljivče — Živkovo',
+  local: 'Шљивче — Живково',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Živkovo',
+  lat: 43.07448, lon: 21.93539,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Živkovo, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Šljivče). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Živkovo iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А. и Јовић, С. 2009, Лесковац: културна стратиграфија праисторијских локалитета у лесковачкој регији, Археолошка грађа Србије V, Београд–Лесковац, Карта 1, бр. 106'
+  ]
+},
+
+{
+  id: 'sta-080',
+  name: 'Šljunkara — Dumača',
+  local: 'Шљункара — Думача',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šabac, Dumača',
+  lat: 44.73745, lon: 19.73426,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Dumača, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Šljunkara). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Dumača iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-081',
+  name: 'Sokina mehana — Štitar',
+  local: 'Сокина механа — Штитар',
+  culture: 'sta',
+  phase: 'starčevačka kultura, vinčanska kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Štitar',
+  lat: 44.775, lon: 19.6175,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje, sondažna ili zaštitna iskopavanja; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Sokina mehana — Štitar, poznato iz registara i objavljenih pregleda. Koordinata je preuzeta iz gazetira/registra (retrieved:GeoNames:unique near the named village), pa je ubikacija približna. Broj objavljenih figurina nije naveden.',
+  src: [
+    'Стојић, М. и Церовић, М. 2011, Шабац: културна стратиграфија праисторијских локалитета у Подрињу, Археолошка грађа Србије VII, Београд–Шабац, katalog br. 394'
+  ]
+},
+
+{
+  id: 'sta-082',
+  name: 'Starčevo',
+  local: 'Старчево',
+  culture: 'sta',
+  phase: 'vinčansko-tordoška faza',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Pančevo, Starčevo',
+  lat: 44.821633, lon: 20.687365,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Starčevo, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 116232, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'sta-083',
+  name: 'Starčevo — Hrtkovci',
+  local: 'Старчево — Хртковци',
+  culture: 'sta',
+  phase: 'Starčevo',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Ruma, Hrtkovci',
+  lat: 44.88155, lon: 19.76374,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Hrtkovci, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Starčevo). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Hrtkovci iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-084',
+  name: 'Todorčevo – Strna žita — Kragujevac',
+  local: 'Тодорчево – Стрна жита — Крагујевац',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Kragujevac',
+  lat: 44.026339, lon: 20.930035,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Todorčevo – Strna žita — Kragujevac, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 114664, preuzeto 2026-08-21'
+  ]
+},
+
+{
+  id: 'sta-085',
+  name: 'Tranjina bara — Crnče',
+  local: 'Трањина бара — Црнче',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Jagodina, Crnče',
+  lat: 43.99071, lon: 21.15117,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Crnče, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Tranjina bara). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Crnče iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Popis članaka časopisa „Arheološki pregled“, digitalna baza Srpskog arheološkog društva (arheologija.rs / SAD prikaz.aspx)'
+  ]
+},
+
+{
+  id: 'sta-086',
+  name: 'Velike livade – Bare',
+  local: 'Велике ливаде – Баре',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.934319, lon: 21.146362,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Velike livade – Bare, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 7'
+  ]
+},
+
+{
+  id: 'sta-087',
+  name: 'Vernjikica — Zlot',
+  local: 'Верњикица — Злот',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Kocofeni–Kostolac',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Zlot',
+  lat: 44.026479, lon: 21.954829,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Vernjikica — Zlot, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Капуран, А., Булатовић, А. и Јовановић, И., Бор и Мајданпек: културна стратиграфија праисторијских локалитета између Ђердапа и Црног Тимока, Археолошка грађа Србије, kat. br. 30'
+  ]
+},
+
+{
+  id: 'sta-088',
+  name: 'Više groblja',
+  local: 'Више гробља',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.94815, lon: 21.130683,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Više groblja, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 3'
+  ]
+},
+
+{
+  id: 'sta-089',
+  name: 'Vrbovac Nalazišta iz srednjeg — Šetonje',
+  local: 'Врбовац Налазишта из средњег — Шетоње',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Šetonje',
+  lat: 44.27285, lon: 21.47495,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Šetonje, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Vrbovac Nalazišta iz srednjeg). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Šetonje iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Стојић, М. и Јацановић, Д. 2008, Пожаревац: културна стратиграфија праисторијских локалитета у Браничеву, Археолошка грађа Србије IV, Београд–Пожаревац, Карта 1, бр. 5'
+  ]
+},
+
+{
+  id: 'sta-090',
+  name: 'Železnička stanica — Tamnič',
+  local: 'Железничка станица — Тамнич',
+  culture: 'sta',
+  phase: 'starčevačka kultura, Bubanj–Salkuca–Krivodol',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Tamnič',
+  lat: 44.10194, lon: 22.50806,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranje ili zaštitna istraživanja; koordinata je centar naselja',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište kod naselja Tamnič, poznato iz topografskog registra i arheološke građe (potes/lokalitet: Železnička stanica). Plastika nije objavljena kao zbirka brojeva, pa je nfig ostavljen na nuli. Koordinata je centar naselja Tamnič iz gazetira, ne položaj samog nalazišta — ime mesta se poklapa jednoznačno na karti.',
+  src: [
+    'Булатовић, А., Капуран, А. и Јањић, Г. 2013, Неготин: културна стратиграфија праисторијских локалитета Неготинске Крајине, Археолошка грађа Србије, Београд–Неготин, Карта 1, бр. 67'
+  ]
+},
+
+{
+  id: 'sta-091',
+  name: 'Zvezdana–Ribnjak',
+  local: 'Звездана–Рибњак',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Srbija',
+  lat: 43.928248, lon: 21.146585,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Dokumentovana iskopavanja ili GPS iz kataloške građe; v. izvore',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište Zvezdana–Ribnjak, sa objavljenom koordinatom u izvoru. Plastika nije prebrojana u izvoru korišćenom za unos, pa je nfig = 0.',
+  src: [
+    'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 16'
+  ]
+},
 );

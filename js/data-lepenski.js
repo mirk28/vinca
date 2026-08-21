@@ -320,6 +320,161 @@ window.VINCA.sites.push(
     'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor: International Monographs in Prehistory',
     'Postavka Muzeja Lepenski Vir, Donji Milanovac — legenda uz skulpturu „Gospa od Boljetinske reke"'
   ]
-}
+},
 
+{
+  id: 'lep-012',
+  name: 'Ajmana',
+  local: 'Ајмана',
+  culture: 'lep',
+  phase: 'rani neolit (Starčevo / proto-starčevački horizont Đerdapa)',
+  from: -6200, to: -5600,
+  country: 'Srbija',
+  region: 'Borski okrug, Kladovo, Mala Vrbica — dunavska terasa ispod Đerdapa',
+  lat: 44.6015, lon: 22.6868,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'B. Stalio 1980-e (zaštitna iskopavanja pred Đerdap II)',
+  museum: ['Narodni muzej u Beogradu', 'Muzej Krajine, Negotin'],
+  nfig: 0,
+  desc: 'Ranoneolitsko naselje / nekropola na dunavskoj terasi kod Male Vrbice, jedno od prvih zemljoradničkih naselja u donjem delu Đerdapa. U jami je nađeno sedamnaest skeleta u zgrčenom položaju — sahrane starčevačkog tipa, uz dokaze o mešanju sa lokalnim mezolitskim stanovništvom (aDNA i izotopi). Za katalog je važno kao proto-starčevački / rani neolit Đerdapa, ne kao nalazište kamene skulpture. Koordinata je centar sela Mala Vrbica; sam položaj Ajmane je delimično pod vodom Đerdapa II.',
+  src: [
+    'Stalio, B. 1986. Le site préhistorique Ajmana à Mala Vrbica. Cahiers des Portes de Fer 3',
+    'Borić, D. i Price, T. D. 2013. Strontium isotopes document earlier Neolithic farmers. PNAS',
+    'Bonsall, C. i Boroneanț, A. 2018. The Iron Gates Mesolithic — a brief review. L\'Anthropologie 122'
+  ]
+},
+
+{
+  id: 'lep-013',
+  name: 'Knjepište',
+  local: 'Књепиште',
+  culture: 'lep',
+  phase: 'rani neolit (Đerdap, Starčevo-horizont)',
+  from: -6200, to: -5600,
+  country: 'Srbija',
+  region: 'Borski okrug, Kladovo, Mala Vrbica / Konopište',
+  lat: 44.595, lon: 22.67,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Zaštitna iskopavanja pred Đerdap II; v. Radovanović 1996',
+  museum: ['Narodni muzej u Beogradu'],
+  nfig: 0,
+  desc: 'Ranoneolitsko nalazište u donjem Đerdapu, u nizu sa Ajmanom i Velesnicom (v. lep-010). Pripada horizontu u kojem se na dunavskim terasama javljaju starčevačka keramika i zgrčene sahrane, uz mezolitsko nasleđe klisure. Koordinata je približna — položaj je u ataru Male Vrbice / Konopišta, a tačan iskop je delimično potopljen.',
+  src: [
+    'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor: International Monographs in Prehistory',
+    'Radovanović, I. 2006. Further notes on Mesolithic-Neolithic contacts in the Iron Gates. Documenta Praehistorica 33'
+  ]
+},
+
+{
+  id: 'lep-014',
+  name: 'Aria Babi',
+  local: 'Ариа Баби',
+  culture: 'lep',
+  phase: 'rani neolit (zaleđe Đerdapa)',
+  from: -6200, to: -5500,
+  country: 'Srbija',
+  region: 'Borski okrug, Donji Milanovac / Boljetin, zaleđe Đerdapske klisure',
+  lat: 44.5294, lon: 22.0353,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Dušan Borić i saradnici, nova iskopavanja posle 2000.',
+  museum: ['Narodni muzej u Beogradu'],
+  nfig: 0,
+  desc: 'Jedino novo ranoneolitsko nalazište identifikovano i iskopavano u zaleđu Đerdapa posle brane — van neposredne obale Dunava. Za hronologiju prelaza mezolit–neolit važno je što pokazuje da se rani neolit širio i van potopljenih terasa. Koordinata je centar Boljetina (najbliže dokumentovano naselje u istom zaleđu); tačan položaj Aria Babi nije javno objavljen kao GPS u izvorima korišćenim ovde.',
+  src: [
+    'Bonsall, C. i Boroneanț, A. 2018. The Iron Gates Mesolithic — a brief review. L\'Anthropologie 122',
+    'Starović, A. — Neolitski lokalitet Aria Babi u zaleđu Đerdapa. Arheološki pregled'
+  ]
+},
+
+{
+  id: 'lep-015',
+  name: 'Alibeg',
+  local: 'Алибег',
+  culture: 'lep',
+  phase: 'mezolit (ulaz u gornju klisuru)',
+  from: -9000, to: -6000,
+  country: 'Srbija',
+  region: 'Borski okrug, ulaz u gornji Đerdap (Pescari–Alibeg)',
+  lat: 44.65, lon: 21.9833,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rekognosciranja i zaštitna istraživanja 1960-ih pred Đerdap I',
+  museum: ['Narodni muzej u Beogradu'],
+  nfig: 0,
+  desc: 'Mezolitsko nalazište na ulazu u gornju đerdapsku klisuru, u nizu sa Padinom i Vlascem uzvodno. Deo je originalnog inventara Đerdapa I; položaj je danas pod vodom ili na ivici akumulacije. Koordinata je približna, po opisu ulaza u klisuru.',
+  src: [
+    'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor',
+    'Bonsall, C. 2008. The Mesolithic of the Iron Gates. U: Mesolithic Europe. Cambridge'
+  ]
+},
+
+{
+  id: 'lep-016',
+  name: 'Kula',
+  local: 'Кула',
+  culture: 'lep',
+  phase: 'mezolit (donji Đerdap)',
+  from: -8500, to: -6000,
+  country: 'Srbija',
+  region: 'Borski okrug, Mihajlovac kod Negotina, donji tok Dunava',
+  lat: 44.3702, lon: 22.4942,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Zaštitna iskopavanja pred Đerdap II; obrada koštane industrije (Vitezović)',
+  museum: ['Muzej Krajine, Negotin', 'Narodni muzej u Beogradu'],
+  nfig: 0,
+  desc: 'Mezolitsko naselje u donjem Đerdapu, nizvodno od klisure, sa dokumentovanom koštanom i rogovnom industrijom. Pripada istoj mreži nalazišta kao Schela Cladovei i Ostrovul Corbului na levoj obali. Koordinata je centar Mihajlovca; sam lokalitet Kula je na dunavskoj terasi u ataru, delimično pogođen akumulacijom.',
+  src: [
+    'Vitezović, S. 2011. The Mesolithic bone industry from Kula, eastern Serbia. Before Farming 2011/3',
+    'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor',
+    'Bonsall, C. i Boroneanț, A. 2018. The Iron Gates Mesolithic — a brief review. L\'Anthropologie 122'
+  ]
+},
+
+{
+  id: 'lep-017',
+  name: 'Ostrovul Banului',
+  local: 'Ostrovul Banului',
+  culture: 'lep',
+  phase: 'mezolit',
+  from: -8500, to: -6000,
+  country: 'Rumunija',
+  region: 'Județ Mehedinți, dunavska ada ispod Đerdapa',
+  lat: 44.5167, lon: 22.7167,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Rumunska zaštitna iskopavanja 1960-ih–1980-ih',
+  museum: ['Muzeul Regiunii Porților de Fier, Drobeta-Turnu Severin'],
+  nfig: 0,
+  desc: 'Mezolitsko nalazište na dunavskoj adi u donjem Đerdapu, u istom nizu kao Ostrovul Corbului (v. lep-009) i Schela Cladovei (v. lep-008). Ada je delimično potopljena akumulacijom. Koordinata je približna.',
+  src: [
+    'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor',
+    'Boroneanț, V. 2000. Paleoliticul superior final și epipaleoliticul în zona Porților de Fier. Bucureşti'
+  ]
+},
+
+{
+  id: 'lep-018',
+  name: 'Climente I i II',
+  local: 'Peșterile Climente',
+  culture: 'lep',
+  phase: 'epipaleolit / rani mezolit',
+  from: -9500, to: -7000,
+  country: 'Rumunija',
+  region: 'Județ Mehedinți, Veliki Kazan, pećine u krečnjaku',
+  lat: 44.6417, lon: 22.2667,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Vasile Boroneanț, pećinska iskopavanja Đerdapa',
+  museum: ['Muzeul Regiunii Porților de Fier, Drobeta-Turnu Severin'],
+  nfig: 0,
+  desc: 'Dve pećine u Velikom Kazanu sa epipaleolitskim i mezolitskim horizontima, deo pećinskog inventara leve obale uz Cuina Turcului (v. lep-005). Plastika tipa Lepenskog Vira ovde nije dokumentovana; značaj je hronološki i za pećinski način života pre trapezoidnih kuća na obali.',
+  src: [
+    'Boroneanț, V. 2000. Paleoliticul superior final și epipaleoliticul în zona Porților de Fier. Bucureşti',
+    'Bonsall, C. 2008. The Mesolithic of the Iron Gates. U: Mesolithic Europe. Cambridge'
+  ]
+},
 );

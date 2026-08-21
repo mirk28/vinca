@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#12151b">
-<title>VINČA-CORPUS — karta neolitskih figurina Balkana</title>
+<title>Vinča — koreni evropske civilizacije</title>
 <meta name="description" content="Interaktivna karta i katalog neolitskih nalazišta Balkana sa antropomorfnom i zoomorfnom plastikom: vinčanska kultura, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni i Karanovo-Gumelnița, sa slikama predmeta i izvorima.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
@@ -21,7 +21,7 @@
   <div class="brand">
     <span class="brand-mark">◈</span>
     <div>
-      <h1 data-lat>VINČA&#8209;CORPUS</h1>
+      <h1>Vinča — koreni evropske civilizacije</h1>
       <p>Neolitske figurine Balkana — <em data-lat>Vinča · Starčevo · Lepenski Vir · Butmir · Hamangia · Cucuteni · Karanovo</em></p>
     </div>
   </div>
@@ -57,14 +57,6 @@
 
     <div class="panel">
       <div class="panel-head">
-        <span class="fieldlabel">Savremene države</span>
-        <button class="mini" data-all="country">sve</button>
-      </div>
-      <div id="f-country" class="chips scrollbox"></div>
-    </div>
-
-    <div class="panel">
-      <div class="panel-head">
         <span class="fieldlabel">Kultura</span>
         <button class="mini" data-all="culture">sve</button>
       </div>
@@ -72,21 +64,28 @@
     </div>
 
     <div class="panel">
+      <div class="panel-head">
+        <span class="fieldlabel">Savremene države</span>
+        <button class="mini" data-all="country">sve</button>
+      </div>
+      <div id="f-country" class="chips scrollbox"></div>
+    </div>
+
+    <div class="panel">
       <span class="fieldlabel">Hronologija (godine p.n.e.)</span>
       <div class="rangebox">
-        <label class="rangerow">
-          <span>od</span>
-          <input id="r-from" type="range" step="50">
-        </label>
-        <label class="rangerow">
-          <span>do</span>
-          <input id="r-to" type="range" step="50">
-        </label>
-        <div class="rangespan" aria-hidden="true"><i id="rangespan-bar"></i></div>
+        <div class="dualrange" id="dualrange">
+          <div class="dualrange-rail" aria-hidden="true"><i id="rangespan-bar"></i></div>
+          <input id="r-from" type="range" step="50" aria-label="Od (p.n.e.)">
+          <input id="r-to" type="range" step="50" aria-label="Do (p.n.e.)">
+        </div>
+        <div class="dualrange-ends" aria-hidden="true">
+          <span id="range-bound-from"></span>
+          <span id="range-bound-to"></span>
+        </div>
         <div id="rangeout" class="rangeout"></div>
-        <div id="rangecover" class="rangecover"></div>
       </div>
-      <p class="panel-note">Nalazište ulazi u izbor ako se njegovo trajanje makar delimično poklapa sa izabranim opsegom.</p>
+      <p class="panel-note">Nalazište ulazi u izbor ako se njegovo trajanje makar delimično poklapa sa izabranim opsegom. Granice klizača prate ostale filtere.</p>
     </div>
 
     <div class="panel">

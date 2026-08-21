@@ -250,6 +250,12 @@
     document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
     primeni(document.body);
 
+    // Naslov kartice u pregledaču nije u body-ju, pa se ažurira posebno.
+    if (document.__latTitle === undefined) {
+      document.__latTitle = document.title;
+    }
+    document.title = pismo === 'cyr' ? uĆirilicu(document.__latTitle) : document.__latTitle;
+
     var dugmad = document.querySelectorAll('#pismo button[data-pismo]');
     for (var i = 0; i < dugmad.length; i++) {
       dugmad[i].classList.toggle('active', dugmad[i].getAttribute('data-pismo') === pismo);
