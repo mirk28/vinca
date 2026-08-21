@@ -186,20 +186,22 @@ window.VINCA.meta = {
   },
 
   /* Skraćenice i zastave na dugmadima filtera. `val` u filteru ostaje pun
-   * naziv države (kao u bazi); na dugmetu stoji zastava + međunarodna
-   * oznaka sa tablica (RO, BG, SRB…), ne ISO alpha-3 (ROU, BGR…). */
+   * naziv države (kao u bazi); na dugmetu stoji zastava (PNG preko ISO
+   * alpha-2) + oznaka sa tablica (RO, BG, SRB…), ne ISO alpha-3 (ROU…).
+   * Zastave su slike, ne emoji — na Windowsu se regionalni indikatori
+   * inače prikazuju kao „rs", „ro" umesto zastave. */
   countries: {
-    'Srbija':              { short: 'SRB', flag: '🇷🇸' },
-    'Rumunija':            { short: 'RO',  flag: '🇷🇴' },
-    'Bugarska':            { short: 'BG',  flag: '🇧🇬' },
-    'Bosna i Hercegovina': { short: 'BIH', flag: '🇧🇦' },
-    'Ukrajina':            { short: 'UA',  flag: '🇺🇦' },
-    'Mađarska':            { short: 'H',   flag: '🇭🇺' },
-    'Moldavija':           { short: 'MD',  flag: '🇲🇩' },
-    'Severna Makedonija':  { short: 'NMK', flag: '🇲🇰' },
-    'Hrvatska':            { short: 'HR',  flag: '🇭🇷' },
-    'Austrija':            { short: 'A',   flag: '🇦🇹' },
-    'Sjedinjene Države':   { short: 'USA', flag: '🇺🇸' }
+    'Srbija':              { short: 'SRB', iso: 'rs' },
+    'Rumunija':            { short: 'RO',  iso: 'ro' },
+    'Bugarska':            { short: 'BG',  iso: 'bg' },
+    'Bosna i Hercegovina': { short: 'BIH', iso: 'ba' },
+    'Ukrajina':            { short: 'UA',  iso: 'ua' },
+    'Mađarska':            { short: 'H',   iso: 'hu' },
+    'Moldavija':           { short: 'MD',  iso: 'md' },
+    'Severna Makedonija':  { short: 'NMK', iso: 'mk' },
+    'Hrvatska':            { short: 'HR',  iso: 'hr' },
+    'Austrija':            { short: 'A',   iso: 'at' },
+    'Sjedinjene Države':   { short: 'USA', iso: 'us' }
   },
 
   /* Obim zbirke figurina po nalazištu. Osnov za veličinu markera i za oznaku

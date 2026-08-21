@@ -345,7 +345,7 @@
       return '<span class="chip" data-key="' + key + '" data-val="' + esc(e.val) + '"' +
         (e.lat ? ' data-lat' : '') +
         (e.title ? ' title="' + esc(e.title) + '"' : '') + '>' +
-        (e.flag ? '<span class="flag" aria-hidden="true">' + e.flag + '</span>' : '') +
+        (e.iso ? '<img class="flag" src="https://flagcdn.com/w40/' + e.iso + '.png" width="16" height="12" alt="" loading="lazy" decoding="async">' : '') +
         (e.color ? '<span class="dot" style="background:' + e.color + '"></span>' : '') +
         esc(e.label) + ' <span class="n">' + e.n + '</span></span>';
     }).join('');
@@ -390,7 +390,7 @@
     return {
       val: k,
       label: meta.short || k,
-      flag: meta.flag || '',
+      iso: meta.iso || '',
       title: k,
       n: ctryCounts[k],
       lat: true

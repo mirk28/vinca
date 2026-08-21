@@ -166,8 +166,11 @@ const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
     const m = META.countries[c.dataset.val];
     return m && c.textContent.includes(m.short) && c.getAttribute('title') === c.dataset.val;
   }), 'dugme države ne pokazuje skraćenicu ili pun naziv u title');
-  ok($$('.chip[data-key="country"]').every(c => c.querySelector('.flag')),
-    'dugme države nema zastavu');
+  ok($$('.chip[data-key="country"]').every(c => {
+    const img = c.querySelector('img.flag');
+    const m = META.countries[c.dataset.val];
+    return img && m && img.getAttribute('src') && img.getAttribute('src').includes('/' + m.iso + '.png');
+  }), 'dugme države nema sliku zastave');
 
   // Naziv nalazišta u tabeli mora stajati doslovno kao u bazi.
   const poId = new Map(SITES.map(s => [s.id, s]));

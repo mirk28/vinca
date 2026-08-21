@@ -151,7 +151,11 @@ body.filters-closed #sidebar {
    na svom mestu da panel ne poskakuje dok se bira, ali se ne može pritisnuti. */
 .chip.off { opacity: .34; cursor: default; pointer-events: none; }
 .chip .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 8px; }
-.chip .flag { font-size: 13px; line-height: 1; flex: 0 0 auto; }
+.chip .flag {
+  width: 16px; height: 12px; flex: 0 0 auto;
+  border-radius: 1px; object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.12);
+}
 .chip .n { font-family: var(--mono); font-size: 10px; opacity: .65; }
 
 /* ---------- HRONOLOŠKI KLIZAČ (jedna traka, dve ručke) ---------- */
