@@ -505,5 +505,27 @@ window.VINCA.sites.push(
   src: [
     'Milanović, D. R. 2019, „Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans and its implications“, Starinar LXIX, 61–84; Appendix (Topographic characteristics, altitudes and methods by which the sites were registered), pp. 83–84, entry LN 8'
   ]
+},
+
+{
+  id: 'vin-624',
+  name: 'Lazarica — Kruševac',
+  local: 'Лазарица — Крушевац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Rasinski okrug, grad Kruševac, Lazarica',
+  lat: 43.58034, lon: 21.30885,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; poznato iz topografskog registra / karte rasporeda',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište u delu Kruševca poznatom kao Lazarica, na Milanovićevoj karti poznovinčanskih naselja. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar mesne zajednice Lazarica, ne tačan nalazni položaj.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Lazarica, Kruševac)',
+    'OpenStreetMap / Nominatim — Лазарица, Крушевац (43.58034, 21.30885)'
+  ]
 }
 );

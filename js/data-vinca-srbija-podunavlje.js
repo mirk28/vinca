@@ -824,5 +824,229 @@ window.VINCA.sites.push(
   src: [
     'Информациони систем непокретних културних добара, Републички завод за заштиту споменика културе — Агино брдо, Гроцка (запис 115059)'
   ]
+},
+
+{
+  id: 'vin-538',
+  name: 'Mali Drum — Popović',
+  local: 'Мали Друм — Поповић',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Sopot, Popović',
+  lat: 44.56887, lon: 20.61080,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Miloje Vasić 1904',
+  museum: ['Narodni muzej u Beogradu'],
+  nfig: 0,
+  desc: 'Neolitsko naselje koje je Miloje Vasić iskopavao 1904, u istoj predvinčanskoj kampanji kao Čaršiju kod Ripnja (v. vin-527) i Jablanicu kod Međulužja (v. vin-509). Stoji na Vasićevim kartama rasporeda jugoistočno od Beograda, u ataru sela Popovića (opština Sopot); nije isto što i Buljićka bara kod Velikog Popovića u Resavi (v. vin-519). Plastika nije objavljena u savremenom katalogu i faza unutar vinčanskog raspona nije precizno utvrđena. Koordinata je centar sela Popovića (GeoNames), ne tačan položaj Vasićevog iskopavanja.',
+  src: [
+    'Narodni muzej u Beogradu — Istorijat arheoloških istraživanja: „1904. Mali drum (Popovići)"',
+    'Vasić, M. — iskopavanje Malog Druma kod Popovića 1904; v. sintezu u Glas SKA LXX (1906) i kasnije biografske preglede',
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Mali Drum uz gročačko-brestovički niz; potpis sela u legendi glasi „Veliki Popović", što se geografski ne poklapa sa Vasićevim Popovićem kod Sopota)',
+    'GeoNames — naselje Popović, opština Sopot (44.56887, 20.61080)'
+  ]
+},
+
+{
+  id: 'vin-539',
+  name: 'Goli Breg — Brestovik',
+  local: 'Голи Брег — Брестовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Brestovik',
+  lat: 44.653114, lon: 20.800166,
+  conf: 'visoka',
+  sitetype: 'nekropola',
+  digs: 'Bez sistematskih iskopavanja; nalazište je pod zaštitom kao nepokretno kulturno dobro',
+  museum: ['Narodni muzej u Beogradu', 'Muzej grada Beograda'],
+  nfig: 0,
+  desc: 'Arheološko nalazište na Golom bregu u Brestoviku, uz dunavsku obalu i potok Sastavak, upisano u registar nepokretnih kulturnih dobara. Obuhvata neolitsku, rimsku i ranoslovensku nekropolu; stoji na Milanovićevoj karti poznovinčanskih naselja uz Agino brdo i Karaulu. Sistematskih iskopavanja nije bilo. Plastika nije objavljena kao zbirka i faza unutar vinčanskog raspona nije precizno utvrđena. Koordinata je iz registarskog sloja karte.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 114236, preuzeto 2026-08-21',
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Goli Breg, Brestovik)'
+  ]
+},
+
+{
+  id: 'vin-540',
+  name: 'Beli Breg — Brestovik',
+  local: 'Бели Брег — Брестовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Brestovik',
+  lat: 44.6442, lon: 20.77304,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj označen kao arheološko nalazište na otvorenoj karti',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Lokalitet Beli Breg u Brestoviku, u neposrednoj blizini Golog brega (v. vin-539), u gročačkom nizu dunavskih nalazišta. Plastika nije objavljena i faza nije utvrđena. Koordinata je tačka označenog arheološkog nalazišta na OpenStreetMap-u (klasa archaeological_site), ne iskopani profil.',
+  src: [
+    'OpenStreetMap — arheološko nalazište Бели Брег, Брестовик (44.64420, 20.77304)',
+    'Brestovik — lokaliteti Beli Breg i Goli Breg u pregledima gročačke opštine',
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69'
+  ]
+},
+
+{
+  id: 'vin-541',
+  name: 'Mađarsko groblje — Popović',
+  local: 'Мађарско гробље — Поповић',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Sopot, Popović',
+  lat: 44.56887, lon: 20.6108,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; poznato iz topografskog registra / karte rasporeda',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Nalazište u ataru sela Popovića (opština Sopot), na Milanovićevoj karti uz Mali Drum (v. vin-538). Nije isto što i Mađarsko groblje kod Suvog Sela u Podrinju. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Popovića (GeoNames), ne tačan položaj potesa.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Madjarsko groblje uz Mali Drum; potpis sela u legendi glasi „Veliki Popović", što se geografski poklapa sa Vasićevim Popovićem kod Sopota, ne sa Resavom)',
+    'GeoNames — naselje Popović, opština Sopot (44.56887, 20.61080)'
+  ]
+},
+
+{
+  id: 'vin-542',
+  name: 'Jalija — Brestovik',
+  local: 'Јалија — Брестовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Brestovik',
+  lat: 44.64485, lon: 20.76402,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj po toponimu i selu',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Jalija u ataru Brestovika, u istom dunavskom nizu kao Karaula (v. vin-547) i Goli Breg (v. vin-539). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Brestovika, ne položaj potesa.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Jalija, Brestovik)',
+    'OpenStreetMap / Nominatim — naselje Брестовик, Гроцка (44.64485, 20.76402)'
+  ]
+},
+
+{
+  id: 'vin-543',
+  name: 'Mikulje — Brestovik',
+  local: 'Микуље — Брестовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Brestovik',
+  lat: 44.64485, lon: 20.76402,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; kompleks Podunavlje–Hladna voda–Vrtlog–Mikulje pod preliminarnom zaštitom',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Potes Mikulje u Brestoviku, deo kompleksa Podunavlje–Hladna voda–Vrtlog–Mikulje. Na Milanovićevoj karti stoji u gročačkom vinčanskom nizu. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Brestovika, ne tačan nalazni položaj.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Mikulje, Brestovik)',
+    'Brestovik — kompleks lokaliteta Podunavlje–Hladna voda–Vrtlog–Mikulje (preliminarna zaštita)',
+    'OpenStreetMap / Nominatim — naselje Брестовик, Гроцка (44.64485, 20.76402)'
+  ]
+},
+
+{
+  id: 'vin-544',
+  name: 'Zaklopača',
+  local: 'Заклопача',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Zaklopača',
+  lat: 44.6774, lon: 20.65937,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; poznato iz topografskog registra / karte rasporeda',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište kod sela Zaklopače u opštini Grocka, na Milanovićevoj karti poznovinčanskih naselja u beogradskom Podunavlju. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Zaklopače, ne položaj samog nalazišta.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Zaklopača)',
+    'OpenStreetMap / Nominatim — naselje Заклопача, Гроцка (44.67740, 20.65937)'
+  ]
+},
+
+{
+  id: 'vin-545',
+  name: 'Železnik — Beograd',
+  local: 'Железник — Београд',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Čukarica, Železnik',
+  lat: 44.7286, lon: 20.37501,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; poznato iz topografskog registra / karte rasporeda',
+  museum: ['Muzej grada Beograda'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište u Železniku na čukaričkoj padini, na Milanovićevoj karti uz Kremenite njive i Ledine (v. vin-520). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar naselja Železnik, ne tačan nalazni položaj.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Železnik, Beograd)',
+    'OpenStreetMap / Nominatim — насеље Железник, Чукарица (44.72860, 20.37501)'
+  ]
+},
+
+{
+  id: 'vin-546',
+  name: 'Ladne Vode — Rečica',
+  local: 'Ладне Воде — Речица',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Braničevski okrug, grad Požarevac, Rečica',
+  lat: 44.7727, lon: 21.30804,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na dominantnom uzdignutom platou od 324 m nadmorske visine u donjem toku Velike Morave i slivu Mlave, u ataru Rečice kod Požarevca. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Rečice, ne položaj nalazišta.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69; Appendix LN entry 2 (Ladne Vode, Rečica)',
+    'OpenStreetMap / Nominatim — naselje Речица, Пожаревац (44.77270, 21.30804)'
+  ]
+},
+
+{
+  id: 'vin-547',
+  name: 'Karaula — Brestovik',
+  local: 'Караула — Брестовик',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Grad Beograd, Grocka, Brestovik',
+  lat: 44.64485, lon: 20.76402,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; poznato iz topografskog registra / karte rasporeda',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Vinčansko nalazište na potezu Karaula u ataru Brestovika, na Milanovićevoj karti uz Jaliju (v. vin-542) i Goli Breg (v. vin-539). Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Brestovika, ne položaj potesa.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69 (karta LN: Karaula, Brestovik)',
+    'OpenStreetMap / Nominatim — naselje Брестовик, Гроцка (44.64485, 20.76402)'
+  ]
 }
 );

@@ -1281,5 +1281,27 @@ window.VINCA.sites.push(
   src: [
     'Булатовић, А. 2007, Врање: културна стратиграфија праисторијских локалитета у врањској регији, Археолошка грађа Србије III, Београд–Врање, Карта 1, бр. 12'
   ]
+},
+
+{
+  id: 'vin-965',
+  name: 'Vranja Noga — Guberevac',
+  local: 'Врања Нога — Губеревац',
+  culture: 'vin',
+  phase: 'nije utvrđena',
+  from: -5400, to: -4500,
+  country: 'Srbija',
+  region: 'Jablanički okrug, grad Leskovac, Guberevac, srednji tok Južne Morave',
+  lat: 42.94797, lon: 22.02854,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Bez sistematskih iskopavanja; položaj po opisu i toponimu (Milanović 2019)',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje na dominantnom uzdignutom platou od 300–320 m u ataru Gubarevca kod Leskovca (srednji tok Južne Morave) — nije isto što i Guberevac kod Sopota. Plastika nije objavljena i faza nije utvrđena. Koordinata je centar sela Gubarevca, ne položaj potesa Vranja Noga.',
+  src: [
+    'Milanović, D. R. 2019. Insight into the regional distribution and geographic setting of the Vinča and Bubanj–Sălcuţa–Krivodol settlements in the Central Balkans. Starinar 69; Appendix LN entry 76 (Vranja Noga, Gornji Guberevac)',
+    'OpenStreetMap / Nominatim — naselje Губеревац, Лесковац (42.94797, 22.02854)'
+  ]
 }
 );

@@ -1992,4 +1992,25 @@ window.VINCA.sites.push(
     'Милојевић, П. и Перић, С., Праисторијска налазишта у горњем току Белице, kat. br. 16'
   ]
 },
+
+{
+  id: 'sta-092',
+  name: 'Čaršija — Beljina',
+  local: 'Чаршија — Бељина',
+  culture: 'sta',
+  phase: 'starčevačka kultura',
+  from: -6100, to: -5400,
+  country: 'Srbija',
+  region: 'Grad Beograd, Barajevo, Beljina',
+  lat: 44.50284, lon: 20.395045,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Nije objavljeno; nalazište je pod zaštitom kao nepokretno kulturno dobro',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Starčevačko nalazište na potezu Čaršija u Beljini (Barajevo), upisano u registar nepokretnih kulturnih dobara. Nije isto što i Čaršija Ripanj (v. vin-527). Plastika nije objavljena kao zbirka brojeva. Koordinata je iz registarskog sloja karte.',
+  src: [
+    'Informacioni sistem nepokretnih kulturnih dobara (IS NKD), Republički zavod za zaštitu spomenika kulture, nasledje.gov.rs, zapis 108777, preuzeto 2026-08-21'
+  ]
+}
 );

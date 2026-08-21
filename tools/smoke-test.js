@@ -149,8 +149,8 @@ const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
     `znak zaglavlja nije preslovljen: "${$('.brand h1').textContent}"`);
   ok(window.document.title === 'Винча — корени европске цивилизације',
     `naslov kartice nije preslovljen: "${window.document.title}"`);
-  ok($('.brand p').textContent.startsWith('Неолитске фигурине Балкана'),
-    `slogan nije „Neolitske figurine…": "${$('.brand p').textContent}"`);
+  ok($('.brand p').textContent.startsWith('Неолитска налазишта Балкана'),
+    `slogan nije „Neolitska nalazišta…": "${$('.brand p').textContent}"`);
   ok($('.brand p em').textContent.includes('Vin\u010Da'),
     `spisak kultura u zaglavlju je preslovljen: "${$('.brand p em').textContent}"`);
   ok($$('.chip[data-key="culture"]').every(c => !/[\u0400-\u04FF]/.test(c.textContent)),
