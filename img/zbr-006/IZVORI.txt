@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+zbr-006-konusna-antropomorfna-posuda-sa-licem.jpg | Konusna antropomorfna posuda sa licem | Cristian Chirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Expozitie_Aurul_Romaniei_MNIR0038.JPG | antropomorfna | pečena zemlja | Gumelnița | Muzeul Național de Istorie a României, Bucureşti | 
+zbr-006-konusna-antropomorfna-posuda-snimak-sa-str.jpg | Konusna antropomorfna posuda, snimak sa strane | Cristian Chirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Expozitie_Aurul_Romaniei_MNIR0040.JPG | antropomorfna | pečena zemlja | Gumelnița | Muzeul Național de Istorie a României, Bucureşti | 

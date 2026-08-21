@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-019-mislilac-iz-tarpestija.jpg | „Mislilac iz Târpeștija" | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:GanditorulDinTarpestiCucuteniCultura.JPG | antropomorfna | pečena zemlja, ciglasta boja | oko 4500. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț | 
+cuc-019-glineni-stocic.jpg | Glineni stočić | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:CucuteniNeolithicChair.JPG | model-kuce | pečena zemlja | 4750–4700. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț | 

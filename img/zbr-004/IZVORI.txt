@@ -1,0 +1,4 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+zbr-004-cucutenski-predmeti-u-beckoj-postavci-prvi.jpg | Cucutenski predmeti u bečkoj postavci, prvi snimak | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:CucuteniViena2.JPG | vitrina | pečena zemlja |  | Naturhistorisches Museum, Beč | 
+zbr-004-cucutenski-predmeti-u-beckoj-postavci-drug.jpg | Cucutenski predmeti u bečkoj postavci, drugi snimak | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:CucuteniViena3.JPG | vitrina | pečena zemlja |  | Naturhistorisches Museum, Beč | 
+zbr-004-cucutenska-figurina-u-becu.jpg | Cucutenska figurina u Beču | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:MuzeuldeistorienaturalavienaCucuteni3.JPG | antropomorfna | pečena zemlja |  | Naturhistorisches Museum, Beč | 

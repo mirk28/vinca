@@ -28,14 +28,16 @@ window.VINCA.sites.push(
       fid: 'sta-001-a', title: 'Arheološko nalazište Starčevo — Grad', type: 'antropomorfna',
       material: 'nalazište', dating: 'Starčevo I–IV',
       museum: 'in situ',
-      commons: 'Arheološko nalazište Starčevo 01.jpg',
+      img: 'img/sta-001/sta-001-arheolosko-nalaziste-starcevo-grad.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Arheolo%C5%A1ko_nalazi%C5%A1te_Star%C4%8Devo_01.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'sta-001-b', title: 'Starčevačka keramika i plastika', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'Starčevo II–III',
       museum: 'Narodni muzej Pančevo',
-      commons: 'Starčevo1.jpg',
+      img: 'img/sta-001/sta-001-starcevacka-keramika-i-plastika.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Star%C4%8Devo1.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -143,14 +145,16 @@ window.VINCA.sites.push(
       fid: 'sta-005-a', title: 'Neolitska antropomorfna figurina', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'rani neolit, starčevački krug',
       museum: 'Narodni muzej Leskovac',
-      commons: 'Svinjarička Čuka - Neolithic Anthropomorphic Figurine - Photo F. Ostmann.png',
+      img: 'img/sta-005/sta-005-neolitska-antropomorfna-figurina.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Svinjari%C4%8Dka_%C4%8Cuka_-_Neolithic_Anthropomorphic_Figurine_-_Photo_F._Ostmann.png',
       credit: 'F. Ostmann / Austrijski arheološki institut', license: 'CC BY-SA'
     },
     {
       fid: 'sta-005-b', title: 'Privesak u obliku žabe', type: 'zoomorfna',
       material: 'kamen', dating: 'rani neolit, starčevački krug',
       museum: 'Narodni muzej Leskovac',
-      commons: 'Svinjarička Čuka - Neolithic Žaba pendant - Photo F. Ostmann.jpg',
+      img: 'img/sta-005/sta-005-privesak-u-obliku-zabe.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Svinjari%C4%8Dka_%C4%8Cuka_-_Neolithic_%C5%BDaba_pendant_-_Photo_F._Ostmann.jpg',
       credit: 'F. Ostmann / Austrijski arheološki institut', license: 'CC BY-SA'
     }
   ],
@@ -181,7 +185,8 @@ window.VINCA.sites.push(
       fid: 'sta-006-a', title: 'Zoomorfna figurina iz Konareva', type: 'zoomorfna',
       material: 'pečena zemlja', dating: 'stariji neolit, starčevačka kultura',
       museum: 'Narodni muzej Kraljevo', inv: 'A 912',
-      commons: 'Zoomorfna-figurina-stariji-neolit-Starcevacka-kultura-Crkvine-u-Konarevu-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-912-300x223.jpg',
+      img: 'img/sta-006/sta-006-zoomorfna-figurina-iz-konareva.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Zoomorfna-figurina-stariji-neolit-Starcevacka-kultura-Crkvine-u-Konarevu-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-912-300x223.jpg',
       credit: 'Narodni muzej Kraljevo / Wikimedia Commons', license: 'CC BY-SA'
     }
   ],

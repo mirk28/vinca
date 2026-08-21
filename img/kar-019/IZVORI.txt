@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+kar-019-ogrlica-sa-tela-galabnik.jpg | Ogrlica sa tela Gălăbnik | Filipov Ivo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Necklace_from_Galabnik_Tell_Pernik_Bulgaria.jpg | nakit | kamen, školjka | rani neolit — rani eneolit | Regionalen istoričeski muzej Pernik | 

@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+kar-018-sud-u-obliku-jelena-iz-muldave.jpg | Sud u obliku jelena iz Muldave | Kritzolina | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Clay_figure_in_the_Regional_archaeological_museum%2C_Plovdiv_01.jpg | zoomorfna | pečena zemlja, bela boja | Karanovo I, oko 6000. p.n.e. | Regionalen arheologičeski muzej Plovdiv | 

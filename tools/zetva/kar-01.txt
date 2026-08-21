@@ -1,0 +1,138 @@
+# KARANOVO–GUMELNIȚA–VARNA i durankulaška dokumentacija
+# commons fajl | id | naslov | tip | isečak x,y,š,v u % | materijal | datovanje | muzej | inv
+#
+# Pravilo raspodele je isto kao u cucutenskoj seriji: predmet ide na nalazište
+# samo ako je nalazište navedeno na legendi ili u opisu snimka. Ostalo ide na
+# zapis zbirke, na koordinatu muzeja.
+#
+# Grobna dokumentacija iz Durankulaka vodi se na ham-004, jer nekropola i
+# naselje leže na istom ostrvu i u bazi su jedan zapis. Datovanja su prepisana
+# iz Vajsovljevih opisa, gde su faze označene kao H (Hamangia) i V (Varna).
+
+# --- Varna, nekropola (kar-002) ---
+Varna Necropolis Gold Display.jpg | kar-002 | Zlato iz groba 36 u postavci | vitrina | | zlato | 4600–4400. p.n.e. | Arheologičeski muzej Varna | grob 36
+Bull-shaped appliqués - Varna Regional Museum of History I.1633-1634.jpg | kar-002 | Aplikacije u obliku bika, grob 36 | nakit | | zlato | 4600–4400. p.n.e. | Arheologičeski muzej Varna | I.1633–1634
+Ram-horn-shaped appliqués - Varna Regional Museum of History I.1657-1686.jpg | kar-002 | Aplikacije u obliku ovnujskog roga, grob 36 | nakit | | zlato | 4600–4400. p.n.e. | Arheologičeski muzej Varna | I.1657–1686
+Convex appliqués - Varna Regional Museum of History I.1687-1719.jpg | kar-002 | Ispupčene aplikacije, grob 36 | nakit | | zlato | 4600–4400. p.n.e. | Arheologičeski muzej Varna | I.1687–1719
+Gold Bracelets and Scepter - Varna Regional Museum of History I.1631-1632, 1641-1649.jpg | kar-002 | Zlatne narukvice i skiptar iz groba 36 | nakit | | zlato | 4600–4400. p.n.e. | Arheologičeski muzej Varna | I.1631–1632, 1641–1649
+Flint Blade - Varna Regional Museum of History I.1754.jpg | kar-002 | Kremeno sečivo iz groba 36 | orudje | | kremen | 4600–4400. p.n.e. | Arheologičeski muzej Varna | I.1754
+Bull pendants from Grave 36 (Varna Necropolis) (36756066545).jpg | kar-002 | Privesci u obliku bika iz groba 36 | nakit | | zlato | 4600–4400. p.n.e. | Arheologičeski muzej Varna | grob 36
+20140611 Varna 06.jpg | kar-002 | Dugačka kremena sečiva iz grobnog inventara | orudje | | kremen | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+20140611 Varna 11.jpg | kar-002 | Krstasti glineni idol | antropomorfna | | pečena zemlja | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+20140611 Varna 12.jpg | kar-002 | Posuda sa četiri roglja | posuda | | pečena zemlja | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+20140611 Varna 13.jpg | kar-002 | Dva spiralna diska od bakra | nakit | | bakar | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+20140611 Varna 07.jpg | kar-002 | Lobanja pokojnika u grobu, snimak iz postavke | grob | | kost | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+20140611 Varna 08.jpg | kar-002 | Skelet sa zlatnim inventarom, postavka nekropole | grob | | kost, zlato, bakar, kremen | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+Varna Necropolis, tomb № 43.jpg | kar-002 | Grob 43 — najbogatiji grob nekropole | grob | | kost, zlato, bakar | 4600–4200. p.n.e. | Arheologičeski muzej Varna | grob 43
+Varna Chalcolithic necropolis.jpg | kar-002 | Grob 1 — simbolički grob bez pokojnika | grob | | pečena zemlja, zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna | grob 1
+Burial with gold treasure, 4600-4200 BC, AM Varna, Varm26.jpg | kar-002 | Sahrana sa zlatnim inventarom | grob | | kost, zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm26
+Face and funeral golden jewelry, 4600-4200 BC, AM Varna, Varm21.jpg | kar-002 | Odliv lica sa zlatnim nakitom iz simboličkog groba | grob | | glina, zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm21
+Gold treasure, 4600-4200 BC, AM Varna, Varm24.jpg | kar-002 | Zlatni nalaz iz nekropole | nakit | | zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm24
+Golden amulet, 4600-4200 BC, AM Varna, Varm22.jpg | kar-002 | Amulet od zlata i karneola | nakit | | zlato, karneol | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm22
+Insignias of power, gold, 4600-4200 BC, AM Varna, Varm28.jpg | kar-002 | Znaci vlasti — čekić, skiptar i nakit | nakit | | zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm28
+Small bulls, thin gold sheet, 4600-4200 BC, AM Varna, Varm27.jpg | kar-002 | Bikovi od tankog zlatnog lima | nakit | | zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm27
+Marble dish, 4600-4200 BC, AM Varna, Varm29.jpg | kar-002 | Mala mermerna posuda | posuda | | mermer | 4600–4200. p.n.e. | Arheologičeski muzej Varna | Varm29
+Small furniture and utensils, terracottas, 5000-3000 BC, AM Varna, Varm04.jpg | kar-002 | Minijaturni nameštaj i posuđe iz groba | model-kuce | | pečena zemlja | halkolit | Arheologičeski muzej Varna | Varm04
+Or de Varna - Bijoux.jpg | kar-002 | Zlatni nakit u postavci muzeja | nakit | | zlato | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+Grave offerings.jpg | kar-002 | Grobni prilozi u vitrini muzeja | vitrina | | zlato, bakar, keramika | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+Grave offerings (Varna Necropolis) (35947337093).jpg | kar-002 | Grobni prilozi, drugi snimak vitrine | vitrina | | zlato, bakar, keramika | 4600–4200. p.n.e. | Arheologičeski muzej Varna |
+Grave Offerings from Grave 4 (Varna Archaeology Museum) (35921851754).jpg | kar-002 | Inventar groba 4 | grob | | zlato, bakar, keramika | 4600–4200. p.n.e. | Arheologičeski muzej Varna | grob 4
+Grave offerings from Grave 4 (Varna Archaeology Museum) (36616793851).jpg | kar-002 | Inventar groba 4, drugi snimak | grob | | zlato, bakar, keramika | 4600–4200. p.n.e. | Arheologičeski muzej Varna | grob 4
+Grave Offerings from Grave 4 close up (Varna Necropolis) (36586749162).jpg | kar-002 | Inventar groba 4, izbliza | grob | | zlato, bakar, keramika | 4600–4200. p.n.e. | Arheologičeski muzej Varna | grob 4
+
+# --- Durankulak, nekropola i naselje (ham-004) ---
+Gr.01.jpg | ham-004 | Grob 1, iskopavanje 1979. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 1
+Grob 46 man H I-II.jpg | ham-004 | Grob 46, muškarac, Hamangia I–II | grob | | | Hamangia I–II | Regionalen istoričeski muzej Dobrič | grob 46
+Grob 245 zena V II-III color.tif | ham-004 | Grob 245, žena, Varna II–III | grob | | | Varna II–III | Regionalen istoričeski muzej Dobrič | grob 245
+Grob 341 antichen.tif | ham-004 | Grob 341, iskopavanje 1983. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 341
+Gr.366.jpg | ham-004 | Grob 366, iskopavanje 1983. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 366
+Durankulak-Gr.453.jpg | ham-004 | Grob 453, iskopavanje 1984. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 453
+Gr.593 01.tif | ham-004 | Grob 593, iskopavanje 1985. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 593
+Grob 626 zena H IIIa + Grob 634 maz H III.jpg | ham-004 | Grobovi 626 i 634, žena i muškarac, Hamangia III | grob | | | Hamangia III | Regionalen istoričeski muzej Dobrič | grobovi 626 i 634
+Gr.626 06.jpg | ham-004 | Glinene figurine iz groba 626 | antropomorfna | | pečena zemlja | Hamangia III | Regionalen istoričeski muzej Dobrič | grob 626
+Durankulak-Gr.738.jpg | ham-004 | Grob 738, iskopavanje 1986. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 738
+Durankulak-Gr.825.jpg | ham-004 | Grob 825, iskopavanje 1987. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 825
+Durankulak-Gr.972-Trizna.jpg | ham-004 | Grob 972 — ostaci pogrebne gozbe | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 972
+Durankulak-Gr.1084.jpg | ham-004 | Grob 1084, iskopavanje 1989. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 1084
+Gr.1162 01.jpg | ham-004 | Grob 1162, iskopavanje 1990. | grob | | | halkolit | Regionalen istoričeski muzej Dobrič | grob 1162
+Gr.197 01.jpg | ham-004 | Grob 197, pozni eneolit, kultura Varna I | grob | | | Varna I | Regionalen istoričeski muzej Dobrič | grob 197
+Sofia - Skeleton from the Durankulak Necropolis.jpg | ham-004 | Skelet i prilozi iz groba 245 u postavci u Sofiji | grob | | kost, školjka, keramika | V milenijum p.n.e. | NAIM, Sofija | grob 245
+Dentaliumna ziletka grob 609 man H III.jpg | ham-004 | Nizovi školjki dentalijuma iz groba 609 | nakit | | školjka dentalium | Hamangia III | Regionalen istoričeski muzej Dobrič | grob 609
+Durankulak-Hamangia-ogarlica.tif | ham-004 | Ogrlica hamangijske faze | nakit | | školjka, kost | Hamangia | Regionalen istoričeski muzej Dobrič |
+Grandels Grob 49 maz H III.tif | ham-004 | Ogrlica od mlečnih zuba jelena, grob 49 | nakit | | zub jelena | Hamangia III | Regionalen istoričeski muzej Dobrič | grob 49
+Grob 49 maz H III kolan.tif | ham-004 | Rekonstrukcija pojasa od jelenjih zuba, grob 49 | nakit | | zub jelena | Hamangia III | Regionalen istoričeski muzej Dobrič | grob 49
+Spondilusovi grivni grob 644 maz H III.tif | ham-004 | Masivne narukvice od školjke spondilus, grob 644 | nakit | | školjka spondilus | Hamangia III | Regionalen istoričeski muzej Dobrič | grob 644
+Spondilusovi bijuta grob 461 maz H IVa+grob 286 zena V I+grob 326 zena V.tif | ham-004 | Nakit od školjke spondilus iz tri groba | nakit | | školjka spondilus | Hamangia IVa i Varna I | Regionalen istoričeski muzej Dobrič | grobovi 461, 286, 326
+Ogallica-zlato.jpg | ham-004 | Ogrlica sa zlatnim i halcedonskim perlama, grob 211 | nakit | | zlato, halcedon | Varna, pozni eneolit | Regionalen istoričeski muzej Dobrič | grob 211
+Durankulak-Gold.jpg | ham-004 | Zlatne antropomorfne aplikacije | nakit | | zlato | pozni eneolit | Regionalen istoričeski muzej Dobrič |
+DURANKULAK-idol-1.tif | ham-004 | Antropomorfna figurina iz građevine 12/V | antropomorfna | | pečena zemlja | Varna | Regionalen istoričeski muzej Dobrič | građevina 12/V
+Kantaros Grube 106.jpg | ham-004 | Kantaros iz jame 106 | posuda | | pečena zemlja | halkolit | Regionalen istoričeski muzej Dobrič | jama 106
+
+# --- Karanovo, tel (kar-001) ---
+Karanovo-sramp.jpg | kar-001 | Karanovski pečat | pintadera | | pečena zemlja | Karanovo V–VI | NAIM, Sofija |
+Karanovo-culture-findings.jpg | kar-001 | Ulomci keramike sa urezanim ornamentom i kamena sekira | vitrina | | pečena zemlja, kamen | Karanovo V–VI | Istoričeski muzej Nova Zagora |
+RecentFindings.jpg | kar-001 | Nalazi sa tekuće kampanje na telu | vitrina | | pečena zemlja, kamen | Karanovo I–VI | Istoričeski muzej Nova Zagora |
+
+# --- Slatino, dupnički muzej sa navedenim selom (kar-010) ---
+Керамичен модел на пещ с врязана украса и календарна система върху дъното - с. Слатино, ранен халколит.jpg | kar-010 | Model peći sa urezanom ukrasom i tablicom na dnu | model-kuce | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Дъното на пещта с таблицата, календарна система - с. Слатино, ранен халколит.jpg | kar-010 | Dno modela peći sa tablicom znakova | plocica | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамичен предмет с 16 ямички - с. Слатино, ранен халколит.jpg | kar-010 | Keramički predmet sa šesnaest udubljenja | plocica | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамични антропоморфни и зооморфни фигурки - с. Слатино, ранен халколит 001.jpg | kar-010 | Antropomorfne i zoomorfne figurine | antropomorfna | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамични антропоморфни и зооморфни фигурки - с. Слатино, ранен халколит 004.jpg | kar-010 | Antropomorfne i zoomorfne figurine, drugi snimak | antropomorfna | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамичен съд от с. Слатино, ранен халколит 002.jpg | kar-010 | Keramička posuda iz Slatina | posuda | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамичен съд от с. Слатино, ранен халколит 003.jpg | kar-010 | Keramička posuda iz Slatina, drugi primerak | posuda | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамичен съд от с. Слатино, ранен халколит 006.jpg | kar-010 | Keramička posuda iz Slatina, treći primerak | posuda | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамичен съд от с. Слатино, ранен халколит 009.jpg | kar-010 | Keramička posuda iz Slatina, četvrti primerak | posuda | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+Керамичен съд от с. Слатино, ранен халколит 010.tif | kar-010 | Keramička posuda iz Slatina, peti primerak | posuda | | pečena zemlja | rani halkolit | Istoričeski muzej Dupnica |
+
+# --- Djakovo (kar-020) ---
+Керамичен съд от с. Дяково, късен халколит 005.jpg | kar-020 | Keramička posuda iz Djakova | posuda | | pečena zemlja | pozni halkolit | Istoričeski muzej Dupnica |
+Керамичен съд от с. Дяково, късен халколит 007.jpg | kar-020 | Keramička posuda iz Djakova, drugi primerak | posuda | | pečena zemlja | pozni halkolit | Istoričeski muzej Dupnica |
+
+# --- nova nalazišta sa jednim dokumentovanim predmetom ---
+Clay figure in the Regional archaeological museum, Plovdiv 01.jpg | kar-018 | Sud u obliku jelena iz Muldave | zoomorfna | | pečena zemlja, bela boja | Karanovo I, oko 6000. p.n.e. | Regionalen arheologičeski muzej Plovdiv |
+Necklace from Galabnik Tell Pernik Bulgaria.jpg | kar-019 | Ogrlica sa tela Gălăbnik | nakit | | kamen, školjka | rani neolit — rani eneolit | Regionalen istoričeski muzej Pernik |
+NeolithicVessel B&W 1.jpg | kar-021 | Slikani sud za žito iz ranoneolitske kuće | posuda | | pečena zemlja, slikano | VI milenijum p.n.e. | Muzej „Neolitni žilišta", Stara Zagora |
+PalTULSUTUPiciorEneolitic2011.jpg | kar-022 | Sud u obliku obuće iz Măgura Jilavei | posuda | | pečena zemlja | Gumelnița | Muzeul Municipiului Bucureşti — palata Șuțu |
+情侣陶碗.JPG | kar-023 | Posuda sa dvema zagrljenim figurama | zrtvenik | | pečena zemlja | 4500–4100. p.n.e. | Muzeul Județean Teohari Antonescu, Giurgiu |
+
+# --- Vidra i Sultana, dopuna (kar-013, kar-014) ---
+The Goddess from Vidra.jpg | kar-013 | „Boginja iz Vidre" — antropomorfna posuda | antropomorfna | | pečena zemlja | Gumelnița A2 | Muzeul Municipiului Bucureşti — palata Șuțu |
+ZeitadelaVidele muzeulSutu.jpg | kar-013 | „Boginja iz Vidre", drugi snimak | antropomorfna | | pečena zemlja | Gumelnița A2 | Muzeul Municipiului Bucureşti — palata Șuțu |
+Vas plastic antropomorf de la Vidra (Cultura Gumelnita).jpg | kar-013 | Antropomorfna posuda iz Vidre, stara objava | antropomorfna | | pečena zemlja | Gumelnița | Muzeul Municipiului Bucureşti |
+Clay vessel fragment with anthropomorphic representation, by Gumelnița Culture, Sultana - Malu Roșu (MGCO).jpg | kar-014 | Ulomak posude sa antropomorfnom predstavom | antropomorfna | | pečena zemlja | Gumelnița A2–B1 | Muzeul Civilizaţiei Gumelniţa, Olteniţa |
+
+# --- Piatra Neamț, gumelnicki komparativni niz (zbr-002) ---
+GumelitaHeadIdol.JPG | zbr-002 | Glava idola sa naglašenim nosom | antropomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+GumelnitaAntropomorficfigures.JPG | zbr-002 | Tri stojeće figurine sa urezanim ornamentom | antropomorfna | | pečena zemlja, bela inkrustacija | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitaidol.JPG | zbr-002 | Figurina sa raširenim rukama | antropomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Reprezentareantropomorficagumelnita3.JPG | zbr-002 | Antropomorfna posuda sa glavom i rukama | antropomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitamodel.JPG | zbr-002 | Dva zoomorfna suda na nogama | zoomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitaturtle.JPG | zbr-002 | Figurina kornjače | zoomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Ceramicaantopomorficagumelnita2.JPG | zbr-002 | Prozopomorfni poklopac sa licem | prosopomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Ceramicaantropomorficagumenita1.JPG | zbr-002 | Prozopomorfni poklopac, drugi primerak | prosopomorfna | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+GumelnitaPottery Sita.JPG | zbr-002 | Cediljka — glineni svod sa gustim perforacijama | posuda | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+GumelitaPotteryCover.JPG | zbr-002 | Poklopac sa utisnutim ornamentom i drškom | posuda | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitapottery.JPG | zbr-002 | Manji sud sa urezanim spiralnim ornamentom | posuda | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+VasGumelnita.JPG | zbr-002 | Trojni sud — tri spojene čaše | posuda | | pečena zemlja | Gumelnița | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+
+# --- Bukurešt, MNIR i palata Șuțu (zbr-006, zbr-007) ---
+Expozitie Aurul Romaniei MNIR0038.JPG | zbr-006 | Konusna antropomorfna posuda sa licem | antropomorfna | | pečena zemlja | Gumelnița | Muzeul Național de Istorie a României, Bucureşti |
+Expozitie Aurul Romaniei MNIR0040.JPG | zbr-006 | Konusna antropomorfna posuda, snimak sa strane | antropomorfna | | pečena zemlja | Gumelnița | Muzeul Național de Istorie a României, Bucureşti |
+PalatulSutuGumelnitza shrine.jpg | zbr-007 | Glineni oltar na nogarima | zrtvenik | | pečena zemlja | Gumelnița | Muzeul Municipiului Bucureşti — palata Șuțu |
+
+# --- Olteniţa, muzej gumelnicke civilizacije (zbr-009) ---
+Clay lid shaped as a pig head, by Gumelnița Culture, MGCO.jpg | zbr-009 | Poklopac u obliku svinjske glave | zoomorfna | | pečena zemlja | Gumelnița | Muzeul Civilizaţiei Gumelniţa, Olteniţa |
+Closed clay vessel with a drain for liquids, by Gumelnița Culture, MGCO.jpg | zbr-009 | Zatvoren sud sa izlivnikom | posuda | | pečena zemlja | Gumelnița | Muzeul Civilizaţiei Gumelniţa, Olteniţa |
+
+# --- Nova Zagora (zbr-008) ---
+# Vitrina kultne plastike deli se isečcima po grupama predmeta; ceo snimak
+# ostaje kao zapis vitrine, jer je i sam raspored podatak o postavci.
+Nova-Zagora-history-museum-vessel-5200yBC.jpg | zbr-008 | Amfora sa belom inkrustacijom u spiralama | posuda | | pečena zemlja, bela inkrustacija | oko 5200. p.n.e. | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Vitrina kultne plastike | vitrina | | pečena zemlja, kamen, kost | neolit i eneolit | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Oltari na četiri noge, gornji red vitrine | zrtvenik | 0,0,42,30 | pečena zemlja, slikano crveno | neolit i eneolit | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Trougaoni oltar i stočić | zrtvenik | 33,2,32,26 | pečena zemlja | neolit i eneolit | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Pločasti idol sa urezanim ornamentom | nakit | 8,30,26,34 | kamen | neolit i eneolit | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Minijaturni stočić sa posudama | model-kuce | 48,31,22,22 | pečena zemlja | neolit i eneolit | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Stojeća figurina i glave, desni deo vitrine | antropomorfna | 64,36,34,38 | pečena zemlja, kamen | neolit i eneolit | Istoričeski muzej Nova Zagora |
+Nova-Zagora-history-neolith-cult-plastics.jpg | zbr-008 | Tamna cilindrična figurina sa naglašenim grudima | antropomorfna | 42,53,18,32 | pečena zemlja | neolit i eneolit | Istoričeski muzej Nova Zagora |

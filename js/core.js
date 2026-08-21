@@ -149,7 +149,12 @@ window.VINCA.meta = {
     nekropola:  { label: 'Nekropola', short: 'nekropola', icon: '◆' },
     pecina:     { label: 'Pećina ili potkapina', short: 'pećina', icon: '◗' },
     svetiliste: { label: 'Svetilište ili kultno mesto', short: 'svetilište', icon: '✶' },
-    ostava:     { label: 'Ostava ili pojedinačan nalaz', short: 'ostava', icon: '▣' }
+    ostava:     { label: 'Ostava ili pojedinačan nalaz', short: 'ostava', icon: '▣' },
+    /* Zbirka nije nalazište. Fotografija često dokumentuje predmet za koji se
+     * zna samo u kom je muzeju, a ne odakle je iskopan — takav predmet ne sme
+     * da stoji na koordinati nalazišta koje mu se pripisuje po pretpostavci.
+     * Zato dobija zapis na koordinati muzeja, sa isprekidanim markerom. */
+    zbirka:     { label: 'Muzejska zbirka bez dokumentovanog nalazišta', short: 'zbirka', icon: '▤' }
   },
 
   /* Tipovi predmeta. Filter „tip predmeta" propušta nalazište ako ima
@@ -163,7 +168,14 @@ window.VINCA.meta = {
     zrtvenik:       { label: 'Žrtvenik, oltar ili kultna posuda', icon: '⊞' },
     pintadera:      { label: 'Pintadera ili pečat', icon: '⊛' },
     plocica:        { label: 'Pločica ili predmet sa znacima', icon: '☰' },
-    nakit:          { label: 'Kultni nakit i pločasti idoli', icon: '✧' }
+    nakit:          { label: 'Nakit, privesci i pločasti idoli', icon: '✧' },
+    posuda:         { label: 'Posuda, pehar ili amfora', icon: '⌣' },
+    orudje:         { label: 'Oruđe i oružje (kamen, kost, rog)', icon: '⚒' },
+    grob:           { label: 'Grob sa inventarom (dokumentacija iskopavanja)', icon: '⚱' },
+    vitrina:        { label: 'Vitrina ili grupa predmeta', icon: '▦' },
+    /* Školjka, zub i kost nisu ni oruđe ni nakit dok ih neko ne obradi, a u
+     * vitrinama stoje kao dokaz ishrane i sirovine. Zato svoj tip. */
+    ostaci:         { label: 'Životinjski ostaci i sirovina', icon: '❋' }
   },
 
   /* Obim zbirke figurina po nalazištu. Druga analitička osa boje markera i
@@ -193,6 +205,7 @@ window.VINCA.meta = {
     'CC BY 4.0':               { label: 'CC BY 4.0', free: true },
     'CC BY-SA 4.0':            { label: 'CC BY-SA 4.0', free: true },
     'CC BY-SA 3.0':            { label: 'CC BY-SA 3.0', free: true },
+    'CC BY 3.0':               { label: 'CC BY 3.0', free: true },
     'CC BY-SA':                { label: 'CC BY-SA (verzija na stranici fajla)', free: true },
     'javno dobro':             { label: 'javno dobro (istekla zaštita)', free: true },
     'slobodna':                { label: 'slobodna licenca — uslovi na stranici fajla', free: true },

@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+kar-012-figurina-koja-drzi-posudu-oltenita.jpg | Figurina koja drži posudu, Olteniţa | Jona Lendering | CC0 | https://commons.wikimedia.org/wiki/File:Oltenita_deity_holding_pot_gurnelnita_4600-3900_mnir.jpg | antropomorfna | pečena zemlja | Gumelnița, 4600–3900. p.n.e. | Muzeul Național de Istorie a României, Bucureşti | 
+kar-012-zlatni-privesak-u-obliku-idola.jpg | Zlatni privesak u obliku idola | nepoznat autor | javno dobro | https://commons.wikimedia.org/wiki/File:Pandativ_de_aur_din_neolitic_%28idol%29_%28Gumelnita%29.jpg | nakit | zlato | Gumelnița | Muzeul Național de Istorie a României, Bucureşti | 

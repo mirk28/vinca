@@ -26,6 +26,28 @@ const S = DB.sites;
 S.sort((a, b) => (culOrder(a.culture) - culOrder(b.culture)) ||
   String(a.country).localeCompare(String(b.country), 'sr') || a.id.localeCompare(b.id));
 
+/* Lokalna slika iz manifesta je ravnopravan predmet: aplikacija je spaja sa
+   opisanim zapisima u pripremiPredmete, pa i izveštaj mora, inače IZVESTAJ.md
+   prikazuje manji katalog od onog koji sajt zaista prikazuje. Spajanje ide pre
+   provere integriteta, da se i ovi zapisi provere. */
+for (const s of S) {
+  const lok = (DB.images && DB.images[s.id]) || [];
+  if (!lok.length) continue;
+  s.finds = (s.finds || []).concat(lok.map((im, i) => ({
+    fid: `${s.id}-loc${i + 1}`,
+    title: im.title || im.file,
+    type: im.type || 'antropomorfna',
+    material: im.material || '',
+    dating: im.dating || '',
+    museum: im.museum || '',
+    inv: im.inv || '',
+    img: im.path,
+    credit: im.credit,
+    license: im.license,
+    srcUrl: im.srcUrl || ''
+  })));
+}
+
 /* ==================== PROVERA INTEGRITETA ====================
    Svaki zapis mora razrešiti svaku pretragu koju app.js radi pri crtanju
    markera, galerije, tabele i detaljnog panela. Ako nešto ne prođe, rad se
@@ -128,7 +150,13 @@ const coord = s => `${s.lat.toFixed(4)}, ${s.lon.toFixed(4)}`;
 const opseg = (a, b) => `${Math.abs(a)}–${Math.abs(b)}. p.n.e.`;
 const count = (key, rows = S) => rows.reduce((a, s) => (a[s[key]] = (a[s[key]] || 0) + 1, a), {});
 
-const byCul = count('culture'), byType = count('sitetype');
+/* Zbirka nije nalazište i ne sme da ulazi u brojanje nalazišta — inače
+   izveštaj tvrdi da je iskopano mesto ono što je samo muzejska vitrina. */
+const NALAZISTA = S.filter(s => s.sitetype !== 'zbirka');
+const ZBIRKE = S.filter(s => s.sitetype === 'zbirka');
+
+const byCul = count('culture', NALAZISTA), byType = count('sitetype');
+const zbirkeCul = count('culture', ZBIRKE);
 const DRZAVE = new Set(S.flatMap(s => s.country.split('/').map(c => c.trim())));
 const MUZEJI = new Set(S.flatMap(s => s.museum));
 const figurina = S.reduce((a, s) => a + s.nfig, 0);
@@ -137,16 +165,22 @@ const svePredmeti = S.flatMap(s => (s.finds || []).map(f => ({ f, s })));
 const FINDTYPE_COUNT = {};
 for (const { f } of svePredmeti) FINDTYPE_COUNT[f.type] = (FINDTYPE_COUNT[f.type] || 0) + 1;
 
+/* Predmet koji ima samo fotografiju. Broj se objavljuje da praznina bude
+   vidljiva: za veliki deo materijala slika je jedino što postoji. */
+const bezPodataka = svePredmeti.filter(({ f }) => !f.dating && !f.inv).length;
+
 let out = `# VINČA-CORPUS
 
-**Katalog neolitskih nalazišta Balkana sa antropomorfnom i zoomorfnom plastikom**
+**Katalog neolitskih nalazišta Balkana — plastika, keramika, nakit i grobni inventar**
 
-| Kultura | Trajanje | Nalazišta | Figurina (objavljeno) |
-|---|---|---|---|
+| Kultura | Trajanje | Nalazišta | Zbirki | Predmeta | Figurina (objavljeno) |
+|---|---|---|---|---|---|
 ${CUL_KEYS.map(c => {
   const rows = S.filter(s => s.culture === c);
   const n = rows.reduce((a, s) => a + s.nfig, 0);
-  return `| **${META.cultures[c].short}** — ${META.cultures[c].label} | ${META.cultures[c].span} | ${byCul[c] || 0} | ${n.toLocaleString('sr-RS')} |`;
+  const p = rows.reduce((a, s) => a + (s.finds || []).length, 0);
+  return `| **${META.cultures[c].short}** — ${META.cultures[c].label} | ${META.cultures[c].span} | ` +
+    `${byCul[c] || 0} | ${zbirkeCul[c] || 0} | ${p} | ${n.toLocaleString('sr-RS')} |`;
 }).join('\n')}
 
 *Automatski generisano iz baze — ne uređivati ručno. Izvor: \`js/data-*.js\`. Regeneracija: \`node tools/build-report.js\`*
@@ -157,10 +191,12 @@ ${CUL_KEYS.map(c => {
 
 | Pokazatelj | Vrednost |
 |---|---|
-| Nalazišta | **${S.length}** |
+| Nalazišta | **${NALAZISTA.length}** |
+| Muzejskih zbirki bez dokumentovanog nalazišta | ${ZBIRKE.length} |
 | Predmeta u katalogu | **${predmeta}** |
 | Predmeta sa slobodnom slikom | ${slika} |
 | Predmeta samo sa vezom ka izvoru | ${samoLink} |
+| Predmeta bez datovanja i inventarskog broja | ${bezPodataka} |
 | Objavljenih figurina ukupno (približno) | **${figurina.toLocaleString('sr-RS')}** |
 | Država i teritorija | ${DRZAVE.size} |
 | Muzeja i zbirki | ${MUZEJI.size} |

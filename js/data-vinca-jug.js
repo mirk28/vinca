@@ -28,49 +28,56 @@ window.VINCA.sites.push(
       fid: 'vin-201-a', title: '„Boginja na tronu" — sedeća antropomorfna figurina', type: 'antropomorfna',
       material: 'pečena zemlja', h: 18.5, dating: 'vinčanska kultura, oko 4600–4500. p.n.e.',
       museum: 'Muzej Kosova, Priština',
-      commons: 'Hyjnesha në Fron1.jpg',
+      img: 'img/vin-201/vin-201-boginja-na-tronu-sedeca-antropomorfna-figu.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Hyjnesha_n%C3%AB_Fron1.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-201-b', title: 'Monumentalna glava figurine sa Predionice', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzej Kosova, Priština',
-      commons: "Goddess' head.JPG",
+      img: 'img/vin-201/vin-201-monumentalna-glava-figurine-sa-predionice.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Goddess%27_head.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-201-c', title: 'Antropomorfne figurine iz zbirke Muzeja Kosova', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzej Kosova, Priština',
-      commons: 'Figure antropomorfe.JPG',
+      img: 'img/vin-201/vin-201-antropomorfne-figurine-iz-zbirke-muzeja-ko.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Figure_antropomorfe.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-201-d', title: 'Glave antropomorfnih figurina', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzej Kosova, Priština',
-      commons: 'Figure antropomorfe-koke e hyjneshes.JPG',
+      img: 'img/vin-201/vin-201-glave-antropomorfnih-figurina.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Figure_antropomorfe-koke_e_hyjneshes.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-201-e', title: 'Prozopomorfni poklopac', type: 'prosopomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzej Kosova, Priština',
-      commons: 'Kapak prozopomorf.JPG',
+      img: 'img/vin-201/vin-201-prozopomorfni-poklopac.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Kapak_prozopomorf.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-201-f', title: 'Keramička figurina, zbirka BA 2', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'vinčanska kultura',
       museum: 'Muzej Kosova, Priština', inv: 'BA 2',
-      commons: 'Ceramic figurine - National Museum of Kosovo BA 2 02.jpg',
+      img: 'img/vin-201/vin-201-keramicka-figurina-zbirka-ba-2.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Ceramic_figurine_-_National_Museum_of_Kosovo_BA_2_02.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-201-g', title: 'Keramička figurina, zbirka BA 6', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'vinčanska kultura',
       museum: 'Muzej Kosova, Priština', inv: 'BA 6',
-      commons: 'Ceramic figurine - National Museum of Kosovo BA 6 02.jpg',
+      img: 'img/vin-201/vin-201-keramicka-figurina-zbirka-ba-6.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Ceramic_figurine_-_National_Museum_of_Kosovo_BA_6_02.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],

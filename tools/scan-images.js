@@ -10,11 +10,16 @@
  *   2. ubaciti fotografije (.jpg .jpeg .png .webp .avif)
  *   3. u istom folderu napraviti IZVORI.txt sa po jednim redom za svaku sliku:
  *
- *      fajl | naslov predmeta | autor fotografije | licenca | adresa izvora | tip
+ *      fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
  *
  *      Prva četiri polja su obavezna. `licenca` mora biti jedan od ključeva iz
  *      META.licenses u js/core.js. `tip` je ključ iz META.findtypes i ako se
  *      izostavi uzima se „antropomorfna". Redovi koji počinju sa # su beleške.
+ *
+ *      Poslednja četiri polja su opciona i namerno smeju ostati prazna: za veliki
+ *      deo ovog materijala fotografija je jedino što postoji, pa se predmet
+ *      upisuje sa slikom i bez datovanja i inventarskog broja. Prazno polje je
+ *      iskrenije od izmišljenog.
  *   4. pokrenuti:  npm run images
  *
  * Pokretanje:  node tools/scan-images.js
@@ -60,7 +65,8 @@ if (fs.existsSync(IMG)) {
       const t = red.trim();
       if (!t || t.startsWith('#')) return;
       const p = t.split('|').map(x => x.trim());
-      const [fajl, naslov, credit, license, srcUrl, tip] = p;
+      const [fajl, naslov, credit, license, srcUrl, tip,
+             material, dating, museum, inv] = p;
       const gde = `img/${id}/IZVORI.txt red ${i + 1}`;
       if (p.length < 4 || !fajl || !naslov || !credit || !license) {
         problemi.push(`${gde}: potrebna su najmanje četiri polja — fajl | naslov | autor | licenca`);
@@ -82,7 +88,11 @@ if (fs.existsSync(IMG)) {
         credit,
         license,
         srcUrl: srcUrl || '',
-        type: tip || 'antropomorfna'
+        type: tip || 'antropomorfna',
+        material: material || '',
+        dating: dating || '',
+        museum: museum || '',
+        inv: inv || ''
       });
     });
 
@@ -115,12 +125,28 @@ const DATA = fs.readdirSync(path.join(ROOT, 'js'))
 for (const f of DATA) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'), sandbox, { filename: f });
 }
-const IDS = new Set((sandbox.window.VINCA.sites || []).map(s => s.id));
+const SITES = sandbox.window.VINCA.sites || [];
+const IDS = new Set(SITES.map(s => s.id));
 const siroci = Object.keys(manifest).filter(id => !IDS.has(id));
 if (siroci.length) {
   console.error('Folderi u img/ koji ne odgovaraju nijednom nalazištu: ' + siroci.join(', '));
   process.exit(1);
 }
+
+/* Slika koju već nosi opisan predmet iz js/data-*.js izbacuje se iz manifesta.
+   Bez toga bi se isti predmet pojavio dvaput — jednom sa punim podacima iz baze,
+   jednom kao goli unos iz IZVORI.txt. Opisan zapis ima prednost. */
+const OPISANE = new Set();
+for (const s of SITES) {
+  for (const f of s.finds || []) if (f.img) OPISANE.add(f.img.replace(/\\/g, '/'));
+}
+let dvojnika = 0;
+for (const id of Object.keys(manifest)) {
+  const zadrzi = manifest[id].filter(im => !OPISANE.has(im.path));
+  dvojnika += manifest[id].length - zadrzi.length;
+  if (zadrzi.length) manifest[id] = zadrzi; else delete manifest[id];
+}
+ukupno -= dvojnika;
 
 const out = `/* GENERISANO — ne uređivati ručno.
  * Spisak lokalnih slika iz foldera img/, po nalazištima.
@@ -131,4 +157,5 @@ window.VINCA.images = ${JSON.stringify(manifest, null, 2)};
 `;
 
 fs.writeFileSync(IZLAZ, out, 'utf8');
-console.log(`js/data-images.js: ${ukupno} lokalnih slika u ${Object.keys(manifest).length} foldera.`);
+console.log(`js/data-images.js: ${ukupno} lokalnih slika u ${Object.keys(manifest).length} foldera` +
+  (dvojnika ? `; ${dvojnika} preskočeno jer ih već nosi opisan predmet iz baze.` : '.'));

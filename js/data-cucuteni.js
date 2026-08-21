@@ -28,28 +28,32 @@ window.VINCA.sites.push(
       fid: 'cuc-001-a', title: 'Žrtvenik iz zbirke Cucutenija', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'Cucuteni A–B',
       museum: 'Muzeul Cucuteni, Băiceni',
-      commons: 'Cucuteni altar IMG 3686.JPG',
+      img: 'img/cuc-001/cuc-001-zrtvenik-iz-zbirke-cucutenija.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Cucuteni_altar_IMG_3686.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'cuc-001-b', title: 'Maska iz zbirke Cucutenija', type: 'prosopomorfna',
       material: 'pečena zemlja', dating: 'Cucuteni A–B',
       museum: 'Muzeul Cucuteni, Băiceni',
-      commons: 'CucuteniMask2.JPG',
+      img: 'img/cuc-001/cuc-001-maska-iz-zbirke-cucutenija.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:CucuteniMask2.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'cuc-001-c', title: 'Pintadera iz zbirke Cucutenija', type: 'pintadera',
       material: 'pečena zemlja', dating: 'Cucuteni A–B',
       museum: 'Muzeul Cucuteni, Băiceni',
-      commons: 'PintanderaCucuteni2.JPG',
+      img: 'img/cuc-001/cuc-001-pintadera-iz-zbirke-cucutenija.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:PintanderaCucuteni2.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'cuc-001-d', title: 'Predmeti iz muzejske postavke u Cucuteniju', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Cucuteni A–B',
       museum: 'Muzeul Cucuteni, Băiceni',
-      commons: 'Cucuteni IMG 3664.JPG',
+      img: 'img/cuc-001/cuc-001-predmeti-iz-muzejske-postavke-u-cucuteniju.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Cucuteni_IMG_3664.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -105,7 +109,8 @@ window.VINCA.sites.push(
       fid: 'cuc-003-a', title: 'Nosač posude iz Skantejе, faza Cucuteni A', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'Cucuteni A, 4300–4000. p.n.e.',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Scanteia bowl support cucuteni a 4300-4000 mnir.jpg',
+      img: 'img/cuc-003/cuc-003-nosac-posude-iz-skantej-faza-cucuteni-a.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Scanteia_bowl_support_cucuteni_a_4300-4000_mnir.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -246,14 +251,16 @@ window.VINCA.sites.push(
       fid: 'cuc-009-a', title: 'Grupa keramičkih figura, deo sa sedištima', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Cucuteni B',
       museum: 'Complexul Muzeal Național Neamț, Piatra Neamț',
-      commons: 'Group of ceramic figure, some seated - Neamț County Museum Complex 10691, 10703, 10095-10113, 10115-10128.jpg',
+      img: 'img/cuc-009/cuc-009-grupa-keramickih-figura-deo-sa-sedistima.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Group_of_ceramic_figure%2C_some_seated_-_Neam%C8%9B_County_Museum_Complex_10691%2C_10703%2C_10095-10113%2C_10115-10128.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'cuc-009-b', title: 'Figurine iz Gelaještija, crtež', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Cucuteni B',
       museum: 'Complexul Muzeal Național Neamț, Piatra Neamț',
-      commons: 'CucuteniGhelaiestifigurines.svg',
+      img: 'img/cuc-009/cuc-009-figurine-iz-gelajestija-crtez.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:CucuteniGhelaiestifigurines.svg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -284,7 +291,8 @@ window.VINCA.sites.push(
       fid: 'cuc-010-a', title: 'Predmeti kulture Cucuteni–Ariușd–Tripolje', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Ariușd / Cucuteni A',
       museum: 'Muzeul Național Secuiesc, Sfântu Gheorghe',
-      commons: '2007 Artefacts of the Cucuteni-Ariușd-Tripolie culture.jpg',
+      img: 'img/cuc-010/cuc-010-predmeti-kulture-cucuteni-ariusd-tripolje.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:2007_Artefacts_of_the_Cucuteni-Ariu%C8%99d-Tripolie_culture.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -315,7 +323,8 @@ window.VINCA.sites.push(
       fid: 'cuc-011-a', title: 'Ostava iz Brada, kultura Cucuteni', type: 'nakit',
       material: 'zlato i bakar', dating: 'Cucuteni B',
       museum: 'Complexul Muzeal „Iulian Antonescu", Bacău',
-      commons: 'Tezaurul de la Brad (cultura Cucuteni).jpg',
+      img: 'img/cuc-011/cuc-011-ostava-iz-brada-kultura-cucuteni.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Tezaurul_de_la_Brad_%28cultura_Cucuteni%29.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -346,7 +355,8 @@ window.VINCA.sites.push(
       fid: 'cuc-012-a', title: 'Naselje Petreni, rekonstrukcija plana', type: 'model-kuce',
       material: 'prikaz naselja', dating: '4000–3600. p.n.e.',
       museum: 'Muzeul Național de Istorie a Moldovei, Chișinău',
-      commons: 'Cucuteni - Trypillian settlement Petreny (4000-3600 BC).jpg',
+      img: 'img/cuc-012/cuc-012-naselje-petreni-rekonstrukcija-plana.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Cucuteni_-_Trypillian_settlement_Petreny_%284000-3600_BC%29.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -377,7 +387,8 @@ window.VINCA.sites.push(
       fid: 'cuc-013-a', title: 'Tripoljski torzo figurine', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Tripolje BII–CI',
       museum: 'Nacionalni muzej istorije Ukrajine, Kijev',
-      commons: 'Трипільський торс.jpg',
+      img: 'img/cuc-013/cuc-013-tripoljski-torzo-figurine.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B8%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%82%D0%BE%D1%80%D1%81.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -408,14 +419,16 @@ window.VINCA.sites.push(
       fid: 'cuc-014-a', title: 'Meganaselje Taljanki, rekonstrukcija', type: 'model-kuce',
       material: 'prikaz naselja', dating: 'oko 3700. p.n.e.',
       museum: 'Institut arheologije NANU, Kijev',
-      commons: 'Cucuteni - Trypillian Mega settlement Talianki 3700 BC.jpg',
+      img: 'img/cuc-014/cuc-014-meganaselje-taljanki-rekonstrukcija.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Cucuteni_-_Trypillian_Mega_settlement_Talianki_3700_BC.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     },
     {
       fid: 'cuc-014-b', title: 'Taljanki, prikaz naselja', type: 'model-kuce',
       material: 'prikaz naselja', dating: 'Tripolje CI',
       museum: 'Institut arheologije NANU, Kijev',
-      commons: 'Talianki.jpg',
+      img: 'img/cuc-014/cuc-014-taljanki-prikaz-naselja.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Talianki.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -446,14 +459,16 @@ window.VINCA.sites.push(
       fid: 'cuc-015-a', title: 'Majdanecko, magnetni plan naselja', type: 'model-kuce',
       material: 'prikaz naselja', dating: 'Tripolje CI',
       museum: 'Univerzitet u Kilu, studijska zbirka',
-      commons: 'Maidanetske ground plan.jpg',
+      img: 'img/cuc-015/cuc-015-majdanecko-magnetni-plan-naselja.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Maidanetske_ground_plan.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     },
     {
       fid: 'cuc-015-b', title: 'Meganaselje Majdanecko, rekonstrukcija', type: 'model-kuce',
       material: 'prikaz naselja', dating: 'oko 3700. p.n.e.',
       museum: 'Institut arheologije NANU, Kijev',
-      commons: 'Mega settlement Maidanetske Cucuteni - Trypillian culture 3700 BC.jpg',
+      img: 'img/cuc-015/cuc-015-meganaselje-majdanecko-rekonstrukcija.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Mega_settlement_Maidanetske_Cucuteni_-_Trypillian_culture_3700_BC.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -528,12 +543,99 @@ window.VINCA.sites.push(
       fid: 'cuc-018-a', title: 'Ljudske figure iz Šipenaca, iskopane 1890.', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Tripolje BII–CI',
       museum: 'Naturhistorisches Museum, Wien',
-      commons: 'NHM - Menschenfiguren aus Sipinci, 1890 ausgegraben (01).jpg',
+      img: 'img/cuc-018/cuc-018-ljudske-figure-iz-sipenaca-iskopane-1890.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:NHM_-_Menschenfiguren_aus_Sipinci%2C_1890_ausgegraben_%2801%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
   src: [
     'Kandyba, O. 1937. Schipenitz: Kunst und Geräte eines neolithischen Dorfes. Wien–Leipzig',
+    'Videiko, M. Ju. (ur.) 2004. Enciklopedija tripiljskoj civilizaciji I–II. Kijev'
+  ]
+},
+
+{
+  id: 'cuc-019',
+  name: 'Târpești',
+  culture: 'cuc',
+  phase: 'Precucuteni I–III i Cucuteni A',
+  from: -5050, to: -4000,
+  country: 'Rumunija',
+  region: 'Županija Neamț, opština Petricani, Subkarpati Moldavije',
+  lat: 47.1500, lon: 26.4667,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Silvia Marinescu-Bîlcu, 1959–1968',
+  museum: ['Muzej cucutenske eneolitske umetnosti, Piatra Neamț'],
+  nfig: 40,
+  desc: 'Naselje sa punom precucutenskom sekvencom, ključno za pitanje odakle cucutenska kultura dolazi: Marinescu-Bîlcu je na Târpeștiju pokazala neprekinut razvoj od Precucutenija I do Cucutenija A, čime je kultura prestala da izgleda kao dolazak sa strane. Odatle je i „Mislilac iz Târpeștija", sedeća muška figura koja je rumunski pandan černavodskom Misliocu, i najstariji poznati komad neolitskog nameštaja u ovom krugu — glineni stočić iz 4750–4700. p.n.e.',
+  src: [
+    'Marinescu-Bîlcu, S. 1981. Tîrpești. From Prehistory to History in Eastern Romania. Oxford: BAR International Series 107',
+    'Monah, D. i Cucoș, Ș. 1985. Așezările culturii Cucuteni din România. Iași: Junimea'
+  ]
+},
+
+{
+  id: 'cuc-020',
+  name: 'Bodești — Frumușica',
+  culture: 'cuc',
+  phase: 'Cucuteni A2–B',
+  from: -4600, to: -3700,
+  country: 'Rumunija',
+  region: 'Županija Neamț, opština Bodești, dolina Kračaua',
+  lat: 47.0333, lon: 26.4667,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Constantin Matasă, 1930-e',
+  museum: ['Muzej cucutenske eneolitske umetnosti, Piatra Neamț'],
+  nfig: 30,
+  desc: 'Naselje koje je iskopao sveštenik i arheolog Constantin Matasă, osnivač muzeja u Piatra Neamțu, i po kome je nazvan jedan od najpoznatijih predmeta cele kulture — „Frumušičko kolo", visoki nosač posude čiju nogu čini šest stilizovanih ljudskih figura uhvaćenih u krug. Predmet je slikan crveno i belo, visok trideset šest i po centimetara, i pripada fazi Cucuteni A2. Frumušica je i primer kako je lokalni muzej u međuratnoj Rumuniji radio ozbiljno iskopavanje bez ikakve institucionalne podrške.',
+  src: [
+    'Matasă, C. 1946. Frumușica. Village préhistorique à céramique peinte dans la Moldavie du Nord. Bucureşti',
+    'Monah, D. i Cucoș, Ș. 1985. Așezările culturii Cucuteni din România. Iași: Junimea'
+  ]
+},
+
+{
+  id: 'cuc-021',
+  name: 'Bilče-Zolote',
+  local: 'Більче-Золоте',
+  culture: 'cuc',
+  phase: 'Tripolje B II–C I',
+  from: -4200, to: -3600,
+  country: 'Ukrajina',
+  region: 'Ternopiljska oblast, Borščivski rajon, dolina Seret',
+  lat: 48.7833, lon: 25.8833,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Gotfrid Osovski 1890–1892; Vladimir Demetrikijevič 1904–1907; nova iskopavanja Mihajla Sohackog od 1996',
+  museum: ['Muzej tripoljske kulture, Bilče-Zolote', 'Naturhistorisches Museum, Beč', 'Arheološki muzej, Krakov'],
+  nfig: 50,
+  desc: 'Naselje uz pećinu Vertebu, iskopavano od 1890-ih, jedno od prvih tripoljskih nalazišta uopšte poznatih nauci. Zbog rane godine iskopavanja materijal je rasut po muzejima Beča, Krakova i Lvova, a znatan deo nosi samo oznaku „Bilcze Złote" bez sloja i konteksta — što je tipično za praistorijsku arheologiju pre dvadesetog veka. Naselje se vodi odvojeno od pećine Vertebe, jer su to dva različita konteksta: otvoreno naselje i podzemni prostor koji se koristio i za stanovanje i za obredne radnje.',
+  src: [
+    'Kadrow, S. i dr. 2013. Bilcze Złote. Materials of the Tripolye Culture from the Werteba and the Ogród Sites. Kraków: Muzeum Archeologiczne',
+    'Sohacki, M. 2003. Doslidžennja pečery Verteba. Ternopil'
+  ]
+},
+
+{
+  id: 'cuc-022',
+  name: 'Suškivka',
+  local: 'Сушківка',
+  culture: 'cuc',
+  phase: 'Tripolje B I–B II',
+  from: -4500, to: -3900,
+  country: 'Ukrajina',
+  region: 'Čerkaska oblast, Umanjski rajon, basen Južnog Buga',
+  lat: 48.7167, lon: 30.1333,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Kurt Šmit i Mihajlo Boljtenko, 1916. i 1920-e',
+  museum: ['Nacionalni muzej istorije Ukrajine, Kijev'],
+  nfig: 12,
+  desc: 'Tripoljsko naselje u okolini Umanja, poznato po jednom predmetu: glinenoj figuri žene sa detetom u naručju, koja se u ukrajinskoj literaturi vodi kao „Madona iz Suškivke". Motiv majke sa detetom je u celom cucutensko-tripoljskom krugu izuzetno redak, i zato ovaj komad ulazi u svaki pregled tripoljske plastike, iako je samo naselje malo istraženo.',
+  src: [
+    'Bibikov, S. N. 1953. Rannetripolskoe selišče Luka-Vrublevecka. Moskva–Leningrad',
     'Videiko, M. Ju. (ur.) 2004. Enciklopedija tripiljskoj civilizaciji I–II. Kijev'
   ]
 }

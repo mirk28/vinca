@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+kar-021-slikani-sud-za-zito-iz-ranoneolitske-kuce.jpg | Slikani sud za žito iz ranoneolitske kuće | Rossitza Ohridska-Olson | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:NeolithicVessel_B%26W_1.jpg | posuda | pečena zemlja, slikano | VI milenijum p.n.e. | Muzej „Neolitni žilišta", Stara Zagora | 

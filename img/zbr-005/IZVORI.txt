@@ -1,0 +1,4 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+zbr-005-model-tripoljske-kuce-prvi-primerak.jpg | Model tripoljske kuće, prvi primerak | Giorgiomonteforti | javno dobro | https://commons.wikimedia.org/wiki/File:Trypillian_house.jpg | model-kuce | pečena zemlja |  | Zbirka Platar, Kijev | 
+zbr-005-model-tripoljske-kuce-drugi-primerak.jpg | Model tripoljske kuće, drugi primerak | Giorgiomonteforti | javno dobro | https://commons.wikimedia.org/wiki/File:Trypillian_house2.jpg | model-kuce | pečena zemlja |  | Zbirka Platar, Kijev | 
+zbr-005-model-tripoljske-kuce-treci-primerak.jpg | Model tripoljske kuće, treći primerak | Giorgiomonteforti | javno dobro | https://commons.wikimedia.org/wiki/File:Trypillian_house3.jpg | model-kuce | pečena zemlja |  | Zbirka Platar, Kijev | 

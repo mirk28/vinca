@@ -101,7 +101,25 @@ const SITES = DB.sites;
 const N = SITES.length;
 const CUL = Object.keys(META.cultures).sort((a, b) => META.cultures[a].order - META.cultures[b].order);
 
-const nalazi = s => s.finds || [];
+/* Predmeti nalazišta su opisani zapisi iz js/data-*.js PLUS lokalne slike iz
+ * manifesta koji pravi tools/scan-images.js. Aplikacija ih spaja u
+ * pripremiPredmete, pa očekivanja ovog testa moraju da spoje isto — inače test
+ * meri samo polovinu kataloga. Spajanje mora biti istovetno, uključujući i
+ * način na koji se gradi fid, jer se po njemu traži predmet iz galerije. */
+const nalazi = s => (s.finds || []).concat(
+  (DB.images && DB.images[s.id] ? DB.images[s.id] : []).map((im, i) => ({
+    fid: s.id + '-loc' + (i + 1),
+    title: im.title || im.file,
+    type: im.type || 'antropomorfna',
+    material: im.material || '',
+    dating: im.dating || '',
+    museum: im.museum || '',
+    inv: im.inv || '',
+    img: im.path,
+    credit: im.credit,
+    license: im.license,
+    srcUrl: im.srcUrl || ''
+  })));
 const slobodna = f => {
   const lic = META.licenses[f.license];
   return !!(lic && lic.free && (f.img || f.commons));
@@ -318,11 +336,20 @@ for (const [key, brojač] of [
 ]) {
   const chips = $$(`.chip[data-key="${key}"]`);
   ok(chips.length > 0, `filter "${key}" nije izgrađen`);
+  /* Broj na dugmetu proverava se za svako, jer je to čitanje. Sam klik ponovo
+     iscrtava tabelu i celu galeriju, pa se za velike grupe — muzeja ih je
+     preko devedeset — pokreće na uzorku: prvo, srednje i poslednje dugme.
+     Mehanizam je isti za sve vrednosti, a jsdom bez toga potroši više
+     gigabajta na skoro dve stotine iscrtavanja. */
+  const uzorak = chips.length > 20
+    ? [...new Set([0, chips.length >> 1, chips.length - 1])].map(i => chips[i])
+    : chips;
   for (const chip of chips) {
     const v = chip.dataset.val;
     const očekivano = brojač(v);
     ok(chip.textContent.includes(String(očekivano)),
       `dugme "${key}=${v}" prikazuje "${chip.textContent.trim()}", očekivano ${očekivano}`);
+    if (!uzorak.includes(chip)) continue;
     klik(chip);
     ok(created.markers.length === očekivano,
       `filter "${key}=${v}": na karti ${created.markers.length}, očekivano ${očekivano}`);

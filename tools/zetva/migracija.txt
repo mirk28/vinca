@@ -1,0 +1,85 @@
+# GENERISANO — node tools/migrate-to-local.js --spisak
+# Prelazak postojećih zapisa sa Commons-a na lokalnu sliku.
+# commons fajl | id | naslov | tip | isečak | materijal | datovanje | muzej | inv
+
+Plate LXVII.jpg | but-001 | Idoli iz Butmira, tabla iz Munroa 1912 | antropomorfna |  | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo | 
+P.461-fig.170-Palæolithic Man and Terramara Settlements in Europe.jpg | but-001 | Butmirski predmeti, tabla 170 iz Munroa 1912 | antropomorfna |  | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo | 
+Plate LXV.jpg | but-001 | Iskopavanja u Butmiru 1894. i nalazi od kamena | antropomorfna |  | kamen i pečena zemlja | Butmir I–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo | 
+Plate LXVI.jpg | but-001 | Iskopavanja u Butmiru, glineni ukopi | antropomorfna |  | nalazište | Butmir I–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo | 
+Okoliste. Neolithic settlement 5200 BC. Bosnia and Herzegovina (cropped).jpg | but-003 | Neolitsko naselje Okolište, rekonstrukcija | model-kuce |  | prikaz naselja | oko 5200. p.n.e. | Zemaljski muzej Bosne i Hercegovine, Sarajevo | 
+Cucuteni altar IMG 3686.JPG | cuc-001 | Žrtvenik iz zbirke Cucutenija | zrtvenik |  | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+CucuteniMask2.JPG | cuc-001 | Maska iz zbirke Cucutenija | prosopomorfna |  | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+PintanderaCucuteni2.JPG | cuc-001 | Pintadera iz zbirke Cucutenija | pintadera |  | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+Cucuteni IMG 3664.JPG | cuc-001 | Predmeti iz muzejske postavke u Cucuteniju | antropomorfna |  | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+Scanteia bowl support cucuteni a 4300-4000 mnir.jpg | cuc-003 | Nosač posude iz Skantejе, faza Cucuteni A | zrtvenik |  | pečena zemlja | Cucuteni A, 4300–4000. p.n.e. | Muzeul Național de Istorie a României, Bucureşti | 
+Group of ceramic figure, some seated - Neamț County Museum Complex 10691, 10703, 10095-10113, 10115-10128.jpg | cuc-009 | Grupa keramičkih figura, deo sa sedištima | antropomorfna |  | pečena zemlja | Cucuteni B | Complexul Muzeal Național Neamț, Piatra Neamț | 
+CucuteniGhelaiestifigurines.svg | cuc-009 | Figurine iz Gelaještija, crtež | antropomorfna |  | pečena zemlja | Cucuteni B | Complexul Muzeal Național Neamț, Piatra Neamț | 
+2007 Artefacts of the Cucuteni-Ariușd-Tripolie culture.jpg | cuc-010 | Predmeti kulture Cucuteni–Ariușd–Tripolje | antropomorfna |  | pečena zemlja | Ariușd / Cucuteni A | Muzeul Național Secuiesc, Sfântu Gheorghe | 
+Tezaurul de la Brad (cultura Cucuteni).jpg | cuc-011 | Ostava iz Brada, kultura Cucuteni | nakit |  | zlato i bakar | Cucuteni B | Complexul Muzeal „Iulian Antonescu", Bacău | 
+Cucuteni - Trypillian settlement Petreny (4000-3600 BC).jpg | cuc-012 | Naselje Petreni, rekonstrukcija plana | model-kuce |  | prikaz naselja | 4000–3600. p.n.e. | Muzeul Național de Istorie a Moldovei, Chișinău | 
+Трипільський торс.jpg | cuc-013 | Tripoljski torzo figurine | antropomorfna |  | pečena zemlja | Tripolje BII–CI | Nacionalni muzej istorije Ukrajine, Kijev | 
+Cucuteni - Trypillian Mega settlement Talianki 3700 BC.jpg | cuc-014 | Meganaselje Taljanki, rekonstrukcija | model-kuce |  | prikaz naselja | oko 3700. p.n.e. | Institut arheologije NANU, Kijev | 
+Talianki.jpg | cuc-014 | Taljanki, prikaz naselja | model-kuce |  | prikaz naselja | Tripolje CI | Institut arheologije NANU, Kijev | 
+Maidanetske ground plan.jpg | cuc-015 | Majdanecko, magnetni plan naselja | model-kuce |  | prikaz naselja | Tripolje CI | Univerzitet u Kilu, studijska zbirka | 
+Mega settlement Maidanetske Cucuteni - Trypillian culture 3700 BC.jpg | cuc-015 | Meganaselje Majdanecko, rekonstrukcija | model-kuce |  | prikaz naselja | oko 3700. p.n.e. | Institut arheologije NANU, Kijev | 
+NHM - Menschenfiguren aus Sipinci, 1890 ausgegraben (01).jpg | cuc-018 | Ljudske figure iz Šipenaca, iskopane 1890. | antropomorfna |  | pečena zemlja | Tripolje BII–CI | Naturhistorisches Museum, Wien | 
+Bucharest - The Thinker & The Sitting Woman of Cernavoda img 01.jpg | ham-001 | „Mislilac" i „Sedeća žena" iz Černavode | antropomorfna |  | pečena zemlja | Hamangia III, oko 5000–4600. p.n.e. | Muzeul Național de Istorie a României, Bucureşti | 
+Bucharest - The Thinker of Cernavoda - img.jpg | ham-001 | „Mislilac" iz Černavode, pojedinačan snimak | antropomorfna |  | pečena zemlja | Hamangia III | Muzeul Național de Istorie a României, Bucureşti | 
+Ganditorul de la Hamangia.jpg | ham-001 | „Mislilac iz Hamangije", muzejska postavka | antropomorfna |  | pečena zemlja | Hamangia III | Muzeul Național de Istorie a României, Bucureşti | 
+The Thinker & The Sitting Woman of Cernavoda.png | ham-001 | Par figurina, drugi ugao | antropomorfna |  | pečena zemlja | Hamangia III | Muzeul Național de Istorie a României, Bucureşti | 
+Durankulak-nekropol (Hamangia).jpg | ham-004 | Nekropola u Durankulaku | antropomorfna |  | nalazište | Hamangia I–IV | Regionalen istoričeski muzej Dobrič | 
+Durankulak-pogrebaleninventar.jpg | ham-004 | Grobni inventar iz Durankulaka | nakit |  | kost, školjka spondilus, keramika | Hamangia III–IV | Regionalen istoričeski muzej Dobrič | 
+Female figurine, clay, 4900-4600 BC, AM Varna, Varm53.jpg | ham-004 | Ženska figurina od pečene zemlje | antropomorfna |  | pečena zemlja | 4900–4600. p.n.e. | Arheologičeski muzej Varna | Varm53
+Female figurines, clay, ivory, bone, 4900-4600 BC, AM Varna, Varm51.jpg | ham-004 | Ženske figurine od zemlje, slonovače i kosti | antropomorfna |  | pečena zemlja, slonovača, kost | 4900–4600. p.n.e. | Arheologičeski muzej Varna | Varm51
+Stone building with two floors from 5500 BC. Neolithic cult complex on the Big Island in Bulgaria's Durankulak Lake.jpg | ham-004 | Kamena građevina na Velikom ostrvu | model-kuce |  | kamen | oko 5500. p.n.e. po podatku uz snimak | in situ | 
+2006 0814Hamangia Histria Museum20060298.jpg | ham-005 | Hamangijski predmeti u muzeju Histrije | antropomorfna |  | pečena zemlja | Hamangia II–III | Muzeul Cetatea Histria | 
+Human-sized clay head found at Varna necropolis.png | kar-002 | Glinena glava u prirodnoj veličini iz varnenske nekropole | prosopomorfna |  | pečena zemlja | Varna, oko 4500. p.n.e. | Arheologičeski muzej Varna | 
+Cult scene Ovcharovo tell.jpg | kar-004 | Kultna scena sa tela Ovčarovo | zrtvenik |  | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 
+Ovcharovo tell, miniature culture scene, Bulgaria, 6th millennium BC.jpg | kar-004 | Minijaturna kultna scena, drugi snimak | zrtvenik |  | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 
+Sofia - Clay Prehistoric Cult Scene.jpg | kar-004 | Kultna scena u postavci muzeja u Sofiji | zrtvenik |  | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 
+NHM - Pazardzik Sitzidol.jpg | kar-008 | Sedeći idol iz oblasti Pazardžika | antropomorfna |  | pečena zemlja | V milenijum p.n.e. | Naturhistorisches Museum, Wien | 
+Gradeshnitsa front.jpg | kar-009 | Gradešnička pločica, prednja strana | plocica |  | pečena zemlja | oko 4800–4500. p.n.e. | Regionalen istoričeski muzej Vraca | 
+Oltenita deity holding pot gurnelnita 4600-3900 mnir.jpg | kar-012 | Figurina koja drži posudu, Olteniţa | antropomorfna |  | pečena zemlja | Gumelnița, 4600–3900. p.n.e. | Muzeul Național de Istorie a României, Bucureşti | 
+Pandativ de aur din neolitic (idol) (Gumelnita).jpg | kar-012 | Zlatni privesak u obliku idola | nakit |  | zlato | Gumelnița | Muzeul Național de Istorie a României, Bucureşti | 
+Anthropomorphic female clay figurine, by Gumelnița Culture, Vidra (BMM).jpg | kar-013 | Ženska antropomorfna figurina iz Vidre | antropomorfna |  | pečena zemlja | Gumelnița | Muzeul Municipiului Bucureşti | 
+Anthropomorphic clay figurines, by Gumelnița Culture, Vidra (BMM).jpg | kar-013 | Antropomorfne glinene figurine iz Vidre | antropomorfna |  | pečena zemlja | Gumelnița | Muzeul Municipiului Bucureşti | 
+"En violon" - type bone figurine, by Gumelnița Culture, Vidra (BMM).jpg | kar-013 | Kostani idol tipa „en violon" | nakit |  | kost | Gumelnița | Muzeul Municipiului Bucureşti | 
+Anthropomorphic flat figurine made from the leg bone of a large mammal, by Gumelnița Culture, BMM.jpg | kar-013 | Pločasta figurina od kosti velikog sisara | nakit |  | kost | Gumelnița | Muzeul Municipiului Bucureşti | 
+Flat anthropomorphic bone figurines, by Gumelnița Culture, Vidra (BMM), Sultana - Malu Roșu, Sărulești - Măgureni Movilă (MGCO).jpg | kar-014 | Pločaste kostane figurine iz Sultane i Vidre | nakit |  | kost | Gumelnița | Muzeul Dunării de Jos, Călărași | 
+Gumelnita - Figurine din teracotă Sultana.jpg | kar-014 | Figurine od pečene zemlje, Gumelnița B i Sultana | antropomorfna |  | pečena zemlja | Gumelnița B | Muzeul Național de Istorie a României, Bucureşti | 
+Foremother (Lepenski Vir).jpg | lep-001 | „Praroditeljka" — kamena skulptura | hibridna |  | rečni peščar | Lepenski Vir I–II, oko 6300. p.n.e. | Narodni muzej u Beogradu | 
+Lepenski vir Praroditeljka (Foremother, cca 7000 BCE).jpg | lep-001 | „Praroditeljka", drugi snimak | hibridna |  | rečni peščar | oko 7000. p.n.e. po podatku uz snimak | Narodni muzej u Beogradu | 
+Lepenski Vir Head.JPG | lep-001 | Glava skulpture sa ribljim ustima | hibridna |  | rečni peščar | Lepenski Vir I–II | Muzej Lepenski Vir, Donji Milanovac | 
+The Lepenski Vir sculptures.jpg | lep-001 | Skulpture Lepenskog Vira, grupni snimak | hibridna |  | rečni peščar | Lepenski Vir I–II | Muzej Lepenski Vir, Donji Milanovac | 
+Lepenski Vir sculpture 1.jpg | lep-001 | Kamena skulptura, postavka muzeja I | hibridna |  | rečni peščar | Lepenski Vir I–II | Muzej Lepenski Vir, Donji Milanovac | 
+Lepenski Vir sculpture 2.jpg | lep-001 | Kamena skulptura, postavka muzeja II | hibridna |  | rečni peščar | Lepenski Vir I–II | Muzej Lepenski Vir, Donji Milanovac | 
+Лепенски Вир - поставка са налазишта, жртвеник Свевидеће око.jpg | lep-001 | Žrtvenik „Svevideće oko" iz postavke nalazišta | zrtvenik |  | pečena zemlja | neolitski sloj Lepenskog Vira | Muzej Lepenski Vir, Donji Milanovac | 
+Лепенски Вир - поставка са налазишта, амулети и накит.jpg | lep-001 | Amuleti i nakit od kosti | nakit |  | kost | Lepenski Vir I–III | Muzej Lepenski Vir, Donji Milanovac | 
+Arheološko nalazište Starčevo 01.jpg | sta-001 | Arheološko nalazište Starčevo — Grad | antropomorfna |  | nalazište | Starčevo I–IV | in situ | 
+Starčevo1.jpg | sta-001 | Starčevačka keramika i plastika | zrtvenik |  | pečena zemlja | Starčevo II–III | Narodni muzej Pančevo | 
+Svinjarička Čuka - Neolithic Anthropomorphic Figurine - Photo F. Ostmann.png | sta-005 | Neolitska antropomorfna figurina | antropomorfna |  | pečena zemlja | rani neolit, starčevački krug | Narodni muzej Leskovac | 
+Svinjarička Čuka - Neolithic Žaba pendant - Photo F. Ostmann.jpg | sta-005 | Privesak u obliku žabe | zoomorfna |  | kamen | rani neolit, starčevački krug | Narodni muzej Leskovac | 
+Zoomorfna-figurina-stariji-neolit-Starcevacka-kultura-Crkvine-u-Konarevu-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-912-300x223.jpg | sta-006 | Zoomorfna figurina iz Konareva | zoomorfna |  | pečena zemlja | stariji neolit, starčevačka kultura | Narodni muzej Kraljevo | A 912
+Hyjnesha në Fron1.jpg | vin-201 | „Boginja na tronu" — sedeća antropomorfna figurina | antropomorfna |  | pečena zemlja | vinčanska kultura, oko 4600–4500. p.n.e. | Muzej Kosova, Priština | 
+Goddess' head.JPG | vin-201 | Monumentalna glava figurine sa Predionice | antropomorfna |  | pečena zemlja | Vinča B–C | Muzej Kosova, Priština | 
+Figure antropomorfe.JPG | vin-201 | Antropomorfne figurine iz zbirke Muzeja Kosova | antropomorfna |  | pečena zemlja | Vinča B–C | Muzej Kosova, Priština | 
+Figure antropomorfe-koke e hyjneshes.JPG | vin-201 | Glave antropomorfnih figurina | antropomorfna |  | pečena zemlja | Vinča B–C | Muzej Kosova, Priština | 
+Kapak prozopomorf.JPG | vin-201 | Prozopomorfni poklopac | prosopomorfna |  | pečena zemlja | Vinča B–C | Muzej Kosova, Priština | 
+Ceramic figurine - National Museum of Kosovo BA 2 02.jpg | vin-201 | Keramička figurina, zbirka BA 2 | antropomorfna |  | pečena zemlja | vinčanska kultura | Muzej Kosova, Priština | BA 2
+Ceramic figurine - National Museum of Kosovo BA 6 02.jpg | vin-201 | Keramička figurina, zbirka BA 6 | antropomorfna |  | pečena zemlja | vinčanska kultura | Muzej Kosova, Priština | BA 6
+Tordosi naptárkő.jpg | vin-101 | Pločica sa urezanim znacima iz Turdaša | plocica |  | pečena zemlja | Vinča B–C | Muzeul Național de Istorie a Transilvaniei, Cluj | 
+Tordosi naptár-csillagtérkép 01.JPG | vin-101 | Predmet sa urezanim znacima, Turdaș — snimak I | plocica |  | pečena zemlja | Vinča B–C | Muzeul Național de Istorie a Transilvaniei, Cluj | 
+Tordosi naptár-csillagtérkép 02.JPG | vin-101 | Predmet sa urezanim znacima, Turdaș — snimak II | plocica |  | pečena zemlja | Vinča B–C | Muzeul Național de Istorie a Transilvaniei, Cluj | 
+Aiud History Museum 2011 - Late Turdas Culture and Decea Muresului Culture Items.JPG | vin-101 | Predmeti pozne turdaške kulture, zbirka u Aiudu | antropomorfna |  | pečena zemlja | pozni Turdaș | Muzeul de Istorie Aiud | 
+Tartaria 1 sml.jpg | vin-102 | Tărtărijska pločica — prva | plocica |  | pečena zemlja | sporno, po objavi Vinča A–B | Muzeul Național de Istorie a Transilvaniei, Cluj | 
+Tartaria2.jpg | vin-102 | Tărtărijska pločica — druga | plocica |  | pečena zemlja | sporno, po objavi Vinča A–B | Muzeul Național de Istorie a Transilvaniei, Cluj | 
+Replica of the Altar from the Sanctuary at Parta.jpg | vin-103 | Replika oltara iz svetilišta u Parți | zrtvenik |  | glina, rekonstrukcija | Vinča B2–C | Muzeul Banatului, Timișoara | 
+Vinca figurine 1.jpg | vin-001 | Antropomorfna figurina sa maskom, Vinča | antropomorfna |  | pečena zemlja | razvijena vinčanska faza | Narodni muzej u Beogradu | 
+Vinča exponents 2.jpg | vin-001 | Figurine i posude iz vinčanske zbirke — izložbena postavka | antropomorfna |  | pečena zemlja | Vinča B–C | Arheološko nalazište Vinča, izložbeni prostor | 
+Vinča exponents 10.jpg | vin-001 | Vinčanska plastika u izložbenoj vitrini | antropomorfna |  | pečena zemlja | Vinča B–C | Arheološko nalazište Vinča, izložbeni prostor | 
+Vinča exponents 13.jpg | vin-001 | Sitna plastika i keramika sa Belog Brda | antropomorfna |  | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor | 
+Copper axes with modern replicas, National Museum of Serbia 04 2413-2423 (09).jpg | vin-002 | Bakarne sekire sa savremenim replikama | nakit |  | bakar | Vinča C, oko 4650. p.n.e. | Narodni muzej u Beogradu | 2413–2423
+Muzej Vojvodine, eksponati iz vinčanske kulture.jpg | vin-005 | Eksponati vinčanske kulture u Muzeju Vojvodine | antropomorfna |  | pečena zemlja | Vinča C–D | Muzej Vojvodine, Novi Sad | 
+Antropomorfna-figurina-mladji-neolit-vincanska-kultura-Divlje-polje-u-Ratini-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-149-1-300x200.jpg | vin-019 | Antropomorfna figurina sa Divljeg polja | antropomorfna |  | pečena zemlja | mlađi neolit, vinčanska kultura | Narodni muzej Kraljevo | A 149
+Antropomorfna-figurina-mladji-neolit-vincanska-kultura-Divlje-polje-u-Ratini-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-149-2-300x200.jpg | vin-019 | Antropomorfna figurina sa Divljeg polja, drugi ugao | antropomorfna |  | pečena zemlja | mlađi neolit, vinčanska kultura | Narodni muzej Kraljevo | A 149
+Figurine Divlje Polje.jpg | vin-019 | Figurine sa Divljeg polja | antropomorfna |  | pečena zemlja | vinčanska kultura | Narodni muzej Kraljevo | 

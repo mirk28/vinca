@@ -1,0 +1,133 @@
+# VINČANSKA KULTURA — postavka u Vinči, muzejske zbirke i Pločnik
+# commons fajl | id | naslov | tip | isečak x,y,š,v u % | materijal | datovanje | muzej | inv
+#
+# Trijaža kategorije „Vinča culture" i srodnih: od 238 fajlova ostaje oko
+# sedamdeset upotrebljivih. Odbačeno je i zašto:
+#
+#   — „Figurica iz Vinče 1–4": savremene replike iz radionice, snimljene na
+#     radnom stolu uz pribor za modelovanje. Replika nije predmet.
+#   — „Kućica u Vinči", „Neolitic loom", „Vinča exponents 16", „Плочник 03":
+#     rekonstrukcije i eksperimenti, ne nalazi.
+#   — „Vinca ceramics 1d, 1e", „Vinca pottery 1a", „Vinča exponents 8":
+#     isti snimak iste vitrine kao već uzeti, do na kadar.
+#   — „Vincha 066", „Vincafigure", „Cultura di vinca idolo": lepe figurine bez
+#     ijednog podatka — ni nalazišta, ni muzeja. Nema ih gde staviti.
+#   — „Vinca M", „Vinca Ж": krhotine sa znacima, snimci od 300 piksela.
+#   — „Prosopomorf": montaža od tri fotografije, nije jedan predmet.
+#   — „Figurine Divlje Polje", „Vinča exponents 2, 10, 13": već u bazi.
+#   — „Aiud History Museum": vitrina meša turdašku i decea-mureșulsku kulturu,
+#     legenda ne razdvaja predmete.
+
+# --- vitrina sa sitnom plastikom i posudama (Vinča exponents 3) ---
+Vinča exponents 3.jpg | vin-001 | Vitrina sa sitnom plastikom i posudama | vitrina | | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 3.jpg | vin-001 | Amfora i zdele sa Belog Brda | posuda | 60,0,40,62 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 3.jpg | vin-001 | Figurina i minijaturne posude na postolju | antropomorfna | 37,25,27,50 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 3.jpg | vin-001 | Fragmenti bukraniona i nogice žrtvenika | zrtvenik | 8,38,30,52 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- posude iz postavke (Vinča exponents 5) ---
+Vinča exponents 5.jpg | vin-001 | Posude iz vinčanske postavke | vitrina | | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 5.jpg | vin-001 | Crveno bojena zdela | posuda | 3,44,42,54 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 5.jpg | vin-001 | Mala amfora sa dve ušice | posuda | 27,20,22,38 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 5.jpg | vin-001 | Amfora sa punktiranim i urezanim ornamentom | posuda | 56,0,44,52 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 5.jpg | vin-001 | Lonac sa oštećenim trbuhom | posuda | 60,20,38,72 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- vitrina sa žrtvenicima i figurinama (Vinča exponents 6) ---
+Vinča exponents 6.jpg | vin-001 | Vitrina sa žrtvenicima, figurinama i kamenim privescima | vitrina | | pečena zemlja, kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 6.jpg | vin-001 | Žrtvenik na četiri noge sa ravnom pločom | zrtvenik | 3,15,24,30 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 6.jpg | vin-001 | Zoomorfna figurina uz žrtvenik | zoomorfna | 24,21,13,21 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 6.jpg | vin-001 | Stojeća figurina cilindričnog tela | antropomorfna | 26,32,16,34 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 6.jpg | vin-001 | Grupa figurina na postolju | antropomorfna | 46,10,22,32 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 6.jpg | vin-001 | Pločasti predmeti od belog kamena | nakit | 69,18,20,24 | kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 6.jpg | vin-001 | Figurina životinje iz postavke | zoomorfna | 73,74,19,26 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- posuda na četiri noge (Vinča exponents 7) ---
+Vinča exponents 7.jpg | vin-001 | Velika posuda na četiri noge | zrtvenik | 3,3,58,95 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 7.jpg | vin-001 | Zdela sa izvučenim obodom | posuda | 65,14,35,42 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- vitrina sa žrtvenicima i figurinama, drugi ugao (Vinča exponents 9) ---
+Vinča exponents 9.jpg | vin-001 | Vitrina sa žrtvenicima i figurinama, drugi ugao | vitrina | | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 9.jpg | vin-001 | Zoomorfni žrtvenik sa urezanim ornamentom | zrtvenik | 0,38,36,48 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 9.jpg | vin-001 | Figurina cilindričnog tela sa istaknutom glavom | antropomorfna | 43,28,20,54 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 9.jpg | vin-001 | Pločast predmet sa nizom udubljenja | orudje | 72,60,28,38 | kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- žrvanj (Vinča exponents 12) ---
+Vinča exponents 12.jpg | vin-001 | Žrvanj sa kamenom kuglom | orudje | | kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- velika vitrina sitne plastike (Vinča exponents 14, 15) ---
+Vinča exponents 14.jpg | vin-001 | Velika vitrina sitne plastike sa Belog Brda | vitrina | | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 15.jpg | vin-001 | Sitna plastika sa Belog Brda, bliži snimak | vitrina | | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 15.jpg | vin-001 | Fragment sa urezanim mrežastim ornamentom | plocica | 48,14,20,34 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 15.jpg | vin-001 | Figurina od belog kamena | antropomorfna | 74,58,26,42 | kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- vitrina sa oruđem (Vinča exponents 17) ---
+Vinča exponents 17.jpg | vin-001 | Vitrina sa oruđem od kamena, kosti i školjke | orudje | | kamen, kost, školjka | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 17.jpg | vin-001 | Glačane kamene sekire i tesle | orudje | 56,15,44,52 | kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 17.jpg | vin-001 | Sečiva, pločice i privesci od školjke | orudje | 24,22,34,34 | školjka, kamen | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinča exponents 17.jpg | vin-001 | Zdele i lonac uz oruđe | posuda | 0,6,24,44 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- crno glačana keramika (Vinca ceramics 1c) ---
+Vinca ceramics 1c.jpg | vin-001 | Crno glačana amfora sa ušicama | posuda | 30,0,60,45 | pečena zemlja | Vinča C | |
+Vinca ceramics 1c.jpg | vin-001 | Crno glačana posuda na tri noge | posuda | 36,38,52,60 | pečena zemlja | Vinča C | |
+Vinca ceramics 1c.jpg | vin-001 | Mala zdela na postolju | posuda | 5,34,26,26 | pečena zemlja | Vinča C | |
+
+# --- vitrina sa amforama (Vinca pottery 1) ---
+Vinca pottery 1.jpg | vin-001 | Vitrina sa amforama i zdelama | vitrina | | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinca pottery 1.jpg | vin-001 | Amfora sa urezanim ukrasom na trbuhu | posuda | 26,33,26,47 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinca pottery 1.jpg | vin-001 | Velika amfora sa dve ušice | posuda | 48,30,25,52 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinca pottery 1.jpg | vin-001 | Lonac sa ušicom | posuda | 66,42,24,32 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+Vinca pottery 1.jpg | vin-001 | Crveno bojena zdela iz vitrine | posuda | 0,56,21,26 | pečena zemlja | Vinča B–D | Arheološko nalazište Vinča, izložbeni prostor |
+
+# --- pojedinačni predmeti sa Belog Brda ---
+Prosomorphic lid 2.jpg | vin-001 | Posuda sa prozopomorfnim poklopcem, muzejska rekonstrukcija | prosopomorfna | | pečena zemlja | Vinča B | Arheološko nalazište Vinča, izložbeni prostor |
+Lady of Vinca.jpg | vin-001 | „Dama iz Vinče" — antropomorfna figurina | antropomorfna | | pečena zemlja | Vinča B–C | |
+Vidovdanka.jpg | vin-001 | „Vidovdanka" — antropomorfna figurina | antropomorfna | | pečena zemlja | Vinča B2, oko 4800. p.n.e. | Narodni muzej u Beogradu |
+Seated figure from Vinča-Belo Brdo.jpg | vin-001 | Sedeća figurina sa Belog Brda | antropomorfna | | pečena zemlja | Vinča B–C | |
+Vinca clay figure 02.jpg | vin-001 | Sedeća figurina sa Belog Brda, drugi snimak | antropomorfna | | pečena zemlja | Vinča B–C | |
+Амфора из Винче.jpg | vin-001 | Velika amfora sa punktiranim ornamentom | posuda | | pečena zemlja | Vinča C | |
+
+# --- Pločnik, predmeti kojima muzejski opis navodi nalazište ---
+Народни музеј Топлице, археологија, налазиште Плочник неолит.jpg | vin-002 | Bakarni predmet sa kukastim vrhom | orudje | | bakar | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, налазиште Плочник, део алата.jpg | vin-002 | Bakarno dleto | orudje | | bakar | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, налазиште Плочник.jpg | vin-002 | Sekira-čekić sa otvorom za držalju | orudje | | bakar | | Narodni muzej Toplice, Prokuplje |
+
+# --- Divlje polje kod Kraljeva: pojedinačni snimci predmeta sa grupne slike ---
+Narodni muzej Kraljevo - antropomorfna figurina od pečene zemlje, vinčanska kultura.jpg | vin-019 | Figurina sa raširenim rukama | antropomorfna | | pečena zemlja | vinčanska kultura | Narodni muzej Kraljevo |
+Narodni muzej Kraljevo - antropomorfna figurina vinčanske kulture.jpg | vin-019 | Glava figurine sa maskom | antropomorfna | | pečena zemlja | vinčanska kultura | Narodni muzej Kraljevo |
+Narodni muzej Kraljevo - antropomorfna figurina, pečena zemlja, vinčanska kultura, IV milenijum p.n.e.jpg | vin-019 | Figurina sa meandarskim ornamentom na telu | antropomorfna | | pečena zemlja | IV milenijum p.n.e. | Narodni muzej Kraljevo |
+Narodni muzej Kraljevo - antropomorfna figurina, pečena zemlja, vinčanska kultura.jpg | vin-019 | Figurina sa rukama u obliku petlji | antropomorfna | | pečena zemlja | vinčanska kultura | Narodni muzej Kraljevo |
+Narodni muzej Kraljevo - antropomorfna figurina, vinčanska kultura.jpg | vin-019 | Stojeća figurina sa urezanom odećom | antropomorfna | | pečena zemlja | vinčanska kultura | Narodni muzej Kraljevo |
+
+# --- Gomolava i Potporanj u vitrini Muzeja Vojvodine ---
+Muzej Vojvodine, eksponati iz vinčanske kulture.jpg | vin-005 | Vitrina Muzeja Vojvodine — statuete iz Gomolave i Potpornja i bukranioni iz Gomolave | vitrina | | pečena zemlja | vinčanska kultura | Muzej Vojvodine, Novi Sad |
+
+# --- Muzej Kosova, predmeti bez lokaliteta ---
+Figurine antropomorfe 1.JPG | zbr-010 | Prozopomorfni poklopac sa rogovima | prosopomorfna | | pečena zemlja | | Muzej Kosova, Priština |
+Muzeu i Kosovës 9.JPG | zbr-010 | Posuda sa četiri ušice i crvenim premazom | posuda | | pečena zemlja | | Muzej Kosova, Priština |
+Muzeu i Kosovës 13.JPG | zbr-010 | Žrtvenik na četiri noge sa cik-cak ornamentom | zrtvenik | | pečena zemlja | | Muzej Kosova, Priština |
+Muzeu i Kosovës 18.JPG | zbr-010 | Pehar na visokoj nozi sa kanelovanim trbuhom | posuda | | pečena zemlja | | Muzej Kosova, Priština |
+
+# --- Muzej grada Novog Sada ---
+Muzej grada Novog Sada - figurine, neolit, vinčanska kultura.jpg | zbr-011 | Figurina sa raširenim rukama, fragment | antropomorfna | 10,14,28,62 | pečena zemlja | | Muzej grada Novog Sada |
+Muzej grada Novog Sada - figurine, neolit, vinčanska kultura.jpg | zbr-011 | Fragment figurine sa naglašenim ramenima | antropomorfna | 50,10,36,54 | pečena zemlja | | Muzej grada Novog Sada |
+Muzej grada Novog Sada - zdela iz neolita, vinčanska kultura.jpg | zbr-011 | Zdela sa školjkama roda Unio | ostaci | | školjka, pečena zemlja | | Muzej grada Novog Sada |
+Muzej grada Novog Sada - zdela, neolit, vinčanska kultura.jpg | zbr-011 | Zdela bikoničnog profila | posuda | | pečena zemlja | | Muzej grada Novog Sada |
+
+# --- Zavičajni muzej u Jagodini ---
+Завичајни музеј Јагодина - украшена опека из неолита, Винчанска култура.jpg | zbr-012 | Dve glinene ploče sa urezanim geometrijskim ornamentom | plocica | | pečena zemlja | | Zavičajni muzej u Jagodini |
+Завичајни музеј Јагодина - чиније из неолита, Винчанска култура.jpg | zbr-012 | Dve zdele sa crvenim premazom | posuda | | pečena zemlja | | Zavičajni muzej u Jagodini |
+
+# --- Narodni muzej Toplice, predmeti sa inventarskim brojem bez lokaliteta ---
+Народни музеј Топлице, археологија, глава фигурине 06.jpg | zbr-013 | Glava figurine sa urezanim licem | antropomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje | 2384
+Народни музеј Топлице, археологија, глава фигурине 07.jpg | zbr-013 | Glava figurine sa naglašenim nosem | antropomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje | 2385
+Народни музеј Топлице, археологија, глава фигурине 09.jpg | zbr-013 | Glava figurine, fragment | antropomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje | 2387
+Народни музеј Топлице, археологија, глава фигурине 3.jpg | zbr-013 | Prozopomorfni poklopac sa aplikovanim očima | prosopomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, фигурина 2.jpg | zbr-013 | Figurina sa rukama položenim na grudi | antropomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, фигурина глава.jpg | zbr-013 | Glava figurine sa urezanom kosom | antropomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, фигурина животиње 01.jpg | zbr-013 | Figurina životinje sa nizom udubljenja | zoomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje | 2416
+Народни музеј Топлице, археологија, фигурина животиње 1.jpg | zbr-013 | Figurina goveda, mala | zoomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, фигурина животиње 2.jpg | zbr-013 | Figurina goveda | zoomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje |
+Народни музеј Топлице, археологија, фигурина животиње.jpg | zbr-013 | Figurina goveda sa rogovima | zoomorfna | | pečena zemlja | | Narodni muzej Toplice, Prokuplje | 2371
+
+# --- Muzej umetnosti u Klivlendu ---
+Serbia, Vinça culture, Neolithic Era - Vinca Idol - 2000.201 - Cleveland Museum of Art.tif | zbr-014 | Vinčanska figurina sa maskom i urezanom odećom | antropomorfna | | pečena zemlja | 4500–3500. p.n.e. | Cleveland Museum of Art | 2000.201
+Serbia, Vinça culture, Neolithic Era - Vinca Idol - 2000.202 - Cleveland Museum of Art.tif | zbr-014 | Vinčanska figurina sa raširenim rukama | antropomorfna | | pečena zemlja | 4500–3500. p.n.e. | Cleveland Museum of Art | 2000.202

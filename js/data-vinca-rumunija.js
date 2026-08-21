@@ -27,28 +27,32 @@ window.VINCA.sites.push(
       fid: 'vin-101-a', title: 'Pločica sa urezanim znacima iz Turdaša', type: 'plocica',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
-      commons: 'Tordosi naptárkő.jpg',
+      img: 'img/vin-101/vin-101-plocica-sa-urezanim-znacima-iz-turdasa.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Tordosi_napt%C3%A1rk%C5%91.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-101-b', title: 'Predmet sa urezanim znacima, Turdaș — snimak I', type: 'plocica',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
-      commons: 'Tordosi naptár-csillagtérkép 01.JPG',
+      img: 'img/vin-101/vin-101-predmet-sa-urezanim-znacima-turdas-snimak.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Tordosi_napt%C3%A1r-csillagt%C3%A9rk%C3%A9p_01.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-101-c', title: 'Predmet sa urezanim znacima, Turdaș — snimak II', type: 'plocica',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
-      commons: 'Tordosi naptár-csillagtérkép 02.JPG',
+      img: 'img/vin-101/vin-101-predmet-sa-urezanim-znacima-turdas-snimak-2.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Tordosi_napt%C3%A1r-csillagt%C3%A9rk%C3%A9p_02.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-101-d', title: 'Predmeti pozne turdaške kulture, zbirka u Aiudu', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'pozni Turdaș',
       museum: 'Muzeul de Istorie Aiud',
-      commons: 'Aiud History Museum 2011 - Late Turdas Culture and Decea Muresului Culture Items.JPG',
+      img: 'img/vin-101/vin-101-predmeti-pozne-turdaske-kulture-zbirka-u-a.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Aiud_History_Museum_2011_-_Late_Turdas_Culture_and_Decea_Muresului_Culture_Items.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -82,14 +86,16 @@ window.VINCA.sites.push(
       fid: 'vin-102-a', title: 'Tărtărijska pločica — prva', type: 'plocica',
       material: 'pečena zemlja', h: 6, dating: 'sporno, po objavi Vinča A–B',
       museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
-      commons: 'Tartaria 1 sml.jpg',
+      img: 'img/vin-102/vin-102-tartarijska-plocica-prva.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Tartaria_1_sml.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-102-b', title: 'Tărtărijska pločica — druga', type: 'plocica',
       material: 'pečena zemlja', dating: 'sporno, po objavi Vinča A–B',
       museum: 'Muzeul Național de Istorie a Transilvaniei, Cluj',
-      commons: 'Tartaria2.jpg',
+      img: 'img/vin-102/vin-102-tartarijska-plocica-druga.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Tartaria2.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -122,7 +128,8 @@ window.VINCA.sites.push(
       fid: 'vin-103-a', title: 'Replika oltara iz svetilišta u Parți', type: 'zrtvenik',
       material: 'glina, rekonstrukcija', dating: 'Vinča B2–C',
       museum: 'Muzeul Banatului, Timișoara',
-      commons: 'Replica of the Altar from the Sanctuary at Parta.jpg',
+      img: 'img/vin-103/vin-103-replika-oltara-iz-svetilista-u-parti.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Replica_of_the_Altar_from_the_Sanctuary_at_Parta.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {

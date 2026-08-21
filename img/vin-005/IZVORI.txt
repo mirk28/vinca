@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+vin-005-eksponati-vincanske-kulture-u-muzeju-vojvo.jpg | Eksponati vinčanske kulture u Muzeju Vojvodine | Britni bezpirs | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Muzej_Vojvodine%2C_eksponati_iz_vin%C4%8Danske_kulture.jpg | antropomorfna | pečena zemlja | Vinča C–D | Muzej Vojvodine, Novi Sad | 
+vin-005-vitrina-muzeja-vojvodine-statuete-iz-gomol.jpg | Vitrina Muzeja Vojvodine — statuete iz Gomolave i Potpornja i bukranioni iz Gomolave | Britni bezpirs | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Muzej_Vojvodine%2C_eksponati_iz_vin%C4%8Danske_kulture.jpg | vitrina | pečena zemlja | vinčanska kultura | Muzej Vojvodine, Novi Sad | 

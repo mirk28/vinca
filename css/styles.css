@@ -193,6 +193,12 @@ html, body {
   outline: 1px solid rgba(255,255,255,.45);
 }
 .pin.ostava { border-radius: 2px; }
+/* Isprekidan obod = zbirka, ne nalazište. Predmet je tu samo zato što se zna
+   gde se čuva; odakle je iskopan ne zna se, pa marker ne sme da tvrdi položaj. */
+.pin.zbirka {
+  border-radius: 1px; border-style: dashed;
+  box-shadow: 0 0 0 1px rgba(0,0,0,.45), 0 1px 4px rgba(0,0,0,.6);
+}
 /* Šupalj marker = nalazište bez ijedne objavljene figurine (obim neobjavljen). */
 .pin.hollow { box-shadow: 0 0 0 1px rgba(0,0,0,.75), 0 1px 5px rgba(0,0,0,.7); }
 .pin.hollow.tel, .pin.hollow.svetiliste { outline-width: 2px; }

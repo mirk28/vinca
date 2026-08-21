@@ -1,4 +1,7 @@
 node_modules/
+# Kandidati za pregled pre žetve — ne ulaze u repozitorijum.
+tmp-peek/
+__pycache__/
 npm-debug.log*
 .DS_Store
 Thumbs.db

@@ -1,0 +1,5 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-001-zrtvenik-iz-zbirke-cucutenija.jpg | Žrtvenik iz zbirke Cucutenija | Cristian Chirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cucuteni_altar_IMG_3686.JPG | zrtvenik | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+cuc-001-maska-iz-zbirke-cucutenija.jpg | Maska iz zbirke Cucutenija | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:CucuteniMask2.JPG | prosopomorfna | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+cuc-001-pintadera-iz-zbirke-cucutenija.jpg | Pintadera iz zbirke Cucutenija | CristianChirita | javno dobro | https://commons.wikimedia.org/wiki/File:PintanderaCucuteni2.JPG | pintadera | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 
+cuc-001-predmeti-iz-muzejske-postavke-u-cucuteniju.jpg | Predmeti iz muzejske postavke u Cucuteniju | Cristian Chirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cucuteni_IMG_3664.JPG | antropomorfna | pečena zemlja | Cucuteni A–B | Muzeul Cucuteni, Băiceni | 

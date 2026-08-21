@@ -1,0 +1,18 @@
+# STARČEVO — originalni predmeti iz postavke Starčevačkog muzeja
+# commons fajl | id | naslov | tip | isečak x,y,š,v u % | materijal | datovanje | muzej | inv
+#
+# Od 153 snimka ovog muzeja samo pet prikazuje originalne neolitske predmete.
+# Muzej je osnovan 2020. i njegove osvetljene ružičaste vitrine drže gipsane
+# replike („Посуда од гипса, реконструкција"), a ostatak postavke je etnografija,
+# Banatska vojna granica, društveni život 20. veka i rekonstrukcija koliba u
+# dvorištu. Replika nije nalaz i ne ulazi u katalog.
+#
+# Pet ploča sa crnom podlogom drže originale: legenda uz svaku kaže
+# „Старчево-Град · Предмети из збирке Народног музеја Панчево", pa predmeti
+# imaju dokumentovano nalazište i pripisani su zapisu sta-001, a ne muzeju.
+
+Starčevački muzej 21.jpg | sta-001 | Umetna sečiva za kompozitni srp | orudje | 11,9,79,58 | okresani kamen | starčevačka kultura | Narodni muzej Pančevo (postavka Starčevačkog muzeja) |
+Starčevački muzej 22.jpg | sta-001 | Spatule — kašike od obrađenih životinjskih kostiju | orudje | 14,9,76,60 | kost | starčevačka kultura | Narodni muzej Pančevo (postavka Starčevačkog muzeja) |
+Starčevački muzej 23.jpg | sta-001 | Sekire od obrađenog kamena | orudje | 11,8,79,60 | glačani kamen | starčevačka kultura | Narodni muzej Pančevo (postavka Starčevačkog muzeja) |
+Starčevački muzej 24.jpg | sta-001 | Delovi posuda fine fakture sa slikanim ukrasom | posuda | 15,9,79,58 | pečena zemlja, slikano | starčevačka kultura | Narodni muzej Pančevo (postavka Starčevačkog muzeja) |
+Starčevački muzej 25.jpg | sta-001 | Ljušture puževa i zubi divlje svinje | ostaci | 14,13,78,58 | školjka, zub | starčevačka kultura | Narodni muzej Pančevo (postavka Starčevačkog muzeja) |

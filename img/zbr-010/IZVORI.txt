@@ -1,0 +1,5 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+zbr-010-prozopomorfni-poklopac-sa-rogovima.jpg | Prozopomorfni poklopac sa rogovima | Ardianlumi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Figurine_antropomorfe_1.JPG | prosopomorfna | pečena zemlja |  | Muzej Kosova, Priština | 
+zbr-010-posuda-sa-cetiri-usice-i-crvenim-premazom.jpg | Posuda sa četiri ušice i crvenim premazom | Shainderek | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Muzeu_i_Kosov%C3%ABs_9.JPG | posuda | pečena zemlja |  | Muzej Kosova, Priština | 
+zbr-010-zrtvenik-na-cetiri-noge-sa-cik-cak-ornamen.jpg | Žrtvenik na četiri noge sa cik-cak ornamentom | Shainderek | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Muzeu_i_Kosov%C3%ABs_13.JPG | zrtvenik | pečena zemlja |  | Muzej Kosova, Priština | 
+zbr-010-pehar-na-visokoj-nozi-sa-kanelovanim-trbuh.jpg | Pehar na visokoj nozi sa kanelovanim trbuhom | Shainderek | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Muzeu_i_Kosov%C3%ABs_18.JPG | posuda | pečena zemlja |  | Muzej Kosova, Priština | 

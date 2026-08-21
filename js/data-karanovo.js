@@ -53,7 +53,8 @@ window.VINCA.sites.push(
       fid: 'kar-002-a', title: 'Glinena glava u prirodnoj veličini iz varnenske nekropole', type: 'prosopomorfna',
       material: 'pečena zemlja', dating: 'Varna, oko 4500. p.n.e.',
       museum: 'Arheologičeski muzej Varna',
-      commons: 'Human-sized clay head found at Varna necropolis.png',
+      img: 'img/kar-002/kar-002-glinena-glava-u-prirodnoj-velicini-iz-varn.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Human-sized_clay_head_found_at_Varna_necropolis.png',
       credit: 'Wikimedia Commons', license: 'slobodna'
     },
     {
@@ -124,21 +125,24 @@ window.VINCA.sites.push(
       fid: 'kar-004-a', title: 'Kultna scena sa tela Ovčarovo', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'Karanovo V–VI',
       museum: 'NAIM, Sofija',
-      commons: 'Cult scene Ovcharovo tell.jpg',
+      img: 'img/kar-004/kar-004-kultna-scena-sa-tela-ovcarovo.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Cult_scene_Ovcharovo_tell.jpg',
       credit: 'Filipov Ivo / Wikimedia Commons', license: 'CC BY-SA 4.0'
     },
     {
       fid: 'kar-004-b', title: 'Minijaturna kultna scena, drugi snimak', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'Karanovo V–VI',
       museum: 'NAIM, Sofija',
-      commons: 'Ovcharovo tell, miniature culture scene, Bulgaria, 6th millennium BC.jpg',
+      img: 'img/kar-004/kar-004-minijaturna-kultna-scena-drugi-snimak.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Ovcharovo_tell%2C_miniature_culture_scene%2C_Bulgaria%2C_6th_millennium_BC.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA 4.0'
     },
     {
       fid: 'kar-004-c', title: 'Kultna scena u postavci muzeja u Sofiji', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'Karanovo V–VI',
       museum: 'NAIM, Sofija',
-      commons: 'Sofia - Clay Prehistoric Cult Scene.jpg',
+      img: 'img/kar-004/kar-004-kultna-scena-u-postavci-muzeja-u-sofiji.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Sofia_-_Clay_Prehistoric_Cult_Scene.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -235,7 +239,8 @@ window.VINCA.sites.push(
       fid: 'kar-008-a', title: 'Sedeći idol iz oblasti Pazardžika', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'V milenijum p.n.e.',
       museum: 'Naturhistorisches Museum, Wien',
-      commons: 'NHM - Pazardzik Sitzidol.jpg',
+      img: 'img/kar-008/kar-008-sedeci-idol-iz-oblasti-pazardzika.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:NHM_-_Pazardzik_Sitzidol.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -266,7 +271,8 @@ window.VINCA.sites.push(
       fid: 'kar-009-a', title: 'Gradešnička pločica, prednja strana', type: 'plocica',
       material: 'pečena zemlja', dating: 'oko 4800–4500. p.n.e.',
       museum: 'Regionalen istoričeski muzej Vraca',
-      commons: 'Gradeshnitsa front.jpg',
+      img: 'img/kar-009/kar-009-gradesnicka-plocica-prednja-strana.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Gradeshnitsa_front.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -341,14 +347,16 @@ window.VINCA.sites.push(
       fid: 'kar-012-a', title: 'Figurina koja drži posudu, Olteniţa', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Gumelnița, 4600–3900. p.n.e.',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Oltenita deity holding pot gurnelnita 4600-3900 mnir.jpg',
+      img: 'img/kar-012/kar-012-figurina-koja-drzi-posudu-oltenita.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Oltenita_deity_holding_pot_gurnelnita_4600-3900_mnir.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'kar-012-b', title: 'Zlatni privesak u obliku idola', type: 'nakit',
       material: 'zlato', dating: 'Gumelnița',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Pandativ de aur din neolitic (idol) (Gumelnita).jpg',
+      img: 'img/kar-012/kar-012-zlatni-privesak-u-obliku-idola.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Pandativ_de_aur_din_neolitic_%28idol%29_%28Gumelnita%29.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -381,28 +389,32 @@ window.VINCA.sites.push(
       fid: 'kar-013-a', title: 'Ženska antropomorfna figurina iz Vidre', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Gumelnița',
       museum: 'Muzeul Municipiului Bucureşti',
-      commons: 'Anthropomorphic female clay figurine, by Gumelnița Culture, Vidra (BMM).jpg',
+      img: 'img/kar-013/kar-013-zenska-antropomorfna-figurina-iz-vidre.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Anthropomorphic_female_clay_figurine%2C_by_Gumelni%C8%9Ba_Culture%2C_Vidra_%28BMM%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'kar-013-b', title: 'Antropomorfne glinene figurine iz Vidre', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Gumelnița',
       museum: 'Muzeul Municipiului Bucureşti',
-      commons: 'Anthropomorphic clay figurines, by Gumelnița Culture, Vidra (BMM).jpg',
+      img: 'img/kar-013/kar-013-antropomorfne-glinene-figurine-iz-vidre.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Anthropomorphic_clay_figurines%2C_by_Gumelni%C8%9Ba_Culture%2C_Vidra_%28BMM%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'kar-013-c', title: 'Kostani idol tipa „en violon"', type: 'nakit',
       material: 'kost', dating: 'Gumelnița',
       museum: 'Muzeul Municipiului Bucureşti',
-      commons: '"En violon" - type bone figurine, by Gumelnița Culture, Vidra (BMM).jpg',
+      img: 'img/kar-013/kar-013-kostani-idol-tipa-en-violon.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:%22En_violon%22_-_type_bone_figurine%2C_by_Gumelni%C8%9Ba_Culture%2C_Vidra_%28BMM%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'kar-013-d', title: 'Pločasta figurina od kosti velikog sisara', type: 'nakit',
       material: 'kost', dating: 'Gumelnița',
       museum: 'Muzeul Municipiului Bucureşti',
-      commons: 'Anthropomorphic flat figurine made from the leg bone of a large mammal, by Gumelnița Culture, BMM.jpg',
+      img: 'img/kar-013/kar-013-plocasta-figurina-od-kosti-velikog-sisara.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Anthropomorphic_flat_figurine_made_from_the_leg_bone_of_a_large_mammal%2C_by_Gumelni%C8%9Ba_Culture%2C_BMM.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -433,14 +445,16 @@ window.VINCA.sites.push(
       fid: 'kar-014-a', title: 'Pločaste kostane figurine iz Sultane i Vidre', type: 'nakit',
       material: 'kost', dating: 'Gumelnița',
       museum: 'Muzeul Dunării de Jos, Călărași',
-      commons: 'Flat anthropomorphic bone figurines, by Gumelnița Culture, Vidra (BMM), Sultana - Malu Roșu, Sărulești - Măgureni Movilă (MGCO).jpg',
+      img: 'img/kar-014/kar-014-plocaste-kostane-figurine-iz-sultane-i-vid.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Flat_anthropomorphic_bone_figurines%2C_by_Gumelni%C8%9Ba_Culture%2C_Vidra_%28BMM%29%2C_Sultana_-_Malu_Ro%C8%99u%2C_S%C4%83rule%C8%99ti_-_M%C4%83gureni_Movil%C4%83_%28MGCO%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'kar-014-b', title: 'Figurine od pečene zemlje, Gumelnița B i Sultana', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Gumelnița B',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Gumelnita - Figurine din teracotă Sultana.jpg',
+      img: 'img/kar-014/kar-014-figurine-od-pecene-zemlje-gumelnita-b-i-su.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Gumelnita_-_Figurine_din_teracot%C4%83_Sultana.jpg',
       credit: 'Vladimir Dumitrescu, objava iz 1937.', license: 'javno dobro'
     }
   ],
@@ -522,6 +536,138 @@ window.VINCA.sites.push(
   src: [
     'Popovici, D. i dr. 2000. Les recherches archéologiques du tell de Hârșova. Bucureşti–Tulcea',
     'Randoin, B., Popovici, D. i Rialland, Y. 2000. Metoda de săpătură și înregistrarea datelor stratigrafice. Cercetări Arheologice 11'
+  ]
+},
+
+{
+  id: 'kar-018',
+  name: 'Muldava',
+  local: 'Мулдава',
+  culture: 'kar',
+  phase: 'Karanovo I — rani neolit, ispod eneolitskog kompleksa',
+  from: -6100, to: -5600,
+  country: 'Bugarska',
+  region: 'Oblast Plovdiv, opština Asenovgrad, podnožje Rodopa',
+  lat: 42.0333, lon: 24.8667,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Petar Detev, 1960-e; materijal u plovdivskom muzeju',
+  museum: ['Regionalen arheologičeski muzej Plovdiv'],
+  nfig: 25,
+  desc: 'Ranoneolitsko naselje trakijske nizije, iz koga potiče zoomorfni sud u obliku jelena — jedan od najranijih figuralnih sudova celog Balkana. Zapis je hronološki najstariji u ovoj kulturnoj grupi i zato je u njoj poseban: Karanovo I je rani neolit, savremen starčevačkom, a ne eneolitski kompleks po kome je grupa nazvana. Stoji ovde jer je ceo bugarski niz Karanovo I–VII izveden iz jednog profila, pa razdvajanje ranog sloja u zasebnu kulturu ne bi odgovaralo ni literaturi ni stratigrafiji. Ubikacija je pretpostavljena po selu, jer položaj nalazišta u objavama nije dat koordinatom.',
+  src: [
+    'Detev, P. 1968. Praistoričeskoto selište pri selo Muldava. Godišnik na Narodnija arheologičeski muzej Plovdiv 6',
+    'Nikolov, V. 2007. Neolitni kulturi v Bălgarija. Sofija'
+  ]
+},
+
+{
+  id: 'kar-019',
+  name: 'Gălăbnik',
+  local: 'Гълъбник',
+  culture: 'kar',
+  phase: 'rani neolit i rani eneolit doline Strume',
+  from: -5900, to: -4400,
+  country: 'Bugarska',
+  region: 'Oblast Pernik, opština Radomir, dolina Strume',
+  lat: 42.5200, lon: 22.9800,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Jordan Pavlov i Malgožata Grebska-Kulova, bugarsko-poljski projekat od 1980-ih',
+  museum: ['Regionalen istoričeski muzej Pernik'],
+  nfig: 30,
+  desc: 'Višeslojno naselje u dolini Strume, na putu kojim je neolit ulazio sa juga u središnji Balkan. Odavde potiče ogrlica od nekoliko hiljada perli — nalaz koji pokazuje da je proizvodnja nakita u ovom krugu bila serijska, a ne pojedinačna. Ubikacija je pretpostavljena po selu Gălăbniku.',
+  src: [
+    'Pavlúk, J. i Bakămska, A. 1993. Die Ausgrabungen in Gălăbnik. U: Actes du XIIe Congrès International des Sciences Préhistoriques. Bratislava',
+    'Grebska-Kulova, M. 2005. Struma valley in the Neolithic. Sofija'
+  ]
+},
+
+{
+  id: 'kar-020',
+  name: 'Djakovo',
+  local: 'Дяково',
+  culture: 'kar',
+  phase: 'pozni eneolit jugozapadne Bugarske',
+  from: -4500, to: -4000,
+  country: 'Bugarska',
+  region: 'Oblast Kjustendil, opština Dupnica, dolina Džermana',
+  lat: 42.2200, lon: 23.0200,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Istoričeski muzej Dupnica, terenska istraživanja i spasavanja',
+  museum: ['Istoričeski muzej Dupnica'],
+  nfig: 10,
+  desc: 'Naselje poznog eneolita u okolini Dupnice, poznato po keramici koju dupnički muzej vodi kao zasebnu grupu uz stariji materijal iz Slatina (v. kar-010). U bazi je zato što ova dva nalazišta zajedno pokrivaju ceo eneolitski niz jugozapadne Bugarske, a njihova zbirka je jedina koja je za taj deo zemlje objavljena sa fotografijama pod slobodnom licencom. Ubikacija je pretpostavljena po selu.',
+  src: [
+    'Čohadžiev, S. 2006. Slatino — praistoričeski selišta. Veliko Tarnovo',
+    'Zbornik „Dupnica prez vekovete". Istoričeski muzej Dupnica'
+  ]
+},
+
+{
+  id: 'kar-021',
+  name: 'Stara Zagora — Neolitska stanovanja',
+  local: 'Стара Загора — Неолитни жилища',
+  culture: 'kar',
+  phase: 'Karanovo I–II — rani neolit, na istom mestu i eneolitski sloj',
+  from: -6100, to: -5500,
+  country: 'Bugarska',
+  region: 'Oblast Stara Zagora, Gornotrakijska nizija, Okražna bolnica',
+  lat: 42.4275, lon: 25.6086,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Georgi Kitov i Dimitar Nikolov 1969–1979; muzej podignut nad iskopom 1979.',
+  museum: ['Muzej „Neolitni žilišta", Stara Zagora', 'Regionalen istoričeski muzej Stara Zagora'],
+  nfig: 20,
+  desc: 'Dve ranoneolitske kuće sačuvane do visine od dva metra, izgorele i time konzervirane, sa celim posuđem na mestu na kome je stajalo — u Evropi ne postoji bolji sačuvan ranoneolitski stambeni sklop. Nad iskopom je 1979. podignuta zgrada muzeja, pa je ubikacija sigurna do metra. Za katalog je važno što pokazuje kontekst: keramika i sitna plastika ovde nisu iz zapune nego iz prostorije u kojoj su bile u upotrebi. Kao i Muldava (v. kar-018), sloj je rani neolit, dakle stariji od eneolitskog kompleksa po kome je grupa nazvana.',
+  src: [
+    'Nikolov, D. i Kitov, G. 1979. Neolitni žilišta v Stara Zagora. Sofija',
+    'Nikolov, V. 2007. Neolitni kulturi v Bălgarija. Sofija'
+  ]
+},
+
+{
+  id: 'kar-022',
+  name: 'Măgura Jilavei',
+  local: 'Măgura Jilavei',
+  culture: 'kar',
+  phase: 'Gumelnița',
+  from: -4600, to: -3900,
+  country: 'Rumunija',
+  region: 'Județ Ilfov, Jilava, južno od Bukurešta',
+  lat: 44.3417, lon: 26.0917,
+  conf: 'niska',
+  sitetype: 'tel',
+  digs: 'Dinu Rosetti i Muzej grada Bukurešta, 1930-e',
+  museum: ['Muzeul Municipiului Bucureşti — palata Șuțu'],
+  nfig: 15,
+  desc: 'Manji tel u nizu gumelnickih nalazišta oko Bukurešta, iskopavan u istom pohodu u kome i Vidra (v. kar-013). U postavci palate Șuțu njegovi sudovi stoje sa legendom koja navodi nalazište, među njima i sud u obliku obuće — oblik koji u ovoj kulturi nije redak i koji se tumači kao prilog, ne kao posuda za upotrebu. Ubikacija je pretpostavljena, jer se položaj tela u objavama navodi samo opisno.',
+  src: [
+    'Rosetti, D. V. 1932. Săpăturile de la Vidra și împrejurimi. Bucureşti',
+    'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
+  ]
+},
+
+{
+  id: 'kar-023',
+  name: 'Mânăstirea',
+  local: 'Mânăstirea, Călărași',
+  culture: 'kar',
+  phase: 'Gumelnița A2–B1',
+  from: -4500, to: -4100,
+  country: 'Rumunija',
+  region: 'Județ Călărași, leva obala Dunava istočno od Olteniţe',
+  lat: 44.2333, lon: 26.8667,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'terenska istraživanja Muzeja Dunării de Jos i Muzeja Teohari Antonescu',
+  museum: ['Muzeul Județean Teohari Antonescu, Giurgiu'],
+  nfig: 10,
+  desc: 'Nalazište sa koga potiče posuda sa dvema zagrljenim figurama na obodu, u literaturi i muzejskim legendama poznata kao „dvoje ljubavnika". Predmet je u ovoj kulturi izuzetak: gumelnicka plastika je gotovo bez izuzetka pojedinačna figura, a ne prizor sa dvema osobama u odnosu. Nalazište je poznato uglavnom po tom nalazu, pa je ubikacija data po komuni.',
+  src: [
+    'Șerbănescu, D. i Comșa, A. 2004. Descoperiri arheologice în județul Călărași. Cultură și Civilizație la Dunărea de Jos 21',
+    'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
   ]
 }
 

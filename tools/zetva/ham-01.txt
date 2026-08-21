@@ -1,0 +1,39 @@
+# fajl na Komonsu | id zapisa | naslov | tip | isecak l,t,w,h u % | materijal | datovanje | muzej | inv
+#
+# Hamangia i Butmir — poslednja serija. Hamangijski fond na Komonsu je mali i
+# gotovo iscrpljen prethodnom serijom (Durankulak je ušao uz Karanovo), pa ovde
+# ostaje ono što je izvan durankulačkog kompleksa. Butmir se dopunjava tablama
+# iz literature XIX i XX veka, koje su za ovu kulturu i dalje glavni objavljeni
+# izvor slika.
+
+# --- Černavoda, „Sedeća žena" pojedinačno (ham-001) ---
+Bucharest - The Sitting Woman of Cernavoda - img.jpg | ham-001 | „Sedeća žena" iz Černavode, pojedinačan snimak | antropomorfna | | pečena zemlja, glačana | Hamangia III, oko 5000–4600. p.n.e. | Muzeul Național de Istorie a României, Bucureşti |
+
+# --- Histrija, hamangijska keramika (ham-005) ---
+2006 0814 Hamangia Histria Museum 20060300.jpg | ham-005 | Hamangijske posude u vitrini muzeja u Histriji | posuda | | pečena zemlja | Hamangia II–III | Muzeul Cetatea Histria |
+2006 0814 Hamangia Histria Museum 20060300.jpg | ham-005 | Zdela sa zaobljenim trbuhom i oštećenim obodom | posuda | 16,33,42,45 | pečena zemlja | Hamangia II–III | Muzeul Cetatea Histria |
+2006 0814 Hamangia Histria Museum 20060300.jpg | ham-005 | Cilindrični sud sa uvučenim vratom | posuda | 52,30,32,42 | pečena zemlja | Hamangia II–III | Muzeul Cetatea Histria |
+
+# --- Arheološki muzej u Varni, hamangijska plastika bez nalazišta (zbr-015) ---
+Human-sized clay head found at Varna necropolis.png | zbr-015 | Glava u prirodnoj veličini sa dna Varnenskog jezera | antropomorfna | | pečena zemlja | pozni halkolit, 4500–4000. p.n.e. po podatku uz snimak | Regionalen arheologičeski muzej Varna |
+Female figurine, clay, 4900-4600 BC, AM Varna, Varm53.jpg | zbr-015 | Ženska figurina od pečene zemlje | antropomorfna | | pečena zemlja | 4900–4600. p.n.e. | Regionalen arheologičeski muzej Varna | Varm53
+Female figurines, clay, ivory, bone, 4900-4600 BC, AM Varna, Varm51.jpg | zbr-015 | Ženske figurine od zemlje, slonovače i kosti | antropomorfna | | pečena zemlja, slonovača, kost | 4900–4600. p.n.e. | Regionalen arheologičeski muzej Varna | Varm51
+
+# --- Butmir, keramika i table (but-001) ---
+Butmirska vaza.jpg | but-001 | Butmirska vaza sa spiralnim ornamentom | posuda | | pečena zemlja, glačana | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Plate LXVIII-.jpg | but-001 | Butmirska keramika sa spiralnim ornamentom, tabla LXVIII iz Munroa 1912 | posuda | 12,13,78,70 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Plate LXVIII-.jpg | but-001 | Fragment sa dvostrukom spiralom, tabla LXVIII br. 3 | posuda | 58,15,23,13 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Plate LXVIII-.jpg | but-001 | Fragment sa dvema spiralama u nizu, tabla LXVIII br. 6 | posuda | 58,31,25,16 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Plate LXVIII-.jpg | but-001 | Fragment sa spiralom i urezanim pojasom, tabla LXVIII br. 8 | posuda | 40,45,24,12 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Butmir culture pottery fragments.png | but-001 | Butmirski fragmenti sa spiralnim ornamentom, crtež iz Parkina | posuda | | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+
+# --- Butmir, tabla iz „Die österreichisch-ungarische Monarchie" 1901 (but-001) ---
+Der osterreichisch-ungarische Monarchie in Wort und Bild. 22 1901 (127930008).jpg | but-001 | Butmirski nalazi: posude, figurine i kameno oruđe, tabla iz 1901. | vitrina | 10,15,64,68 | pečena zemlja, kamen | Butmir I–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Der osterreichisch-ungarische Monarchie in Wort und Bild. 22 1901 (127930008).jpg | but-001 | Velika posuda sa urezanim geometrijskim pojasevima | posuda | 31,24,27,22 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Der osterreichisch-ungarische Monarchie in Wort und Bild. 22 1901 (127930008).jpg | but-001 | Posuda sa poklopcem i mrežastim ornamentom | posuda | 19,34,17,15 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Der osterreichisch-ungarische Monarchie in Wort und Bild. 22 1901 (127930008).jpg | but-001 | Posude sa spiralnim ornamentom i zoomorfni sud | posuda | 11,46,23,15 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Der osterreichisch-ungarische Monarchie in Wort und Bild. 22 1901 (127930008).jpg | but-001 | Niz butmirskih glava figurina | antropomorfna | 27,53,40,11 | pečena zemlja | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+Der osterreichisch-ungarische Monarchie in Wort und Bild. 22 1901 (127930008).jpg | but-001 | Kameno oruđe: sekire, dleta i buzdovani | orudje | 12,63,60,17 | kamen | Butmir I–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |
+
+# --- Kraljevine — Novi Šeher, strelice iz nalaza 1896. (but-005) ---
+Strelice Tomo Dragicevic.png | but-005 | Dve kremene strelice sa trnom, nalaz 1896. | orudje | | kremen | Butmir II–III | Zemaljski muzej Bosne i Hercegovine, Sarajevo |

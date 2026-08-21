@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-017-figurine-iz-pecine-vertebe.jpg | Figurine iz pećine Vertebe | Silar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:02022_1122_Figurines_found_in_archaeological_excavations_in_Vertebra_Cave.jpg | antropomorfna | pečena zemlja | Tripolje B II–C I | Muzej tripoljske kulture, Bilče-Zolote | 

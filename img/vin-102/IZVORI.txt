@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+vin-102-tartarijska-plocica-prva.jpg | Tărtărijska pločica — prva | FlorinCB | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tartaria_1_sml.jpg | plocica | pečena zemlja | sporno, po objavi Vinča A–B | Muzeul Național de Istorie a Transilvaniei, Cluj | 
+vin-102-tartarijska-plocica-druga.jpg | Tărtărijska pločica — druga | FlorinCB | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Tartaria2.jpg | plocica | pečena zemlja | sporno, po objavi Vinča A–B | Muzeul Național de Istorie a Transilvaniei, Cluj | 

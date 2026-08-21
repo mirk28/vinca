@@ -27,28 +27,32 @@ window.VINCA.sites.push(
       fid: 'ham-001-a', title: '„Mislilac" i „Sedeća žena" iz Černavode', type: 'antropomorfna',
       material: 'pečena zemlja', h: 11.5, dating: 'Hamangia III, oko 5000–4600. p.n.e.',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Bucharest - The Thinker & The Sitting Woman of Cernavoda img 01.jpg',
+      img: 'img/ham-001/ham-001-mislilac-i-sedeca-zena-iz-cernavode.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Bucharest_-_The_Thinker_%26_The_Sitting_Woman_of_Cernavoda_img_01.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'ham-001-b', title: '„Mislilac" iz Černavode, pojedinačan snimak', type: 'antropomorfna',
       material: 'pečena zemlja', h: 11.5, dating: 'Hamangia III',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Bucharest - The Thinker of Cernavoda - img.jpg',
+      img: 'img/ham-001/ham-001-mislilac-iz-cernavode-pojedinacan-snimak.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Bucharest_-_The_Thinker_of_Cernavoda_-_img.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'ham-001-c', title: '„Mislilac iz Hamangije", muzejska postavka', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Hamangia III',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'Ganditorul de la Hamangia.jpg',
+      img: 'img/ham-001/ham-001-mislilac-iz-hamangije-muzejska-postavka.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Ganditorul_de_la_Hamangia.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'ham-001-d', title: 'Par figurina, drugi ugao', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Hamangia III',
       museum: 'Muzeul Național de Istorie a României, Bucureşti',
-      commons: 'The Thinker & The Sitting Woman of Cernavoda.png',
+      img: 'img/ham-001/ham-001-par-figurina-drugi-ugao.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:The_Thinker_%26_The_Sitting_Woman_of_Cernavoda.png',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -125,35 +129,40 @@ window.VINCA.sites.push(
       fid: 'ham-004-a', title: 'Nekropola u Durankulaku', type: 'antropomorfna',
       material: 'nalazište', dating: 'Hamangia I–IV',
       museum: 'Regionalen istoričeski muzej Dobrič',
-      commons: 'Durankulak-nekropol (Hamangia).jpg',
+      img: 'img/ham-004/ham-004-nekropola-u-durankulaku.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Durankulak-nekropol_%28Hamangia%29.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     },
     {
       fid: 'ham-004-b', title: 'Grobni inventar iz Durankulaka', type: 'nakit',
       material: 'kost, školjka spondilus, keramika', dating: 'Hamangia III–IV',
       museum: 'Regionalen istoričeski muzej Dobrič',
-      commons: 'Durankulak-pogrebaleninventar.jpg',
+      img: 'img/ham-004/ham-004-grobni-inventar-iz-durankulaka.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Durankulak-pogrebaleninventar.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     },
     {
       fid: 'ham-004-c', title: 'Ženska figurina od pečene zemlje', type: 'antropomorfna',
       material: 'pečena zemlja', dating: '4900–4600. p.n.e.',
       museum: 'Arheologičeski muzej Varna', inv: 'Varm53',
-      commons: 'Female figurine, clay, 4900-4600 BC, AM Varna, Varm53.jpg',
+      img: 'img/ham-004/ham-004-zenska-figurina-od-pecene-zemlje.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Female_figurine%2C_clay%2C_4900-4600_BC%2C_AM_Varna%2C_Varm53.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'ham-004-d', title: 'Ženske figurine od zemlje, slonovače i kosti', type: 'antropomorfna',
       material: 'pečena zemlja, slonovača, kost', dating: '4900–4600. p.n.e.',
       museum: 'Arheologičeski muzej Varna', inv: 'Varm51',
-      commons: 'Female figurines, clay, ivory, bone, 4900-4600 BC, AM Varna, Varm51.jpg',
+      img: 'img/ham-004/ham-004-zenske-figurine-od-zemlje-slonovace-i-kost.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Female_figurines%2C_clay%2C_ivory%2C_bone%2C_4900-4600_BC%2C_AM_Varna%2C_Varm51.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'ham-004-e', title: 'Kamena građevina na Velikom ostrvu', type: 'model-kuce',
       material: 'kamen', dating: 'oko 5500. p.n.e. po podatku uz snimak',
       museum: 'in situ',
-      commons: "Stone building with two floors from 5500 BC. Neolithic cult complex on the Big Island in Bulgaria's Durankulak Lake.jpg",
+      img: 'img/ham-004/ham-004-kamena-gradjevina-na-velikom-ostrvu.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Stone_building_with_two_floors_from_5500_BC._Neolithic_cult_complex_on_the_Big_Island_in_Bulgaria%27s_Durankulak_Lake.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],
@@ -185,7 +194,8 @@ window.VINCA.sites.push(
       fid: 'ham-005-a', title: 'Hamangijski predmeti u muzeju Histrije', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Hamangia II–III',
       museum: 'Muzeul Cetatea Histria',
-      commons: '2006 0814Hamangia Histria Museum20060298.jpg',
+      img: 'img/ham-005/ham-005-hamangijski-predmeti-u-muzeju-histrije.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:2006_0814Hamangia_Histria_Museum20060298.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],

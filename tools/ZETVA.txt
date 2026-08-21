@@ -1,0 +1,106 @@
+ŽETVA SLIKA SA WIKIMEDIA COMMONS-A
+==================================
+
+Alat je tools/harvest.py. Puna dokumentacija formata stoji u komentaru na
+početku tog fajla; ovde je postupak i evidencija onoga što je već požnjeveno,
+da se isti posao ne radi dva puta.
+
+ZAŠTO POSTOJI
+-------------
+Slobodnih fotografija neolitskih predmeta ima nekoliko stotina i najviše ih je
+na Komonsu, ali stoje u obliku koji katalogu ne odgovara. Tri prepreke:
+
+  – naziv fajla često ne kaže šta je na slici („Старчевачки музеј 95.jpg"),
+    pa se kategorija ne može trijažirati čitanjem spiska;
+  – jedna fotografija vitrine prikazuje deset predmeta, a katalogu treba deset
+    zapisa, pa se slika mora seći;
+  – autor i licenca stoje u `extmetadata` na Komonsu i ne smeju se prepisivati
+    rukom, jer se rukom pogreši.
+
+Alat rešava svo troje i zato je jedini Python u projektu (zbog Pillow-a).
+Njegov rezultat — slike i IZVORI.txt — ide u repozitorijum, pa `npm run check`
+i GitHub Actions ostaju čist Node.
+
+POSTUPAK, ČETIRI KORAKA
+-----------------------
+1. Nađi kategoriju:
+
+       python tools/harvest.py --trazi-kat "Hamangia"
+       python tools/harvest.py --trazi "Vinca figurine"
+
+2. Trijažiraj je bez preuzimanja — ispisuje opis, autora i licencu:
+
+       python tools/harvest.py --info "Category:Lepenski Vir" 400
+
+   Ovde se odbacuju karte, pejzaži, moderne replike, muzejski interijeri i
+   sve što nije slobodno. Ostaje spisak sumnjivih naziva.
+
+3. Pogledaj sumnjive. Slike idu u tmp-peek/ (nije u repozitorijumu):
+
+       python tools/harvest.py --peek "Category:Starčevo Museum" 40
+       python tools/harvest.py --peek-file tools/zetva/vin-peek.txt
+
+   Ovaj korak se ne preskače. Bez gledanja slike ne može se odrediti ni tip
+   predmeta ni isečak, a pogrešan isečak daje praznu ploču stola.
+
+4. Napiši kuracioni spisak u tools/zetva/ i pokreni žetvu:
+
+       python tools/harvest.py tools/zetva/vin-01.txt
+
+   Red spiska:
+
+       commons fajl | id | naslov | tip | isečak | materijal | datovanje | muzej | inv
+
+   Isečak je x,y,š,v u PROCENTIMA, jer se određuje gledanjem umanjene slike.
+   Prazno = cela slika. Ponovno pokretanje ne duplira ništa, pa se spisak
+   ispravlja i pokreće ponovo koliko treba — ali fajl već skinut pod pogrešnim
+   isečkom treba prvo ručno obrisati, zajedno sa njegovim redom u IZVORI.txt.
+
+Posle svake serije: npm run check.
+
+ŠTA JE ODLUČENO O PRIPISIVANJU
+------------------------------
+Predmet čiji je nalazište zabeleženo ide kod nalazišta. Predmet za koji se zna
+samo muzej ide u zapis tipa `zbirka`, na koordinatu muzeja (js/data-zbirke.js).
+Nikada u „najverovatnije" nalazište — karta bi tada tvrdila položaj koji nije
+dokumentovan.
+
+Vitrina se upisuje dva puta: cela, kao tip `vitrina`, i isečena po predmetima.
+Predmet koji je već u bazi sa boljim snimkom se preskače. Predmet o kome ne
+postoji nikakav podatak osim fotografije ulazi sa samim naslovom pročitanim sa
+slike — takvih zapisa je oko četvrtina baze i IZVESTAJ.md ih prebrojava
+(„Predmeta bez datovanja i inventarskog broja"), da se praznina vidi.
+
+EVIDENCIJA SERIJA
+-----------------
+tools/zetva/lep-01.txt                Lepenski Vir i đerdapski krug; postavka
+                                      Centra za posetioce, vitrine sečene po
+                                      predmetima; Boljetin (lep-011) izdvojen
+tools/zetva/sta-01.txt                Starčevački muzej; niz Nikoline Šepić je
+                                      pregledan sav, a upotrebljivo je malo —
+                                      kategorija je pretežno muzejska zgrada i
+                                      rekonstrukcije, ne predmeti
+tools/zetva/cuc-01.txt                Cucuteni: Piatra Neamț, figurine i
+                                      keramika, ukrajinske zbirke; pet novih
+                                      zapisa tipa zbirka
+tools/zetva/kar-01.txt                Karanovo, Gumelnița, Varna, Durankulak;
+                                      dokumentacija iskopavanja Ivana Vajsova
+                                      (grobovi) ulazi kao tip `grob`
+tools/zetva/vin-01.txt                Vinča: postavka na Belom brdu, Pločnik,
+                                      Divlje polje; zbirke Priština, Novi Sad,
+                                      Jagodina, Prokuplje, Klivlend
+tools/zetva/ham-01.txt                Hamangia izvan Durankulaka, zbirka muzeja
+                                      u Varni, butmirske table iz literature
+                                      1901. i 1912.
+
+ŠTA JE ISCRPLJENO
+-----------------
+Butmir — u praksi da, ostale su samo table iz Munroa 1912. i bečkog izdanja
+1901, koje su već unutra. Hamangia — da; od 135 fajlova u kategoriji, dvadeset
+pet prikazuje samo „Mislioca" i „Sedeću ženu". Pećina Magura u Bugarskoj stoji
+pogrešno unutar vinčanskog drveta na Komonsu i namerno je preskočena — njene
+slikane predstave nisu vinčanske.
+
+Preostali izvori za dopunu nisu na Komonsu nego u otvorenim muzejskim zbirkama
+(Cleveland, Metropolitan, Rijksmuseum tip politike „open access"), i one se
+dodaju kao pojedinačni zapisi u js/data-*.js, ne ovim alatom.

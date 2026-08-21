@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+lep-011-skulptura-gospa-od-boljetinske-reke.jpg | Skulptura „Gospa od Boljetinske reke" | Mickey Mystique | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lepenski_Vir%2C_muzej_20.jpg | antropomorfna | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac | 

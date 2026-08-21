@@ -1,0 +1,105 @@
+# CUCUTENI–TRIPOLJE — Piatra Neamț, Kišinjev, Beč, ukrajinske zbirke
+# commons fajl | id | naslov | tip | isečak | materijal | datovanje | muzej | inv
+#
+# Podela je po jednom pravilu: predmet ide na nalazište samo ako je nalazište
+# navedeno na legendi ili u opisu snimka. Sve ostalo ide na zapis zbirke, jer
+# muzej u Piatra Neamțu drži materijal iz cele županije Neamț i pripisivanje
+# „najbližem naselju" bilo bi izmišljanje.
+#
+# Datovanja i inventarski brojevi prepisani su iz opisa snimaka koje je
+# CristianChirita pravio u postavci; gde ih nema, polje ostaje prazno.
+
+# --- predmeti sa dokumentovanim nalazištem ---
+CucuteniTatoo.jpg | cuc-007 | Ženska figurina sa belim urezima | antropomorfna | | pečena zemlja, beli urezi | 4350–4200. p.n.e., Cucuteni A3 | Muzej cucutenske eneolitske umetnosti, Piatra Neamț | MIAPN 23669
+GanditorulDinTarpestiCucuteniCultura.JPG | cuc-019 | „Mislilac iz Târpeștija" | antropomorfna | | pečena zemlja, ciglasta boja | oko 4500. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniNeolithicChair.JPG | cuc-019 | Glineni stočić | model-kuce | | pečena zemlja | 4750–4700. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+FrumusicaDanceCucuteniCulture.jpg | cuc-020 | „Frumušičko kolo" — nosač posude | zrtvenik | | pečena zemlja, slikano crveno i belo | 4500–4350. p.n.e., Cucuteni A2 | Muzej cucutenske eneolitske umetnosti, Piatra Neamț | MIAPIN 929
+CucuteniGoodess.JPG | cuc-009 | Figurina iz svetilišta u Ghelăieștiju | antropomorfna | | pečena zemlja | 3800–3600. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucuteniritual.JPG | cuc-009 | Obredna posuda iz Ghelăieștija | zrtvenik | | pečena zemlja | Cucuteni B | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniRitualStatues.jpg | cuc-004 | Obredne figure iz Isaiie — Balta Popii | antropomorfna | | pečena zemlja | 4900–4750. p.n.e., Precucuteni III | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+SoborulZeitelor2.JPG | cuc-004 | „Sabor boginja" iz Balta Popii, pojedinačna figura | antropomorfna | | pečena zemlja | 4900–4750. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+SoborulZeitelor3Cucuteni.JPG | cuc-004 | „Sabor boginja", grupa u postavci | antropomorfna | | pečena zemlja | 4900–4750. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+SoborulZeitelorCucuteni.JPG | cuc-004 | „Sabor boginja", drugi snimak grupe | antropomorfna | | pečena zemlja | 4900–4750. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniFurniture.jpg | cuc-004 | Glineni nameštaj iz Balta Popii | model-kuce | | pečena zemlja | 4900–4750. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+02022 1122 Figurines found in archaeological excavations in Vertebra Cave.jpg | cuc-017 | Figurine iz pećine Vertebe | antropomorfna | | pečena zemlja | Tripolje B II–C I | Muzej tripoljske kulture, Bilče-Zolote |
+01933 Gliniany idol z kręgu ceramiki malowanej znaleziony w Bilczu Złotym, PAU.jpg | cuc-021 | Glineni idol iz Bilče-Zolotog | antropomorfna | | pečena zemlja | Tripolje B II | Arheološki muzej, Krakov |
+Глиняна "Мадонна з дитям" із Сушківки.jpg | cuc-022 | „Madona iz Suškivke" — žena sa detetom | antropomorfna | | pečena zemlja | Tripolje B I–B II | Nacionalni muzej istorije Ukrajine, Kijev |
+
+# --- Piatra Neamț, cucutenska zbirka bez nalazišta ---
+Cucuteni Clay Male Figure.jpg | zbr-001 | Muška figurina od pečene zemlje | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucutenimalefigure.JPG | zbr-001 | Muška figurina, drugi primerak | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniGoddesonthestoove.JPG | zbr-001 | Sedeća ženska figurina | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniGoddessonthechair.JPG | zbr-001 | Ženska figurina na stolici | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+MotherGoddessFertility.JPG | zbr-001 | Ženska figurina naglašene plodnosti | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniHourGlassDeity.JPG | zbr-001 | Figurina peščanikastog tela | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+HourglassDeityCucuteni.JPG | zbr-001 | Peščanikasta predstava, drugi primerak | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniGoddessRepresentation.JPG | zbr-001 | Antropomorfna predstava iz postavke | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+ReprezentareAntropomorficaCucuteni.JPG | zbr-001 | Antropomorfna predstava, drugi snimak | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniLatePeriodClayFigure.JPG | zbr-001 | Figurina pozne cucutenske faze | antropomorfna | | pečena zemlja | 3800–3600. p.n.e. | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniFourMarkSign.JPG | zbr-001 | Figurina sa znakom od četiri crte | plocica | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniTripleDiagonalSign.JPG | zbr-001 | Figurina sa znakom od tri crte | plocica | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniShine.JPG | zbr-001 | Model svetilišta | model-kuce | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+AltarCucuteni.JPG | zbr-001 | Žrtvenik iz postavke | zrtvenik | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniAntropomorphicvassel.JPG | zbr-001 | Antropomorfna posuda | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniPottery111.JPG | zbr-001 | Zoomorfna posuda | zoomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniZoomorphicprotoma.JPG | zbr-001 | Zoomorfna protoma | zoomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniNeoliticBirdSpoon.JPG | zbr-001 | Kašika sa predstavom ptice | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniOmegaandbull.JPG | zbr-001 | Posuda sa predstavom bikovih rogova i krsta | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniOmegaPottery.JPG | zbr-001 | Posuda sa predstavom bika i zmije | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CycyteniOmegaPottery34.JPG | zbr-001 | Posuda sa znakom bika | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniOmega.jpg | zbr-001 | Posuda sa omega motivom | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniTypicalCeramic.jpg | zbr-001 | Tipična cucutenska slikana keramika | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniPottery5.jpg | zbr-001 | Slikana posuda iz postavke | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniPottery6.jpg | zbr-001 | Slikana posuda, drugi primerak | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CuCutenipottery7.JPG | zbr-001 | Slikana posuda, treći primerak | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucutetenipottery.JPG | zbr-001 | Slikana posuda, četvrti primerak | posuda | | pečena zemlja, slikano | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CcuteniVascusupport.JPG | zbr-001 | Nosač posude | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+ColierCucuteni 1.jpg | zbr-001 | Ogrlica od glinenih perli | nakit | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+ConeswithcopperringsCucuteni.JPG | zbr-001 | Konusi sa bakarnim prstenovima | nakit | | pečena zemlja, bakar | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucutenitokens3.JPG | zbr-001 | Glineni znakovi, prva grupa | plocica | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniTokens4.JPG | zbr-001 | Glineni znakovi, druga grupa | plocica | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CooperartefactsCucuteni.JPG | zbr-001 | Bakarno oruđe | orudje | | bakar | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucuteniarrowhead.JPG | zbr-001 | Strelica | orudje | | okresani kamen | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucuteniarrowheads.JPG | zbr-001 | Strelice, grupa | orudje | | okresani kamen | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucuteniflinttools.JPG | zbr-001 | Kopljasti šiljci od kremena | orudje | | kremen | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Filnttoolscucuteni.JPG | zbr-001 | Kremeno oruđe | orudje | | kremen | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+FlinttoolsCucuteni2.JPG | zbr-001 | Kameno oruđe | orudje | | kamen | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniPunchtools2.JPG | zbr-001 | Ubadači od roga | orudje | | rog | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniAgriculture.JPG | zbr-001 | Rog upotrebljen kao ralo | orudje | | rog | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+FusaioleCucuteni.JPG | zbr-001 | Tegovi za razboj | orudje | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Cucutenishell.JPG | zbr-001 | Školjka iz postavke | ostaci | | školjka | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+CucuteniArtefact.JPG | zbr-001 | Predmet neodređene namene | orudje | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+
+# --- Piatra Neamț, gumelnițka i bojanska zbirka ---
+GumelitaHeadIdol.JPG | zbr-002 | Glava idola | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitaidol.JPG | zbr-002 | Gumelnițki idol | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+GumelnitaAntropomorficfigures.JPG | zbr-002 | Antropomorfne figure, grupa | antropomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Ceramicaantropomorficagumenita1.JPG | zbr-002 | Antropomorfna keramika, prvi primerak | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Ceramicaantopomorficagumelnita2.JPG | zbr-002 | Antropomorfna keramika, drugi primerak | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+GumelitaPotteryCover.JPG | zbr-002 | Poklopac posude | prosopomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitamodel.JPG | zbr-002 | Model | model-kuce | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitaturtle.JPG | zbr-002 | Predstava kornjače | zoomorfna | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+GumelnitaPottery Sita.JPG | zbr-002 | Posuda sa perforacijama | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+Gumelnitapottery.JPG | zbr-002 | Gumelnițka posuda | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+BoianCulturePottery.JPG | zbr-002 | Bojanska keramika | posuda | | pečena zemlja | | Muzej cucutenske eneolitske umetnosti, Piatra Neamț |
+
+# --- Kišinjev ---
+Cucuteni IMG 3683.JPG | zbr-003 | Figurina iz kišinjevske zbirke, prvi primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni IMG 3685.JPG | zbr-003 | Figurina iz kišinjevske zbirke, drugi primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni IMG 3687.JPG | zbr-003 | Figurina iz kišinjevske zbirke, treći primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni IMG 3688.JPG | zbr-003 | Figurina iz kišinjevske zbirke, četvrti primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni IMG 3689.JPG | zbr-003 | Figurina iz kišinjevske zbirke, peti primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni IMG 3702.JPG | zbr-003 | Figurina iz kišinjevske zbirke, šesti primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni IMG 3703.JPG | zbr-003 | Figurina iz kišinjevske zbirke, sedmi primerak | antropomorfna | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+Cucuteni ganditorukl IMG 3684.JPG | zbr-003 | Antropomorfni fragment poklopca sa muškom predstavom | prosopomorfna | | pečena zemlja | rani ili srednji Cucuteni–Tripolje | Nacionalni muzej istorije Moldavije, Kišinjev |
+Vasul –„binoclu” de la Ciulucani.jpg | zbr-003 | Posuda „durbin" iz Čulukana | zrtvenik | | pečena zemlja | | Nacionalni muzej istorije Moldavije, Kišinjev |
+
+# --- Beč ---
+CucuteniViena2.JPG | zbr-004 | Cucutenski predmeti u bečkoj postavci, prvi snimak | vitrina | | pečena zemlja | | Naturhistorisches Museum, Beč |
+CucuteniViena3.JPG | zbr-004 | Cucutenski predmeti u bečkoj postavci, drugi snimak | vitrina | | pečena zemlja | | Naturhistorisches Museum, Beč |
+MuzeuldeistorienaturalavienaCucuteni3.JPG | zbr-004 | Cucutenska figurina u Beču | antropomorfna | | pečena zemlja | | Naturhistorisches Museum, Beč |
+
+# --- zbirka Platar ---
+Trypillian house.jpg | zbr-005 | Model tripoljske kuće, prvi primerak | model-kuce | | pečena zemlja | | Zbirka Platar, Kijev |
+Trypillian house2.jpg | zbr-005 | Model tripoljske kuće, drugi primerak | model-kuce | | pečena zemlja | | Zbirka Platar, Kijev |
+Trypillian house3.jpg | zbr-005 | Model tripoljske kuće, treći primerak | model-kuce | | pečena zemlja | | Zbirka Platar, Kijev |

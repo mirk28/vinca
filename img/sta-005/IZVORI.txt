@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+sta-005-neolitska-antropomorfna-figurina.jpg | Neolitska antropomorfna figurina | Srecko45 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Svinjari%C4%8Dka_%C4%8Cuka_-_Neolithic_Anthropomorphic_Figurine_-_Photo_F._Ostmann.png | antropomorfna | pečena zemlja | rani neolit, starčevački krug | Narodni muzej Leskovac | 
+sta-005-privesak-u-obliku-zabe.jpg | Privesak u obliku žabe | Srecko45 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Svinjari%C4%8Dka_%C4%8Cuka_-_Neolithic_%C5%BDaba_pendant_-_Photo_F._Ostmann.jpg | zoomorfna | kamen | rani neolit, starčevački krug | Narodni muzej Leskovac | 

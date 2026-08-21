@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+ham-002-antropomorfna-stela-ranog-tipa.jpg | Antropomorfna stela ranog tipa | nepoznat autor | slobodna | https://commons.wikimedia.org/wiki/File:2006_0814_Histria_Museum_Neolithic_Menhirs_20060301.jpg | antropomorfna | kamen | Hamangia I | Muzej u Histriji | 

@@ -28,7 +28,8 @@ window.VINCA.sites.push(
       fid: 'but-001-a', title: 'Idoli iz Butmira, tabla iz Munroa 1912', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Butmir II–III',
       museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
-      commons: 'Plate LXVII.jpg',
+      img: 'img/but-001/but-001-idoli-iz-butmira-tabla-iz-munroa-1912.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Plate_LXVII.jpg',
       credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
       license: 'javno dobro'
     },
@@ -36,7 +37,8 @@ window.VINCA.sites.push(
       fid: 'but-001-b', title: 'Butmirski predmeti, tabla 170 iz Munroa 1912', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Butmir II–III',
       museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
-      commons: 'P.461-fig.170-Palæolithic Man and Terramara Settlements in Europe.jpg',
+      img: 'img/but-001/but-001-butmirski-predmeti-tabla-170-iz-munroa-191.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:P.461-fig.170-Pal%C3%A6olithic_Man_and_Terramara_Settlements_in_Europe.jpg',
       credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
       license: 'javno dobro'
     },
@@ -44,7 +46,8 @@ window.VINCA.sites.push(
       fid: 'but-001-c', title: 'Iskopavanja u Butmiru 1894. i nalazi od kamena', type: 'antropomorfna',
       material: 'kamen i pečena zemlja', dating: 'Butmir I–III',
       museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
-      commons: 'Plate LXV.jpg',
+      img: 'img/but-001/but-001-iskopavanja-u-butmiru-1894-i-nalazi-od-kam.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Plate_LXV.jpg',
       credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
       license: 'javno dobro'
     },
@@ -52,7 +55,8 @@ window.VINCA.sites.push(
       fid: 'but-001-d', title: 'Iskopavanja u Butmiru, glineni ukopi', type: 'antropomorfna',
       material: 'nalazište', dating: 'Butmir I–III',
       museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
-      commons: 'Plate LXVI.jpg',
+      img: 'img/but-001/but-001-iskopavanja-u-butmiru-glineni-ukopi.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Plate_LXVI.jpg',
       credit: 'Robert Munro, Palæolithic Man and Terramara Settlements in Europe (1912)',
       license: 'javno dobro'
     }
@@ -110,7 +114,8 @@ window.VINCA.sites.push(
       fid: 'but-003-a', title: 'Neolitsko naselje Okolište, rekonstrukcija', type: 'model-kuce',
       material: 'prikaz naselja', dating: 'oko 5200. p.n.e.',
       museum: 'Zemaljski muzej Bosne i Hercegovine, Sarajevo',
-      commons: 'Okoliste. Neolithic settlement 5200 BC. Bosnia and Herzegovina (cropped).jpg',
+      img: 'img/but-003/but-003-neolitsko-naselje-okoliste-rekonstrukcija.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Okoliste._Neolithic_settlement_5200_BC._Bosnia_and_Herzegovina_%28cropped%29.jpg',
       credit: 'Wikimedia Commons', license: 'slobodna'
     }
   ],

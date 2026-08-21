@@ -1,0 +1,89 @@
+# LEPENSKI VIR — postavka nalazišta i muzeja
+# commons fajl | id | naslov | tip | isečak x,y,š,v u % | materijal | datovanje | muzej | inv
+#
+# Dva niza fotografa se dopunjuju. Mickey Mystique uz svaku skulpturu navodi
+# materijal i datovanje sa legende („quartz sandstone, 6300 - 5900 BCE"), pa
+# odatle idu imenovane skulpture. DjordjeMarkovic imenuje svaki predmet iz
+# postavke na srpskom, pa odatle idu oruđe, posude i sahrane; za njih legenda
+# ne daje datovanje, i polje ostaje prazno umesto da se izmisli.
+#
+# Preskočeno kao već u bazi: Praroditeljka (dva snimka), glava sa ribljim
+# ustima, grupni snimak skulptura, dve skulpture iz postavke, žrtvenik
+# „Svevideće oko" i amuleti i nakit od kosti.
+
+# --- imenovane skulpture, sa datovanjem sa legende ---
+Lepenski Vir, muzej 10.jpg | lep-001 | Skulptura „Somče" | hibridna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 11.jpg | lep-001 | Skulptura „Danubius" | hibridna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 12.jpg | lep-001 | Skulptura „Gospa od Lepenskog Vira" | hibridna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 13.jpg | lep-001 | Skulptura „Jelen u šumi" | zoomorfna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 14.jpg | lep-001 | Skulptura „Glava sa petljama" | antropomorfna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 15.jpg | lep-001 | Skulptura „Vodena vila" | hibridna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 16.jpg | lep-001 | Skulptura „Rodonačelnik" | antropomorfna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 17.jpg | lep-001 | Skulptura „Adam" | antropomorfna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 18.jpg | lep-001 | Skulptura „Vilenjak" | antropomorfna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 03.jpg | lep-001 | Žrtvenik „Mesečev oltar" | zrtvenik | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 20.jpg | lep-011 | Skulptura „Gospa od Boljetinske reke" | antropomorfna | | kvarcni peščar | 6300–5900. p.n.e. | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, скулптура ован.jpg | lep-001 | Skulptura ovna | zoomorfna | | kvarcni peščar | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, скулптура праотац.jpg | lep-001 | Skulptura „Praotac" | antropomorfna | | kvarcni peščar | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, фигурина од печене земље.jpg | lep-001 | Figurina od pečene zemlje, neolitski sloj | antropomorfna | | pečena zemlja | | Muzej Lepenski Vir, Donji Milanovac |
+
+# --- vitrina sa amuletima, podeljena po predmetima (Lepenski Vir, muzej 04) ---
+Lepenski Vir, muzej 04.jpg | lep-001 | Amulet sa kornjačama | nakit | 53,0,42,28 | krečnjak | | Muzej Lepenski Vir, Donji Milanovac | 11
+Lepenski Vir, muzej 04.jpg | lep-001 | Amulet „Tanga" | nakit | 68,58,24,40 | kost | | Muzej Lepenski Vir, Donji Milanovac | 12
+Lepenski Vir, muzej 04.jpg | lep-001 | Prstenast predmet sa izduženim nastavkom | nakit | 40,25,26,38 | kost | | Muzej Lepenski Vir, Donji Milanovac | 8
+Lepenski Vir, muzej 04.jpg | lep-001 | Pločast predmet sa probojem | nakit | 7,55,33,40 | kamen | | Muzej Lepenski Vir, Donji Milanovac | 9
+Lepenski Vir, muzej 04.jpg | lep-001 | Koštani predmet sa kukastim krajem | nakit | 15,3,22,28 | kost | | Muzej Lepenski Vir, Donji Milanovac | 10
+
+# --- vitrina sa oruđem od kosti i roga (Lepenski Vir, muzej 05) ---
+Lepenski Vir, muzej 05.jpg | lep-001 | Oruđe od jelenjeg roga, veće | orudje | 3,7,56,35 | rog | | Muzej Lepenski Vir, Donji Milanovac | 20
+Lepenski Vir, muzej 05.jpg | lep-001 | Oruđe od jelenjeg roga, duže | orudje | 7,29,72,38 | rog | | Muzej Lepenski Vir, Donji Milanovac | 19
+Lepenski Vir, muzej 05.jpg | lep-001 | Koštana spatula | orudje | 19,66,12,28 | kost | | Muzej Lepenski Vir, Donji Milanovac | 16
+Lepenski Vir, muzej 05.jpg | lep-001 | Koštano dleto | orudje | 40,62,21,31 | kost | | Muzej Lepenski Vir, Donji Milanovac | 17
+Lepenski Vir, muzej 05.jpg | lep-001 | Koštani predmet neodređene namene | orudje | 72,63,16,29 | kost | | Muzej Lepenski Vir, Donji Milanovac | 18
+
+# --- vitrina sa šilima i projektilom (Lepenski Vir, muzej 06) ---
+Lepenski Vir, muzej 06.jpg | lep-001 | Koštano šilo, veće | orudje | 8,8,64,19 | kost | | Muzej Lepenski Vir, Donji Milanovac | 21
+Lepenski Vir, muzej 06.jpg | lep-001 | Koštano šilo sa zglobnom glavom | orudje | 7,30,60,20 | kost | | Muzej Lepenski Vir, Donji Milanovac | 22
+Lepenski Vir, muzej 06.jpg | lep-001 | Koštani projektil | orudje | 10,58,13,40 | kost | | Muzej Lepenski Vir, Donji Milanovac | 23
+
+# --- vitrina sa ukrašenim ubadačima (Lepenski Vir, muzej 07) ---
+Lepenski Vir, muzej 07.jpg | lep-001 | Ukrašeni ubadač sa poprečnim urezima | orudje | 1,3,48,80 | kost | | Muzej Lepenski Vir, Donji Milanovac | 24
+Lepenski Vir, muzej 07.jpg | lep-001 | Ukrašeni ubadač sa cik-cak ornamentom | orudje | 49,5,45,82 | kost | | Muzej Lepenski Vir, Donji Milanovac | 25
+
+# --- vitrina sa iglama, ubadačima i frulom (Lepenski Vir, muzej 08) ---
+Lepenski Vir, muzej 08.jpg | lep-001 | Koštana igla sa glavom | orudje | 5,10,16,32 | kost | | Muzej Lepenski Vir, Donji Milanovac | 26
+Lepenski Vir, muzej 08.jpg | lep-001 | Koštani ubadač sa glavom | orudje | 32,13,18,30 | kost | | Muzej Lepenski Vir, Donji Milanovac | 27
+Lepenski Vir, muzej 08.jpg | lep-001 | Koštani ubadač | orudje | 26,66,52,28 | kost | | Muzej Lepenski Vir, Donji Milanovac | 28
+Lepenski Vir, muzej 08.jpg | lep-001 | Frula od kosti | orudje | 57,4,34,36 | kost | | Muzej Lepenski Vir, Donji Milanovac | 29
+
+# --- oruđe, posude i nakit iz postavke, imenovano na legendi ---
+Лепенски Вир - поставка са налазишта, алатке од кости и рогова.jpg | lep-001 | Alatke od kosti i rogova, grupa iz postavke | orudje | | kost, rog | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, амулети израђени од кости.jpg | lep-001 | Amuleti izrađeni od kosti | nakit | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, амфоре од печене земље.jpg | lep-001 | Amfore od pečene zemlje | posuda | | pečena zemlja | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, жртвеник од печене земље.jpg | lep-001 | Žrtvenik od pečene zemlje | zrtvenik | | pečena zemlja | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, зделе од печене земље.jpg | lep-001 | Zdele od pečene zemlje | posuda | | pečena zemlja | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, лончић од печене земље.jpg | lep-001 | Lončić od pečene zemlje | posuda | | pečena zemlja | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, посуде од печене земље.jpg | lep-001 | Posude od pečene zemlje, grupa iz postavke | posuda | | pečena zemlja | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, игле и стругач.jpg | lep-001 | Igle i strugač | orudje | | kost, kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, камена утега.jpg | lep-001 | Kamena utega | orudje | | kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, камена утега 1.jpg | lep-001 | Kamena utega, drugi primerak | orudje | | kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, камени батови.jpg | lep-001 | Kameni batovi | orudje | | kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, коштана копча.jpg | lep-001 | Koštana kopča | nakit | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, коштана шила.jpg | lep-001 | Koštana šila, grupa iz postavke | orudje | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, коштане удице за пецање.jpg | lep-001 | Koštane udice za pecanje | orudje | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, накит са перлом.jpg | lep-001 | Nakit sa perlom | nakit | | kost, kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, пројектили од кости.jpg | lep-001 | Projektili od kosti | orudje | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, прстење од кости.jpg | lep-001 | Prstenje od kosti | nakit | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, секире.jpg | lep-001 | Sekire | orudje | | kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, сечива.jpg | lep-001 | Sečiva | orudje | | kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, скиптари.jpg | lep-001 | Skiptari | orudje | | rog, kamen | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, скиптари и амулети.jpg | lep-001 | Skiptari i amuleti | orudje | | rog, kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, украшени убадачи.jpg | lep-001 | Ukrašeni ubadači iz postavke | orudje | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, украшени убадачи 1.jpg | lep-001 | Ukrašeni ubadači iz postavke, drugi snimak | orudje | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, шила.jpg | lep-001 | Šila | orudje | | kost | | Muzej Lepenski Vir, Donji Milanovac |
+
+# --- sahrane: dokumentacija načina sahranjivanja iz postavke ---
+Лепенски Вир - поставка са налазишта, класично сахрањивање у лежећем положају.jpg | lep-001 | Sahranjivanje u ležećem položaju | grob | | ljudski skelet | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, сахрањивање у згрченом положају.jpg | lep-001 | Sahranjivanje u zgrčenom položaju | grob | | ljudski skelet | | Muzej Lepenski Vir, Donji Milanovac |
+Лепенски Вир - поставка са налазишта, сахрањивање у седећем положају.jpg | lep-001 | Sahranjivanje u sedećem položaju | grob | | ljudski skelet | | Muzej Lepenski Vir, Donji Milanovac |
+Lepenski Vir, muzej 25.jpg | lep-001 | Skelet iz postavke muzeja | grob | | ljudski skelet | | Muzej Lepenski Vir, Donji Milanovac |

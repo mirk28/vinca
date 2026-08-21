@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-015-majdanecko-magnetni-plan-naselja.jpg | Majdanecko, magnetni plan naselja | K. Rassmann/R. Ohlrau/R. Hofmann/C. Mischka/N. Burdo/M. Y. Videjko/J. Müller | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Maidanetske_ground_plan.jpg | model-kuce | prikaz naselja | Tripolje CI | Univerzitet u Kilu, studijska zbirka | 
+cuc-015-meganaselje-majdanecko-rekonstrukcija.jpg | Meganaselje Majdanecko, rekonstrukcija | Kenny Arne Lang Antonsen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mega_settlement_Maidanetske_Cucuteni_-_Trypillian_culture_3700_BC.jpg | model-kuce | prikaz naselja | oko 3700. p.n.e. | Institut arheologije NANU, Kijev | 

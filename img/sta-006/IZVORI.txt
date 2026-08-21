@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+sta-006-zoomorfna-figurina-iz-konareva.jpg | Zoomorfna figurina iz Konareva | Srđan Vulović | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Zoomorfna-figurina-stariji-neolit-Starcevacka-kultura-Crkvine-u-Konarevu-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-912-300x223.jpg | zoomorfna | pečena zemlja | stariji neolit, starčevačka kultura | Narodni muzej Kraljevo | A 912

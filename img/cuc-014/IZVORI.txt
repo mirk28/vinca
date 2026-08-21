@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-014-meganaselje-taljanki-rekonstrukcija.jpg | Meganaselje Taljanki, rekonstrukcija | Kenny Arne Lang Antonsen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cucuteni_-_Trypillian_Mega_settlement_Talianki_3700_BC.jpg | model-kuce | prikaz naselja | oko 3700. p.n.e. | Institut arheologije NANU, Kijev | 
+cuc-014-taljanki-prikaz-naselja.jpg | Taljanki, prikaz naselja | K. Rassmann/R. Ohlrau/R. Hofmann/C. Mischka/N. Burdo/M. Y. Videjko/J. Müller | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Talianki.jpg | model-kuce | prikaz naselja | Tripolje CI | Institut arheologije NANU, Kijev | 

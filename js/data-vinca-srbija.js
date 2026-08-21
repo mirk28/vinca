@@ -27,28 +27,32 @@ window.VINCA.sites.push(
       fid: 'vin-001-a', title: 'Antropomorfna figurina sa maskom, Vinča', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'razvijena vinčanska faza',
       museum: 'Narodni muzej u Beogradu',
-      commons: 'Vinca figurine 1.jpg',
+      img: 'img/vin-001/vin-001-antropomorfna-figurina-sa-maskom-vinca.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Vinca_figurine_1.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-001-b', title: 'Figurine i posude iz vinčanske zbirke — izložbena postavka', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Arheološko nalazište Vinča, izložbeni prostor',
-      commons: 'Vinča exponents 2.jpg',
+      img: 'img/vin-001/vin-001-figurine-i-posude-iz-vincanske-zbirke-izlo.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Vin%C4%8Da_exponents_2.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-001-c', title: 'Vinčanska plastika u izložbenoj vitrini', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–C',
       museum: 'Arheološko nalazište Vinča, izložbeni prostor',
-      commons: 'Vinča exponents 10.jpg',
+      img: 'img/vin-001/vin-001-vincanska-plastika-u-izlozbenoj-vitrini.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Vin%C4%8Da_exponents_10.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-001-d', title: 'Sitna plastika i keramika sa Belog Brda', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča B–D',
       museum: 'Arheološko nalazište Vinča, izložbeni prostor',
-      commons: 'Vinča exponents 13.jpg',
+      img: 'img/vin-001/vin-001-sitna-plastika-i-keramika-sa-belog-brda.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Vin%C4%8Da_exponents_13.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
@@ -103,7 +107,8 @@ window.VINCA.sites.push(
       fid: 'vin-002-a', title: 'Bakarne sekire sa savremenim replikama', type: 'nakit',
       material: 'bakar', dating: 'Vinča C, oko 4650. p.n.e.',
       museum: 'Narodni muzej u Beogradu', inv: '2413–2423',
-      commons: 'Copper axes with modern replicas, National Museum of Serbia 04 2413-2423 (09).jpg',
+      img: 'img/vin-002/vin-002-bakarne-sekire-sa-savremenim-replikama.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Copper_axes_with_modern_replicas%2C_National_Museum_of_Serbia_04_2413-2423_%2809%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
@@ -186,7 +191,8 @@ window.VINCA.sites.push(
       fid: 'vin-005-a', title: 'Eksponati vinčanske kulture u Muzeju Vojvodine', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'Vinča C–D',
       museum: 'Muzej Vojvodine, Novi Sad',
-      commons: 'Muzej Vojvodine, eksponati iz vinčanske kulture.jpg',
+      img: 'img/vin-005/vin-005-eksponati-vincanske-kulture-u-muzeju-vojvo.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Muzej_Vojvodine%2C_eksponati_iz_vin%C4%8Danske_kulture.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -522,21 +528,24 @@ window.VINCA.sites.push(
       fid: 'vin-019-a', title: 'Antropomorfna figurina sa Divljeg polja', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'mlađi neolit, vinčanska kultura',
       museum: 'Narodni muzej Kraljevo', inv: 'A 149',
-      commons: 'Antropomorfna-figurina-mladji-neolit-vincanska-kultura-Divlje-polje-u-Ratini-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-149-1-300x200.jpg',
+      img: 'img/vin-019/vin-019-antropomorfna-figurina-sa-divljeg-polja.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Antropomorfna-figurina-mladji-neolit-vincanska-kultura-Divlje-polje-u-Ratini-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-149-1-300x200.jpg',
       credit: 'Narodni muzej Kraljevo / Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-019-b', title: 'Antropomorfna figurina sa Divljeg polja, drugi ugao', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'mlađi neolit, vinčanska kultura',
       museum: 'Narodni muzej Kraljevo', inv: 'A 149',
-      commons: 'Antropomorfna-figurina-mladji-neolit-vincanska-kultura-Divlje-polje-u-Ratini-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-149-2-300x200.jpg',
+      img: 'img/vin-019/vin-019-antropomorfna-figurina-sa-divljeg-polja-dr.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Antropomorfna-figurina-mladji-neolit-vincanska-kultura-Divlje-polje-u-Ratini-kod-Kraljeva-Arheoloska-zbirka-Narodnog-muzeja-Kraljevo-A-149-2-300x200.jpg',
       credit: 'Narodni muzej Kraljevo / Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'vin-019-c', title: 'Figurine sa Divljeg polja', type: 'antropomorfna',
       material: 'pečena zemlja', dating: 'vinčanska kultura',
       museum: 'Narodni muzej Kraljevo',
-      commons: 'Figurine Divlje Polje.jpg',
+      img: 'img/vin-019/vin-019-figurine-sa-divljeg-polja.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Figurine_Divlje_Polje.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],

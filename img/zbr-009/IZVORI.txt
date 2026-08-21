@@ -1,0 +1,3 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+zbr-009-poklopac-u-obliku-svinjske-glave.jpg | Poklopac u obliku svinjske glave | Neoclassicism Enthusiast | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Clay_lid_shaped_as_a_pig_head%2C_by_Gumelni%C8%9Ba_Culture%2C_MGCO.jpg | zoomorfna | pečena zemlja | Gumelnița | Muzeul Civilizaţiei Gumelniţa, Olteniţa | 
+zbr-009-zatvoren-sud-sa-izlivnikom.jpg | Zatvoren sud sa izlivnikom | Neoclassicism Enthusiast | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Closed_clay_vessel_with_a_drain_for_liquids%2C_by_Gumelni%C8%9Ba_Culture%2C_MGCO.jpg | posuda | pečena zemlja | Gumelnița | Muzeul Civilizaţiei Gumelniţa, Olteniţa | 

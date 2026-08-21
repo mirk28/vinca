@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-011-ostava-iz-brada-kultura-cucuteni.jpg | Ostava iz Brada, kultura Cucuteni | Valentin Roman | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tezaurul_de_la_Brad_%28cultura_Cucuteni%29.jpg | nakit | zlato i bakar | Cucuteni B | Complexul Muzeal „Iulian Antonescu", Bacău | 

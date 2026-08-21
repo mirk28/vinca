@@ -1,25 +1,34 @@
 KAKO SE DODAJE LOKALNA SLIKA
 ============================
 
-Statična stranica ne može da izlista folder, pa se spisak slika mora
-unaprediti u JavaScript fajl. To radi alat tools/scan-images.js.
+Sve slike u ovoj bazi stoje lokalno, u ovom folderu. Statična stranica ne može
+da izlista folder, pa se spisak slika mora unaprediti u JavaScript fajl. To radi
+alat tools/scan-images.js.
 
-1. Napravi folder sa identifikatorom nalazišta, tačno onako kako stoji u
-   polju `id` u js/data-*.js:
+Za masovno preuzimanje sa Wikimedia Commons-a postoji tools/harvest.py, koji sam
+piše IZVORI.txt i sam čita autora i licencu — v. tools/ZETVA.txt. Ovo uputstvo
+je za ručno dodavanje sopstvenih snimaka.
+
+1. Napravi folder sa identifikatorom zapisa, tačno onako kako stoji u polju `id`
+   u js/data-*.js:
 
        img/vin-001/          (Vinča — Belo Brdo)
        img/lep-001/          (Lepenski Vir)
        img/kar-002/          (Varna — nekropola)
+       img/zbr-001/          (muzejska zbirka, Piatra Neamț)
 
 2. Ubaci fotografije u taj folder. Priznaju se .jpg .jpeg .png .webp
-   .avif i .gif. Preporuka: duža strana oko 1600 px, jer se slika u
-   galeriji prikazuje umanjena a u punoj veličini na klik.
+   .avif i .gif. Preporuka: duža strana oko 1400 px, jer se slika u
+   galeriji prikazuje umanjena a u punoj veličini na klik. Toliko skida i
+   harvest.py, pa je ceo folder ujednačen.
 
-3. U istom folderu napravi IZVORI.txt sa po jednim redom za svaku sliku:
+3. U istom folderu napravi IZVORI.txt sa po jednim redom za svaku sliku. Prva
+   četiri polja su obavezna, ostalih pet su opciona i mogu se izostaviti od
+   desne strane ili ostaviti prazna:
 
-       fajl | naslov predmeta | autor fotografije | licenca | adresa izvora | tip
+       fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
 
-   Prva četiri polja su obavezna. Redovi koji počinju sa # su beleške.
+   Redovi koji počinju sa # su beleške.
 
    `licenca` mora biti tačno jedan od ključeva iz META.licenses u
    js/core.js:
@@ -33,17 +42,26 @@ unaprediti u JavaScript fajl. To radi alat tools/scan-images.js.
        slobodna
        zaštićeno
 
+   `izvor` je adresa stranice sa punim podacima o slici — na Komonsu stranica
+   fajla, u muzeju stranica predmeta. Prikazuje se u lightboxu kao veza, pa
+   poreklo lokalne slike ostaje proverljivo.
+
    `tip` je ključ iz META.findtypes u js/core.js; ako se izostavi, uzima
    se „antropomorfna":
 
        antropomorfna  zoomorfna  prosopomorfna  hibridna
        model-kuce     zrtvenik   pintadera      plocica     nakit
+       posuda         orudje     grob           vitrina     ostaci
+
+   `materijal`, `datovanje`, `muzej` i `inv` idu u karticu predmeta isto kao da
+   su upisani u polje `finds` u bazi. Zato predmet čija je slika požnjevena ne
+   mora imati nikakav zapis u js/data-*.js.
 
    Primer sadržaja fajla img/vin-001/IZVORI.txt:
 
        # Vinča — Belo Brdo, sopstveni snimci iz stalne postavke
-       glava-01.jpg | Glava figurine sa maskom | foto M. Petrović | CC BY-SA 4.0 | https://primer.rs/glava-01 | antropomorfna
-       zrtvenik.jpg | Žrtvenik na četiri noge  | foto M. Petrović | CC BY-SA 4.0 |                             | zrtvenik
+       glava-01.jpg | Glava figurine sa maskom | foto M. Petrović | CC BY-SA 4.0 | https://primer.rs/glava-01 | antropomorfna | pečena zemlja | Vinča B2 | Narodni muzej u Beogradu | inv. 1234
+       zrtvenik.jpg | Žrtvenik na četiri noge | foto M. Petrović | CC BY-SA 4.0 | | zrtvenik | pečena zemlja | | | 
 
 4. Pokreni:
 
@@ -51,7 +69,25 @@ unaprediti u JavaScript fajl. To radi alat tools/scan-images.js.
 
    Alat prepisuje js/data-images.js i prekida rad ako slika nema red u
    IZVORI.txt, ako red nema autora i licencu, ako je licenca nepoznata ili
-   ako naziv foldera ne odgovara nijednom nalazištu u bazi.
+   ako naziv foldera ne odgovara nijednom zapisu u bazi.
+
+   Slika koju već nosi opisan predmet iz baze (preko polja `img`) preskače se u
+   manifestu, da se ne pojavi dva puta u galeriji. Alat ispisuje koliko ih je.
+
+VITRINE
+-------
+Fotografija muzejske vitrine ulazi dva puta: cela, sa `tip = vitrina`, i
+isečena po pojedinačnim predmetima. Isecanje radi harvest.py po procentualnom
+isečku; ručno se radi bilo kojim uređivačem slika, uz nov red u IZVORI.txt za
+svaki isečak. Autor i licenca isečka su autor i licenca cele fotografije.
+
+PREDMET O KOME SE NE ZNA NIŠTA
+------------------------------
+Ako uz fotografiju ne postoji ni datovanje ni inventarski broj, predmet ipak
+ulazi — sa naslovom koji opisuje šta se na slici vidi, i praznim ostalim
+poljima. Takvih zapisa u bazi je oko četvrtina i IZVESTAJ.md ih prebrojava
+posebno, da praznina bude vidljiva a ne prećutana. Naslov u tom slučaju opisuje,
+ne tvrdi: „Zdela sa izvučenim obodom", a ne „Zdela iz kuće 3".
 
 NAPOMENA O AUTORSKOM PRAVU
 --------------------------
@@ -61,6 +97,3 @@ autorom i svojim rokom zaštite. Muzejske fotografije se ne ubacuju u ovaj
 folder bez dozvole. Za njih se u js/data-*.js upisuje zapis bez slike, sa
 `license: 'zaštićeno'` i sa `srcUrl` koji vodi na muzejsku stranicu —
 kartica u galeriji tada nosi opis i vezu ka izvoru.
-
-Lokalna slika ima prednost nad daljinskom, pa nalazište koje već ima sliku
-sa Wikimedia Commons-a možeš „prekriti" boljim sopstvenim snimkom.

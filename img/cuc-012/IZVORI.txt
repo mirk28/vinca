@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+cuc-012-naselje-petreni-rekonstrukcija-plana.jpg | Naselje Petreni, rekonstrukcija plana | Kenny Arne Lang Antonsen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cucuteni_-_Trypillian_settlement_Petreny_%284000-3600_BC%29.jpg | model-kuce | prikaz naselja | 4000–3600. p.n.e. | Muzeul Național de Istorie a Moldovei, Chișinău | 

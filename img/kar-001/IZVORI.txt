@@ -1,0 +1,4 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+kar-001-karanovski-pecat.jpg | Karanovski pečat | nepoznat autor | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Karanovo-sramp.jpg | pintadera | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 
+kar-001-ulomci-keramike-sa-urezanim-ornamentom-i-k.jpg | Ulomci keramike sa urezanim ornamentom i kamena sekira | Vassia Atanassova - Spiritia | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Karanovo-culture-findings.jpg | vitrina | pečena zemlja, kamen | Karanovo V–VI | Istoričeski muzej Nova Zagora | 
+kar-001-nalazi-sa-tekuce-kampanje-na-telu.jpg | Nalazi sa tekuće kampanje na telu | Edal : Anton Lefterov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:RecentFindings.jpg | vitrina | pečena zemlja, kamen | Karanovo I–VI | Istoričeski muzej Nova Zagora | 

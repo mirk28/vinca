@@ -1,0 +1,4 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+kar-004-kultna-scena-sa-tela-ovcarovo.jpg | Kultna scena sa tela Ovčarovo | Filipov Ivo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cult_scene_Ovcharovo_tell.jpg | zrtvenik | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 
+kar-004-minijaturna-kultna-scena-drugi-snimak.jpg | Minijaturna kultna scena, drugi snimak | Filipov Ivo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ovcharovo_tell%2C_miniature_culture_scene%2C_Bulgaria%2C_6th_millennium_BC.jpg | zrtvenik | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 
+kar-004-kultna-scena-u-postavci-muzeja-u-sofiji.jpg | Kultna scena u postavci muzeja u Sofiji | Ann Wuyts | slobodna | https://commons.wikimedia.org/wiki/File:Sofia_-_Clay_Prehistoric_Cult_Scene.jpg | zrtvenik | pečena zemlja | Karanovo V–VI | NAIM, Sofija | 

@@ -29,56 +29,64 @@ window.VINCA.sites.push(
       fid: 'lep-001-a', title: '„Praroditeljka" — kamena skulptura', type: 'hibridna',
       material: 'rečni peščar', dating: 'Lepenski Vir I–II, oko 6300. p.n.e.',
       museum: 'Narodni muzej u Beogradu',
-      commons: 'Foremother (Lepenski Vir).jpg',
+      img: 'img/lep-001/lep-001-praroditeljka-kamena-skulptura.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Foremother_%28Lepenski_Vir%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-b', title: '„Praroditeljka", drugi snimak', type: 'hibridna',
       material: 'rečni peščar', dating: 'oko 7000. p.n.e. po podatku uz snimak',
       museum: 'Narodni muzej u Beogradu',
-      commons: 'Lepenski vir Praroditeljka (Foremother, cca 7000 BCE).jpg',
+      img: 'img/lep-001/lep-001-praroditeljka-drugi-snimak.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Lepenski_vir_Praroditeljka_%28Foremother%2C_cca_7000_BCE%29.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-c', title: 'Glava skulpture sa ribljim ustima', type: 'hibridna',
       material: 'rečni peščar', dating: 'Lepenski Vir I–II',
       museum: 'Muzej Lepenski Vir, Donji Milanovac',
-      commons: 'Lepenski Vir Head.JPG',
+      img: 'img/lep-001/lep-001-glava-skulpture-sa-ribljim-ustima.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Lepenski_Vir_Head.JPG',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-d', title: 'Skulpture Lepenskog Vira, grupni snimak', type: 'hibridna',
       material: 'rečni peščar', dating: 'Lepenski Vir I–II',
       museum: 'Muzej Lepenski Vir, Donji Milanovac',
-      commons: 'The Lepenski Vir sculptures.jpg',
+      img: 'img/lep-001/lep-001-skulpture-lepenskog-vira-grupni-snimak.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:The_Lepenski_Vir_sculptures.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-e', title: 'Kamena skulptura, postavka muzeja I', type: 'hibridna',
       material: 'rečni peščar', dating: 'Lepenski Vir I–II',
       museum: 'Muzej Lepenski Vir, Donji Milanovac',
-      commons: 'Lepenski Vir sculpture 1.jpg',
+      img: 'img/lep-001/lep-001-kamena-skulptura-postavka-muzeja-i.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Lepenski_Vir_sculpture_1.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-f', title: 'Kamena skulptura, postavka muzeja II', type: 'hibridna',
       material: 'rečni peščar', dating: 'Lepenski Vir I–II',
       museum: 'Muzej Lepenski Vir, Donji Milanovac',
-      commons: 'Lepenski Vir sculpture 2.jpg',
+      img: 'img/lep-001/lep-001-kamena-skulptura-postavka-muzeja-ii.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:Lepenski_Vir_sculpture_2.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-g', title: 'Žrtvenik „Svevideće oko" iz postavke nalazišta', type: 'zrtvenik',
       material: 'pečena zemlja', dating: 'neolitski sloj Lepenskog Vira',
       museum: 'Muzej Lepenski Vir, Donji Milanovac',
-      commons: 'Лепенски Вир - поставка са налазишта, жртвеник Свевидеће око.jpg',
+      img: 'img/lep-001/lep-001-zrtvenik-svevidece-oko-iz-postavke-nalazis.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%B8_%D0%92%D0%B8%D1%80_-_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D1%81%D0%B0_%D0%BD%D0%B0%D0%BB%D0%B0%D0%B7%D0%B8%D1%88%D1%82%D0%B0%2C_%D0%B6%D1%80%D1%82%D0%B2%D0%B5%D0%BD%D0%B8%D0%BA_%D0%A1%D0%B2%D0%B5%D0%B2%D0%B8%D0%B4%D0%B5%D1%9B%D0%B5_%D0%BE%D0%BA%D0%BE.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
     {
       fid: 'lep-001-h', title: 'Amuleti i nakit od kosti', type: 'nakit',
       material: 'kost', dating: 'Lepenski Vir I–III',
       museum: 'Muzej Lepenski Vir, Donji Milanovac',
-      commons: 'Лепенски Вир - поставка са налазишта, амулети и накит.jpg',
+      img: 'img/lep-001/lep-001-amuleti-i-nakit-od-kosti.jpg',
+      srcUrl: 'https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%B8_%D0%92%D0%B8%D1%80_-_%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0_%D1%81%D0%B0_%D0%BD%D0%B0%D0%BB%D0%B0%D0%B7%D0%B8%D1%88%D1%82%D0%B0%2C_%D0%B0%D0%BC%D1%83%D0%BB%D0%B5%D1%82%D0%B8_%D0%B8_%D0%BD%D0%B0%D0%BA%D0%B8%D1%82.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     }
   ],
@@ -288,6 +296,29 @@ window.VINCA.sites.push(
   src: [
     'Vasić, R. 1986. Velesnica — praistorijsko nalazište. Starinar 37',
     'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor'
+  ]
+},
+
+{
+  id: 'lep-011',
+  name: 'Boljetin',
+  local: 'Бољетин',
+  culture: 'lep',
+  phase: 'pozni mezolit i rani neolit, uporedivo sa Lepenski Vir I–III',
+  from: -7500, to: -5500,
+  country: 'Srbija',
+  region: 'Borski okrug, Majdanpek, ušće Boljetinske reke u Dunav',
+  lat: 44.5872, lon: 21.9203,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'zaštitna iskopavanja u okviru đerdapske kampanje, druga polovina 1960-ih',
+  museum: ['Muzej Lepenski Vir, Donji Milanovac'],
+  nfig: 1,
+  desc: 'Nalazište u nizu đerdapskih naselja između Lepenskog Vira i Velesnice, sa slojem lepenskovirskog tipa na obali kod ušća Boljetinske reke. U katalog ulazi zbog jedne skulpture: „Gospa od Boljetinske reke" stoji u postavci Muzeja Lepenski Vir kao nalaz iz Boljetina, pa je ovde zaseban zapis, a ne predmet pripisan Lepenskom Viru. Razlika je bitna, jer đerdapska skulptura nije nalažena samo na jednom nalazištu — to je obrazac celog niza naselja u klisuri. Podaci o obimu iskopavanja su škrti, pa je ubikacija označena kao srednja.',
+  src: [
+    'Srejović, D. i Babović, Lj. 1983. Umetnost Lepenskog Vira. Beograd: Jugoslavija',
+    'Radovanović, I. 1996. The Iron Gates Mesolithic. Ann Arbor: International Monographs in Prehistory',
+    'Postavka Muzeja Lepenski Vir, Donji Milanovac — legenda uz skulpturu „Gospa od Boljetinske reke"'
   ]
 }
 
