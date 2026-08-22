@@ -66,12 +66,6 @@
     var s = i ? i.countryName(name) : name;
     return scr(s);
   }
-  function licLabel(key) {
-    if (key === '__other__') return scr(t('stats.other'));
-    /* CC / CC0 ostaju latinični kodovi licence. */
-    if (key === 'CC0' || /^CC\b/i.test(key)) return key;
-    return scr(key);
-  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -101,6 +95,51 @@
     Chart.defaults.plugins.tooltip.bodyColor = '#cdd3dc';
     Chart.defaults.plugins.tooltip.borderColor = '#313846';
     Chart.defaults.plugins.tooltip.borderWidth = 1;
+    Chart.defaults.plugins.tooltip.callbacks = Chart.defaults.plugins.tooltip.callbacks || {};
+    Chart.defaults.plugins.tooltip.callbacks.label = tipLabelAbsPct;
+  }
+
+  /* Apsolutni broj + udeo (%). Za stacked = udeo u stubu; inače udeo u seriji. */
+  function tipValue(ctx) {
+    if (typeof ctx.raw === 'number') return ctx.raw;
+    var p = ctx.parsed;
+    if (p == null) return 0;
+    if (typeof p === 'number') return p;
+    var axis = (ctx.chart.options && ctx.chart.options.indexAxis) || 'x';
+    if (axis === 'y') return Number(p.x) || 0;
+    if (p.y != null) return Number(p.y) || 0;
+    if (p.x != null) return Number(p.x) || 0;
+    return 0;
+  }
+
+  function tipSum(ctx) {
+    var chart = ctx.chart;
+    var type = chart.config.type;
+    var sum = 0;
+    if (type === 'doughnut' || type === 'pie') {
+      (ctx.dataset.data || []).forEach(function (x) { sum += Number(x) || 0; });
+      return sum;
+    }
+    if (ctx.dataset.stack) {
+      chart.data.datasets.forEach(function (ds, i) {
+        var meta = chart.getDatasetMeta(i);
+        if (meta && meta.hidden) return;
+        if (ds.stack !== ctx.dataset.stack) return;
+        sum += Number(ds.data[ctx.dataIndex]) || 0;
+      });
+      return sum;
+    }
+    (ctx.dataset.data || []).forEach(function (x) { sum += Number(x) || 0; });
+    return sum;
+  }
+
+  function tipLabelAbsPct(ctx) {
+    var v = tipValue(ctx);
+    var sum = tipSum(ctx);
+    var pct = sum ? Math.round((v / sum) * 100) : 0;
+    var name = ctx.dataset.label || ctx.label || '';
+    if (name) return ' ' + name + ': ' + fmt(v) + ' (' + pct + '%)';
+    return ' ' + fmt(v) + ' (' + pct + '%)';
   }
 
   function countBy(items, keyFn) {
@@ -209,12 +248,7 @@
           legend: { position: 'right', labels: { font: { size: 11 } } },
           tooltip: {
             callbacks: {
-              label: function (ctx) {
-                var v = ctx.raw || 0;
-                var sum = (ctx.dataset.data || []).reduce(function (a, b) { return a + b; }, 0);
-                var pct = sum ? Math.round((v / sum) * 100) : 0;
-                return ' ' + ctx.label + ': ' + fmt(v) + ' (' + pct + '%)';
-              },
+              label: tipLabelAbsPct,
               afterBody: function () {
                 return [
                   ct('stats.cov.tip_official') + ': ' + fmt(cov.official),
@@ -453,14 +487,7 @@
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { position: 'top', labels: { font: { size: 11 } } },
-          tooltip: {
-            callbacks: {
-              label: function (ctx) {
-                return ' ' + ctx.dataset.label + ': ' + fmt(ctx.raw || 0);
-              }
-            }
-          }
+          legend: { position: 'top', labels: { font: { size: 11 } } }
         },
         scales: {
           x: {
@@ -555,16 +582,7 @@
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { position: 'right', labels: { font: { size: 11 } } },
-          tooltip: {
-            callbacks: {
-              label: function (ctx) {
-                var v = ctx.raw || 0;
-                var pct = total ? Math.round((100 * v) / total) : 0;
-                return ' ' + ctx.label + ': ' + fmt(v) + ' (' + pct + '%)';
-              }
-            }
-          }
+          legend: { position: 'right', labels: { font: { size: 11 } } }
         }
       }
     });
@@ -698,23 +716,7 @@
       options: doughnutOpts()
     });
 
-    /* 7. License mix */
-    var byLic = countBy(finds, function (f) { return f.license || '?'; });
-    var licEnt = sortedEntries(byLic, 10);
-    upsert('license', {
-      type: 'doughnut',
-      data: {
-        labels: licEnt.map(function (e) { return licLabel(e.key); }),
-        datasets: [{
-          data: licEnt.map(function (e) { return e.n; }),
-          backgroundColor: licEnt.map(function (_, i) { return PALETTE[i % PALETTE.length]; }),
-          borderWidth: 0
-        }]
-      },
-      options: doughnutOpts()
-    });
-
-    /* 8. Confidence */
+    /* 7. Confidence */
     var confOrder = ['visoka', 'srednja', 'niska'];
     var byConf = countBy(sites, function (s) { return s.conf; });
     var confColors = { visoka: '#6fae4a', srednja: '#d4a12a', niska: '#e05c4a' };
