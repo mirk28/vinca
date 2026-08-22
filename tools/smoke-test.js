@@ -56,6 +56,28 @@ window.L = L;
 window.URL.createObjectURL = () => 'blob:stub';
 window.URL.revokeObjectURL = () => {};
 
+/* Fetch za data/external-media.json u jsdom-u. */
+window.fetch = async (url) => {
+  const u = String(url);
+  if (u.includes('external-media.json')) {
+    const body = fs.readFileSync(path.join(ROOT, 'data', 'external-media.json'), 'utf8');
+    return { ok: true, status: 200, json: async () => JSON.parse(body) };
+  }
+  return { ok: false, status: 404, json: async () => ({}) };
+};
+
+/* IntersectionObserver: beleži observe, ne aktivira odmah — provera lazy učitavanja. */
+window.__ioObserved = [];
+window.IntersectionObserver = class {
+  constructor(cb, opts) { this.cb = cb; this.opts = opts; this.targets = []; }
+  observe(el) {
+    this.targets.push(el);
+    window.__ioObserved.push(el);
+  }
+  unobserve(el) { this.targets = this.targets.filter(t => t !== el); }
+  disconnect() { this.targets = []; }
+};
+
 /* Chart.js stiže sa CDN-a u pregledaču; u jsdom-u stub dovoljan da stats.js
    napravi ljusku i KPI bez stvarnog crtanja. */
 window.HTMLCanvasElement.prototype.getContext = function () {
@@ -105,12 +127,15 @@ const FILES = [...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
 ok(FILES[0] === 'core.js', 'core.js nije prvi skript u index.html');
 ok(FILES.includes('i18n.js'), 'index.html ne učitava i18n.js');
 ok(FILES.includes('stats.js'), 'index.html ne učitava stats.js');
+ok(FILES.includes('gallery-external.js'), 'index.html ne učitava gallery-external.js');
 ok(FILES.includes('app.js') && FILES.includes('translit.js'),
   'index.html ne učitava app.js i translit.js');
 ok(FILES.indexOf('i18n.js') < FILES.indexOf('app.js'),
   'i18n.js mora da se učita pre app.js');
 ok(FILES.indexOf('stats.js') < FILES.indexOf('app.js'),
   'stats.js mora da se učita pre app.js');
+ok(FILES.indexOf('gallery-external.js') < FILES.indexOf('app.js'),
+  'gallery-external.js mora da se učita pre app.js');
 let tekući = '';
 try {
   for (const f of FILES) { tekući = f; load(f); }
@@ -157,7 +182,12 @@ const saSlikom = s => nalazi(s).some(slobodna);
 /* Filter po državi grupiše po normalizovanoj vrednosti iz core.js (Kosovo ide
    pod Srbiju), a zapis zadržava izvorno polje `country`. */
 const drzava = s => META.countryGroups[s.country] || s.country;
-const predmetaU = lista => lista.reduce((n, s) => n + nalazi(s).length, 0);
+const predmetaU = lista => lista.reduce((n, s) => {
+  if (s._findsVisible) return n + s._findsVisible.length;
+  return n + nalazi(s).length;
+}, 0);
+const galFinds = s => (s._finds || []).filter(f => !f._dupHide && !f._galleryHide);
+const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
 
 /* --- 0. Preslovljavanje --- */
 {
@@ -357,9 +387,9 @@ for (const k of CUL) {
     `filter "${k}": u tabeli ${$$('#tablewrap tr[data-id]').length} redova, očekivano ${uKulturi.length}`);
   ok($('#tablewrap').textContent.includes(META.cultures[k].label),
     `filter "${k}": tabela nema naslov kulture`);
-  ok($$('#gallerywrap .gal-card').length === predmetaU(uKulturi),
+  ok($$('#gallerywrap .gal-card').length === predmetaGal(uKulturi),
     `filter "${k}": galerija ima ${$$('#gallerywrap .gal-card').length} kartica, ` +
-    `očekivano ${predmetaU(uKulturi)}`);
+    `očekivano ${predmetaGal(uKulturi)}`);
   klik(chip);
 }
 ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva nalazišta');
@@ -612,15 +642,31 @@ for (const [key, brojač] of [
 
 /* --- 9. Galerija --- */
 {
-  const ukupno = predmetaU(SITES);
+  const ukupno = predmetaGal(SITES);
   const kartice = $$('#gallerywrap .gal-card');
   ok(kartice.length === ukupno, `galerija ima ${kartice.length} kartica, očekivano ${ukupno}`);
+  ok(ukupno <= predmetaU(SITES),
+    `galerija (${ukupno}) ne sme imati više kartica od predmeta u katalogu (${predmetaU(SITES)})`);
 
-  const slobodnih = SITES.reduce((n, s) => n + nalazi(s).filter(slobodna).length, 0);
+  const slobodnih = SITES.reduce((n, s) => n + galFinds(s).filter(f => f._mala).length, 0);
   ok($$('#gallerywrap .gal-card img').length === slobodnih,
     `galerija prikazuje ${$$('#gallerywrap .gal-card img').length} slika, očekivano ${slobodnih}`);
   ok($('#gallerywrap .gal-head .count').textContent.includes(String(slobodnih)),
     `zaglavlje galerije ne prikazuje broj slika: "${$('#gallerywrap .gal-head .count').textContent}"`);
+
+  // Isti commons / srcUrl ne sme dva puta u mreži.
+  const keys = new Set();
+  let dupKey = 0;
+  SITES.forEach(s => galFinds(s).forEach(f => {
+    const k = f.commons
+      ? 'c:' + String(f.commons).replace(/ /g, '_').toLowerCase()
+      : (f.img && f.img.indexOf('img/') === 0 ? 'i:' + f.img : (f._izvor || f.srcUrl || ''));
+    if (!k) return;
+    const norm = String(k).split('?')[0];
+    if (keys.has(norm)) dupKey++;
+    else keys.add(norm);
+  }));
+  ok(dupKey === 0, `galerija ima ${dupKey} duplikata istog medija`);
 
   // Slike prvo: kartice bez slike ne smeju da razbiju mrežu na početku.
   const prvaBez = kartice.findIndex(k => k.querySelector('.noimg'));
@@ -635,7 +681,7 @@ for (const [key, brojač] of [
   ok(bezOznake === 0, `${bezOznake} kartica u galeriji je bez oznake kulture`);
 }
 
-/* --- 10. Galerija: klik otvara izvor u novom tabu --- */
+/* --- 10. Galerija: CC → lightbox; zaštićeno → spoljašnji izvor --- */
 {
   const otvoreno = [];
   const stariOpen = window.open;
@@ -643,43 +689,25 @@ for (const [key, brojač] of [
 
   const karta = $$('#gallerywrap .gal-card').find(k => k.querySelector('img'));
   ok(karta, 'u galeriji nema ni jedne kartice sa slikom');
-  const f = SITES.flatMap(nalazi).find(x => x.fid === karta.dataset.fid);
+  const f = SITES.flatMap(s => s._finds || []).find(x => x.fid === karta.dataset.fid);
   ok(f, `predmet "${karta.dataset.fid}" iz galerije ne postoji u bazi`);
-
-  // Izvor: srcUrl iz zapisa, ili Commons stranica ako ima commons.
-  const očekivan = f.srcUrl || (f.commons
-    ? 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(String(f.commons).replace(/ /g, '_'))
-    : '');
-  // Lokalni predmeta iz manifesta često imaju srcUrl u IZVORI / data-images.
-  const izManifesta = (DB.images && DB.images[karta.dataset.site] || [])
-    .find((_, i) => karta.dataset.site + '-loc' + (i + 1) === karta.dataset.fid);
-  const očekivan2 = očekivan || (izManifesta && izManifesta.srcUrl) || '';
+  ok(f._free, 'prva kartica sa slikom treba da bude slobodna (CC)');
 
   klik(karta);
-  ok(otvoreno.length === 1, `galerija nije otvorila novi tab (otvoreno=${otvoreno.length})`);
-  if (otvoreno[0]) {
-    ok(otvoreno[0].target === '_blank', 'galerija ne otvara _blank');
-    ok(!!otvoreno[0].url, 'galerija je otvorila prazan URL');
-    if (očekivan2) {
-      ok(otvoreno[0].url === očekivan2 || otvoreno[0].url.includes('commons.wikimedia.org') ||
-        otvoreno[0].url.startsWith('http'),
-        `galerija otvorila „${otvoreno[0].url}", očekivano izvor „${očekivan2}"`);
-    }
-  }
-  ok($('#lightbox').hidden, 'klik u galeriji ne sme da otvara lightbox');
+  ok(otvoreno.length === 0, `slobodna slika ne sme window.open (otvoreno=${otvoreno.length})`);
+  ok(!$('#lightbox').hidden, 'klik na slobodnu sliku u galeriji ne otvara lightbox');
+  window.document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+  ok($('#lightbox').hidden, 'lightbox se ne zatvara na Escape posle galerije');
 
-  // Kartica bez slobodne slike: ako ima srcUrl → novi tab; inače panel nalazišta.
+  // Zaštićena kartica (bez ugrađene slike) sa izvorom → novi tab.
   const bez = $$('#gallerywrap .gal-card').find(k => k.querySelector('.noimg'));
   ok(bez, 'nema kartice .noimg za proveru glifa tipa');
   if (bez) {
     ok(bez.querySelector('.noimg-icon'), 'kartica bez slike nema glif tipa predmeta');
     otvoreno.length = 0;
     klik(bez);
-    const fBez = (() => {
-      const site = SITES.find(s => s.id === bez.dataset.site);
-      return site && (site.finds || []).find(x => x.fid === bez.dataset.fid);
-    })();
-    const imaIzvor = fBez && (fBez.srcUrl || fBez.commons);
+    const fBez = SITES.flatMap(s => s._finds || []).find(x => x.fid === bez.dataset.fid);
+    const imaIzvor = fBez && !fBez._free && fBez._izvor;
     if (imaIzvor) {
       ok(otvoreno.length === 1, 'kartica bez slike sa izvorom ne otvara novi tab');
       ok($('#lightbox').hidden, 'kartica bez slike ne sme lightbox');
@@ -691,7 +719,7 @@ for (const [key, brojač] of [
   }
 
   // Lightbox i dalje radi iz panela detalja.
-  const sSaSlikom = SITES.find(x => nalazi(x).some(slobodna));
+  const sSaSlikom = SITES.find(x => galFinds(x).some(f => f._mala));
   klik($(`#tablewrap tr[data-id="${sSaSlikom.id}"]`));
   const kartica = $$('#detail-body .find').find(k => k.querySelector('img'));
   if (kartica) {
@@ -732,10 +760,11 @@ for (const k of CUL) {
   ok(red.oznake >= 0 && red.opis > red.oznake && red.polja > red.opis,
     `redosled panela za "${s.name}" nije oznake → opis → polja: ` +
     `oznake ${red.oznake}, opis ${red.opis}, polja ${red.polja}`);
-  if (nalazi(s).length) {
-    ok($$('#detail-body .find').length === nalazi(s).length,
+  if ((s._findsVisible && s._findsVisible.length) || nalazi(s).length) {
+    const očekivanoFind = s._findsVisible ? s._findsVisible.length : nalazi(s).length;
+    ok($$('#detail-body .find').length === očekivanoFind,
       `panel za "${s.name}" prikazuje ${$$('#detail-body .find').length} predmeta, ` +
-      `očekivano ${nalazi(s).length}`);
+      `očekivano ${očekivanoFind}`);
     ok(red.predmeti > red.oznake && red.predmeti < red.opis && red.predmeti < red.polja,
       `predmeti u panelu za "${s.name}" ne stoje pre opisa (${red.opis}) i polja (${red.polja}), ` +
       `nego na ${red.predmeti}`);
@@ -921,6 +950,23 @@ const pretraga = async (v, najmanje, opis) => {
   await pretraga('narodni muzej u beogradu', 3, 'naziv muzeja');
   await pretraga('gimbutas', 2, 'ime iz literature');
   await pretraga('', N, 'brisanje pretrage vraća sve');
+
+  // Spoljašnja galerija: sekcija postoji, iframei tek posle aktivacije (lazy).
+  klik($('#tab-gallery'));
+  await čekaj(100);
+  ok(window.VINCA_EXT_GALLERY, 'VINCA_EXT_GALLERY nije izložen');
+  ok($('#gal-external'), 'sekcija #gal-external nije u galeriji');
+  const extCards = $$('#gal-external .gal-card.gal-ext');
+  ok(extCards.length >= 1, `spoljašnja galerija ima ${extCards.length} kartica`);
+  ok(extCards.every(c => c.querySelector('.gal-ext-ph')),
+    'embedi su učitani odmah umesto lazy placeholder-a');
+  ok(!$('#gal-external iframe'), 'iframe ugrađen pre IntersectionObserver aktivacije');
+  ok(window.__ioObserved.length >= 1, 'IntersectionObserver nije pratio spoljašnje kartice');
+  const prvaExt = extCards[0];
+  window.VINCA_EXT_GALLERY._activateCard(prvaExt);
+  ok(prvaExt.getAttribute('data-ext-loaded') === '1', 'ručna aktivacija ne postavlja data-ext-loaded');
+  ok(prvaExt.querySelector('iframe, blockquote.instagram-media, a.gal-ext-fallback'),
+    'aktivacija nije ubacila zvanični embed markup');
 
   klik($('#pismo button[data-pismo="cyr"]'));
 

@@ -87,14 +87,235 @@
       f._preview = lokalna || (lic.free ? (druga || (f.commons ? commonsThumb(f.commons, 200) : '')) : '') || f._mala;
       f._izvor = f.srcUrl || (f.commons ? commonsPage(f.commons) : '');
       f._site = s;
+      f._sources = [];
+      f._dupHide = false;
+      f._galleryHide = false;
     });
 
     s._finds = lista;
-    s._slike = lista.filter(function (f) { return f._mala; });
     s._tipovi = lista.map(function (f) { return f.type; });
     return s;
   }
   ALL.forEach(pripremiPredmete);
+
+  /* Isti medij (Commons / lokalna putanja / srcUrl) — jedan prikaz, više izvora.
+   * Zatim isti predmet pod različitim snimcima (objectKey). */
+  function commonsFromUrl(u) {
+    if (!u) return '';
+    u = String(u).split('?')[0].split('#')[0];
+    var m = u.match(/\/wiki\/File:([^/]+)/i) || u.match(/Special:FilePath\/([^/]+)/i);
+    if (!m) return '';
+    try {
+      return decodeURIComponent(m[1]).replace(/ /g, '_').toLowerCase();
+    } catch (e) {
+      return m[1].replace(/ /g, '_').toLowerCase();
+    }
+  }
+
+  function mediaKey(f) {
+    if (f.commons) {
+      return 'c:' + String(f.commons).replace(/ /g, '_').toLowerCase();
+    }
+    var fromUrl = commonsFromUrl(f.srcUrl || f._izvor);
+    if (fromUrl) return 'c:' + fromUrl;
+    if (f.img && f.img.indexOf('img/') === 0) return 'i:' + f.img;
+    var u = f.srcUrl || f._izvor || '';
+    if (!u) return null;
+    return 'u:' + String(u).split('?')[0];
+  }
+
+  function mediaRank(f) {
+    if (f.img && f.img.indexOf('img/') === 0) return 3;
+    if (f._free && f.commons) return 2;
+    if (f._free && f._mala) return 1;
+    return 0;
+  }
+
+  function sourceEntry(f) {
+    return {
+      url: f._izvor || '',
+      credit: f.credit || '',
+      license: f.license || '',
+      title: f.title || '',
+      fid: f.fid
+    };
+  }
+
+  function mergeIntoPrimary(primary, other) {
+    var seen = {};
+    (primary._sources || []).forEach(function (src) {
+      if (src.url) seen[src.url] = 1;
+    });
+    if (primary._izvor) seen[primary._izvor] = 1;
+    function add(f) {
+      var e = sourceEntry(f);
+      if (!e.url || seen[e.url]) return;
+      seen[e.url] = 1;
+      primary._sources.push(e);
+    }
+    add(other);
+    (other._sources || []).forEach(function (src) {
+      if (!src.url || seen[src.url]) return;
+      seen[src.url] = 1;
+      primary._sources.push(src);
+    });
+    other._dupHide = true;
+    other._galleryHide = true;
+  }
+
+  function foldKey(s) {
+    return String(s || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[„""']/g, '');
+  }
+
+  /* Samo poznati predmeti (i eksplicitni višestruki snimci istog).
+   * Generički stem naslova („Antropomorfna figurina…”) se NE spaja —
+   * to je ranije sakrivalo različite predmete i smanjivalo galeriju. */
+  function objectKey(f) {
+    if (f.objectKey) return String(f.objectKey);
+    var blob = foldKey([f.title, f.commons, f.img, f.srcUrl].filter(Boolean).join(' '));
+    var site = f._site && f._site.id;
+
+    if (site === 'lep-001') {
+      if (/praroditeljka|foremother/.test(blob)) return 'praroditeljka';
+      if (/lepenski.?vir.?head|ribljim? ustima|head underexposed|muzej.?14/.test(blob)) {
+        return 'praroditeljka';
+      }
+      if (/kamena skulptura.*postavka muzeja|lepenski_vir_sculpture_[12]/.test(blob)) {
+        return 'praroditeljka';
+      }
+    }
+    if (/vidovdanka|lady of vinca|gospa od vin/.test(blob)) return 'vidovdanka';
+
+    /* Višestruki snimci istog predmeta ostaju odvojeni u galeriji (više slika);
+     * isti Commons fajl i dalje spaja mediaKey. */
+    return null;
+  }
+
+  function mergeByKey(getKey, scopeSites) {
+    scopeSites.forEach(function (s) {
+      var byKey = {};
+      s._finds.forEach(function (f) {
+        if (f._dupHide) return;
+        var k = getKey(f);
+        if (!k) return;
+        var full = (typeof k === 'string' && k.indexOf('::') >= 0) ? k : (s.id + '::' + k);
+        if (!byKey[full]) {
+          byKey[full] = f;
+          return;
+        }
+        var cur = byKey[full];
+        if (mediaRank(f) > mediaRank(cur)) {
+          mergeIntoPrimary(f, cur);
+          byKey[full] = f;
+        } else {
+          mergeIntoPrimary(cur, f);
+        }
+      });
+    });
+  }
+
+  // Unutar nalazišta: isti Commons/fajl, zatim isti predmet.
+  mergeByKey(mediaKey, ALL);
+  mergeByKey(objectKey, ALL);
+
+  ALL.forEach(function (s) {
+    s._findsVisible = s._finds.filter(function (f) { return !f._dupHide; });
+    s._slike = s._findsVisible.filter(function (f) { return f._mala; });
+  });
+
+  /* Galerija: samo artefakti — ne medalje, marke, mostovi, pejzaži, razglednice. */
+  (function () {
+    var NON = /medalie|medal\b|medaille|numismatic|frimärke|filatel|postage|\bstamp\b|posta\b|po[sș]tal|carte\s*po|postcard|cartipostale|br[uü]cke|\bbridge\b|podul?\b|podului|inaugur|peisaj|landscape|überschwemm|flood|autostrad|carol\s*i\b|gruppe\s+davor|donaubrück|weitsicht|ofi[tț]er|batalion|planul\s+situa|ciment|pavilion|strada\s+din|pia[tț][aă]\s+din|dunărea\s+la|^cernavod[aă]$/i;
+    var OBJ = /figur|idol|statuet|antropomorf|zoomorf|sculpt|skulptur|praroditel|foremother|thinker|mislilac|g[aâ]nditor|sitting\s*woman|hyjnesh|boginj|vidovdank|ceramic|kerami|pottery|vessel|vas\b|posud|zdela|altar|tablet|pintadera|prosopomorf|poklopac|clay|artefact|artifact|plastik|amulet|sekir|\baxe\b|ornament|golubic|\bdove\b|\bbull\b|bitronconic|castron|disc\s+ornamental|p[aă]m[aâ]nt\s+ars/i;
+    var SITE = /arheološko\s+nalazište|excavation|nalazište|aerial|lokalitet|lepenski\s+vir\s*\(?\s*\d|reconstruction|reenacting|kućica/i;
+    ALL.forEach(function (s) {
+      s._finds.forEach(function (f) {
+        if (f._galleryHide) return;
+        var title = String(f.title || '');
+        var blob = [title, f.commons || '', f.img || '', f.europeanaId || ''].join(' ');
+        if (NON.test(title) || NON.test(blob)) {
+          f._galleryHide = true;
+          return;
+        }
+        if (/cartipostale|\/postcards?\//i.test(blob)) {
+          f._galleryHide = true;
+          return;
+        }
+        if (SITE.test(blob) && !OBJ.test(title) && !OBJ.test(String(f.commons || ''))) {
+          f._galleryHide = true;
+          return;
+        }
+        if (/^(lepenski\s+vir|star[cč]evo|cucuteni|vin[cč]a|hamangia|cernavod[aă])[\s\d\-_()]*$/i.test(title.trim())) {
+          f._galleryHide = true;
+        }
+      });
+    });
+  })();
+
+  // Globalno: isti medij na više nalazišta — jedna kartica u galeriji.
+  (function () {
+    var byKey = {};
+    ALL.forEach(function (s) {
+      s._finds.forEach(function (f) {
+        if (f._dupHide) return;
+        var k = mediaKey(f);
+        if (!k) return;
+        if (!byKey[k]) {
+          byKey[k] = f;
+          return;
+        }
+        var cur = byKey[k];
+        var winner = mediaRank(f) > mediaRank(cur) ? f : cur;
+        var loser = winner === f ? cur : f;
+        byKey[k] = winner;
+        loser._galleryHide = true;
+        var url = loser._izvor;
+        if (url) {
+          var seen = {};
+          if (winner._izvor) seen[winner._izvor] = 1;
+          (winner._sources || []).forEach(function (src) {
+            if (src.url) seen[src.url] = 1;
+          });
+          if (!seen[url]) {
+            winner._sources.push(sourceEntry(loser));
+          }
+        }
+      });
+    });
+  })();
+
+  // Globalno po poznatom predmetu (npr. Vidovdanka na više zapisa).
+  (function () {
+    var byKey = {};
+    ALL.forEach(function (s) {
+      s._finds.forEach(function (f) {
+        if (f._dupHide || f._galleryHide) return;
+        var k = objectKey(f);
+        if (!k || k.indexOf('stem:') === 0) return;
+        if (!byKey[k]) {
+          byKey[k] = f;
+          return;
+        }
+        var cur = byKey[k];
+        var winner = mediaRank(f) > mediaRank(cur) ? f : cur;
+        var loser = winner === f ? cur : f;
+        byKey[k] = winner;
+        loser._galleryHide = true;
+        if (loser._izvor) {
+          var seen = {};
+          if (winner._izvor) seen[winner._izvor] = 1;
+          (winner._sources || []).forEach(function (src) {
+            if (src.url) seen[src.url] = 1;
+          });
+          if (!seen[loser._izvor]) winner._sources.push(sourceEntry(loser));
+        }
+      });
+    });
+  })();
 
   // Filter grupiše po normalizovanoj državi (v. META.countryGroups); prikaz,
   // tabela i izvoz i dalje čitaju izvorno polje `country`.
@@ -200,7 +421,7 @@
         ' · <span style="color:' + cu.color + '">' + esc(culLabel(s.culture)) + '</span><br>' +
         esc(zemlja(s.country)) + (s.region ? ' — ' + esc(s.region) : '') + '<br>' +
         t('tip.duration') + opseg(s.from, s.to) + '<br>' +
-        t('tip.finds') + '<b>' + s._finds.length + '</b>' +
+        t('tip.finds') + '<b>' + (s._findsVisible || s._finds).length + '</b>' +
         (s._slike.length ? t('tip.with_image') + '<b>' + s._slike.length + '</b>' : '') +
       '</div>' +
       '<div class="t-coord">' + coordText(s) + '  ·  ' + dms(s.lat, true) + ' ' + dms(s.lon, false) + '</div>' +
@@ -223,6 +444,29 @@
 
   /* ============================ PREDMETI ============================ */
 
+  function findSourcesHtml(f) {
+    var urls = {};
+    var rows = [];
+    function add(url, credit, license) {
+      if (!url || urls[url]) return;
+      urls[url] = 1;
+      var meta = [credit, license].filter(Boolean).join(' · ');
+      rows.push(
+        '<li><a href="' + esc(url) + '" target="_blank" rel="noopener" data-lat>' +
+          esc(url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 56)) +
+          (url.length > 56 ? '…' : '') + '</a>' +
+          (meta ? '<span class="fsrc-meta" data-lat> — ' + esc(meta) + '</span>' : '') + '</li>'
+      );
+    }
+    add(f._izvor, f.credit, f.license);
+    (f._sources || []).forEach(function (src) {
+      add(src.url, src.credit, src.license);
+    });
+    if (rows.length < 2) return '';
+    return '<div class="fsrc"><div class="fsrc-label">' + t('detail.image_sources') + '</div><ul>' +
+      rows.join('') + '</ul></div>';
+  }
+
   function findCard(f, klasa) {
     var ft = META.findtypes[f.type] || { label: f.type, icon: '·' };
     var tip = ftLabel(f.type);
@@ -242,6 +486,7 @@
         '<div class="flic">' + (f._free
           ? '<span data-lat>' + esc(f.credit) + ' · ' + esc(f.license) + '</span>'
           : t('find.protected')) + '</div>' +
+        findSourcesHtml(f) +
       '</div></div>';
   }
 
@@ -298,9 +543,9 @@
         '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(stShort(s.sitetype)) + '</span>' +
         '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' + esc(confTxt(s.conf)) + '</span>' +
       '</div>' +
-      (s._finds.length
-        ? '<div class="d-section-title">' + t('detail.finds', { n: s._finds.length }) + '</div>' +
-          '<div class="finds">' + s._finds.map(function (f) { return findCard(f, 'find'); }).join('') + '</div>'
+      (s._findsVisible && s._findsVisible.length
+        ? '<div class="d-section-title">' + t('detail.finds', { n: s._findsVisible.length }) + '</div>' +
+          '<div class="finds">' + s._findsVisible.map(function (f) { return findCard(f, 'find'); }).join('') + '</div>'
         : '') +
       '<div class="d-section-title">' + t('detail.collection') + '</div>' +
       '<p class="d-desc">' + esc(katalogTekst(s, 'desc')) + '</p>' +
@@ -335,6 +580,7 @@
     $('#detail').classList.remove('open');
   });
   $('#detail-body').addEventListener('click', function (e) {
+    if (e.target.closest('a')) return;
     var k = e.target.closest('.find');
     if (k) otvoriSliku(nadjiPredmet(k.dataset.site, k.dataset.fid));
   });
@@ -652,7 +898,9 @@
     osveziPanel();
     cluster.clearLayers();
     cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
-    var predmeta = state.filtered.reduce(function (n, s) { return n + s._finds.length; }, 0);
+    var predmeta = state.filtered.reduce(function (n, s) {
+      return n + (s._findsVisible || s._finds).length;
+    }, 0);
     var slika = state.filtered.reduce(function (n, s) { return n + s._slike.length; }, 0);
     $('#resultcount').innerHTML = t('results.count', {
       filtered: state.filtered.length,
@@ -684,7 +932,10 @@
   function renderGallery() {
     var predmeti = [];
     state.filtered.forEach(function (s) {
-      s._finds.forEach(function (f) { predmeti.push(f); });
+      s._finds.forEach(function (f) {
+        if (f._dupHide || f._galleryHide) return;
+        predmeti.push(f);
+      });
     });
     predmeti.sort(function (a, b) {
       // Slike prvo, pa po kulturi i nalazištu — inače bi kartice bez slike
@@ -703,6 +954,9 @@
     if (!predmeti.length) {
       html += '<p style="color:var(--fg-dim);padding:24px 0">' + t('gal.empty') + '</p>';
       $('#gallerywrap').innerHTML = html;
+      if (window.VINCA_EXT_GALLERY) {
+        window.VINCA_EXT_GALLERY.render($('#gallerywrap'), state);
+      }
       return;
     }
 
@@ -712,6 +966,9 @@
       var tip = ftLabel(f.type);
       var mere = [f.material, f.h ? f.h + ' cm' : ''].filter(Boolean).join(' · ');
       var thumb = f._preview || f._mala;
+      var srcHint = !f._free && f._izvor
+        ? '<br><span class="gal-src">' + t('gal.open_source') + '</span>'
+        : '';
       return '<div class="gal-card" data-fid="' + esc(f.fid) + '" data-site="' + esc(f._site.id) + '">' +
         (thumb
           ? '<img src="' + esc(thumb) + '" alt="' + esc(f.title) + '" loading="lazy">'
@@ -729,22 +986,29 @@
           '<div class="lic">' + (f._free
             ? t('gal.photo') + '<span data-lat>' + esc(f.credit) + '</span> · <span data-lat>' + esc(f.license) + '</span>'
             : t('gal.protected')) +
-            (f._izvor ? '<br><span class="gal-src">' + t('gal.open_source') + '</span>' : '') + '</div>' +
+            srcHint + '</div>' +
         '</div></div>';
     }).join('') + '</div>';
 
     $('#gallerywrap').innerHTML = html;
-    $('#gallerywrap').querySelectorAll('.gal-card').forEach(function (k) {
+    $('#gallerywrap').querySelectorAll('.gal-card:not(.gal-ext)').forEach(function (k) {
       k.addEventListener('click', function () {
         var f = nadjiPredmet(k.dataset.site, k.dataset.fid);
         if (!f) return;
-        if (f._izvor) {
+        if (f._free && (f._puna || f._mala)) {
+          otvoriSliku(f);
+          return;
+        }
+        if (!f._free && f._izvor) {
           window.open(f._izvor, '_blank', 'noopener,noreferrer');
           return;
         }
         openDetail(f._site);
       });
     });
+    if (window.VINCA_EXT_GALLERY) {
+      window.VINCA_EXT_GALLERY.render($('#gallerywrap'), state);
+    }
   }
 
   /* ============================ TABELE ============================ */
@@ -809,7 +1073,7 @@
             '<td class="co" data-label="' + esc(t('table.th.coords')) + '">' + coordText(s) + '</td>' +
             '<td data-label="' + esc(t('table.th.nfig')) + '"><span class="tag" style="background:' + bd.color + '22;color:' + bd.color + '">' +
               (s.nfig ? s.nfig : '—') + '</span>' +
-              (s._finds.length ? '<br><span style="color:var(--fg-dim)">' + t('table.in_catalog', { n: s._finds.length }) + '</span>' : '') + '</td>' +
+              ((s._findsVisible || s._finds).length ? '<br><span style="color:var(--fg-dim)">' + t('table.in_catalog', { n: (s._findsVisible || s._finds).length }) + '</span>' : '') + '</td>' +
             '<td class="ds" data-label="' + esc(t('table.th.museum')) + '">' +
               (function () {
                 var d = katalogTekst(s, 'desc');
@@ -845,7 +1109,9 @@
     var en = I18N && I18N.tekući() === 'en';
     var n = ALL.length;
     var byCul = facet('culture'), byType = facet('sitetype');
-    var predmeta = ALL.reduce(function (a, s) { return a + s._finds.length; }, 0);
+    var predmeta = ALL.reduce(function (a, s) {
+      return a + (s._findsVisible || s._finds).length;
+    }, 0);
     var slika = ALL.reduce(function (a, s) { return a + s._slike.length; }, 0);
     var figurina = ALL.reduce(function (a, s) { return a + s.nfig; }, 0);
     var drzave = new Set();
@@ -1254,5 +1520,5 @@
   apply();
 
   console.log('VINČA-CORPUS: ' + ALL.length + ' nalazišta, ' +
-    ALL.reduce(function (a, s) { return a + s._finds.length; }, 0) + ' predmeta učitano.');
+    ALL.reduce(function (a, s) { return a + (s._findsVisible || s._finds).length; }, 0) + ' predmeta učitano.');
 })();

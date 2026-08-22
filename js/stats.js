@@ -153,6 +153,61 @@
     return { labels: labels, series: series, keys: keys };
   }
 
+  function artefactCoverage(sites) {
+    var official = 0;
+    var published = 0;
+    var cc = 0;
+    sites.forEach(function (s) {
+      if (s.nfig > 0) official += s.nfig;
+      (s._finds || []).forEach(function (f) {
+        if (f._dupHide) return;
+        published++;
+        if (f._free) cc++;
+      });
+    });
+    return { official: official, published: published, cc: cc };
+  }
+
+  function topCountries(sites, n) {
+    var byCtry = countBy(sites, function (s) { return s._drzava || s.country; });
+    return sortedEntries(byCtry, null).slice(0, n || 3);
+  }
+
+  function coverageDoughnut(id, cov) {
+    upsert(id, {
+      type: 'doughnut',
+      data: {
+        labels: [
+          t('stats.cov.official'),
+          t('stats.cov.published'),
+          t('stats.cov.cc')
+        ],
+        datasets: [{
+          data: [cov.official, cov.published, cov.cc],
+          backgroundColor: ['#d4a12a', '#4a90d9', '#2fb3a8'],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'right', labels: { font: { size: 11 } } },
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                var v = ctx.raw || 0;
+                var sum = (ctx.dataset.data || []).reduce(function (a, b) { return a + b; }, 0);
+                var pct = sum ? Math.round((v / sum) * 100) : 0;
+                return ' ' + ctx.label + ': ' + fmt(v) + ' (' + pct + '%)';
+              }
+            }
+          }
+        }
+      }
+    });
+  }
+
   function kpi(sites) {
     var finds = 0, nfig = 0, images = 0;
     var countries = {}, museums = {};
@@ -177,11 +232,14 @@
 
   function buildShell(wrap) {
     var chartIds = [
+      'artefacts_cov', 'artefacts_cov_top3',
       'sites_culture', 'sites_country', 'nfig_culture', 'finds_type',
       'sitetype', 'images', 'license', 'conf',
       'chrono', 'cul_country', 'museums', 'density'
     ];
     var notes = {
+      artefacts_cov: 'stats.note.artefacts_cov',
+      artefacts_cov_top3: 'stats.note.artefacts_cov_top3',
       nfig_culture: 'stats.note.nfig',
       chrono: 'stats.note.chrono'
     };
@@ -193,13 +251,18 @@
       '<div class="statgrid stats-kpi" id="stats-kpi"></div>' +
       '<div class="stats-grid">';
     chartIds.forEach(function (id) {
+      var wide = id === 'chrono' || id === 'cul_country' ||
+        id === 'artefacts_cov' || id === 'artefacts_cov_top3';
+      var pie = id === 'artefacts_cov' || id === 'artefacts_cov_top3';
       html +=
-        '<article class="stats-card' + (id === 'chrono' || id === 'cul_country' ? ' stats-card-wide' : '') +
+        '<article class="stats-card' + (wide ? ' stats-card-wide' : '') +
           '" data-chart="' + id + '">' +
           '<h3 class="stats-card-title" data-i18n-chart="' + id + '">' +
             esc(t('stats.chart.' + id)) + '</h3>' +
-          (notes[id] ? '<p class="stats-card-note">' + esc(t(notes[id])) + '</p>' : '') +
-          '<div class="stats-canvas-wrap"><canvas id="chart-' + id + '" aria-label="' +
+          (notes[id] ? '<p class="stats-card-note" data-i18n-note="' + notes[id] + '">' +
+            esc(t(notes[id])) + '</p>' : '') +
+          '<div class="stats-canvas-wrap' + (pie ? ' stats-canvas-pie' : '') +
+            '"><canvas id="chart-' + id + '" aria-label="' +
             esc(t('stats.chart.' + id)) + '"></canvas></div>' +
         '</article>';
     });
@@ -272,6 +335,27 @@
   function updateCharts(sites) {
     themeDefaults();
     var keys = culKeys();
+
+    /* 0a. Official nfig vs CC-licensed catalogue finds */
+    coverageDoughnut('artefacts_cov', artefactCoverage(sites));
+
+    /* 0b. Same, but only sites in top-3 countries by site count */
+    var top3 = topCountries(sites, 3);
+    var topKeys = {};
+    top3.forEach(function (e) { topKeys[e.key] = 1; });
+    var topSites = sites.filter(function (s) {
+      return topKeys[s._drzava || s.country];
+    });
+    var topNote = document.querySelector('[data-chart="artefacts_cov_top3"] .stats-card-note');
+    if (topNote) {
+      var names = top3.map(function (e) {
+        return zemlja(e.key) + ' (' + fmt(e.n) + ')';
+      }).join(' · ');
+      topNote.textContent = names
+        ? t('stats.note.artefacts_cov_top3') + ' ' + names
+        : t('stats.note.artefacts_cov_top3');
+    }
+    coverageDoughnut('artefacts_cov_top3', artefactCoverage(topSites));
 
     /* 1. Sites by culture */
     var byCul = countBy(sites, function (s) { return s.culture; });
@@ -579,6 +663,9 @@
         wrap.querySelectorAll('[data-i18n-chart]').forEach(function (el) {
           var id = el.getAttribute('data-i18n-chart');
           el.textContent = t('stats.chart.' + id);
+        });
+        wrap.querySelectorAll('[data-i18n-note]').forEach(function (el) {
+          el.textContent = t(el.getAttribute('data-i18n-note'));
         });
         var intro = wrap.querySelector('.stats-intro');
         if (intro) intro.textContent = t('stats.intro');

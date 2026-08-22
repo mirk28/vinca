@@ -382,6 +382,11 @@ body.filters-closed #sidebar {
 .find .ftitle { font-size: 11.5px; line-height: 1.35; color: var(--fg); }
 .find .fsub { font-size: 10px; color: var(--fg-dim); margin-top: 3px; line-height: 1.4; }
 .find .flic { font-size: 9px; color: #67707e; margin-top: 3px; }
+.find .fsrc { margin-top: 6px; font-size: 9px; color: var(--fg-dim); }
+.find .fsrc-label { text-transform: uppercase; letter-spacing: .04em; margin-bottom: 3px; color: #67707e; }
+.find .fsrc ul { margin: 0; padding-left: 1.1em; }
+.find .fsrc a { color: var(--accent2); }
+.find .fsrc-meta { color: #67707e; }
 
 /* ---------- GALERIJA ---------- */
 #gallerywrap { padding: 22px 26px 60px; }
@@ -441,6 +446,44 @@ body.filters-closed #sidebar {
 @media (hover: none) {
   .gal-card:active .gal-body { opacity: 1; }
 }
+
+/* ---------- SPOLJAŠNJI EMBEDI U GALERIJI ---------- */
+.gal-ext-section { margin-top: 48px; padding-top: 8px; border-top: 1px solid var(--line); }
+.gal-ext-head h2 {
+  font-family: var(--serif); font-size: 22px; margin: 0; font-weight: 600; color: var(--fg);
+}
+.gal-ext-grid { margin-top: 4px; }
+.gal-card.gal-ext { cursor: default; }
+.gal-card.gal-ext .gal-body { pointer-events: none; }
+.gal-card.gal-ext .gal-body a { pointer-events: auto; }
+.gal-tag-ext {
+  background: #ffffff12; color: var(--fg-dim); border: 1px solid var(--line);
+}
+.gal-ext-mount {
+  width: 100%; aspect-ratio: 1; background: #0b0d11;
+  display: flex; align-items: stretch; justify-content: center;
+  overflow: hidden;
+}
+.gal-ext-mount.is-live { aspect-ratio: auto; min-height: 220px; }
+.gal-ext-ph {
+  width: 100%; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 8px; background: #14171d; color: var(--fg-dim);
+  text-align: center; padding: 16px;
+}
+.gal-ext-ph-platform {
+  font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent);
+}
+.gal-ext-ph-hint { font-size: 11px; line-height: 1.4; max-width: 18ch; }
+.gal-ext-iframe {
+  width: 100%; min-height: 280px; height: 320px; border: 0; display: block; background: #0b0d11;
+}
+.gal-ext-ig { max-width: 100% !important; min-width: 0 !important; }
+.gal-ext-fallback {
+  display: flex; align-items: center; justify-content: center; width: 100%;
+  min-height: 200px; padding: 16px; text-align: center; color: var(--accent2);
+  font-size: 13px; text-decoration: none;
+}
+.gal-ext-fallback:hover { color: var(--accent); }
 
 /* ---------- LIGHTBOX ---------- */
 #lightbox {
@@ -551,7 +594,9 @@ td.ds { color: var(--fg-dim); max-width: 44ch; }
   margin: 0 0 6px; letter-spacing: .01em;
 }
 .stats-canvas-wrap { position: relative; height: 260px; }
+.stats-canvas-pie { height: 300px; }
 .stats-card-wide .stats-canvas-wrap { height: 320px; }
+.stats-card-wide .stats-canvas-pie { height: 340px; }
 
 @media (max-width: 900px) {
   #statswrap { padding: 16px 14px 90px; }

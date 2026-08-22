@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "note": "Curated official embeds only (EN/SR/RO research). No scraping, no local hosting. Queries used: vinca culture/figurine/idol; vinčanska kultura/figurina; cultura Vinča; cucuteni figurine; lepenski vir; hamangia/gânditorul; vučedol dove. Replace any dead pin with another public /pin/{id}/ URL.",
+  "research": {
+    "queries": {
+      "en": ["vinca culture", "vinca figurine", "vinca idol", "vinča figurine", "neolithic balkan idol", "lepenski vir sculpture", "cucuteni figurine"],
+      "sr": ["vinčanska kultura", "vinčanska figurina", "vinčanski idol", "belo brdo figurina", "lepenski vir skulptura"],
+      "ro": ["cultura Vinča", "figurina Vinča", "idol Vinča", "cucuteni figurină", "Gânditorul de la Hamangia"]
+    },
+    "hubs": [
+      "https://www.pinterest.com/ideas/vinca-culture/952857517713/",
+      "https://www.pinterest.com/ideas/vinca-idol/896148493026/",
+      "https://www.pinterest.com/josecota/vinca-culture-old-europe/",
+      "https://ro.pinterest.com/catalina3991/cucuteni/"
+    ]
+  },
+  "items": [
+    {
+      "id": "ext-yt-001",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=n7L7KZFrACc",
+      "title": "Europe's First Civilization: the Vinča Culture",
+      "titleEn": "Europe's First Civilization: the Vinča Culture",
+      "culture": "vin",
+      "credit": "YouTube",
+      "siteId": "vin-001"
+    },
+    {
+      "id": "ext-yt-002",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Q4koRUzN_jo",
+      "title": "Quest for Vinca — dokumentarac",
+      "titleEn": "Quest for Vinca — full documentary",
+      "culture": "vin",
+      "credit": "YouTube",
+      "siteId": null
+    },
+    {
+      "id": "ext-yt-003",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=efE69uP3v6g",
+      "title": "Lepenski Vir — Ancient Site Sunday",
+      "titleEn": "Lepenski Vir — Ancient Site Sunday",
+      "culture": "lep",
+      "credit": "YouTube",
+      "siteId": "lep-001"
+    },
+    {
+      "id": "ext-ig-001",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/DHCeiUWS_Ki/",
+      "title": "Vinča figurina — ArchaeoHistories (IG)",
+      "titleEn": "Vinča figurine — ArchaeoHistories (IG)",
+      "culture": "vin",
+      "credit": "Instagram / ArchaeoHistories",
+      "siteId": null
+    },
+    {
+      "id": "ext-pin-001",
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/pin/626422629401908511/",
+      "title": "Vinča „Bird Goddess“ — Christie's (Pinterest)",
+      "titleEn": "Vinča ‘Bird Goddess’ — Christie's (Pinterest)",
+      "culture": "vin",
+      "credit": "Pinterest",
+      "siteId": null
+    },
+    {
+      "id": "ext-pin-002",
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/pin/119486196358080908/",
+      "title": "Mislilac iz Târpești — Precucuteni (Pinterest)",
+      "titleEn": "Thinker of Târpești — Precucuteni (Pinterest)",
+      "culture": "cuc",
+      "credit": "Pinterest",
+      "siteId": null
+    },
+    {
+      "id": "ext-pin-003",
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/pin/12173861488565778/",
+      "title": "Cucuteni ženska figurina (Pinterest)",
+      "titleEn": "Cucuteni female figurine (Pinterest)",
+      "culture": "cuc",
+      "credit": "Pinterest",
+      "siteId": "cuc-001"
+    },
+    {
+      "id": "ext-pin-004",
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/pin/5911043240646787/",
+      "title": "Vučedolska golubica (Pinterest)",
+      "titleEn": "Vučedol dove ceramic (Pinterest)",
+      "culture": "vuc",
+      "credit": "Pinterest",
+      "siteId": "vuc-001"
+    },
+    {
+      "id": "ext-pin-005",
+      "platform": "pinterest",
+      "url": "https://www.pinterest.com/pin/11118330328300664/",
+      "title": "Cucuteni–Tripolje bik (Pinterest)",
+      "titleEn": "Cucuteni–Trypillia bull figure (Pinterest)",
+      "culture": "cuc",
+      "credit": "Pinterest",
+      "siteId": null
+    },
+    {
+      "id": "ext-yt-004",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=O7XZCp7huTw",
+      "title": "Lepenski Vir — misterija (YT)",
+      "titleEn": "The Lepenski Vir Mystery (YT)",
+      "culture": "lep",
+      "credit": "YouTube",
+      "siteId": "lep-001"
+    }
+  ]
+}
