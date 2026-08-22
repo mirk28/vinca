@@ -30,6 +30,12 @@
     'stats.k.museums': 'muzeja',
     'stats.chart.sites_culture': 'Nalazišta po kulturi',
     'stats.chart.sites_country': 'Nalazišta po državi',
+    'stats.chart.rs_ro_gap': 'Srbija vs Rumunija — nalazišta ≫ figurine ≈',
+    'stats.chart.sr_docs': 'Srbija — nalazišta sa dokumentovanim figurinama vs bez',
+    'stats.srdocs.with': 'Sa dokumentovanim artefaktima (nfig > 0)',
+    'stats.srdocs.without': 'Bez dokumentovanih (nfig = 0; često neistraženo)',
+    'stats.note.sr_docs': 'nfig = 0 ne znači da figurina nema na terenu — najčešće da broj nikad nije istražen ni objavljen.',
+    'stats.analysis.sr_docs': 'Od {total} nalazišta u Srbiji, {without} ({pctZero}%) nema objavljen broj figurina — to su uglavnom lokacije iz rekognosciranja ili gazetteera, nikad sistematski iskopavane. Samo {withDocs} ({pctDocs}%) ulazi u Σ nfig. To delimično ublažava kontrast sa Rumunijom: Srbija „pobeduje“ u broju tačaka na mapi, ali veliki deo tih tačaka još nema dokumentovanu zbirku — pa poređenje gustine po svim nalazištima precenjuje jaz u publikovanju.',
     'stats.chart.nfig_culture': 'Objavljene figurine (Σ nfig) po kulturi',
     'stats.chart.finds_type': 'Predmeti u katalogu po tipu',
     'stats.chart.sitetype': 'Tip nalazišta',
@@ -40,17 +46,18 @@
     'stats.chart.cul_country': 'Kultura × država (nalazišta)',
     'stats.chart.museums': 'Najčešći muzeji (nalazišta)',
     'stats.chart.density': 'Gustina kataloga (predmeta po nalazištu)',
-    'stats.chart.artefacts_cov': 'Poznato → publikovano → CC — pokriće (bez preklapanja)',
-    'stats.chart.artefacts_cov_top3': 'Isto za top 3 zemlje po broju nalazišta',
-    'stats.cov.depot': 'Poznato, van kataloga (depoi)',
-    'stats.cov.published_nocc': 'Publikovano, bez CC',
-    'stats.cov.cc': 'Sa CC / slobodnom licencom',
+    'stats.chart.artefacts_cov': 'Publikovano vs nepublikovano — pokriće artefakata',
+    'stats.cov.unpublished': 'Nepublikovano (depoi)',
+    'stats.cov.published': 'Publikovano (u katalogu)',
     'stats.cov.tip_official': 'Σ nfig (zvanično)',
-    'stats.cov.tip_published': 'u katalogu ukupno',
-    'stats.cov.tip_cc': 'sa CC',
+    'stats.cov.tip_published': 'u katalogu',
+    'stats.rsro.sites': 'Nalazišta',
+    'stats.rsro.nfig': 'Σ nfig (objavljene figurine)',
     'stats.note.nfig': 'nfig = 0 znači da broj nije objavljen, ne da figurina nema.',
-    'stats.note.artefacts_cov': 'Ugnježdeni skupovi bez preklapanja: CC ⊂ publikovano ⊂ poznato (Σ nfig). Zlatni = poznato ali nije u katalogu (često depoi, nikad izloženo); plavi = u katalogu bez slobodne licence; teal = CC koje smemo prikazati. Tooltip pokazuje i sirove ukupne brojeve.',
-    'stats.note.artefacts_cov_top3': 'Zemlje:',
+    'stats.note.artefacts_cov': 'Dva međusobno isključiva segmenta od Σ nfig: nepublikovano (preostalo u depoima / van kataloga) i publikovano (predmeti u katalogu).',
+    'stats.note.rs_ro_gap': 'Dve ose: levo nalazišta (zlatno), desno Σ nfig (plavo). Bez odvojenih skala razlika u nalazištima bi nestala jer su figurine brojčano veće.',
+    'stats.analysis.artefacts_cov': 'Podaci ukazuju na ekstremnu asimetriju dostupnosti: oko {pct}% zvanično poznate populacije artefakata (Σ nfig) nije zastupljeno u javnom katalogu i, po dostupnim pokazateljima, ostaje u muzejskim depoima. Posmatrano kao odnos pokrivenosti, katalog opisuje samo tanki rep poznatog skupa. Takav obrazac nije tehnička sitnica — to je sistemski jaz između dokumentovanog nasleđa i onoga što je stvarno dostupno javnosti, sa posledicama za istraživanje, obrazovanje i kulturnu demokratiju na planetarnom nivou.',
+    'stats.analysis.rs_ro_gap': 'Srbija beleži oko {sitesRatio}× više nalazišta od Rumunije ({sitesRs} prema {sitesRo}), dok je zbir objavljenih figurina (Σ nfig) istog reda veličine — {nfigRs} naspram {nfigRo}. Gustina publikovanja po nalazištu stoga divergira oštro: ~{densRs} u Srbiji naspram ~{densRo} u Rumuniji (faktor ~{densRatio}×). To je jasan signal nejednakog dokumentovanja, ne nužno nejednakog arheološkog potencijala.',
     'stats.note.chrono': 'Za svaki vek broji se nalazište čiji se opseg [from, to] preklapa sa tim vekom.',
     'stats.note.filters': 'Promenite filtere da uporedite podskupove (npr. jedna kultura u jednoj državi).',
     'stats.img.free': 'sa slobodnom slikom',
@@ -66,7 +73,7 @@
     'stats.axis.finds': 'predmeta',
     'stats.axis.nfig': 'figurina',
     'stats.axis.bce': 'vek (p.n.e.)',
-    'lang.aria': 'Jezik',
+    'lang.aria': 'Jezik i pismo',
     'script.aria': 'Pismo',
     'aria.filters': 'Filteri i pretraga',
     'aria.close_filters': 'Zatvori filtere',
@@ -245,6 +252,11 @@
     'stats.k.museums': 'museums',
     'stats.chart.sites_culture': 'Sites by culture',
     'stats.chart.sites_country': 'Sites by country',
+    'stats.chart.rs_ro_gap': 'Serbia vs Romania — sites ≫ figurines ≈',
+    'stats.chart.sr_docs': 'Serbia — sites with documented figurines vs none',
+    'stats.srdocs.with': 'With documented artefacts (nfig > 0)',
+    'stats.srdocs.without': 'None documented (nfig = 0; often unexcavated)',
+    'stats.note.sr_docs': 'nfig = 0 does not mean figurines are absent on site — usually that the count was never researched or published.',
     'stats.chart.nfig_culture': 'Published figurines (Σ nfig) by culture',
     'stats.chart.finds_type': 'Catalogue objects by type',
     'stats.chart.sitetype': 'Site type',
@@ -255,17 +267,19 @@
     'stats.chart.cul_country': 'Culture × country (sites)',
     'stats.chart.museums': 'Top museums (sites)',
     'stats.chart.density': 'Catalogue density (objects per site)',
-    'stats.chart.artefacts_cov': 'Known → published → CC — coverage (no overlap)',
-    'stats.chart.artefacts_cov_top3': 'Same for top 3 countries by site count',
-    'stats.cov.depot': 'Known, not in catalogue (stores)',
-    'stats.cov.published_nocc': 'Published, no CC',
-    'stats.cov.cc': 'With CC / free licence',
+    'stats.chart.artefacts_cov': 'Published vs unpublished — artefact coverage',
+    'stats.cov.unpublished': 'Unpublished (stores)',
+    'stats.cov.published': 'Published (in catalogue)',
     'stats.cov.tip_official': 'Σ nfig (official)',
-    'stats.cov.tip_published': 'in catalogue total',
-    'stats.cov.tip_cc': 'with CC',
+    'stats.cov.tip_published': 'in catalogue',
+    'stats.rsro.sites': 'Sites',
+    'stats.rsro.nfig': 'Σ nfig (published figurines)',
     'stats.note.nfig': 'nfig = 0 means the count is unpublished, not that there are no figurines.',
-    'stats.note.artefacts_cov': 'Nested sets with no overlap: CC ⊂ published ⊂ known (Σ nfig). Gold = known but not in the catalogue (often museum stores, never displayed); blue = in catalogue without a free licence; teal = CC we may show. Tooltip also lists the raw totals.',
-    'stats.note.artefacts_cov_top3': 'Countries:',
+    'stats.note.artefacts_cov': 'Two mutually exclusive slices of Σ nfig: unpublished (remainder in stores / outside the catalogue) and published (catalogue objects).',
+    'stats.note.rs_ro_gap': 'Two axes: left = sites (gold), right = Σ nfig (blue). A shared scale would hide the site gap because figurine counts are numerically larger.',
+    'stats.analysis.artefacts_cov': 'The figures show an extreme access asymmetry: about {pct}% of the officially known artefact population (Σ nfig) is absent from the public catalogue and, on available indicators, remains in museum stores. Read as a coverage ratio, the catalogue describes only a thin tail of the known set. That pattern is not a technical footnote — it is a systemic gap between documented heritage and what is actually reachable by the public, with consequences for research, education and cultural democracy at a planetary scale.',
+    'stats.analysis.rs_ro_gap': 'Serbia records about {sitesRatio}× more sites than Romania ({sitesRs} vs {sitesRo}), yet the published figurine totals (Σ nfig) sit in the same order of magnitude — {nfigRs} vs {nfigRo}. Publication density per site therefore diverges sharply: ~{densRs} in Serbia vs ~{densRo} in Romania (factor ~{densRatio}×). That is a clear signal of unequal documentation, not necessarily of unequal archaeological potential.',
+    'stats.analysis.sr_docs': 'Of {total} sites in Serbia, {without} ({pctZero}%) have no published figurine count — mostly survey or gazetteer points, never systematically excavated. Only {withDocs} ({pctDocs}%) enter Σ nfig. That partially softens the contrast with Romania: Serbia “wins” on map points, but a large share of those points still lack a documented assemblage — so density across all sites overstates the publication gap.',
     'stats.note.chrono': 'Each century counts sites whose [from, to] span overlaps that century.',
     'stats.note.filters': 'Change filters to compare subsets (e.g. one culture in one country).',
     'stats.img.free': 'with free image',
@@ -281,7 +295,7 @@
     'stats.axis.finds': 'objects',
     'stats.axis.nfig': 'figurines',
     'stats.axis.bce': 'century (BCE)',
-    'lang.aria': 'Language',
+    'lang.aria': 'Language and script',
     'script.aria': 'Script',
     'aria.filters': 'Filters and search',
     'aria.close_filters': 'Close filters',
@@ -719,20 +733,33 @@
     }
   }
 
-  function syncLangButtons() {
-    document.querySelectorAll('#jezik button[data-lang]').forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
-    });
-    var pismo = document.getElementById('pismo');
-    if (pismo) {
-      if (lang === 'en') {
-        pismo.hidden = true;
-        pismo.setAttribute('aria-hidden', 'true');
-      } else {
-        pismo.hidden = false;
-        pismo.removeAttribute('aria-hidden');
-      }
+  var pendingScript = null; /* set by setLocale before setLang('sr') */
+
+  function localeCode() {
+    if (lang === 'en') return 'en';
+    var p = window.VINCA_PISMO && window.VINCA_PISMO.tekuće();
+    return p === 'lat' ? 'sr-lat' : 'sr-cyr';
+  }
+
+  function syncLangSelect() {
+    var sel = document.getElementById('lang-select');
+    if (!sel) return;
+    var code = localeCode();
+    if (sel.value !== code) sel.value = code;
+  }
+
+  function setLocale(code, persist) {
+    if (code === 'en') {
+      pendingScript = null;
+      setLang('en', persist);
+      return;
     }
+    pendingScript = code === 'sr-lat' ? 'lat' : 'cyr';
+    if (persist) {
+      try { localStorage.setItem('vinca.pismo', pendingScript); } catch (e) { /* private */ }
+    }
+    setLang('sr', persist);
+    pendingScript = null;
   }
 
   function setLang(next, persist) {
@@ -753,7 +780,7 @@
       document.documentElement.lang = 'sr-Latn';
     }
     applyDom();
-    syncLangButtons();
+    syncLangSelect();
     if (persist) {
       try { localStorage.setItem(KEY, lang); } catch (e) { /* private */ }
     }
@@ -765,11 +792,14 @@
       document.dispatchEvent(ev);
     }
 
-    /* Posle osvežavanja UI na srpski latinici — vrati sačuvano pismo. */
+    /* Posle osvežavanja UI na srpski — željeno ili sačuvano pismo. */
     if (lang === 'sr' && window.VINCA_PISMO && window.VINCA_PISMO.postavi) {
-      var sač = null;
-      try { sač = localStorage.getItem('vinca.pismo'); } catch (err) { /* private */ }
+      var sač = pendingScript;
+      if (!sač) {
+        try { sač = localStorage.getItem('vinca.pismo'); } catch (err) { /* private */ }
+      }
       window.VINCA_PISMO.postavi(sač || 'cyr', false);
+      syncLangSelect();
     }
   }
 
@@ -778,18 +808,21 @@
     try { saved = localStorage.getItem(KEY); } catch (e) { /* private */ }
     setLang(saved === 'en' ? 'en' : 'sr', false);
 
-    var box = document.getElementById('jezik');
-    if (box) {
-      box.addEventListener('click', function (e) {
-        var b = e.target.closest ? e.target.closest('button[data-lang]') : null;
-        if (b) setLang(b.getAttribute('data-lang'), true);
+    var sel = document.getElementById('lang-select');
+    if (sel) {
+      sel.addEventListener('change', function () {
+        setLocale(sel.value, true);
       });
+      syncLangSelect();
     }
   }
 
   window.VINCA_I18N = {
     t: t,
     setLang: setLang,
+    setLocale: setLocale,
+    localeCode: localeCode,
+    syncLangSelect: syncLangSelect,
     tekući: function () { return lang; },
     apply: applyDom,
     cultureField: cultureField,

@@ -34,13 +34,13 @@
       <button id="tab-stats" role="tab" data-i18n="tab.stats">Statistika</button>
       <button id="tab-about" role="tab" data-i18n="tab.about">Metodologija</button>
     </div>
-    <div id="jezik" class="viewswitch scriptswitch langswitch" data-lat role="group" data-i18n-aria="lang.aria" aria-label="Jezik">
-      <button type="button" data-lang="sr" class="active" title="Srpski">SR</button>
-      <button type="button" data-lang="en" lang="en" title="English">EN</button>
-    </div>
-    <div id="pismo" class="viewswitch scriptswitch" data-lat role="group" data-i18n-aria="script.aria" aria-label="Pismo">
-      <button type="button" data-pismo="cyr" lang="sr-Cyrl" title="Ћирилица">Ћир</button>
-      <button type="button" data-pismo="lat" lang="sr-Latn" title="Latinica">Lat</button>
+    <div class="lang-dd" data-lat>
+      <label class="visually-hidden" for="lang-select" data-i18n="lang.aria">Jezik i pismo</label>
+      <select id="lang-select" data-i18n-aria="lang.aria" aria-label="Jezik i pismo">
+        <option value="sr-cyr" lang="sr-Cyrl">SR · ћир</option>
+        <option value="sr-lat" lang="sr-Latn">SR · lat</option>
+        <option value="en" lang="en">EN</option>
+      </select>
     </div>
   </div>
 </header>

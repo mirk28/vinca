@@ -6,6 +6,7 @@
   var META = (window.VINCA && window.VINCA.meta) || {};
   var charts = {};
   var shellLang = null;
+  var lastSites = null;
   var PALETTE = [
     '#d4a12a', '#cf7a3a', '#6fae4a', '#2fb3a8', '#a678d8',
     '#e05c4a', '#4a90d9', '#c9a227', '#8b9bb4', '#5c6b7a',
@@ -17,6 +18,12 @@
     var i = I18N();
     return i ? i.t(key, vars) : key;
   }
+  /* Chart.js crta po canvasu — DOM-preslovljavanje ga ne dira. */
+  function scr(s) {
+    var p = window.VINCA_PISMO;
+    return p && p.prikaži ? p.prikaži(s) : String(s == null ? '' : s);
+  }
+  function ct(key, vars) { return scr(t(key, vars)); }
   function lang() {
     var i = I18N();
     return i ? i.tekući() : 'sr';
@@ -34,26 +41,36 @@
     return i ? i.cultureField(k, 'label') : (META.cultures[k] || {}).label || k;
   }
   function culShort(k) {
-    return (META.cultures[k] && META.cultures[k].short) || k;
+    return scr((META.cultures[k] && META.cultures[k].short) || k);
   }
   function culColor(k) {
     return (META.cultures[k] && META.cultures[k].color) || '#8b9bb4';
   }
   function stShort(k) {
     var i = I18N();
-    return i ? i.sitetypeField(k, 'short') : (META.sitetypes[k] || {}).short || k;
+    var s = i ? i.sitetypeField(k, 'short') : (META.sitetypes[k] || {}).short || k;
+    return scr(s);
   }
   function ftLabel(k) {
     var i = I18N();
-    return i ? i.findtypeLabel(k) : ((META.findtypes[k] || {}).label || k);
+    var s = i ? i.findtypeLabel(k) : ((META.findtypes[k] || {}).label || k);
+    return scr(s);
   }
   function confTxt(k) {
     var i = I18N();
-    return i ? i.confLabel(k) : ((META.conf[k] || {}).label || k);
+    var s = i ? i.confLabel(k) : ((META.conf[k] || {}).label || k);
+    return scr(s);
   }
   function zemlja(name) {
     var i = I18N();
-    return i ? i.countryName(name) : name;
+    var s = i ? i.countryName(name) : name;
+    return scr(s);
+  }
+  function licLabel(key) {
+    if (key === '__other__') return scr(t('stats.other'));
+    /* CC / CC0 ostaju latinični kodovi licence. */
+    if (key === 'CC0' || /^CC\b/i.test(key)) return key;
+    return scr(key);
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -156,30 +173,19 @@
   function artefactCoverage(sites) {
     var official = 0;
     var published = 0;
-    var cc = 0;
     sites.forEach(function (s) {
       if (s.nfig > 0) official += s.nfig;
       (s._finds || []).forEach(function (f) {
         if (f._dupHide) return;
         published++;
-        if (f._free) cc++;
       });
     });
-    /* Nested partition: CC ⊆ published; published usually ⊆ official (depot remainder). */
-    var depot = Math.max(0, official - published);
-    var publishedNoCc = Math.max(0, published - cc);
+    var unpublished = Math.max(0, official - published);
     return {
       official: official,
       published: published,
-      cc: cc,
-      depot: depot,
-      publishedNoCc: publishedNoCc
+      unpublished: unpublished
     };
-  }
-
-  function topCountries(sites, n) {
-    var byCtry = countBy(sites, function (s) { return s._drzava || s.country; });
-    return sortedEntries(byCtry, null).slice(0, n || 3);
   }
 
   function coverageDoughnut(id, cov) {
@@ -187,13 +193,12 @@
       type: 'doughnut',
       data: {
         labels: [
-          t('stats.cov.depot'),
-          t('stats.cov.published_nocc'),
-          t('stats.cov.cc')
+          ct('stats.cov.unpublished'),
+          ct('stats.cov.published')
         ],
         datasets: [{
-          data: [cov.depot, cov.publishedNoCc, cov.cc],
-          backgroundColor: ['#d4a12a', '#4a90d9', '#2fb3a8'],
+          data: [cov.unpublished, cov.published],
+          backgroundColor: ['#d4a12a', '#4a90d9'],
           borderWidth: 0
         }]
       },
@@ -212,9 +217,8 @@
               },
               afterBody: function () {
                 return [
-                  t('stats.cov.tip_official') + ': ' + fmt(cov.official),
-                  t('stats.cov.tip_published') + ': ' + fmt(cov.published),
-                  t('stats.cov.tip_cc') + ': ' + fmt(cov.cc)
+                  ct('stats.cov.tip_official') + ': ' + fmt(cov.official),
+                  ct('stats.cov.tip_published') + ': ' + fmt(cov.published)
                 ];
               }
             }
@@ -248,16 +252,26 @@
 
   function buildShell(wrap) {
     var chartIds = [
-      'artefacts_cov', 'artefacts_cov_top3',
-      'sites_culture', 'sites_country', 'nfig_culture', 'finds_type',
+      'artefacts_cov',
+      'sites_country', 'sites_culture',
+      'rs_ro_gap',
+      'sr_docs',
+      'nfig_culture', 'finds_type',
       'sitetype', 'images', 'license', 'conf',
       'chrono', 'cul_country', 'museums', 'density'
     ];
     var notes = {
       artefacts_cov: 'stats.note.artefacts_cov',
-      artefacts_cov_top3: 'stats.note.artefacts_cov_top3',
+      rs_ro_gap: 'stats.note.rs_ro_gap',
+      sr_docs: 'stats.note.sr_docs',
       nfig_culture: 'stats.note.nfig',
       chrono: 'stats.note.chrono'
+    };
+    var pieIds = {
+      artefacts_cov: 1,
+      sites_country: 1,
+      sites_culture: 1,
+      sr_docs: 1
     };
     var html =
       '<div class="stats-head">' +
@@ -268,18 +282,29 @@
       '<div class="stats-grid">';
     chartIds.forEach(function (id) {
       var wide = id === 'chrono' || id === 'cul_country' ||
-        id === 'artefacts_cov' || id === 'artefacts_cov_top3';
-      var pie = id === 'artefacts_cov' || id === 'artefacts_cov_top3';
+        id === 'artefacts_cov' || id === 'rs_ro_gap' || id === 'sr_docs';
+      var pie = !!pieIds[id];
+      var title = t('stats.chart.' + id);
       html +=
         '<article class="stats-card' + (wide ? ' stats-card-wide' : '') +
           '" data-chart="' + id + '">' +
           '<h3 class="stats-card-title" data-i18n-chart="' + id + '">' +
-            esc(t('stats.chart.' + id)) + '</h3>' +
+            esc(title) + '</h3>' +
           (notes[id] ? '<p class="stats-card-note" data-i18n-note="' + notes[id] + '">' +
             esc(t(notes[id])) + '</p>' : '') +
-          '<div class="stats-canvas-wrap' + (pie ? ' stats-canvas-pie' : '') +
+          '<div class="stats-canvas-wrap' +
+            (pie || id === 'rs_ro_gap' ? ' stats-canvas-pie' : '') +
             '"><canvas id="chart-' + id + '" aria-label="' +
-            esc(t('stats.chart.' + id)) + '"></canvas></div>' +
+            esc(title) + '"></canvas></div>' +
+          (id === 'artefacts_cov'
+            ? '<blockquote class="stats-card-analysis" id="stats-cov-analysis"></blockquote>'
+            : '') +
+          (id === 'rs_ro_gap'
+            ? '<blockquote class="stats-card-analysis" id="stats-rsro-analysis"></blockquote>'
+            : '') +
+          (id === 'sr_docs'
+            ? '<blockquote class="stats-card-analysis" id="stats-srdocs-analysis"></blockquote>'
+            : '') +
         '</article>';
     });
     html += '</div>';
@@ -325,12 +350,12 @@
       scales: {
         x: {
           grid: { color: '#21262f' },
-          title: xTitle ? { display: true, text: xTitle } : undefined,
+          title: xTitle ? { display: true, text: scr(xTitle) } : undefined,
           ticks: { autoSkip: true, maxRotation: 0 }
         },
         y: {
           grid: { color: '#21262f' },
-          title: yTitle ? { display: true, text: yTitle } : undefined,
+          title: yTitle ? { display: true, text: scr(yTitle) } : undefined,
           beginAtZero: true,
           ticks: { precision: 0 }
         }
@@ -348,35 +373,231 @@
     };
   }
 
+  function countryTotals(sites, name) {
+    var sitesN = 0;
+    var nfigN = 0;
+    sites.forEach(function (s) {
+      if ((s._drzava || s.country) !== name) return;
+      sitesN++;
+      if (s.nfig > 0) nfigN += s.nfig;
+    });
+    return { sites: sitesN, nfig: nfigN };
+  }
+
+  /* Dual-axis: same chart scale would hide the story (nfig ≫ sites).
+     Left axis = sites, right = Σ nfig — Serbia’s site bar dwarfs Romania’s,
+     while the nfig bars stay nearly level. */
+  function renderRsRoGap(sites) {
+    var card = document.querySelector('[data-chart="rs_ro_gap"]');
+    var analysis = document.getElementById('stats-rsro-analysis');
+    var rs = countryTotals(sites, 'Srbija');
+    var ro = countryTotals(sites, 'Rumunija');
+    if (!rs.sites && !ro.sites) {
+      if (card) card.style.display = 'none';
+      if (charts.rs_ro_gap) {
+        try { charts.rs_ro_gap.destroy(); } catch (e) { /* ignore */ }
+        delete charts.rs_ro_gap;
+      }
+      return;
+    }
+    if (card) card.style.display = '';
+
+    var sitesRatio = ro.sites ? (rs.sites / ro.sites) : 0;
+    var densRs = rs.sites ? rs.nfig / rs.sites : 0;
+    var densRo = ro.sites ? ro.nfig / ro.sites : 0;
+    var densRatio = densRs > 0 ? densRo / densRs : 0;
+    var dec = lang() === 'en' ? '.' : ',';
+    function f1(n) { return n.toFixed(1).replace('.', dec); }
+
+    if (analysis) {
+      analysis.textContent = t('stats.analysis.rs_ro_gap', {
+        sitesRs: fmt(rs.sites),
+        sitesRo: fmt(ro.sites),
+        sitesRatio: sitesRatio ? f1(sitesRatio) : '—',
+        nfigRs: fmt(rs.nfig),
+        nfigRo: fmt(ro.nfig),
+        densRs: f1(densRs),
+        densRo: f1(densRo),
+        densRatio: densRatio ? String(Math.round(densRatio)) : '—'
+      });
+    }
+
+    upsert('rs_ro_gap', {
+      type: 'bar',
+      data: {
+        labels: [zemlja('Srbija'), zemlja('Rumunija')],
+        datasets: [
+          {
+            label: ct('stats.rsro.sites'),
+            data: [rs.sites, ro.sites],
+            backgroundColor: '#d4a12a',
+            borderWidth: 0,
+            yAxisID: 'y',
+            order: 2,
+            barPercentage: 0.7,
+            categoryPercentage: 0.65
+          },
+          {
+            label: ct('stats.rsro.nfig'),
+            data: [rs.nfig, ro.nfig],
+            backgroundColor: '#4a90d9',
+            borderWidth: 0,
+            yAxisID: 'y1',
+            order: 1,
+            barPercentage: 0.7,
+            categoryPercentage: 0.65
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'top', labels: { font: { size: 11 } } },
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                return ' ' + ctx.dataset.label + ': ' + fmt(ctx.raw || 0);
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            grid: { color: '#21262f' },
+            ticks: { font: { size: 12, weight: '600' } }
+          },
+          y: {
+            type: 'linear',
+            position: 'left',
+            beginAtZero: true,
+            grid: { color: '#21262f' },
+            title: {
+              display: true,
+              text: ct('stats.rsro.sites'),
+              color: '#d4a12a'
+            },
+            ticks: { precision: 0, color: '#d4a12a' }
+          },
+          y1: {
+            type: 'linear',
+            position: 'right',
+            beginAtZero: true,
+            grid: { drawOnChartArea: false },
+            title: {
+              display: true,
+              text: ct('stats.rsro.nfig'),
+              color: '#4a90d9'
+            },
+            ticks: { precision: 0, color: '#4a90d9' }
+          }
+        }
+      }
+    });
+  }
+
+  function renderSrDocs(sites) {
+    var card = document.querySelector('[data-chart="sr_docs"]');
+    var analysis = document.getElementById('stats-srdocs-analysis');
+    var withDocs = 0;
+    var without = 0;
+    sites.forEach(function (s) {
+      if ((s._drzava || s.country) !== 'Srbija') return;
+      if (s.nfig > 0) withDocs++;
+      else without++;
+    });
+    var total = withDocs + without;
+    if (!total) {
+      if (card) card.style.display = 'none';
+      if (charts.sr_docs) {
+        try { charts.sr_docs.destroy(); } catch (e) { /* ignore */ }
+        delete charts.sr_docs;
+      }
+      return;
+    }
+    if (card) card.style.display = '';
+
+    var pctZero = Math.round((100 * without) / total);
+    var pctDocs = Math.round((100 * withDocs) / total);
+    if (analysis) {
+      analysis.textContent = t('stats.analysis.sr_docs', {
+        withDocs: fmt(withDocs),
+        without: fmt(without),
+        total: fmt(total),
+        pctZero: pctZero,
+        pctDocs: pctDocs
+      });
+    }
+
+    upsert('sr_docs', {
+      type: 'doughnut',
+      data: {
+        labels: [
+          ct('stats.srdocs.with'),
+          ct('stats.srdocs.without')
+        ],
+        datasets: [{
+          data: [withDocs, without],
+          backgroundColor: ['#4a90d9', '#5c6b7a'],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'right', labels: { font: { size: 11 } } },
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                var v = ctx.raw || 0;
+                var pct = total ? Math.round((100 * v) / total) : 0;
+                return ' ' + ctx.label + ': ' + fmt(v) + ' (' + pct + '%)';
+              }
+            }
+          }
+        }
+      }
+    });
+  }
+
   function updateCharts(sites) {
     themeDefaults();
     var keys = culKeys();
 
-    /* 0a. Official nfig vs CC-licensed catalogue finds */
-    coverageDoughnut('artefacts_cov', artefactCoverage(sites));
-
-    /* 0b. Same, but only sites in top-3 countries by site count */
-    var top3 = topCountries(sites, 3);
-    var topKeys = {};
-    top3.forEach(function (e) { topKeys[e.key] = 1; });
-    var topSites = sites.filter(function (s) {
-      return topKeys[s._drzava || s.country];
-    });
-    var topNote = document.querySelector('[data-chart="artefacts_cov_top3"] .stats-card-note');
-    if (topNote) {
-      var names = top3.map(function (e) {
-        return zemlja(e.key) + ' (' + fmt(e.n) + ')';
-      }).join(' · ');
-      topNote.textContent = names
-        ? t('stats.note.artefacts_cov_top3') + ' ' + names
-        : t('stats.note.artefacts_cov_top3');
+    /* 0. Published vs unpublished (Σ nfig remainder in stores) */
+    var covAll = artefactCoverage(sites);
+    coverageDoughnut('artefacts_cov', covAll);
+    var analysisEl = document.getElementById('stats-cov-analysis');
+    if (analysisEl) {
+      var pctHidden = covAll.official
+        ? Math.round((100 * covAll.unpublished) / covAll.official)
+        : 0;
+      analysisEl.textContent = t('stats.analysis.artefacts_cov', { pct: pctHidden });
     }
-    coverageDoughnut('artefacts_cov_top3', artefactCoverage(topSites));
 
-    /* 1. Sites by culture */
+    /* 1. Sites by country (pie) */
+    var byCtry = countBy(sites, function (s) { return s._drzava || s.country; });
+    var ctryEnt = sortedEntries(byCtry, 10);
+    upsert('sites_country', {
+      type: 'doughnut',
+      data: {
+        labels: ctryEnt.map(function (e) {
+          return e.key === '__other__' ? ct('stats.other') : zemlja(e.key);
+        }),
+        datasets: [{
+          data: ctryEnt.map(function (e) { return e.n; }),
+          backgroundColor: ctryEnt.map(function (_, i) { return PALETTE[i % PALETTE.length]; }),
+          borderWidth: 0
+        }]
+      },
+      options: doughnutOpts()
+    });
+
+    /* 2. Sites by culture (pie) */
     var byCul = countBy(sites, function (s) { return s.culture; });
     upsert('sites_culture', {
-      type: 'bar',
+      type: 'doughnut',
       data: {
         labels: keys.map(culShort),
         datasets: [{
@@ -385,28 +606,16 @@
           borderWidth: 0
         }]
       },
-      options: barOpts('y', t('stats.axis.sites'), null)
+      options: doughnutOpts()
     });
 
-    /* 2. Sites by country */
-    var byCtry = countBy(sites, function (s) { return s._drzava || s.country; });
-    var ctryEnt = sortedEntries(byCtry, 12);
-    upsert('sites_country', {
-      type: 'bar',
-      data: {
-        labels: ctryEnt.map(function (e) {
-          return e.key === '__other__' ? t('stats.other') : zemlja(e.key);
-        }),
-        datasets: [{
-          data: ctryEnt.map(function (e) { return e.n; }),
-          backgroundColor: ctryEnt.map(function (_, i) { return PALETTE[i % PALETTE.length]; }),
-          borderWidth: 0
-        }]
-      },
-      options: barOpts('y', t('stats.axis.sites'), null)
-    });
+    /* 3. Serbia vs Romania: sites ≫ but Σ nfig ≈ — dual-axis grouped bars */
+    renderRsRoGap(sites);
 
-    /* 3. Σ nfig by culture */
+    /* 3b. Serbia: sites with documented nfig vs nfig=0 */
+    renderSrDocs(sites);
+
+    /* 4. Σ nfig by culture */
     var nfigCul = {};
     keys.forEach(function (k) { nfigCul[k] = 0; });
     sites.forEach(function (s) {
@@ -470,7 +679,7 @@
     upsert('images', {
       type: 'doughnut',
       data: {
-        labels: imgOrder.map(function (k) { return t('stats.img.' + k); }),
+        labels: imgOrder.map(function (k) { return ct('stats.img.' + k); }),
         datasets: [{
           data: imgOrder.map(function (k) { return imgMap[k] || 0; }),
           backgroundColor: imgOrder.map(function (k) { return imgColors[k]; }),
@@ -486,9 +695,7 @@
     upsert('license', {
       type: 'doughnut',
       data: {
-        labels: licEnt.map(function (e) {
-          return e.key === '__other__' ? t('stats.other') : e.key;
-        }),
+        labels: licEnt.map(function (e) { return licLabel(e.key); }),
         datasets: [{
           data: licEnt.map(function (e) { return e.n; }),
           backgroundColor: licEnt.map(function (_, i) { return PALETTE[i % PALETTE.length]; }),
@@ -541,14 +748,14 @@
           x: {
             stacked: true,
             grid: { color: '#21262f' },
-            title: { display: true, text: t('stats.axis.bce') },
+            title: { display: true, text: ct('stats.axis.bce') },
             ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 18 }
           },
           y: {
             stacked: true,
             beginAtZero: true,
             grid: { color: '#21262f' },
-            title: { display: true, text: t('stats.axis.sites') },
+            title: { display: true, text: ct('stats.axis.sites') },
             ticks: { precision: 0 }
           }
         }
@@ -575,7 +782,7 @@
       type: 'bar',
       data: {
         labels: ctryAll.map(function (e) {
-          return e.key === '__other__' ? t('stats.other') : zemlja(e.key);
+          return e.key === '__other__' ? ct('stats.other') : zemlja(e.key);
         }),
         datasets: keys.map(function (c) {
           return {
@@ -599,7 +806,7 @@
             stacked: true,
             beginAtZero: true,
             grid: { color: '#21262f' },
-            title: { display: true, text: t('stats.axis.sites') },
+            title: { display: true, text: ct('stats.axis.sites') },
             ticks: { precision: 0 }
           },
           y: { stacked: true, grid: { color: '#21262f' } }
@@ -620,7 +827,9 @@
       type: 'bar',
       data: {
         labels: musEnt.map(function (e) {
-          var lab = e.key === '__other__' ? t('stats.other') : e.key;
+          if (e.key === '__other__') return ct('stats.other');
+          /* Nazivi muzeja ostaju latinicom (strana imena / data-lat praksa). */
+          var lab = e.key;
           return lab.length > 42 ? lab.slice(0, 40) + '…' : lab;
         }),
         datasets: [{
@@ -643,7 +852,7 @@
     upsert('density', {
       type: 'bar',
       data: {
-        labels: densOrder.map(function (k) { return t('stats.density.' + k); }),
+        labels: densOrder.map(function (k) { return ct('stats.density.' + k); }),
         datasets: [{
           data: densOrder.map(function (k) { return densMap[k] || 0; }),
           backgroundColor: '#4a90d9',
@@ -658,6 +867,7 @@
     var wrap = document.getElementById('statswrap');
     if (!wrap) return;
     sites = sites || [];
+    lastSites = sites;
 
     /* Teški Chart.js crteži samo dok je tab vidljiv — inače apply() na karti
        ne sme da čeka 12 platna u display:none (i CDN greška ne sme da ruši app). */
@@ -672,7 +882,12 @@
         return;
       }
 
-      if (shellLang !== lang() || !wrap.querySelector('.stats-grid')) {
+      if (shellLang !== lang() || !wrap.querySelector('.stats-grid') ||
+          !document.getElementById('chart-artefacts_cov') ||
+          !document.getElementById('stats-cov-analysis') ||
+          !document.getElementById('chart-rs_ro_gap') ||
+          !document.getElementById('chart-sr_docs') ||
+          document.getElementById('chart-artefacts_cov_c0')) {
         destroyAll();
         buildShell(wrap);
       } else {
@@ -707,4 +922,11 @@
     destroy: destroyAll,
     resize: resize
   };
+
+  /* Canvas legende ne prolaze kroz DOM-preslovljavanje — ponovo iscrtaj. */
+  document.addEventListener('vinca:pismo', function () {
+    var view = document.getElementById('view-stats');
+    if (!view || !view.classList.contains('active')) return;
+    if (lastSites) render(lastSites, true);
+  });
 })();

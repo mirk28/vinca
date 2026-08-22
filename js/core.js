@@ -247,6 +247,7 @@ window.VINCA.meta = {
     'CC BY-SA 4.0':            { label: 'CC BY-SA 4.0', free: true },
     'CC BY-SA 3.0':            { label: 'CC BY-SA 3.0', free: true },
     'CC BY 3.0':               { label: 'CC BY 3.0', free: true },
+    'CC BY':                   { label: 'CC BY', free: true },
     'CC BY-SA':                { label: 'CC BY-SA (verzija na stranici fajla)', free: true },
     'javno dobro':             { label: 'javno dobro (istekla zaštita)', free: true },
     'slobodna':                { label: 'slobodna licenca — uslovi na stranici fajla', free: true },

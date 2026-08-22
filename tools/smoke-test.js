@@ -147,6 +147,16 @@ try {
 const $ = s => window.document.querySelector(s);
 const $$ = s => [...window.document.querySelectorAll(s)];
 const klik = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+const setLocale = code => {
+  ok($('#lang-select'), 'nedostaje #lang-select');
+  if (window.VINCA_I18N && window.VINCA_I18N.setLocale) {
+    window.VINCA_I18N.setLocale(code, true);
+  } else {
+    const sel = $('#lang-select');
+    sel.value = code;
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+  }
+};
 const čekaj = (ms = 0) => new Promise(r => setTimeout(r, ms));
 
 const DB = window.VINCA;
@@ -247,8 +257,8 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
     provereno++;
   }
   ok(provereno === N, `provereno ${provereno}/${N} naziva u tabeli`);
-  ok($('#pismo button[data-pismo="cyr"]').classList.contains('active'),
-    'dugme za ćirilicu nije označeno kao izabrano');
+  ok($('#lang-select') && $('#lang-select').value === 'sr-cyr',
+    `padajući meni nije na SR · ћир: "${$('#lang-select') && $('#lang-select').value}"`);
 
   ok($('#exp-geojson').textContent === 'GeoJSON',
     `dugme za izvoz je preslovljeno: "${$('#exp-geojson').textContent}"`);
@@ -299,7 +309,7 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
   ok(T.uLatinicu(T.uĆirilicu(rečenica)) === rečenica,
     `povratni prolaz kvari tekst: "${T.uLatinicu(T.uĆirilicu(rečenica))}"`);
 
-  klik($('#pismo button[data-pismo="lat"]'));
+  setLocale('sr-lat');
   ok($('#tab-map').textContent === 'Karta',
     `prebacivanje na latinicu ne vraća original: "${$('#tab-map').textContent}"`);
   ok(window.document.documentElement.lang === 'sr-Latn',
@@ -311,30 +321,34 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
 /* --- 0b. Jezik SR / EN --- */
 {
   ok(window.VINCA_I18N, 'i18n.js nije izložio VINCA_I18N');
-  ok($('#jezik'), 'nedostaje prekidač jezika #jezik');
-  ok($('#jezik button[data-lang="sr"]') && $('#jezik button[data-lang="en"]'),
-    'prekidač jezika nema dugmad SR i EN');
+  ok($('#lang-select'), 'nedostaje padajući meni jezika #lang-select');
+  ok($('#lang-select option[value="sr-cyr"]') &&
+     $('#lang-select option[value="sr-lat"]') &&
+     $('#lang-select option[value="en"]'),
+    'padajući meni nema opcije SR ћир / SR lat / EN');
 
   /* Bez punog rebuild-a tabele: inače jsdom potroši heap na 2× 679 redova. */
   window.__VINCA_SKIP_LANG_UI = true;
   try {
-    klik($('#jezik button[data-lang="en"]'));
+    setLocale('en');
     ok($('#tab-map').textContent === 'Map',
       `EN ne menja jezičak karte: "${$('#tab-map').textContent}"`);
     ok($('#tab-stats').textContent === 'Statistics',
       `EN ne menja jezičak statistike: "${$('#tab-stats').textContent}"`);
     ok(window.document.documentElement.lang.startsWith('en'),
       `html[lang] nije engleski: "${window.document.documentElement.lang}"`);
-    ok($('#pismo').hidden, 'prekidač pisma ostaje vidljiv na engleskom');
+    ok($('#lang-select').value === 'en',
+      `padajući meni nije na EN: "${$('#lang-select').value}"`);
     ok($('.brand h1').textContent.includes('roots of European'),
       `EN naslov nije preveden: "${$('.brand h1').textContent}"`);
     ok($('#legend-title').textContent === 'Legend — culture',
       `EN legenda: "${$('#legend-title').textContent}"`);
 
-    klik($('#jezik button[data-lang="sr"]'));
+    setLocale('sr-lat');
     ok($('#tab-map').textContent === 'Karta',
       `povratak na SR ne vraća jezičak: "${$('#tab-map').textContent}"`);
-    ok(!$('#pismo').hidden, 'prekidač pisma ostaje sakriven posle povratka na SR');
+    ok($('#lang-select').value === 'sr-lat',
+      `povratak na SR · lat nije izabran: "${$('#lang-select').value}"`);
     ok(window.document.documentElement.lang === 'sr-Latn',
       `povratak na SR treba da vrati sačuvano latinično pismo: "${window.document.documentElement.lang}"`);
   } finally {
@@ -968,7 +982,7 @@ const pretraga = async (v, najmanje, opis) => {
   ok(prvaExt.querySelector('iframe, blockquote.instagram-media, a.gal-ext-fallback'),
     'aktivacija nije ubacila zvanični embed markup');
 
-  klik($('#pismo button[data-pismo="cyr"]'));
+  setLocale('sr-cyr');
 
   const s = SITES.find(x => x.local && x.wiki && nalazi(x).some(slobodna));
   klik($(`#tablewrap tr[data-id="${s.id}"]`));

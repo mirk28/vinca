@@ -253,6 +253,7 @@
       novo = 'lat';
       pamti = false;
     }
+    var prethodno = pismo;
     pismo = novo === 'lat' ? 'lat' : 'cyr';
     if (jezikEn) document.documentElement.lang = 'en';
     else document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
@@ -268,7 +269,29 @@
     for (var i = 0; i < dugmad.length; i++) {
       dugmad[i].classList.toggle('active', dugmad[i].getAttribute('data-pismo') === pismo);
     }
+    if (window.VINCA_I18N && window.VINCA_I18N.syncLangSelect) {
+      window.VINCA_I18N.syncLangSelect();
+    }
     if (pamti) { try { localStorage.setItem(KEY, pismo); } catch (e) { /* privatni režim */ } }
+
+    if (prethodno !== pismo) {
+      try {
+        document.dispatchEvent(new CustomEvent('vinca:pismo', { detail: { pismo: pismo } }));
+      } catch (err) {
+        var ev = document.createEvent('CustomEvent');
+        ev.initCustomEvent('vinca:pismo', true, true, { pismo: pismo });
+        document.dispatchEvent(ev);
+      }
+    }
+  }
+
+  /* Za Canvas/Chart.js — DOM MutationObserver ne vidi iscrtani tekst. */
+  function prikaži(s) {
+    if (s == null) return '';
+    s = String(s);
+    if (pismo !== 'cyr') return s;
+    if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') return s;
+    return uĆirilicu(s);
   }
 
   function start() {
@@ -291,6 +314,7 @@
         if (b) postavi(b.getAttribute('data-pismo'), true);
       });
     }
+    /* Novi UI je #lang-select; stari #pismo dugmad ostaju podržani ako postoje. */
 
     document.addEventListener('vinca:lang', function (e) {
       /* setLang u i18n.js već usklađuje pismo pre/posle događaja. */
@@ -318,6 +342,7 @@
   window.VINCA_PISMO = {
     uĆirilicu: uĆirilicu,
     uLatinicu: uLatinicu,
+    prikaži: prikaži,
     tekuće: function () { return pismo; },
     postavi: postavi
   };
