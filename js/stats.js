@@ -165,7 +165,16 @@
         if (f._free) cc++;
       });
     });
-    return { official: official, published: published, cc: cc };
+    /* Nested partition: CC ⊆ published; published usually ⊆ official (depot remainder). */
+    var depot = Math.max(0, official - published);
+    var publishedNoCc = Math.max(0, published - cc);
+    return {
+      official: official,
+      published: published,
+      cc: cc,
+      depot: depot,
+      publishedNoCc: publishedNoCc
+    };
   }
 
   function topCountries(sites, n) {
@@ -178,12 +187,12 @@
       type: 'doughnut',
       data: {
         labels: [
-          t('stats.cov.official'),
-          t('stats.cov.published'),
+          t('stats.cov.depot'),
+          t('stats.cov.published_nocc'),
           t('stats.cov.cc')
         ],
         datasets: [{
-          data: [cov.official, cov.published, cov.cc],
+          data: [cov.depot, cov.publishedNoCc, cov.cc],
           backgroundColor: ['#d4a12a', '#4a90d9', '#2fb3a8'],
           borderWidth: 0
         }]
@@ -200,6 +209,13 @@
                 var sum = (ctx.dataset.data || []).reduce(function (a, b) { return a + b; }, 0);
                 var pct = sum ? Math.round((v / sum) * 100) : 0;
                 return ' ' + ctx.label + ': ' + fmt(v) + ' (' + pct + '%)';
+              },
+              afterBody: function () {
+                return [
+                  t('stats.cov.tip_official') + ': ' + fmt(cov.official),
+                  t('stats.cov.tip_published') + ': ' + fmt(cov.published),
+                  t('stats.cov.tip_cc') + ': ' + fmt(cov.cc)
+                ];
               }
             }
           }
