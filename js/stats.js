@@ -257,7 +257,7 @@
       'rs_ro_gap',
       'sr_docs',
       'nfig_culture', 'finds_type',
-      'sitetype', 'images', 'license', 'conf',
+      'sitetype', 'images', 'conf',
       'chrono', 'cul_country', 'museums', 'density'
     ];
     var notes = {
@@ -496,6 +496,15 @@
     });
   }
 
+  function siteHasDocumentedArtefacts(s) {
+    if (s.nfig > 0) return true;
+    var finds = s._finds || [];
+    for (var i = 0; i < finds.length; i++) {
+      if (!finds[i]._dupHide) return true;
+    }
+    return false;
+  }
+
   function renderSrDocs(sites) {
     var card = document.querySelector('[data-chart="sr_docs"]');
     var analysis = document.getElementById('stats-srdocs-analysis');
@@ -503,7 +512,7 @@
     var without = 0;
     sites.forEach(function (s) {
       if ((s._drzava || s.country) !== 'Srbija') return;
-      if (s.nfig > 0) withDocs++;
+      if (siteHasDocumentedArtefacts(s)) withDocs++;
       else without++;
     });
     var total = withDocs + without;

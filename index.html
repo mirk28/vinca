@@ -68,6 +68,10 @@
         <button class="mini" data-all="culture" data-i18n="filter.all">sve</button>
       </div>
       <div id="f-culture" class="chips"></div>
+      <label class="switchrow">
+        <input id="only-img" type="checkbox">
+        <span data-i18n="filter.only_img">samo nalazišta sa slikom</span>
+      </label>
     </div>
 
     <div class="panel">
@@ -96,31 +100,18 @@
     </div>
 
     <div class="panel">
-      <div class="panel-head">
-        <span class="fieldlabel" data-i18n="filter.findtype">Tip predmeta</span>
-        <button class="mini" data-all="findtype" data-i18n="filter.all">sve</button>
-      </div>
-      <div id="f-findtype" class="chips"></div>
-      <label class="switchrow">
-        <input id="only-img" type="checkbox">
-        <span data-i18n="filter.only_img">samo nalazišta sa slikom</span>
-      </label>
+      <label class="fieldlabel" for="f-findtype" data-i18n="filter.findtype">Tip predmeta</label>
+      <select id="f-findtype" class="filter-select" data-i18n-aria="filter.findtype"></select>
     </div>
 
     <div class="panel">
-      <div class="panel-head">
-        <span class="fieldlabel" data-i18n="filter.sitetype">Tip nalazišta</span>
-        <button class="mini" data-all="sitetype" data-i18n="filter.all">sve</button>
-      </div>
-      <div id="f-sitetype" class="chips"></div>
+      <label class="fieldlabel" for="f-sitetype" data-i18n="filter.sitetype">Tip nalazišta</label>
+      <select id="f-sitetype" class="filter-select" data-i18n-aria="filter.sitetype"></select>
     </div>
 
     <div class="panel">
-      <div class="panel-head">
-        <span class="fieldlabel" data-i18n="filter.museum">Muzej i zbirka</span>
-        <button class="mini" data-all="museum" data-i18n="filter.all">sve</button>
-      </div>
-      <div id="f-museum" class="chips scrollbox"></div>
+      <label class="fieldlabel" for="f-museum" data-i18n="filter.museum">Muzej i zbirka</label>
+      <select id="f-museum" class="filter-select" data-lat data-i18n-aria="filter.museum"></select>
     </div>
 
     <div class="panel">

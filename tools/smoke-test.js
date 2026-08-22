@@ -454,6 +454,30 @@ for (const [key, brojač] of [
   ['museum', v => SITES.filter(s => s.museum.includes(v)).length]
 ]) {
   const chips = $$(`.chip[data-key="${key}"]`);
+  const sel = $(`#f-${key}`);
+  if (sel && sel.tagName === 'SELECT') {
+    const opts = [...sel.options].filter(o => o.value);
+    ok(opts.length > 0, `filter "${key}" nije izgrađen`);
+    const uzorakIdx = opts.length > 20
+      ? [...new Set([0, opts.length >> 1, opts.length - 1])]
+      : opts.map((_, i) => i);
+    const zaBroj = opts.length > 40 ? uzorakIdx.map(i => opts[i]) : opts;
+    for (const opt of zaBroj) {
+      const v = opt.value;
+      const očekivano = brojač(v);
+      ok(opt.textContent.includes(String(očekivano)),
+        `opcija "${key}=${v}" prikazuje "${opt.textContent.trim()}", očekivano ${očekivano}`);
+      if (!uzorakIdx.includes(opts.indexOf(opt))) continue;
+      sel.value = v;
+      sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+      ok(created.markers.length === očekivano,
+        `filter "${key}=${v}": na karti ${created.markers.length}, očekivano ${očekivano}`);
+      sel.value = '';
+      sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    }
+    ok(created.markers.length === N, `poništavanje filtera "${key}" ne vraća sva nalazišta`);
+    continue;
+  }
   ok(chips.length > 0, `filter "${key}" nije izgrađen`);
   /* Broj na dugmetu proverava se za svako, jer je to čitanje. Sam klik ponovo
      iscrtava tabelu i celu galeriju, pa se za velike grupe — muzeja ih je
@@ -494,9 +518,13 @@ for (const [key, brojač] of [
 /* --- 6a. Savremene države: posle kulture, Kosovo pod Srbijom, bez zbirki-samo --- */
 {
   const grupe = [...$('#sidebar').querySelectorAll('.chips')].map(el => el.id);
-  ok(grupe.length === 5, `panel ima ${grupe.length} grupa dugmadi, očekivano 5`);
+  ok(grupe.length === 2, `panel ima ${grupe.length} grupa dugmadi, očekivano 2 (kultura, država)`);
   ok(grupe[0] === 'f-culture', `prva grupa filtera je „${grupe[0]}", očekivano f-culture`);
   ok(grupe[1] === 'f-country', `druga grupa filtera je „${grupe[1]}", očekivano f-country`);
+  ok($('#f-findtype') && $('#f-findtype').tagName === 'SELECT' &&
+     $('#f-sitetype') && $('#f-sitetype').tagName === 'SELECT' &&
+     $('#f-museum') && $('#f-museum').tagName === 'SELECT',
+    'tip predmeta / tip nalazišta / muzej nisu padajući meniji');
 
   const dugmad = $$('.chip[data-key="country"]');
   const saNalazistem = new Set(SITES.filter(s => s.sitetype !== 'zbirka').map(drzava));
@@ -542,32 +570,54 @@ for (const [key, brojač] of [
 
 /* --- 6b. Grupe filtera se međusobno sužavaju --- */
 {
-  const broj = c => Number(c.querySelector('.n').textContent);
-  const drugi = ['country', 'sitetype', 'findtype', 'museum']
-    .flatMap(k => $$(`.chip[data-key="${k}"]`));
+  const brojChip = c => Number(c.querySelector('.n').textContent);
+  const brojOpt = opt => {
+    const m = /\((\d+)\)\s*$/.exec(opt.textContent || '');
+    return m ? Number(m[1]) : 0;
+  };
+  const countryChips = $$('.chip[data-key="country"]');
+  const selectOpts = ['#f-sitetype', '#f-findtype', '#f-museum']
+    .flatMap(id => [...$(id).options].filter(o => o.value));
   const kulture = $$('.chip[data-key="culture"]');
-  const preDrugi = new Map(drugi.map(c => [c, broj(c)]));
-  const preKulture = new Map(kulture.map(c => [c, broj(c)]));
+  const preCountry = new Map(countryChips.map(c => [c, brojChip(c)]));
+  const preOpts = new Map(selectOpts.map(o => [o, brojOpt(o)]));
+  const preKulture = new Map(kulture.map(c => [c, brojChip(c)]));
+
+  ok($('#f-culture') && $('#only-img') &&
+     $('#only-img').closest('.panel') === $('#f-culture').closest('.panel'),
+    'checkbox „samo sa slikom" nije odmah ispod filtera kulture');
+  ok($('#f-findtype') && $('#f-findtype').tagName === 'SELECT',
+    'tip predmeta nije padajući meni');
+  ok($('#f-sitetype') && $('#f-sitetype').tagName === 'SELECT',
+    'tip nalazišta nije padajući meni');
+  ok($('#f-museum') && $('#f-museum').tagName === 'SELECT',
+    'muzej nije padajući meni');
 
   const lep = kulture.find(c => c.dataset.val === 'lep');
   klik(lep);
-  ok(drugi.some(c => broj(c) < preDrugi.get(c)),
+  ok(countryChips.some(c => brojChip(c) < preCountry.get(c)) ||
+      selectOpts.some(o => brojOpt(o) < preOpts.get(o)),
     'izbor kulture ne menja brojeve u ostalim grupama');
-  ok(drugi.some(c => c.classList.contains('off')),
-    'nijedno dugme nije postalo nedostupno, iako kombinacija nema nijedan zapis');
-  ok(drugi.every(c => !c.classList.contains('off') || broj(c) === 0),
-    'nedostupno je dugme koje i dalje ima zapisa');
+  ok(countryChips.some(c => c.classList.contains('off')) ||
+      selectOpts.some(o => o.disabled),
+    'nijedna opcija nije postala nedostupna, iako kombinacija nema nijedan zapis');
+  ok(countryChips.every(c => !c.classList.contains('off') || brojChip(c) === 0),
+    'nedostupno je dugme države koje i dalje ima zapisa');
+  ok(selectOpts.every(o => !o.disabled || brojOpt(o) === 0 || o.value === o.parentNode.value),
+    'nedostupna je opcija koja i dalje ima zapisa');
   ok(!lep.classList.contains('off'), 'izabrano dugme je postalo nedostupno');
   // ILI unutar grupe: sopstvena grupa se ne broji protiv sebe (dok je
   // hronologija na celom obuhvatu granica koje je sama postavila).
-  ok(kulture.every(c => broj(c) === preKulture.get(c)),
+  ok(kulture.every(c => brojChip(c) === preKulture.get(c)),
     'izbor kulture je promenio brojeve u sopstvenoj grupi');
 
-  const nedostupno = drugi.find(c => c.classList.contains('off'));
-  const bilo = created.markers.length;
-  klik(nedostupno);
-  ok(created.markers.length === bilo && !nedostupno.classList.contains('on'),
-    'nedostupno dugme i dalje menja izbor');
+  const nedostupno = countryChips.find(c => c.classList.contains('off'));
+  if (nedostupno) {
+    const bilo = created.markers.length;
+    klik(nedostupno);
+    ok(created.markers.length === bilo && !nedostupno.classList.contains('on'),
+      'nedostupno dugme i dalje menja izbor');
+  }
 
   // Klizač prati izbor: granice i ručke skoče na raspon izabrane kulture.
   const lepSites = SITES.filter(s => s.culture === 'lep');
@@ -581,20 +631,25 @@ for (const [key, brojač] of [
   ok($('#rangeout').textContent.includes(String(Math.abs(Number($('#r-from').value)))),
     `ispis ne pokazuje novi raspon: "${$('#rangeout').textContent}"`);
 
-  const posleKulture = new Map(drugi.map(c => [c, broj(c)]));
+  const posleCountry = new Map(countryChips.map(c => [c, brojChip(c)]));
+  const posleOpts = new Map(selectOpts.map(o => [o, brojOpt(o)]));
   const rTo = $('#r-to');
   const suzeno = Number(rTo.min) + 50;
   ok(suzeno < Number(rTo.max), 'raspon kulture je preuzak za proveru sužavanja');
   rTo.value = suzeno;
   rTo.dispatchEvent(new window.Event('input', { bubbles: true }));
-  ok(drugi.some(c => broj(c) < posleKulture.get(c)),
-    'hronološki opseg ne sužava brojeve na dugmadima');
+  ok(countryChips.some(c => brojChip(c) < posleCountry.get(c)) ||
+      selectOpts.some(o => brojOpt(o) < posleOpts.get(o)),
+    'hronološki opseg ne sužava brojeve na filterima');
   rTo.value = rTo.max;
   rTo.dispatchEvent(new window.Event('input', { bubbles: true }));
-  ok(drugi.every(c => broj(c) === posleKulture.get(c)),
-    'vraćanje klizača ne vraća brojeve na dugmadima');
-  ok(!drugi.some(c => c.classList.contains('off') && broj(c) > 0),
+  ok(countryChips.every(c => brojChip(c) === posleCountry.get(c)) &&
+      selectOpts.every(o => brojOpt(o) === posleOpts.get(o)),
+    'vraćanje klizača ne vraća brojeve na filterima');
+  ok(!countryChips.some(c => c.classList.contains('off') && brojChip(c) > 0),
     'nedostupno dugme ima zapisa');
+  ok(!selectOpts.some(o => o.disabled && brojOpt(o) > 0 && o.value !== o.parentNode.value),
+    'nedostupna opcija ima zapisa');
   klik(lep);
 }
 

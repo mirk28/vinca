@@ -608,6 +608,7 @@
   }
 
   var dugmad = {};
+  var padajuci = {};
 
   function buildChips(containerId, key, entries) {
     var el = $(containerId);
@@ -630,6 +631,30 @@
     });
   }
 
+  function buildSelect(selId, key, entries) {
+    var el = $(selId);
+    if (!el) return;
+    padajuci[key] = el;
+    el.innerHTML = '<option value="">' + esc(t('filter.all')) + '</option>' +
+      entries.map(function (e) {
+        return '<option value="' + esc(e.val) + '" data-label="' + esc(e.label) + '"' +
+          (e.n ? '' : ' disabled') + '>' +
+          esc(e.label) + ' (' + e.n + ')</option>';
+      }).join('');
+    el.addEventListener('change', function () {
+      state[key].clear();
+      if (el.value) state[key].add(el.value);
+      apply();
+    });
+  }
+
+  function ispisiOpciju(opt, n) {
+    var base = opt.getAttribute('data-label') || opt.value;
+    opt.textContent = base + ' (' + n + ')';
+    /* Izabrana opcija ostaje dostupna da korisnik može da je poništi. */
+    opt.disabled = !n && opt.value !== opt.parentNode.value;
+  }
+
   var culCounts = facet('culture'), stCounts = facet('sitetype'), ctryCounts = facet('_drzava');
   var ftCounts = facetList(function (s) { return s._tipovi; });
   var muCounts = facetList(function (s) { return s.museum; });
@@ -638,11 +663,15 @@
     return { val: k, label: META.cultures[k].short, n: culCounts[k] || 0,
              color: META.cultures[k].color, title: culLabel(k), lat: true };
   }));
-  buildChips('#f-sitetype', 'sitetype', Object.keys(META.sitetypes).map(function (k) {
+  buildSelect('#f-sitetype', 'sitetype', Object.keys(META.sitetypes).map(function (k) {
     return { val: k, label: META.sitetypes[k].icon + ' ' + stShort(k), n: stCounts[k] || 0 };
   }).filter(function (e) { return e.n; }));
-  buildChips('#f-findtype', 'findtype', Object.keys(META.findtypes).map(function (k) {
-    return { val: k, label: META.findtypes[k].icon + ' ' + k.replace(/-/g, ' '), n: ftCounts[k] || 0 };
+  buildSelect('#f-findtype', 'findtype', Object.keys(META.findtypes).map(function (k) {
+    return {
+      val: k,
+      label: META.findtypes[k].icon + ' ' + ftLabel(k),
+      n: ftCounts[k] || 0
+    };
   }).filter(function (e) { return e.n; }));
   /* Države koje u bazi imaju samo muzejske zbirke (bez nalazišta) ne ulaze u
      filter — markeri zbirki ostaju na karti, ali lista ne nudi prazan izbor
@@ -666,10 +695,10 @@
       lat: true
     };
   }));
-  buildChips('#f-museum', 'museum', Object.keys(muCounts).sort(function (a, b) {
+  buildSelect('#f-museum', 'museum', Object.keys(muCounts).sort(function (a, b) {
     return (muCounts[b] - muCounts[a]) || a.localeCompare(b, 'sr');
   }).map(function (k) {
-    return { val: k, label: k, n: muCounts[k], lat: true };
+    return { val: k, label: k, n: muCounts[k] };
   }));
 
   document.querySelectorAll('.mini[data-all]').forEach(function (b) {
@@ -677,6 +706,8 @@
       var key = b.dataset.all;
       state[key].clear();
       document.querySelectorAll('.chip[data-key="' + key + '"]').forEach(function (c) { c.classList.remove('on'); });
+      var sel = padajuci[key];
+      if (sel) sel.value = '';
       apply();
     });
   });
@@ -883,6 +914,13 @@
         // mogao da poništi sopstveni izbor.
         chip.classList.toggle('off', !n && !chip.classList.contains('on'));
       });
+      var sel = padajuci[g.key];
+      if (sel) {
+        [].forEach.call(sel.options, function (opt) {
+          if (!opt.value) return;
+          ispisiOpciju(opt, brojevi[i][opt.value] || 0);
+        });
+      }
     });
   }
 
@@ -1479,15 +1517,29 @@
     (dugmad.culture || []).forEach(function (chip) {
       chip.setAttribute('title', culLabel(chip.dataset.val));
     });
-    (dugmad.sitetype || []).forEach(function (chip) {
-      var k = chip.dataset.val;
-      var nEl = chip.querySelector('.n');
-      var n = nEl ? nEl.textContent : '';
-      chip.innerHTML = META.sitetypes[k].icon + ' ' + esc(stShort(k)) +
-        ' <span class="n">' + n + '</span>';
-    });
     (dugmad.country || []).forEach(function (chip) {
       chip.setAttribute('title', zemlja(chip.dataset.val));
+    });
+    Object.keys(padajuci).forEach(function (key) {
+      var sel = padajuci[key];
+      if (!sel) return;
+      var allOpt = sel.options[0];
+      if (allOpt && !allOpt.value) allOpt.textContent = t('filter.all');
+      [].forEach.call(sel.options, function (opt) {
+        if (!opt.value) return;
+        var nMatch = /\((\d+)\)\s*$/.exec(opt.textContent);
+        var n = nMatch ? nMatch[1] : '0';
+        var label;
+        if (key === 'sitetype') {
+          label = META.sitetypes[opt.value].icon + ' ' + stShort(opt.value);
+        } else if (key === 'findtype') {
+          label = META.findtypes[opt.value].icon + ' ' + ftLabel(opt.value);
+        } else {
+          label = opt.getAttribute('data-label') || opt.value;
+        }
+        opt.setAttribute('data-label', label);
+        opt.textContent = label + ' (' + n + ')';
+      });
     });
   }
 

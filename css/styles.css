@@ -156,12 +156,16 @@ body.filters-closed #sidebar {
 }
 .mini:hover { text-decoration: underline; }
 
-#q, #basemap {
+#q, #basemap, .filter-select {
   width: 100%; padding: 8px 10px; background: var(--bg3);
   border: 1px solid var(--line); border-radius: 6px; color: var(--fg);
   font-family: inherit; font-size: 13px;
 }
-#q:focus, #basemap:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+#q:focus, #basemap:focus, .filter-select:focus {
+  outline: 1px solid var(--accent); border-color: var(--accent);
+}
+.filter-select { cursor: pointer; }
+.panel .switchrow { margin-top: 10px; }
 .resultcount { margin-top: 8px; font-size: 12px; color: var(--fg-dim); }
 .resultcount b { color: var(--accent); font-family: var(--mono); }
 
