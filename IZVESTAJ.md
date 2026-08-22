@@ -9,7 +9,7 @@
 | **LEP** — Lepenski Vir i đerdapski krug | 9500–5500. p.n.e. | 18 | 0 | 69 | 143 |
 | **BUT** — Butmirska kultura | 5100–4500. p.n.e. | 7 | 0 | 18 | 360 |
 | **HAM** — Hamangia | 5250–4500. p.n.e. | 7 | 1 | 47 | 270 |
-| **CUC** — Cucuteni–Tripolje | 5050–3500. p.n.e. | 22 | 4 | 88 | 2.112 |
+| **CUC** — Cucuteni–Tripolje | 5050–3500. p.n.e. | 22 | 4 | 91 | 2.112 |
 | **KAR** — Karanovo–Gumelnița–Kodžadermen | 4700–3900. p.n.e. | 23 | 5 | 106 | 1.850 |
 | **VUC** — Vučedolska kultura | 3000–2200. p.n.e. | 7 | 0 | 2 | 43 |
 
@@ -23,10 +23,10 @@
 |---|---|
 | Nalazišta | **671** |
 | Muzejskih zbirki bez dokumentovanog nalazišta | 15 |
-| Predmeta u katalogu | **448** |
-| Predmeta sa slobodnom slikom | 436 |
+| Predmeta u katalogu | **451** |
+| Predmeta sa slobodnom slikom | 439 |
 | Predmeta samo sa vezom ka izvoru | 12 |
-| Predmeta bez datovanja i inventarskog broja | 116 |
+| Predmeta bez datovanja i inventarskog broja | 119 |
 | Objavljenih figurina ukupno (približno) | **9.417** |
 | Država i teritorija | 13 |
 | Muzeja i zbirki | 118 |
@@ -40,8 +40,8 @@ Jedan zapis je jedno **nalazište**; pojedinačni predmeti stoje unutar njega, u
 
 | Tip | Predmeta |
 |---|---|
-| ☖ Antropomorfna figurina | 129 |
-| ☗ Zoomorfna figurina | 20 |
+| ☖ Antropomorfna figurina | 130 |
+| ☗ Zoomorfna figurina | 22 |
 | ☻ Prozopomorfni poklopac ili maska | 12 |
 | ☯ Hibridna predstava (čovek–životinja, čovek–riba) | 11 |
 | ⌂ Model kuće ili svetilišta | 18 |
@@ -63,9 +63,10 @@ Nijedna slika u bazi ne postoji bez polja `credit` i `license`; generator prekid
 |---|---|---|
 | `CC0` | dopušteno | 24 |
 | `CC BY 4.0` | dopušteno | 6 |
-| `CC BY-SA 4.0` | dopušteno | 156 |
+| `CC BY-SA 4.0` | dopušteno | 159 |
 | `CC BY-SA 3.0` | dopušteno | 98 |
 | `CC BY 3.0` | dopušteno | 41 |
+| `CC BY` | dopušteno | 0 |
 | `CC BY-SA` | dopušteno | 57 |
 | `javno dobro` | dopušteno | 28 |
 | `slobodna` | dopušteno | 26 |
@@ -904,7 +905,7 @@ Najveća i najdugovečnija kultura celog kruga, sa naseljima do 320 hektara — 
 
 Eneolitska kultura između Karpata i Dnjepra, u Rumuniji Cucuteni, u Ukrajini Tripolje. Poznata po slikanoj keramici u tri boje i po ogromnim naseljima (Talianki, Majdanecko, Nebelivka) koja se periodično spaljuju do temelja — pojava poznata kao „horizont spaljenih kuća". Figurine su brojne, izrazito stilizovane, sa urezanim ornamentom u pravilnim pojasevima i sa čestim nalazima u grupama, u posudama ili uz kućne oltare.
 
-*26 nalazišta · 2.112 objavljenih figurina · 88 predmeta u katalogu*
+*26 nalazišta · 2.112 objavljenih figurina · 91 predmeta u katalogu*
 
 ## CUC · Austrija
 
@@ -931,7 +932,7 @@ Eneolitska kultura između Karpata i Dnjepra, u Rumuniji Cucuteni, u Ukrajini Tr
 
 | Nalazište | Faza / trajanje | Tip | Oblast i koordinate | Figurina | Zbirka, muzej i izvori |
 |---|---|---|---|---|---|
-| Cucuteni — Cetățuia<br>*Cucuteni — Cetățuia, Băiceni*<br>`cuc-001` | Cucuteni A–B (tipsko nalazište)<br>4600–3700. p.n.e. | naselje<br>*ubikacija približna* | Județ Iași, Băiceni, moldavsko pobrđe<br>`47.2894, 26.9319` | **200** | Tipsko nalazište kulture, na uzvišenju iznad doline, prvo prijavljeno 1884. a prvi put savremeno objavljeno u Šmitovoj monografiji iz 1932. koja je kulturu uvela u evropsku nauku. Odavde potiče periodizacija Cucuteni A–A/B–B, koja se i danas koristi za celu zapadnu polovinu kompleksa. Plastika je izrazito stilizovana: telo se svodi na romb i konus, ornament je urezan u pravilne pojaseve po bedrima i grudima, a lice se često svodi na uštinut nos bez očiju i usta.<br><br>**Iskopavanja:** Teodor Burada 1884; Hubert Schmidt 1909–1910; Mircea Petrescu-Dîmbovița i Marin Dinu 1961–1966<br>**Čuva se:** Complexul Muzeal Național Moldova, Iași; Muzeul Cucuteni, Băiceni<br><br>**Predmeti:** Žrtvenik iz zbirke Cucutenija (zrtvenik, slika); Maska iz zbirke Cucutenija (prosopomorfna, slika); Pintadera iz zbirke Cucutenija (pintadera, slika); Predmeti iz muzejske postavke u Cucuteniju (antropomorfna, slika)<br><br>**Izvori:** Schmidt, H. 1932. Cucuteni in der oberen Moldau, Rumänien. Berlin–Leipzig; Petrescu-Dîmbovița, M. i dr. 1999. Trușești — monografie arheologică. Bucureşti–Iași; Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț |
+| Cucuteni — Cetățuia<br>*Cucuteni — Cetățuia, Băiceni*<br>`cuc-001` | Cucuteni A–B (tipsko nalazište)<br>4600–3700. p.n.e. | naselje<br>*ubikacija približna* | Județ Iași, Băiceni, moldavsko pobrđe<br>`47.2894, 26.9319` | **200** | Tipsko nalazište kulture, na uzvišenju iznad doline, prvo prijavljeno 1884. a prvi put savremeno objavljeno u Šmitovoj monografiji iz 1932. koja je kulturu uvela u evropsku nauku. Odavde potiče periodizacija Cucuteni A–A/B–B, koja se i danas koristi za celu zapadnu polovinu kompleksa. Plastika je izrazito stilizovana: telo se svodi na romb i konus, ornament je urezan u pravilne pojaseve po bedrima i grudima, a lice se često svodi na uštinut nos bez očiju i usta.<br><br>**Iskopavanja:** Teodor Burada 1884; Hubert Schmidt 1909–1910; Mircea Petrescu-Dîmbovița i Marin Dinu 1961–1966<br>**Čuva se:** Complexul Muzeal Național Moldova, Iași; Muzeul Cucuteni, Băiceni<br><br>**Predmeti:** Žrtvenik iz zbirke Cucutenija (zrtvenik, slika); Maska iz zbirke Cucutenija (prosopomorfna, slika); Pintadera iz zbirke Cucutenija (pintadera, slika); Predmeti iz muzejske postavke u Cucuteniju (antropomorfna, slika); Fragment ceramic de tip Cucuteni C cu reprezentare zoomorfă în relief (zoomorfna, slika); statuetă antropomorfă fragmentară, decorată cu incizii adânci, specifice fazei Cucuteni A; reprezintă o parte a piciorului stâng; pastă semi (antropomorfna, slika); Fragment ceramic provenit de la un vas de dimensiuni mari, de tip „Cucuteni C”, care păstrează o reprezentare zoomorfă în relief. După forma (zoomorfna, slika)<br><br>**Izvori:** Schmidt, H. 1932. Cucuteni in der oberen Moldau, Rumänien. Berlin–Leipzig; Petrescu-Dîmbovița, M. i dr. 1999. Trușești — monografie arheologică. Bucureşti–Iași; Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț |
 | Poduri — Dealul Ghindaru<br>`cuc-002` | Precucuteni III i Cucuteni A<br>4900–4300. p.n.e. | naselje<br>*ubikacija približna* | Județ Bacău, dolina Trotuša, Moldavija<br>`46.3333, 26.6167` | **300** | Nalazište sa najvećom zbirkom precucutenijske i rane cucutenijske plastike i sa najpoznatijim grupnim nalazom celog kruga: skupom od dvadeset jedne figurine i trinaest malih tronova, nađenim zajedno u posudi i u literaturi poznatim kao „Savet boginja". Grupni nalazi ovog tipa su glavni argument protiv tumačenja figurine kao slike jednog božanstva: dvadeset jedna figura različite veličine, sa tronovima, upućuje na scenu ili na skup, a ne na kult jedne prilike. Monahova monografija o plastici Cucutenija, objavljena 1997, i danas je osnovni katalog za celu kulturu.<br><br>**Iskopavanja:** Dan Monah i Ștefan Cucoș 1979–2000<br>**Čuva se:** Complexul Muzeal „Iulian Antonescu", Bacău<br><br>**Izvori:** Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț; Monah, D. i dr. 2003. Poduri-Dealul Ghindaru: o Troie în Subcarpații Moldovei. Piatra Neamț; Cucoș, Ș. 1993. Complexe rituale cucuteniene de la Ghelăiești. Studii și Cercetări de Istorie Veche 44 |
 | Scânteia — Dealul Bodești<br>*Scânteia*<br>`cuc-003` | Cucuteni A3<br>4300–4000. p.n.e. | naselje<br>*ubikacija približna* | Județ Iași, moldavsko pobrđe<br>`46.8333, 27.4500` | **120** | Jedno od najbolje istraženih naselja faze Cucuteni A, sa velikom zbirkom slikane keramike i plastike i sa dobro dokumentovanim kontekstima. Odavde potiču i nosači posuda sa antropomorfnim predstavama — oblik na granici između posude i figurine, koji pokazuje da se u ovoj kulturi ljudska predstava seli i na upotrebne predmete.<br><br>**Iskopavanja:** Cornelia-Magda Lazarovici i Senica Țurcanu, od 1985.<br>**Čuva se:** Complexul Muzeal Național Moldova, Iași<br><br>**Predmeti:** Nosač posude iz Skantejе, faza Cucuteni A (zrtvenik, slika)<br><br>**Izvori:** Lazarovici, C.-M. i dr. 2009. Cucuteni — Scânteia. Iași; Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț |
 | Isaiia — Balta Popii<br>`cuc-004` | Precucuteni III<br>4900–4600. p.n.e. | naselje<br>*ubikacija približna* | Județ Iași, dolina Pruta<br>`47.1000, 27.8500` | **80** | Nalazište iz koga potiče drugi veliki grupni nalaz kulture: skup od dvadeset jedne figurine, dvadeset jednog malog trona i četrdeset dve glinene kuglice, nađen zajedno u posudi u kući. Poklapanje broja sa nalazom iz Podura nije slučajno i navodi na to da je grupa imala određen, ponovljiv sastav — što je jedan od retkih čvrstih tragova o načinu upotrebe figurina u celom evropskom neolitu.<br><br>**Iskopavanja:** Nicolae Ursulescu i Vasile Cotiugă, od 1996.<br>**Čuva se:** Complexul Muzeal Național Moldova, Iași<br><br>**Predmeti:** Glineni nameštaj iz Balta Popii (model-kuce, slika); Obredne figure iz Isaiie — Balta Popii (antropomorfna, slika); „Sabor boginja", drugi snimak grupe (antropomorfna, slika); „Sabor boginja", grupa u postavci (antropomorfna, slika); „Sabor boginja" iz Balta Popii, pojedinačna figura (antropomorfna, slika)<br><br>**Izvori:** Ursulescu, N. i Tencariu, F. A. 2006. Religie și magie la est de Carpați acum 7000 de ani. Iași; Ursulescu, N. i Cotiugă, V. 2005. Isaiia — Balta Popii. Cercetări arheologice. Iași |
@@ -1339,6 +1340,9 @@ Svaka slika u katalogu, sa autorom i licencom. Predmeti bez slobodne fotografije
 | Maska iz zbirke Cucutenija | Cucuteni — Cetățuia | Wikimedia Commons | `CC BY-SA` |
 | Pintadera iz zbirke Cucutenija | Cucuteni — Cetățuia | Wikimedia Commons | `CC BY-SA` |
 | Predmeti iz muzejske postavke u Cucuteniju | Cucuteni — Cetățuia | Wikimedia Commons | `CC BY-SA` |
+| Fragment ceramic de tip Cucuteni C cu reprezentare zoomorfă în relief | Cucuteni — Cetățuia | Moldova National Museum Complex / Europeana | `CC BY-SA 4.0` |
+| statuetă antropomorfă fragmentară, decorată cu incizii adânci, specifice fazei Cucuteni A; reprezintă o parte a piciorului stâng; pastă semi | Cucuteni — Cetățuia | National Museum of Bukovina / Europeana | `CC BY-SA 4.0` |
+| Fragment ceramic provenit de la un vas de dimensiuni mari, de tip „Cucuteni C”, care păstrează o reprezentare zoomorfă în relief. După forma | Cucuteni — Cetățuia | Moldova National Museum Complex / Europeana | `CC BY-SA 4.0` |
 | Nosač posude iz Skantejе, faza Cucuteni A | Scânteia — Dealul Bodești | Wikimedia Commons | `CC BY-SA` |
 | Glineni nameštaj iz Balta Popii | Isaiia — Balta Popii | CristianChirita | `CC BY 3.0` |
 | Obredne figure iz Isaiie — Balta Popii | Isaiia — Balta Popii | CristianChirita | `CC BY-SA 3.0` |
