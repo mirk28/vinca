@@ -1022,7 +1022,14 @@ const pretraga = async (v, najmanje, opis) => {
     `navigate ne postavlja jezik EN: ${window.VINCA_I18N.localeCode()}`);
   ok($('#tab-stats').getAttribute('href') === '/en/statistics',
     `href taba statistike: ${$('#tab-stats').getAttribute('href')}`);
+  ok($('#brand-home') && $('#brand-home').getAttribute('href') === '/en/map',
+    `brand home href: ${$('#brand-home') && $('#brand-home').getAttribute('href')}`);
 
+  klik($('#brand-home'));
+  ok(window.location.pathname === '/en/map' && $('#view-map').classList.contains('active'),
+    `klik na brand ne vraća na mapu: ${window.location.pathname}`);
+
+  R.navigate('en', 'statistics', { replace: true });
   klik($('#tab-gallery'));
   ok(window.location.pathname === '/en/gallery',
     `klik na Galeriju ne menja URL: ${window.location.pathname}`);

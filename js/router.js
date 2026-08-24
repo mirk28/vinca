@@ -72,6 +72,8 @@
       var el = document.querySelector(PAGES[page].tab);
       if (el && el.tagName === 'A') el.setAttribute('href', build(cur.lang, page));
     });
+    var home = document.getElementById('brand-home');
+    if (home) home.setAttribute('href', build(cur.lang, DEFAULT_PAGE));
   }
 
   function notifyPage(page) {

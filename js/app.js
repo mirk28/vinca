@@ -1526,6 +1526,13 @@
     if (uzak.matches) zatvoriFioku();
   }
 
+  function spaNavClick(e, go) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (e.button != null && e.button !== 0) return;
+    e.preventDefault();
+    go();
+  }
+
   if (window.VINCA_ROUTER) {
     window.VINCA_ROUTER.onPage(showView);
     showView(window.VINCA_ROUTER.current().page);
@@ -1533,12 +1540,15 @@
       var tabEl = $(window.VINCA_ROUTER.PAGES[page].tab);
       if (!tabEl) return;
       tabEl.addEventListener('click', function (e) {
-        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-        if (e.button != null && e.button !== 0) return;
-        e.preventDefault();
-        window.VINCA_ROUTER.setPage(page);
+        spaNavClick(e, function () { window.VINCA_ROUTER.setPage(page); });
       });
     });
+    var brandHome = $('#brand-home');
+    if (brandHome) {
+      brandHome.addEventListener('click', function (e) {
+        spaNavClick(e, function () { window.VINCA_ROUTER.setPage('map'); });
+      });
+    }
   } else {
     showView('map');
   }
