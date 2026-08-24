@@ -1,0 +1,24 @@
+{
+ "records_without_a_published_coordinate": 2238,
+ "coordinate_retrieved_from_an_authority": 245,
+ "still_unplaced_but_village_located": 1279,
+ "still_unplaced_and_village_not_located": 714,
+ "by_match_tier": {
+  "toponym not carried by GeoNames, OpenStreetMap or the heritage register": 1342,
+  "no feature of that name near the named village": 333,
+  "ambiguous and village not located": 207,
+  "unique near the named village": 107,
+  "unique in the country, village not located": 96,
+  "only match lies too far from the named village": 52,
+  "no findspot name to search on": 38,
+  "unique within the municipality": 30,
+  "several features of that name near the village": 18,
+  "unique in the country and in the right region": 12,
+  "findspot name is the village name, not a microtoponym": 3
+ },
+ "by_authority": {
+  "GeoNames": 176,
+  "OpenStreetMap": 55,
+  "IS NKD heritage register": 14
+ }
+}

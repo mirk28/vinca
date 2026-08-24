@@ -1,0 +1,736 @@
+{
+  "generated": "2026-08-21T23:54:14.658Z",
+  "count": 73,
+  "proposals": [
+    {
+      "commons": "München-Lehel Archäologische Staatssammlung Vinča-Idol 700.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "GFreihalter",
+      "title": "München-Lehel Archäologische Staatssammlung Vinča-Idol 700",
+      "suggestedSiteId": "vin-001",
+      "score": 7,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Oniro & Grils, Vinča culture-inspired figures, Hippodrome, Belgrade, 2021.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Tunic Youth",
+      "title": "Oniro & Grils, Vinča culture-inspired figures, Hippodrome, Belgrade, 2021",
+      "suggestedSiteId": "vin-001",
+      "score": 7,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Vinca clay figure 2010-08-01.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Unknown artistUnknown artist",
+      "title": "Vinca clay figure",
+      "suggestedSiteId": "vin-001",
+      "score": 7,
+      "query": "Turdaş OR Turdas OR Tărtăria OR Tartaria tablet OR figurine Vinča"
+    },
+    {
+      "commons": "Golubica.jpg",
+      "culture": "vuc",
+      "license": "CC BY-SA 4.0",
+      "credit": "Zeljko",
+      "title": "Golubica",
+      "suggestedSiteId": "vuc-001",
+      "score": 5,
+      "query": "Butmir figurine OR Vučedol OR Vucedol dove"
+    },
+    {
+      "commons": "Hyjnesha dhe artefakte tjera.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "MeritaKoqi",
+      "title": "Hyjnesha dhe artefakte tjera",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha muze.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arbenllapashtica",
+      "title": "Hyjnesha muze",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha në fron 2.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 3.0",
+      "credit": "Arben Llapashtica",
+      "title": "Hyjnesha në fron 2",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "HYJNESHA NE FRON PHOTO ARBEN LLAPASHTICA.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arbenllapashtica",
+      "title": "HYJNESHA NE FRON PHOTO ARBEN LLAPASHTICA",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne fron-Koka.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shkurte ramushi",
+      "title": "Hyjnesha ne fron-Koka",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne fron-profil.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shkurte ramushi",
+      "title": "Hyjnesha ne fron-profil",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne Fron, Muzeu i Kosoves.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Lulzimmakolli",
+      "title": "Hyjnesha ne Fron, Muzeu i Kosoves",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne fron.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shkurte ramushi",
+      "title": "Hyjnesha ne fron",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "MeritaKoqi",
+      "title": "Hyjnesha",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Ne fron Hyjnesha.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ardianlumi",
+      "title": "Ne fron Hyjnesha",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Prishtina Goddess on the Throne (cropped).jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Albinfo",
+      "title": "Prishtina Goddess on the Throne (cropped)",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Kilia type idol heads, Kulaksızlar, Akhisar, Manisa (Akhisar Museum).jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Pragdon",
+      "title": "Kilia type idol heads, Kulaksızlar, Akhisar, Manisa (Akhisar Museum)",
+      "suggestedSiteId": "vin-205",
+      "score": 4,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "AST6 Limba Neolithic clay figurine - c0335cb94158444b9a201b7e6929f0b5.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Calin Suteu",
+      "title": "AST6 Limba Neolithic clay figurine - c0335cb94158444b9a201b7e6929f0b5",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Turdaş OR Turdas OR Tărtăria OR Tartaria tablet OR figurine Vinča"
+    },
+    {
+      "commons": "Female stone idol from Khinisli.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 3.0",
+      "credit": "Urek Meniashvili",
+      "title": "Female stone idol from Khinisli",
+      "suggestedSiteId": "vin-8294",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol of Goddess Durga being worshipped in a Panadal at Kolkata 33.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "M_Sarkar",
+      "title": "Idol of Goddess Durga being worshipped in a Panadal at Kolkata 33",
+      "suggestedSiteId": "vin-811",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol of Goddess Durga being worshipped in a Panadal at Kolkata 34.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "M_Sarkar",
+      "title": "Idol of Goddess Durga being worshipped in a Panadal at Kolkata 34",
+      "suggestedSiteId": "vin-811",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol of Goddess Durga in a Panadal at Kolkata 40.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "M_Sarkar",
+      "title": "Idol of Goddess Durga in a Panadal at Kolkata 40",
+      "suggestedSiteId": "vin-811",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol, Mali Akač.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Dušan Marinković",
+      "title": "Idol, Mali Akač",
+      "suggestedSiteId": "vin-538",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Metal idol-standard depicting master of animals 9th-8th century BCE, Luristan, British Museum.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "SpeakingArch",
+      "title": "Metal idol-standard depicting master of animals 9th-8th century BCE, Luristan, British Museum",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Metal idol-standard depicting master of animals, 9th-8th century BCE, Luristan, British Museum.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "SpeakingArch",
+      "title": "Metal idol-standard depicting master of animals, 9th-8th century BCE, Luristan, British Museum",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "PhoenicianGoddess(Astarte )onThrone ViennaKunsthistorischesMuseum cropped FaustynaE.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Faustyna E.",
+      "title": "PhoenicianGoddess(Astarte )onThrone ViennaKunsthistorischesMuseum cropped FaustynaE",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Treelike idol - Itkul culture - State Historical Museum of the Southern Urals.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Лапоть",
+      "title": "Treelike idol - Itkul culture - State Historical Museum of the Southern Urals",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "01985 Two-headed wooden idol with a mighty moustache standing on a square column from Fischerinsel in Lake Tollense near Neubrandenburg.png",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Váňa Z.",
+      "title": "01985 Two-headed wooden idol with a mighty moustache standing on a square column from Fischerinsel in Lake Tollense near Neubrandenburg",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "BILLY IDOL (8346663699).jpg",
+      "culture": "vin",
+      "license": "CC BY",
+      "credit": "giorgioerriquez",
+      "title": "BILLY IDOL (8346663699)",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Billy Idol 1993.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA",
+      "credit": "Mandy Coombes",
+      "title": "Billy Idol 1993",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Billy Idol 2005.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA",
+      "credit": "GothEric from Italy",
+      "title": "Billy Idol 2005",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Billy Idol 2012.jpg",
+      "culture": "vin",
+      "license": "CC BY",
+      "credit": "possan",
+      "title": "Billy Idol 2012",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Billy Idol 2021.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Billy99wew",
+      "title": "Billy Idol 2021",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Devi Durga Idol at Moran, Assam.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sushmita Lekharu",
+      "title": "Devi Durga Idol at Moran, Assam",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Eye idol MET DP224747.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Wikimedia Commons",
+      "title": "Eye idol",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Figura central de poste, Aotearoa.jpg",
+      "culture": "lep",
+      "license": "CC BY-SA 4.0",
+      "credit": "Jl FilpoC",
+      "title": "Figura central de poste, Aotearoa",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Figurine D’ancêtre.jpg",
+      "culture": "lep",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ibrahima xaalil Ndiaye",
+      "title": "Figurine D’ancêtre",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Ganesha Idol IMG002.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Phadke09",
+      "title": "Ganesha Idol IMG002",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Ganeshji idol decorated.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Newpremchand",
+      "title": "Ganeshji idol decorated",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 01.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 01",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 02.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 02",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 03.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 03",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 04.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 04",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 05.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 05",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 06.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 06",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 07.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 07",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 08.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 08",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 09.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Mark Landon",
+      "title": "Goddess on a throne, from Tarentum (Berlin Ant Sk 1761) 09",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hindu Idols and Pottery.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ramesh lalwani",
+      "title": "Hindu Idols and Pottery",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol 080717.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 3.0",
+      "credit": "Zde",
+      "title": "Idol 080717",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol Colombia logo.PNG",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Idol Colombia",
+      "title": "Idol Colombia logo",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol for Jhullelal Sai.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Nayantara Keswani 2230572",
+      "title": "Idol for Jhullelal Sai",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol Immersion - Kolkata - 01.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "রবিরশ্মি রায়",
+      "title": "Idol Immersion - Kolkata - 01",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol Lane 2024-09-07.jpg",
+      "culture": "vin",
+      "license": "CC BY",
+      "credit": "Frank Kovalchek",
+      "title": "Idol Lane 2024-09-07",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol Lane in black and white 2024-09-07.jpg",
+      "culture": "vin",
+      "license": "CC BY",
+      "credit": "Frank Kovalchek",
+      "title": "Idol Lane in black and white 2024-09-07",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol of lord shiva.jpg",
+      "culture": "vin",
+      "license": "CC BY 3.0",
+      "credit": "NoicatnetxxX",
+      "title": "Idol of lord shiva",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol Producer logo.png",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "iQIYI 爱奇艺",
+      "title": "Idol Producer logo",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Lower half of a goddess on a throne with Bes figures, its base formed by prostrate captives MET LC-1976 228 EGDP028852.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Wikimedia Commons",
+      "title": "Lower half of a goddess on a throne with Bes figures, its base formed by prostrate captives",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Madhubani Idol Wineer 2019-2020.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Krishnakumargp1",
+      "title": "Madhubani Idol Wineer 2019-2020",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Male ancestor figure Hemba (Bode-Museum) (1).jpg",
+      "culture": "lep",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ji-Elle",
+      "title": "Male ancestor figure Hemba (Bode-Museum) (1)",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Male ancestor figure Hemba (Bode-Museum) (2).jpg",
+      "culture": "lep",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ji-Elle",
+      "title": "Male ancestor figure Hemba (Bode-Museum) (2)",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "MOA - Kwawaka'wakw 3 Ancestor figure.jpg",
+      "culture": "lep",
+      "license": "CC BY-SA 3.0",
+      "credit": "Wolfgang Sauber",
+      "title": "MOA - Kwawaka'wakw 3 Ancestor figure",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Music Idol balloon Rousse Bulgaria Nedko.jpg",
+      "culture": "vin",
+      "license": "CC BY",
+      "credit": "Nedko @ Flickr",
+      "title": "Music Idol balloon Rousse Bulgaria Nedko",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Pandit Raghunath Murmu Idol In Front of PRMS.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arijit Kisku",
+      "title": "Pandit Raghunath Murmu Idol In Front of PRMS",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Promachon-Topolnica-idol-PhaseI-Building2.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Vajsov",
+      "title": "Promachon-Topolnica-idol-PhaseI-Building2",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Category:Vinča culture"
+    },
+    {
+      "commons": "Seated goddess on a throne MAntTorino 5090.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Marie-Lan Taÿ Pamart",
+      "title": "Seated goddess on a throne MAntTorino 5090",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Spirit house miniature temple with ancestor figures Vientiane Laos 02Dec2005.jpg",
+      "culture": "lep",
+      "license": "CC BY-SA 4.0",
+      "credit": "Everhard van Eimeren",
+      "title": "Spirit house miniature temple with ancestor figures Vientiane Laos 02Dec2005",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Valdivia ancestor sculpture with two faces 1.jpg",
+      "culture": "lep",
+      "license": "CC0",
+      "credit": "Marsupium",
+      "title": "Valdivia ancestor sculpture with two faces 1",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Valdivia ancestor sculpture with two faces 2.jpg",
+      "culture": "lep",
+      "license": "CC0",
+      "credit": "Marsupium",
+      "title": "Valdivia ancestor sculpture with two faces 2",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Valdivia ancestor sculpture with two faces 3.jpg",
+      "culture": "lep",
+      "license": "CC0",
+      "credit": "Marsupium",
+      "title": "Valdivia ancestor sculpture with two faces 3",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "VenusFigurine.jpg",
+      "culture": "sta",
+      "license": "CC BY-SA 4.0",
+      "credit": "Hollófernyiges",
+      "title": "VenusFigurine",
+      "suggestedSiteId": "sta-001",
+      "score": 0,
+      "query": "Starčevo OR Starcevo figurine OR Körös figurine"
+    },
+    {
+      "commons": "WLA haa Ancestor Figure Anadeo Nage people Flores.jpg",
+      "culture": "lep",
+      "license": "CC0",
+      "credit": "Hiart",
+      "title": "WLA haa Ancestor Figure Anadeo Nage people Flores",
+      "suggestedSiteId": "lep-001",
+      "score": 0,
+      "query": "Lepenski Vir sculpture OR Praroditeljka OR Foremother"
+    },
+    {
+      "commons": "Wooden Idol of Chaitanya Mahaprabhu.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Debavasya",
+      "title": "Wooden Idol of Chaitanya Mahaprabhu",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Ya Suy at Vietnam Idol Finale on Feb 1, 2013.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Biodin",
+      "title": "Ya Suy at Vietnam Idol Finale on Feb 1, 2013",
+      "suggestedSiteId": "zbr-001",
+      "score": 0,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    }
+  ]
+}

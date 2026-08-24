@@ -6,6 +6,19 @@
 <meta name="theme-color" content="#12151b">
 <title>Vinča — koreni evropske civilizacije</title>
 <meta name="description" content="Interaktivna karta i katalog neolitskih nalazišta Balkana sa antropomorfnom i zoomorfnom plastikom: vinčanska kultura, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni i Karanovo-Gumelnița, sa slikama predmeta i izvorima.">
+<base href="/">
+<script>
+/* SPA fallback sa 404.html (GitHub Pages i slični hostovi bez rewrite-a). */
+(function () {
+  try {
+    var r = sessionStorage.getItem('vinca.spa.redirect');
+    if (r) {
+      sessionStorage.removeItem('vinca.spa.redirect');
+      if (r !== location.href) history.replaceState(null, '', r);
+    }
+  } catch (e) { /* private */ }
+})();
+</script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
@@ -28,11 +41,11 @@
   </div>
   <div class="topright">
     <div class="viewswitch" role="tablist">
-      <button id="tab-map" class="active" role="tab" data-i18n="tab.map">Karta</button>
-      <button id="tab-gallery" role="tab" data-i18n="tab.gallery">Galerija</button>
-      <button id="tab-table" role="tab" data-i18n="tab.table">Tabele</button>
-      <button id="tab-stats" role="tab" data-i18n="tab.stats">Statistika</button>
-      <button id="tab-about" role="tab" data-i18n="tab.about">Metodologija</button>
+      <a id="tab-map" class="active" role="tab" href="/sr-cyr/map" data-i18n="tab.map">Karta</a>
+      <a id="tab-gallery" role="tab" href="/sr-cyr/gallery" data-i18n="tab.gallery">Galerija</a>
+      <a id="tab-table" role="tab" href="/sr-cyr/tables" data-i18n="tab.table">Tabele</a>
+      <a id="tab-stats" role="tab" href="/sr-cyr/statistics" data-i18n="tab.stats">Statistika</a>
+      <a id="tab-about" role="tab" href="/sr-cyr/methodology" data-i18n="tab.about">Metodologija</a>
     </div>
     <div class="lang-dd" data-lat>
       <label class="visually-hidden" for="lang-select" data-i18n="lang.aria">Jezik i pismo</label>
@@ -40,6 +53,11 @@
         <option value="sr-cyr" lang="sr-Cyrl">SR · ћир</option>
         <option value="sr-lat" lang="sr-Latn">SR · lat</option>
         <option value="en" lang="en">EN</option>
+        <option value="de" lang="de">DE · Deutsch</option>
+        <option value="it" lang="it">IT · Italiano</option>
+        <option value="fr" lang="fr">FR · Français</option>
+        <option value="ru" lang="ru">RU · Русский</option>
+        <option value="zh" lang="zh-Hans">中文</option>
       </select>
     </div>
   </div>
@@ -112,6 +130,10 @@
     <div class="panel">
       <label class="fieldlabel" for="f-museum" data-i18n="filter.museum">Muzej i zbirka</label>
       <select id="f-museum" class="filter-select" data-lat data-i18n-aria="filter.museum"></select>
+      <label class="checkrow" style="margin-top:.55rem">
+        <input type="checkbox" id="f-show-museums" checked>
+        <span data-i18n="filter.show_museums">prikaži muzeje na karti</span>
+      </label>
     </div>
 
     <div class="panel">
@@ -187,6 +209,7 @@
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="js/core.js"></script>
 <script src="js/i18n.js"></script>
+<script src="js/i18n-locales.js"></script>
 <script src="js/data-vinca-srbija.js"></script>
 <script src="js/data-vinca-srbija-podunavlje.js"></script>
 <script src="js/data-vinca-srbija-pomoravlje.js"></script>
@@ -203,12 +226,14 @@
 <script src="js/data-karanovo.js"></script>
 <script src="js/data-vucedol.js"></script>
 <script src="js/data-zbirke.js"></script>
+<script src="js/data-museums.js"></script>
 <script src="js/data-commons-gallery.js"></script>
 <script src="js/data-europeana-gallery.js"></script>
 <script src="js/data-images.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
 <script src="js/stats.js"></script>
 <script src="js/gallery-external.js"></script>
+<script src="js/router.js"></script>
 <script src="js/app.js"></script>
 <script src="js/translit.js"></script>
 </body>

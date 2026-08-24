@@ -1,0 +1,5349 @@
+{
+ "sites": [
+  {
+   "file": "data-butmir.js",
+   "id": "but-001",
+   "name": "Butmir",
+   "local": "Бутмир, Илиџа",
+   "culture": "but",
+   "phase": "Butmir I–III (tipsko nalazište)",
+   "country": "Bosna i Hercegovina",
+   "region": "Kanton Sarajevo, Ilidža, Sarajevsko polje",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.8244,
+   "lon": 18.3286
+  },
+  {
+   "file": "data-butmir.js",
+   "id": "but-002",
+   "name": "Obre II — Gornje Polje",
+   "local": "Обре II — Горње Поље",
+   "culture": "but",
+   "phase": "Butmir I–III",
+   "country": "Bosna i Hercegovina",
+   "region": "Kakanj, dolina Bosne, centralna Bosna",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.9489,
+   "lon": 18.0356
+  },
+  {
+   "file": "data-butmir.js",
+   "id": "but-003",
+   "name": "Okolište",
+   "local": "Околиште",
+   "culture": "but",
+   "phase": "Butmir I–II",
+   "country": "Bosna i Hercegovina",
+   "region": "Visoko, dolina Bosne, centralna Bosna",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.993,
+   "lon": 18.145
+  },
+  {
+   "file": "data-butmir.js",
+   "id": "but-004",
+   "name": "Nebo",
+   "local": "Небо, Пављац код Травника",
+   "culture": "but",
+   "phase": "Butmir III",
+   "country": "Bosna i Hercegovina",
+   "region": "Travnik, dolina Lašve, centralna Bosna",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.1667,
+   "lon": 17.7833
+  },
+  {
+   "file": "data-butmir.js",
+   "id": "but-005",
+   "name": "Kraljevine — Novi Šeher",
+   "local": "Краљевине — Нови Шехер",
+   "culture": "but",
+   "phase": "Butmir II–III",
+   "country": "Bosna i Hercegovina",
+   "region": "Maglaj, dolina Bosne, severna centralna Bosna",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.3833,
+   "lon": 18.1667
+  },
+  {
+   "file": "data-butmir.js",
+   "id": "but-006",
+   "name": "Donje Moštre",
+   "local": "Доње Моштре",
+   "culture": "but",
+   "phase": "Butmir I–II",
+   "country": "Bosna i Hercegovina",
+   "region": "Visoko, dolina Bosne, centralna Bosna",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.97,
+   "lon": 18.13
+  },
+  {
+   "file": "data-butmir.js",
+   "id": "but-007",
+   "name": "Lisičići",
+   "local": "Лисичићи",
+   "culture": "but",
+   "phase": "pozni neolit Neretve, butmirski uticaji i hvarski elementi",
+   "country": "Bosna i Hercegovina",
+   "region": "Konjic, dolina Neretve, Hercegovina",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.6333,
+   "lon": 17.9333
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-001",
+   "name": "Cucuteni — Cetățuia",
+   "local": "Cucuteni — Cetățuia, Băiceni",
+   "culture": "cuc",
+   "phase": "Cucuteni A–B (tipsko nalazište)",
+   "country": "Rumunija",
+   "region": "Județ Iași, Băiceni, moldavsko pobrđe",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.2894,
+   "lon": 26.9319
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-002",
+   "name": "Poduri — Dealul Ghindaru",
+   "local": "Poduri — Dealul Ghindaru",
+   "culture": "cuc",
+   "phase": "Precucuteni III i Cucuteni A",
+   "country": "Rumunija",
+   "region": "Județ Bacău, dolina Trotuša, Moldavija",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 46.3333,
+   "lon": 26.6167
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-003",
+   "name": "Scânteia — Dealul Bodești",
+   "local": "Scânteia",
+   "culture": "cuc",
+   "phase": "Cucuteni A3",
+   "country": "Rumunija",
+   "region": "Județ Iași, moldavsko pobrđe",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 46.8333,
+   "lon": 27.45
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-004",
+   "name": "Isaiia — Balta Popii",
+   "local": "Isaiia — Balta Popii",
+   "culture": "cuc",
+   "phase": "Precucuteni III",
+   "country": "Rumunija",
+   "region": "Județ Iași, dolina Pruta",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.1,
+   "lon": 27.85
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-005",
+   "name": "Ruginoasa — Dealul Drăghici",
+   "local": "Ruginoasa",
+   "culture": "cuc",
+   "phase": "Cucuteni A3",
+   "country": "Rumunija",
+   "region": "Județ Iași, moldavsko pobrđe",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.2833,
+   "lon": 26.6333
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-006",
+   "name": "Hăbășești — Holm",
+   "local": "Hăbășești",
+   "culture": "cuc",
+   "phase": "Cucuteni A3",
+   "country": "Rumunija",
+   "region": "Județ Iași, dolina Sireta",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.1833,
+   "lon": 26.9
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-007",
+   "name": "Trușești — Țuguieta",
+   "local": "Trușești",
+   "culture": "cuc",
+   "phase": "Cucuteni A2–A3",
+   "country": "Rumunija",
+   "region": "Județ Botoșani, dolina Jijije",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.55,
+   "lon": 26.9833
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-008",
+   "name": "Drăgușeni — Ostrov",
+   "local": "Drăgușeni",
+   "culture": "cuc",
+   "phase": "Cucuteni A4",
+   "country": "Rumunija",
+   "region": "Județ Botoșani, dolina Jijije",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.6,
+   "lon": 26.7
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-009",
+   "name": "Ghelăiești — Nedeia",
+   "local": "Ghelăiești",
+   "culture": "cuc",
+   "phase": "Cucuteni B",
+   "country": "Rumunija",
+   "region": "Județ Neamț, dolina Bistrice",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 46.9333,
+   "lon": 26.6
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-010",
+   "name": "Ariușd — Dealul Tyiszk",
+   "local": "Ariușd (mađ. Erősd)",
+   "culture": "cuc",
+   "phase": "Ariușd, uporedivo sa Cucuteni A",
+   "country": "Rumunija",
+   "region": "Județ Covasna, jugoistočni Erdelj, dolina Olta",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.9,
+   "lon": 25.6667
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-011",
+   "name": "Brad — Zănoaga",
+   "local": "Brad, Negri",
+   "culture": "cuc",
+   "phase": "Cucuteni A–B",
+   "country": "Rumunija",
+   "region": "Județ Bacău, dolina Sireta",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 46.4667,
+   "lon": 26.9333
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-012",
+   "name": "Petreni",
+   "local": "Петрень / Petreni",
+   "culture": "cuc",
+   "phase": "Tripolje CI (Cucuteni B)",
+   "country": "Moldavija",
+   "region": "Rajon Drochia, severna Moldavija",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 47.9167,
+   "lon": 27.6167
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-013",
+   "name": "Tripolje",
+   "local": "Трипілля / Trypillia",
+   "culture": "cuc",
+   "phase": "Tripolje BII–CI (tipsko nalazište)",
+   "country": "Ukrajina",
+   "region": "Kijevska oblast, desna obala Dnjepra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 50.1333,
+   "lon": 30.7667
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-014",
+   "name": "Taljanki",
+   "local": "Тальянки / Talianki",
+   "culture": "cuc",
+   "phase": "Tripolje CI",
+   "country": "Ukrajina",
+   "region": "Čerkaska oblast, međurečje Buga i Dnjepra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 48.7167,
+   "lon": 30.5833
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-015",
+   "name": "Majdanecko",
+   "local": "Майданецьке / Maidanetske",
+   "culture": "cuc",
+   "phase": "Tripolje CI",
+   "country": "Ukrajina",
+   "region": "Čerkaska oblast, dolina Talnjanke",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 48.8,
+   "lon": 30.9667
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-016",
+   "name": "Nebelivka",
+   "local": "Небелівка / Nebelivka",
+   "culture": "cuc",
+   "phase": "Tripolje BII",
+   "country": "Ukrajina",
+   "region": "Kirovogradska oblast, međurečje Buga i Dnjepra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 48.85,
+   "lon": 30.65
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-017",
+   "name": "Verteba",
+   "local": "Вертеба / Verteba, Bilče-Zolote",
+   "culture": "cuc",
+   "phase": "Tripolje CII",
+   "country": "Ukrajina",
+   "region": "Ternopoljska oblast, Podolje, gipsana pećina",
+   "conf": "srednja",
+   "sitetype": "pecina",
+   "lat": 48.9833,
+   "lon": 25.8167
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-018",
+   "name": "Šipenci",
+   "local": "Шипинці / Șipenițʹ (nem. Sipinci)",
+   "culture": "cuc",
+   "phase": "Tripolje BII–CI",
+   "country": "Ukrajina",
+   "region": "Černovačka oblast, severna Bukovina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 48.4167,
+   "lon": 25.75
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-019",
+   "name": "Târpești",
+   "local": "",
+   "culture": "cuc",
+   "phase": "Precucuteni I–III i Cucuteni A",
+   "country": "Rumunija",
+   "region": "Županija Neamț, opština Petricani, Subkarpati Moldavije",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.15,
+   "lon": 26.4667
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-020",
+   "name": "Bodești — Frumușica",
+   "local": "",
+   "culture": "cuc",
+   "phase": "Cucuteni A2–B",
+   "country": "Rumunija",
+   "region": "Županija Neamț, opština Bodești, dolina Kračaua",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.0333,
+   "lon": 26.4667
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-021",
+   "name": "Bilče-Zolote",
+   "local": "Більче-Золоте",
+   "culture": "cuc",
+   "phase": "Tripolje B II–C I",
+   "country": "Ukrajina",
+   "region": "Ternopiljska oblast, Borščivski rajon, dolina Seret",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 48.7833,
+   "lon": 25.8833
+  },
+  {
+   "file": "data-cucuteni.js",
+   "id": "cuc-022",
+   "name": "Suškivka",
+   "local": "Сушківка",
+   "culture": "cuc",
+   "phase": "Tripolje B I–B II",
+   "country": "Ukrajina",
+   "region": "Čerkaska oblast, Umanjski rajon, basen Južnog Buga",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 48.7167,
+   "lon": 30.1333
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-001",
+   "name": "Cernavodă — Columbia D",
+   "local": "Cernavodă",
+   "culture": "ham",
+   "phase": "Hamangia III",
+   "country": "Rumunija",
+   "region": "Județ Constanța, Dobrudža, kod ušća kanala u Dunav",
+   "conf": "srednja",
+   "sitetype": "nekropola",
+   "lat": 44.34,
+   "lon": 28.03
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-002",
+   "name": "Baia — Hamangia",
+   "local": "Baia — Hamangia (Golovița)",
+   "culture": "ham",
+   "phase": "Hamangia I–III (tipsko nalazište)",
+   "country": "Rumunija",
+   "region": "Județ Tulcea, Dobrudža, uz jezero Golovița",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.7333,
+   "lon": 28.6667
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-003",
+   "name": "Ceamurlia de Jos",
+   "local": "Ceamurlia de Jos",
+   "culture": "ham",
+   "phase": "Hamangia I–II",
+   "country": "Rumunija",
+   "region": "Județ Tulcea, Dobrudža",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.75,
+   "lon": 28.7833
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-004",
+   "name": "Durankulak — Golemija ostrov",
+   "local": "Дуранкулак — Големият остров",
+   "culture": "ham",
+   "phase": "Hamangia I–IV, pa Varna i Kodžadermen u nadslojevima",
+   "country": "Bugarska",
+   "region": "Oblast Dobrič, Durankulaško jezero, crnomorska obala",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.6833,
+   "lon": 28.5333
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-005",
+   "name": "Istria — Pod",
+   "local": "Istria — Pod (kod Histrije)",
+   "culture": "ham",
+   "phase": "Hamangia II–III",
+   "country": "Rumunija",
+   "region": "Județ Constanța, Dobrudža, uz jezero Sinoe",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.55,
+   "lon": 28.7667
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-006",
+   "name": "Medgidia — Cocoașă",
+   "local": "Medgidia — Cocoașă",
+   "culture": "ham",
+   "phase": "Hamangia III–IV",
+   "country": "Rumunija",
+   "region": "Județ Constanța, središnja Dobrudža",
+   "conf": "srednja",
+   "sitetype": "nekropola",
+   "lat": 44.25,
+   "lon": 28.2667
+  },
+  {
+   "file": "data-hamangia.js",
+   "id": "ham-007",
+   "name": "Techirghiol",
+   "local": "Techirghiol",
+   "culture": "ham",
+   "phase": "Hamangia I–II",
+   "country": "Rumunija",
+   "region": "Județ Constanța, uz jezero Tekirgjol, crnomorska obala",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.05,
+   "lon": 28.6
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-001",
+   "name": "Karanovo — tel",
+   "local": "Караново",
+   "culture": "kar",
+   "phase": "Karanovo V–VI (nad slojevima Karanovo I–IV)",
+   "country": "Bugarska",
+   "region": "Oblast Sliven, Nova Zagora, Gornotrakijska nizija",
+   "conf": "visoka",
+   "sitetype": "tel",
+   "lat": 42.5083,
+   "lon": 26.0139
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-002",
+   "name": "Varna — nekropola",
+   "local": "Варненски халколитен некропол",
+   "culture": "kar",
+   "phase": "Varna, uporedivo sa Karanovo VI",
+   "country": "Bugarska",
+   "region": "Oblast Varna, zapadna industrijska zona kod Varnenskog jezera",
+   "conf": "srednja",
+   "sitetype": "nekropola",
+   "lat": 43.2117,
+   "lon": 27.85
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-003",
+   "name": "Hotnica",
+   "local": "Хотница",
+   "culture": "kar",
+   "phase": "Karanovo VI (Kodžadermen–Gumelnița–Karanovo VI)",
+   "country": "Bugarska",
+   "region": "Oblast Veliko Tarnovo, dolina Bohota",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 43.2167,
+   "lon": 25.5333
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-004",
+   "name": "Ovčarovo",
+   "local": "Овчарово",
+   "culture": "kar",
+   "phase": "Poljanica i Karanovo V–VI",
+   "country": "Bugarska",
+   "region": "Oblast Targovište, severoistočna Bugarska",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 43.2833,
+   "lon": 26.5167
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-005",
+   "name": "Goljamo Delčevo",
+   "local": "Голямо Делчево",
+   "culture": "kar",
+   "phase": "Karanovo V–VI (Varna i Kodžadermen)",
+   "country": "Bugarska",
+   "region": "Oblast Varna, dolina Provadijske reke",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 43.15,
+   "lon": 27.3167
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-006",
+   "name": "Ruse — tel",
+   "local": "Русенска селищна могила",
+   "culture": "kar",
+   "phase": "Karanovo V–VI",
+   "country": "Bugarska",
+   "region": "Oblast Ruse, desna obala Dunava",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 43.85,
+   "lon": 25.9667
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-007",
+   "name": "Azmaška mogila",
+   "local": "Азмашка селищна могила",
+   "culture": "kar",
+   "phase": "Karanovo I–VI",
+   "country": "Bugarska",
+   "region": "Oblast Stara Zagora, Gornotrakijska nizija",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 42.4333,
+   "lon": 25.6333
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-008",
+   "name": "Junacite",
+   "local": "Юнаците",
+   "culture": "kar",
+   "phase": "Karanovo VI i prelaz u bronzano doba",
+   "country": "Bugarska",
+   "region": "Oblast Pazardžik, Gornotrakijska nizija",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 42.1667,
+   "lon": 24.2833
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-009",
+   "name": "Gradešnica",
+   "local": "Градешница",
+   "culture": "kar",
+   "phase": "Gradešnica, neposredno pre Karanova V–VI",
+   "country": "Bugarska",
+   "region": "Oblast Vraca, severozapadna Bugarska",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.4667,
+   "lon": 23.1
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-010",
+   "name": "Slatino — Čardako",
+   "local": "Слатино",
+   "culture": "kar",
+   "phase": "pozni neolit i rani eneolit jugozapadne Bugarske",
+   "country": "Bugarska",
+   "region": "Oblast Kjustendil, dolina Strume",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.2833,
+   "lon": 22.9
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-011",
+   "name": "Vinica",
+   "local": "Виница",
+   "culture": "kar",
+   "phase": "Karanovo V–VI (Kodžadermen)",
+   "country": "Bugarska",
+   "region": "Oblast Šumen, severoistočna Bugarska",
+   "conf": "niska",
+   "sitetype": "tel",
+   "lat": 43.4833,
+   "lon": 27.0
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-012",
+   "name": "Gumelnița — Olteniţa",
+   "local": "Gumelnița",
+   "culture": "kar",
+   "phase": "Gumelnița A1–B1 (tipsko nalazište)",
+   "country": "Rumunija",
+   "region": "Județ Călărași, Olteniţa, leva obala Dunava",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 44.0833,
+   "lon": 26.6333
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-013",
+   "name": "Vidra",
+   "local": "Vidra — Măgura Fetelor",
+   "culture": "kar",
+   "phase": "Boian i Gumelnița A1–A2",
+   "country": "Rumunija",
+   "region": "Județ Giurgiu, dolina Sabara, blizu Bukurešta",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 44.2833,
+   "lon": 26.1333
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-014",
+   "name": "Sultana — Malu Roșu",
+   "local": "Sultana — Malu Roșu",
+   "culture": "kar",
+   "phase": "Gumelnița A2–B1",
+   "country": "Rumunija",
+   "region": "Județ Călărași, uz jezero Mostištea",
+   "conf": "visoka",
+   "sitetype": "tel",
+   "lat": 44.25,
+   "lon": 26.6833
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-015",
+   "name": "Căscioarele — Ostrovel",
+   "local": "Căscioarele — Ostrovel",
+   "culture": "kar",
+   "phase": "Boian, Gumelnița A1–A2",
+   "country": "Rumunija",
+   "region": "Județ Călărași, ada u jezeru Cătălui uz Dunav",
+   "conf": "srednja",
+   "sitetype": "svetiliste",
+   "lat": 44.1667,
+   "lon": 26.3333
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-016",
+   "name": "Pietrele — Măgura Gorgana",
+   "local": "Pietrele",
+   "culture": "kar",
+   "phase": "Gumelnița A2",
+   "country": "Rumunija",
+   "region": "Județ Giurgiu, dunavska ravnica",
+   "conf": "visoka",
+   "sitetype": "tel",
+   "lat": 44.05,
+   "lon": 25.95
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-017",
+   "name": "Hârșova — tel",
+   "local": "Hârșova",
+   "culture": "kar",
+   "phase": "Hamangia IV, Boian i Gumelnița A1–A2",
+   "country": "Rumunija",
+   "region": "Județ Constanța, desna obala Dunava, zapadna Dobrudža",
+   "conf": "srednja",
+   "sitetype": "tel",
+   "lat": 44.6833,
+   "lon": 27.95
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-018",
+   "name": "Muldava",
+   "local": "Мулдава",
+   "culture": "kar",
+   "phase": "Karanovo I — rani neolit, ispod eneolitskog kompleksa",
+   "country": "Bugarska",
+   "region": "Oblast Plovdiv, opština Asenovgrad, podnožje Rodopa",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.0333,
+   "lon": 24.8667
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-019",
+   "name": "Gălăbnik",
+   "local": "Гълъбник",
+   "culture": "kar",
+   "phase": "rani neolit i rani eneolit doline Strume",
+   "country": "Bugarska",
+   "region": "Oblast Pernik, opština Radomir, dolina Strume",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.52,
+   "lon": 22.98
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-020",
+   "name": "Djakovo",
+   "local": "Дяково",
+   "culture": "kar",
+   "phase": "pozni eneolit jugozapadne Bugarske",
+   "country": "Bugarska",
+   "region": "Oblast Kjustendil, opština Dupnica, dolina Džermana",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.22,
+   "lon": 23.02
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-021",
+   "name": "Stara Zagora — Neolitska stanovanja",
+   "local": "Стара Загора — Неолитни жилища",
+   "culture": "kar",
+   "phase": "Karanovo I–II — rani neolit, na istom mestu i eneolitski sloj",
+   "country": "Bugarska",
+   "region": "Oblast Stara Zagora, Gornotrakijska nizija, Okražna bolnica",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 42.4275,
+   "lon": 25.6086
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-022",
+   "name": "Măgura Jilavei",
+   "local": "Măgura Jilavei",
+   "culture": "kar",
+   "phase": "Gumelnița",
+   "country": "Rumunija",
+   "region": "Județ Ilfov, Jilava, južno od Bukurešta",
+   "conf": "niska",
+   "sitetype": "tel",
+   "lat": 44.3417,
+   "lon": 26.0917
+  },
+  {
+   "file": "data-karanovo.js",
+   "id": "kar-023",
+   "name": "Mânăstirea",
+   "local": "Mânăstirea, Călărași",
+   "culture": "kar",
+   "phase": "Gumelnița A2–B1",
+   "country": "Rumunija",
+   "region": "Județ Călărași, leva obala Dunava istočno od Olteniţe",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.2333,
+   "lon": 26.8667
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-001",
+   "name": "Lepenski Vir",
+   "local": "Лепенски Вир",
+   "culture": "lep",
+   "phase": "Proto-Lepenski Vir, Lepenski Vir I–III",
+   "country": "Srbija",
+   "region": "Borski okrug, Donji Milanovac, Đerdapska klisura",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 44.5606,
+   "lon": 22.0273
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-002",
+   "name": "Padina",
+   "local": "Падина",
+   "culture": "lep",
+   "phase": "Padina A–B, uporedivo sa Lepenski Vir I–II",
+   "country": "Srbija",
+   "region": "Borski okrug, Golubac, Đerdapska klisura",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.6167,
+   "lon": 22.1333
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-003",
+   "name": "Vlasac",
+   "local": "Власац",
+   "culture": "lep",
+   "phase": "srednji i pozni mezolit Đerdapa",
+   "country": "Srbija",
+   "region": "Borski okrug, Donji Milanovac, Đerdapska klisura",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.5667,
+   "lon": 22.05
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-004",
+   "name": "Hajdučka Vodenica",
+   "local": "Хајдучка Воденица",
+   "culture": "lep",
+   "phase": "pozni mezolit i rani neolit",
+   "country": "Srbija",
+   "region": "Borski okrug, Đerdapska klisura, Veliki kazan",
+   "conf": "srednja",
+   "sitetype": "nekropola",
+   "lat": 44.6333,
+   "lon": 22.3167
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-005",
+   "name": "Cuina Turcului",
+   "local": "Cuina Turcului",
+   "culture": "lep",
+   "phase": "epipaleolit i mezolit Đerdapa (Cuina Turcului I–II)",
+   "country": "Rumunija",
+   "region": "Județ Mehedinți, Đerdap, potkapina pod Ciucaru Mare",
+   "conf": "srednja",
+   "sitetype": "pecina",
+   "lat": 44.6333,
+   "lon": 22.2833
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-006",
+   "name": "Icoana",
+   "local": "Icoana",
+   "culture": "lep",
+   "phase": "srednji i pozni mezolit",
+   "country": "Rumunija",
+   "region": "Județ Mehedinți, leva obala Dunava u Đerdapu",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6167,
+   "lon": 22.4167
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-007",
+   "name": "Razvrata",
+   "local": "Răzvrata",
+   "culture": "lep",
+   "phase": "pozni mezolit",
+   "country": "Rumunija",
+   "region": "Județ Mehedinți, Đerdap",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6,
+   "lon": 22.3
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-008",
+   "name": "Schela Cladovei",
+   "local": "Schela Cladovei",
+   "culture": "lep",
+   "phase": "pozni mezolit i prelaz u neolit",
+   "country": "Rumunija",
+   "region": "Județ Mehedinți, kod Drobeta-Turnu Severina, ispod Đerdapa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.6333,
+   "lon": 22.6167
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-009",
+   "name": "Ostrovul Corbului",
+   "local": "Ostrovul Corbului",
+   "culture": "lep",
+   "phase": "mezolit, pa Criș i Sălcuța u nadslojevima",
+   "country": "Rumunija",
+   "region": "Județ Mehedinți, dunavska ada ispod Đerdapa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.5667,
+   "lon": 22.8
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-010",
+   "name": "Velesnica",
+   "local": "Велесница",
+   "culture": "lep",
+   "phase": "pozni mezolit i rani neolit",
+   "country": "Srbija",
+   "region": "Borski okrug, Kladovo, dunavska obala ispod Đerdapa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.4833,
+   "lon": 22.4667
+  },
+  {
+   "file": "data-lepenski.js",
+   "id": "lep-011",
+   "name": "Boljetin",
+   "local": "Бољетин",
+   "culture": "lep",
+   "phase": "pozni mezolit i rani neolit, uporedivo sa Lepenski Vir I–III",
+   "country": "Srbija",
+   "region": "Borski okrug, Majdanpek, ušće Boljetinske reke u Dunav",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.5872,
+   "lon": 21.9203
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-001",
+   "name": "Starčevo — Grad",
+   "local": "Старчево — Град",
+   "culture": "sta",
+   "phase": "Starčevo I–IV (tipsko nalazište)",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, Pančevo, leva obala Dunava",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 44.8058,
+   "lon": 20.6947
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-002",
+   "name": "Donja Branjevina",
+   "local": "Доња Брањевина",
+   "culture": "sta",
+   "phase": "Starčevo I–III",
+   "country": "Srbija",
+   "region": "Zapadnobački okrug, Deronje kod Odžaka, Bačka",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.4333,
+   "lon": 19.2833
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-003",
+   "name": "Golokut — Vizić",
+   "local": "Голокут — Визић",
+   "culture": "sta",
+   "phase": "Starčevo III–IV",
+   "country": "Srbija",
+   "region": "Južnobački okrug, Vizić, Fruška gora",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.2333,
+   "lon": 19.4167
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-004",
+   "name": "Blagotin — Poljna",
+   "local": "Благотин — Поljна",
+   "culture": "sta",
+   "phase": "Starčevo I–II",
+   "country": "Srbija",
+   "region": "Rasinski okrug, Poljna kod Trstenika, Zapadno Pomoravlje",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.7833,
+   "lon": 20.9833
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-005",
+   "name": "Svinjarička Čuka",
+   "local": "Свињаричка Чука",
+   "culture": "sta",
+   "phase": "Starčevo I–III (Proto-Starčevo)",
+   "country": "Srbija",
+   "region": "Jablanički okrug, Lebane, dolina Jablanice",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 42.9167,
+   "lon": 21.5667
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-006",
+   "name": "Konarevo — Crkvine",
+   "local": "Конарево — Црквине",
+   "culture": "sta",
+   "phase": "Starčevo II–III",
+   "country": "Srbija",
+   "region": "Raški okrug, Konarevo kod Kraljeva, dolina Ibra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.6667,
+   "lon": 20.6167
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-007",
+   "name": "Šabac — Jela",
+   "local": "Шабац — Јела",
+   "culture": "sta",
+   "phase": "Starčevo III–IV",
+   "country": "Srbija",
+   "region": "Mačvanski okrug, Šabac, desna obala Save",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.75,
+   "lon": 19.6833
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-008",
+   "name": "Nosa — Biserna obala",
+   "local": "Носа — Бисерна обала",
+   "culture": "sta",
+   "phase": "Körös (istočna varijanta starčevačkog kompleksa)",
+   "country": "Srbija",
+   "region": "Severnobački okrug, Subotica, uz Ludoško jezero",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 46.0833,
+   "lon": 19.6167
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-009",
+   "name": "Méhtelek — Nádas",
+   "local": "Méhtelek — Nádas",
+   "culture": "sta",
+   "phase": "Körös, najranija faza",
+   "country": "Mađarska",
+   "region": "Županija Szabolcs-Szatmár-Bereg, gornje Potisje",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 47.9,
+   "lon": 22.6667
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-010",
+   "name": "Endrőd 119",
+   "local": "Endrőd 119",
+   "culture": "sta",
+   "phase": "Körös",
+   "country": "Mađarska",
+   "region": "Županija Békés, dolina Körösa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 46.9333,
+   "lon": 20.7833
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-011",
+   "name": "Gura Baciului",
+   "local": "Gura Baciului",
+   "culture": "sta",
+   "phase": "Criș I (Precriș), najstariji neolit Erdelja",
+   "country": "Rumunija",
+   "region": "Județ Cluj, dolina Someșa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 46.7833,
+   "lon": 23.5
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-012",
+   "name": "Cârcea — Hanuri",
+   "local": "Cârcea — Hanuri",
+   "culture": "sta",
+   "phase": "Criș I–II",
+   "country": "Rumunija",
+   "region": "Județ Dolj, Oltenija",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.2833,
+   "lon": 23.9167
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-013",
+   "name": "Trestiana",
+   "local": "Trestiana",
+   "culture": "sta",
+   "phase": "Criș III–IV",
+   "country": "Rumunija",
+   "region": "Județ Vaslui, Moldavija",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 46.4667,
+   "lon": 27.6
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-014",
+   "name": "Obre I — Raskršće",
+   "local": "Обре I — Раскршће",
+   "culture": "sta",
+   "phase": "Starčevo-Impresso i kakanjska faza",
+   "country": "Bosna i Hercegovina",
+   "region": "Kakanj, dolina Bosne, centralna Bosna",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.95,
+   "lon": 18.0333
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-015",
+   "name": "Galovo — Slavonski Brod",
+   "local": "Галово — Славонски Брод",
+   "culture": "sta",
+   "phase": "Starčevo, linearna faza",
+   "country": "Hrvatska",
+   "region": "Brodsko-posavska županija, Slavonija, dolina Save",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 45.15,
+   "lon": 18.0167
+  },
+  {
+   "file": "data-starcevo.js",
+   "id": "sta-016",
+   "name": "Anzabegovo",
+   "local": "Анзабегово / Amzabegovo",
+   "culture": "sta",
+   "phase": "Anzabegovo–Vršnik I–IV",
+   "country": "Severna Makedonija",
+   "region": "Sveti Nikole, Ovče polje, dolina Vardara",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 41.7833,
+   "lon": 21.9167
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-201",
+   "name": "Predionica",
+   "local": "Predionica / Tjerrtorja, Приштина",
+   "culture": "vin",
+   "phase": "Vinča B–C (kosovska varijanta)",
+   "country": "Kosovo",
+   "region": "Priština, Kosovo polje",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 42.665,
+   "lon": 21.155
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-202",
+   "name": "Valač",
+   "local": "Valač / Vallaç",
+   "culture": "vin",
+   "phase": "Vinča B–C (kosovska varijanta)",
+   "country": "Kosovo",
+   "region": "Zvečan, severno Kosovo, dolina Ibra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 42.9167,
+   "lon": 20.8167
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-203",
+   "name": "Fafos I i II",
+   "local": "Fafos, Косовска Митровица",
+   "culture": "vin",
+   "phase": "Vinča B–C (kosovska varijanta)",
+   "country": "Kosovo",
+   "region": "Kosovska Mitrovica, dolina Ibra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 42.8833,
+   "lon": 20.8667
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-204",
+   "name": "Rudnik Kosovski",
+   "local": "Rudnik / Runik",
+   "culture": "vin",
+   "phase": "Starčevo, pa Vinča A–B",
+   "country": "Kosovo",
+   "region": "Srbica (Skenderaj), Drenica",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 42.7333,
+   "lon": 20.75
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-205",
+   "name": "Hisar",
+   "local": "Hisar, Сува Река / Suharekë",
+   "culture": "vin",
+   "phase": "Vinča C–D, pa eneolitski slojevi",
+   "country": "Kosovo",
+   "region": "Suva Reka, Metohija",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 42.3611,
+   "lon": 20.825
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-206",
+   "name": "Zelenikovo",
+   "local": "Зелениково",
+   "culture": "vin",
+   "phase": "Vinča B–C (skopska varijanta)",
+   "country": "Severna Makedonija",
+   "region": "Skopska kotlina, dolina Vardara",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 41.8833,
+   "lon": 21.5667
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-207",
+   "name": "Gornja Tuzla",
+   "local": "Горња Тузла",
+   "culture": "vin",
+   "phase": "Vinča B–C (sloj IV–III)",
+   "country": "Bosna i Hercegovina",
+   "region": "Tuzlanski kanton, dolina Spreče",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.5333,
+   "lon": 18.75
+  },
+  {
+   "file": "data-vinca-jug.js",
+   "id": "vin-208",
+   "name": "Varoš — Koraj",
+   "local": "Варош — Корај",
+   "culture": "vin",
+   "phase": "Vinča C",
+   "country": "Bosna i Hercegovina",
+   "region": "Lopare, severoistočna Bosna, Semberija",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6167,
+   "lon": 18.9333
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-101",
+   "name": "Turdaș — Luncă",
+   "local": "Turdaș (mađ. Tordos)",
+   "culture": "vin",
+   "phase": "Vinča B–C (Turdaș)",
+   "country": "Rumunija",
+   "region": "Județ Hunedoara, dolina Mureșa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.9,
+   "lon": 23.05
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-102",
+   "name": "Tărtăria",
+   "local": "Tărtăria (mađ. Alsótatárlaka)",
+   "culture": "vin",
+   "phase": "Vinča A–B, sa spornom stratigrafijom nalaza pločica",
+   "country": "Rumunija",
+   "region": "Județ Alba, dolina Mureșa",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.95,
+   "lon": 23.3167
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-103",
+   "name": "Parța — svetilište",
+   "local": "Parța",
+   "culture": "vin",
+   "phase": "Vinča B2–C (Banatska kultura, faza Parța)",
+   "country": "Rumunija",
+   "region": "Județ Timiș, Banat, dolina Timiša",
+   "conf": "srednja",
+   "sitetype": "svetiliste",
+   "lat": 45.65,
+   "lon": 21.1667
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-104",
+   "name": "Uivar",
+   "local": "Uivar (nem. Neuhof)",
+   "culture": "vin",
+   "phase": "Vinča C–D (Banatska kultura III)",
+   "country": "Rumunija",
+   "region": "Județ Timiš, Banat, dolina Bege",
+   "conf": "visoka",
+   "sitetype": "tel",
+   "lat": 45.6167,
+   "lon": 20.9667
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-105",
+   "name": "Zorlențu Mare",
+   "local": "Zorlențu Mare",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Rumunija",
+   "region": "Județ Caraș-Severin, Banat",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.4167,
+   "lon": 21.8667
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-106",
+   "name": "Liubcova — Orniţa",
+   "local": "Liubcova — Orniţa",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Rumunija",
+   "region": "Județ Caraș-Severin, leva obala Dunava, Đerdap",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.75,
+   "lon": 21.75
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-107",
+   "name": "Rast",
+   "local": "Rast",
+   "culture": "vin",
+   "phase": "Vinča C",
+   "country": "Rumunija",
+   "region": "Județ Dolj, Oltenija, leva obala Dunava",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.8833,
+   "lon": 23.2833
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-108",
+   "name": "Hodoni — Pocioroane",
+   "local": "Hodoni",
+   "culture": "vin",
+   "phase": "Vinča C–D (Banatska kultura III)",
+   "country": "Rumunija",
+   "region": "Județ Timiș, Banat",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.9333,
+   "lon": 20.9167
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-109",
+   "name": "Foeni — Sălaș",
+   "local": "Foeni — Sălaș",
+   "culture": "vin",
+   "phase": "Vinča A (Foeni grupa)",
+   "country": "Rumunija",
+   "region": "Județ Timiș, Banat, uz granicu sa Srbijom",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.5833,
+   "lon": 20.8667
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-110",
+   "name": "Gornea — Căunița de Sus",
+   "local": "Gornea",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Rumunija",
+   "region": "Județ Caraș-Severin, Đerdap, leva obala Dunava",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.6833,
+   "lon": 21.85
+  },
+  {
+   "file": "data-vinca-rumunija.js",
+   "id": "vin-111",
+   "name": "Balta Sărată",
+   "local": "Balta Sărată (Caransebeș)",
+   "culture": "vin",
+   "phase": "Vinča B–C (Banatska kultura II)",
+   "country": "Rumunija",
+   "region": "Județ Caraș-Severin, Banat, dolina Timiša",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.4,
+   "lon": 22.2167
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-901",
+   "name": "Srednje polje — Bradarac",
+   "local": "Средње поље — Брадарац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Aleksinac, potes Srednje polje u ataru Bradarca",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.6364,
+   "lon": 21.6581
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-902",
+   "name": "Drugo okno — Aleksinac",
+   "local": "Друго окно — Алексинац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Aleksinac, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.5417,
+   "lon": 21.7078
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-903",
+   "name": "Neine njive — Katun",
+   "local": "Неине њиве — Катун",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Aleksinac, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.4937,
+   "lon": 21.7855
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-904",
+   "name": "Dubrava — Vele Polje",
+   "local": "Дубрава — Веле Поље",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Aleksinac, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.4478,
+   "lon": 21.849
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-905",
+   "name": "Mustajbegovo polje — Pasipoljana",
+   "local": "Мустајбегово поље — Пасипољана",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, grad Niš, Niško polje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.2957,
+   "lon": 21.8685
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-906",
+   "name": "Radačje — Malča",
+   "local": "Радачје — Малча",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, grad Niš, južne padine Svrljiških planina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.3343,
+   "lon": 22.0312
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-907",
+   "name": "Stranje — Osmakovo",
+   "local": "Страње — Осмаково",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Svrljig, gornji tok Svrljiškog Timoka",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.2819,
+   "lon": 22.426
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-908",
+   "name": "Petrlaška pećina",
+   "local": "Петрлашка пећина",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pirotski okrug, Dimitrovgrad, Odorovačko polje",
+   "conf": "niska",
+   "sitetype": "pecina",
+   "lat": 43.0632,
+   "lon": 22.7904
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-909",
+   "name": "Prekonoška pećina",
+   "local": "Преконошка пећина",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Svrljig, Svrljiške planine",
+   "conf": "niska",
+   "sitetype": "pecina",
+   "lat": 43.3955,
+   "lon": 22.103
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-910",
+   "name": "Timakum Majus — Niševac",
+   "local": "Тимакум Мајус — Нишевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Svrljig, dolina Svrljiškog Timoka",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.4586,
+   "lon": 22.0985
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-911",
+   "name": "Dubrava 1 — Knjaževac",
+   "local": "Дубрава 1 — Књажевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Zaječarski okrug, Knjaževac, dolina Timoka",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.5663,
+   "lon": 22.257
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-912",
+   "name": "Zbradila — Korbovo",
+   "local": "Збрадила — Корбово",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Borski okrug, Kladovo, desna obala Dunava nizvodno od Đerdapa",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.5237,
+   "lon": 22.7073
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-913",
+   "name": "Kremen — Mačina",
+   "local": "Кремен — Мачина",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, dolina Južne Morave jugozapadno od Niša",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0853,
+   "lon": 21.6338
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-914",
+   "name": "Kućište — Čekmin",
+   "local": "Кућиште — Чекмин",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.1067,
+   "lon": 21.9004
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-915",
+   "name": "Sastanci — Čekmin",
+   "local": "Састанци — Чекмин",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.1067,
+   "lon": 21.9004
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-916",
+   "name": "Selište — Čekmin",
+   "local": "Селиште — Чекмин",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.1067,
+   "lon": 21.9004
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-917",
+   "name": "Ševarike — Čekmin",
+   "local": "Шеварике — Чекмин",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.1067,
+   "lon": 21.9004
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-918",
+   "name": "Na Kamen — Priboj",
+   "local": "На Камен — Прибој",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0607,
+   "lon": 21.9243
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-919",
+   "name": "Selište — Vinarce",
+   "local": "Селиште — Винарце",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0256,
+   "lon": 21.9174
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-920",
+   "name": "Prkljivica — Gornja Slatina",
+   "local": "Пркљивица — Горња Слатина",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačka kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0322,
+   "lon": 22.0358
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-921",
+   "name": "Izvor — Bobište",
+   "local": "Извор — Бобиште",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačko polje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0135,
+   "lon": 21.9747
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-922",
+   "name": "Putište — Bobište",
+   "local": "Путиште — Бобиште",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačko polje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0135,
+   "lon": 21.9747
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-923",
+   "name": "Sastanci — Bobište",
+   "local": "Састанци — Бобиште",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačko polje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0135,
+   "lon": 21.9747
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-924",
+   "name": "Selište — Bratmilovce",
+   "local": "Селиште — Братмиловце",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačko polje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0029,
+   "lon": 21.9858
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-925",
+   "name": "Božja bara — Mrštane",
+   "local": "Божја бара — Мрштане",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, Leskovačko polje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.9957,
+   "lon": 21.9962
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-926",
+   "name": "Progon — Mala Grabovnica",
+   "local": "Прогон — Мала Грабовница",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, grad Leskovac, južni obod Leskovačke kotline",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.922,
+   "lon": 21.9913
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-927",
+   "name": "Jezero — Bojnik",
+   "local": "Језеро — Бојник",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, Bojnik, dolina Puste reke",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0122,
+   "lon": 21.721
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-928",
+   "name": "Cunga — Gornje Brijanje",
+   "local": "Цунга — Горње Бријање",
+   "culture": "vin",
+   "phase": "Vinča–Pločnik (Vinča C–D)",
+   "country": "Srbija",
+   "region": "Jablanički okrug, Bojnik, dolina Puste reke",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.0912,
+   "lon": 21.792
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-929",
+   "name": "Redžov vis — Tulare",
+   "local": "Реџов вис — Туларе",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Jablanički okrug, Medveđa, Radan planina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.7942,
+   "lon": 21.4605
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-930",
+   "name": "Semensko drvo — Golemo Selo",
+   "local": "Семенско дрво — Големо Село",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, Vladičin Han, gornje Povardarje Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.7133,
+   "lon": 21.8623
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-931",
+   "name": "Goleme livade — Tesovište",
+   "local": "Големе ливаде — Тесовиште",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, Vladičin Han, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.6178,
+   "lon": 21.9435
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-932",
+   "name": "Dva brata — Ranutovac",
+   "local": "Два брата — Ранутовац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, grad Vranje, Vranjska kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.5645,
+   "lon": 21.9532
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-933",
+   "name": "Rašina okućnica — Vranje",
+   "local": "Рашина окућница — Врање",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, grad Vranje, Vranjska kotlina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.5514,
+   "lon": 21.9003
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-934",
+   "name": "Donje Vranje — Vranje",
+   "local": "Доње Врање — Врање",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, grad Vranje, Donje Vranje u Vranjskoj kotlini",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.5374,
+   "lon": 21.904
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-935",
+   "name": "Gumnište — Donji Pavlovac",
+   "local": "Гумниште — Доњи Павловац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, grad Vranje, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.4916,
+   "lon": 21.8535
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-936",
+   "name": "Čukar — Donji Pavlovac",
+   "local": "Чукар — Доњи Павловац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, grad Vranje, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.4916,
+   "lon": 21.8535
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-937",
+   "name": "Kovačke njive — Donji Pavlovac",
+   "local": "Ковачке њиве — Доњи Павловац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, grad Vranje, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.4916,
+   "lon": 21.8535
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-938",
+   "name": "Kačamačke njive—Slatina — Klinovac",
+   "local": "Качамачке њиве—Слатина — Клиновац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pčinjski okrug, Bujanovac, dolina Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.4192,
+   "lon": 21.8722
+  },
+  {
+   "file": "data-vinca-srbija-jug.js",
+   "id": "vin-939",
+   "name": "Žitkovac",
+   "local": "Житковац",
+   "culture": "vin",
+   "phase": "starija vinčanska faza",
+   "country": "Kosovo",
+   "region": "Zvečan, desna obala Ibra",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 42.9311,
+   "lon": 20.8239
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-501",
+   "name": "Hrastova humka — Kličevac",
+   "local": "Храстова хумка — Кличевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Veliko Gradište, desna obala Dunava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7565,
+   "lon": 21.2893
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-502",
+   "name": "Čair — Kostolac",
+   "local": "Ћаир — Костолац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, grad Požarevac, ušće Mlave u Dunav",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7136,
+   "lon": 21.1693
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-503",
+   "name": "Selište — Kostolac",
+   "local": "Селиште — Костолац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, grad Požarevac, ušće Mlave u Dunav",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7136,
+   "lon": 21.1693
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-504",
+   "name": "Lugovi — Drmno",
+   "local": "Лугови — Дрмно",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, grad Požarevac, dunavska terasa kod Viminacijuma",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7169,
+   "lon": 21.2198
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-505",
+   "name": "Orašje — Dubravica",
+   "local": "Орашје — Дубравица",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Požarevac, ušće Velike Morave u Dunav",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6964,
+   "lon": 21.0773
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-506",
+   "name": "Lipe",
+   "local": "Липе",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Podunavski okrug, grad Smederevo, desna obala Dunava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6413,
+   "lon": 20.9963
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-507",
+   "name": "Krnjevski put — Grčac",
+   "local": "Крњевски пут — Грчац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Podunavski okrug, Smederevska Palanka, dolina Jasenice",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.4222,
+   "lon": 20.9517
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-508",
+   "name": "Šiljakovac — Ratari",
+   "local": "Шиљаковац — Ратари",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Podunavski okrug, Smederevska Palanka, dolina Jasenice",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.3537,
+   "lon": 20.8298
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-509",
+   "name": "Jablanica — Međulužje",
+   "local": "Јабланица — Међулужје",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Mladenovac, dolina Jasenice",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.4092,
+   "lon": 20.6893
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-510",
+   "name": "Kućerine — Jagnjilo",
+   "local": "Кућерине — Јагњило",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Mladenovac, dolina Jasenice",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.3774,
+   "lon": 20.7294
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-511",
+   "name": "Dizaljka — Lipovac",
+   "local": "Дизаљка — Липовац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Šumadijski okrug, Topola, severna Šumadija",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.2571,
+   "lon": 20.6382
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-512",
+   "name": "Rajac — Donje Grbice",
+   "local": "Рајац — Доње Грбице",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Šumadijski okrug, grad Kragujevac, dolina Lepenice",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.0648,
+   "lon": 20.7964
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-513",
+   "name": "Minine vode — Požarevac",
+   "local": "Минине воде — Пожаревац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, grad Požarevac",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6213,
+   "lon": 21.1878
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-514",
+   "name": "Poljana",
+   "local": "Пољана",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, grad Požarevac, leva obala Mlave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.5322,
+   "lon": 21.2026
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-515",
+   "name": "Staričino — Kobilje",
+   "local": "Старичино — Кобиље",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Žabari, sliv Mlave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.5236,
+   "lon": 21.4467
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-516",
+   "name": "Centar sela — Simićevo",
+   "local": "Центар села — Симићево",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Žabari, dolina Mlave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.3933,
+   "lon": 21.2107
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-517",
+   "name": "Konjušica — Viteževo",
+   "local": "Коњушица — Витежево",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Žabari, sliv Mlave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.295,
+   "lon": 21.2528
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-518",
+   "name": "Zbegovište—Selište — Oreškovica",
+   "local": "Збеговиште—Селиште — Орешковица",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Petrovac na Mlavi, dolina Mlave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.3171,
+   "lon": 21.3251
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-519",
+   "name": "Buljićka bara — Veliki Popović",
+   "local": "Буљићка бара — Велики Поповић",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Despotovac, dolina Resave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.1179,
+   "lon": 21.3573
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-520",
+   "name": "Ledine — Žarkovo",
+   "local": "Ледине — Жарково",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Grad Beograd, Čukarica, savska padina",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.7577,
+   "lon": 20.4135
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-521",
+   "name": "Kremenite njive — Barajevo",
+   "local": "Кременитe њивe — Барајево",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Grad Beograd, Barajevo, sliv Beljanice i Barajevske reke",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.587,
+   "lon": 20.4183
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-522",
+   "name": "Dubočaj — Grocka",
+   "local": "Дубочај — Гроцка",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Grocka, desna obala Dunava",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.66,
+   "lon": 20.7409
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-523",
+   "name": "Jasenje — Vukićevica",
+   "local": "Јасење — Вукићевица",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Obrenovac, Posavina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.5618,
+   "lon": 20.0034
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-524",
+   "name": "Đurića vinogradi — Grabovac",
+   "local": "Ђурића виногради — Грабовац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Obrenovac, Posavina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.6005,
+   "lon": 20.0854
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-525",
+   "name": "Novo Selo — Stubline",
+   "local": "Ново Село — Стублине",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Obrenovac, potes Novo Selo u ataru Stublina",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.5997,
+   "lon": 20.1376
+  },
+  {
+   "file": "data-vinca-srbija-podunavlje.js",
+   "id": "vin-526",
+   "name": "Cerak Vinogradi",
+   "local": "Церак Виногради",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Čukarica, savska padina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7333,
+   "lon": 20.4167
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-601",
+   "name": "Čuka — Cikot",
+   "local": "Чука — Цикот",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Rekovac, Levač",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.8992,
+   "lon": 21.0901
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-602",
+   "name": "Batal njive — Medojevac",
+   "local": "Батал њиве — Медојевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Rekovac, Levač",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.8724,
+   "lon": 21.201
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-603",
+   "name": "Gradina — Loćika",
+   "local": "Градина — Лоћика",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Rekovac, Levač",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.8584,
+   "lon": 21.1867
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-604",
+   "name": "Ciganski potok — Tečić",
+   "local": "Цигански поток — Течић",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Rekovac, Levač",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.8344,
+   "lon": 21.1248
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-605",
+   "name": "Livade i Sastavci — Svojnovo",
+   "local": "Ливаде и Саставци — Својново",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Paraćin, dolina Velike Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.7993,
+   "lon": 21.3063
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-606",
+   "name": "An — Svojnovo",
+   "local": "Ан — Својново",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Paraćin, dolina Velike Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.7993,
+   "lon": 21.3063
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-607",
+   "name": "Selište — Varvarin",
+   "local": "Селиште — Варварин",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Rasinski okrug, Varvarin, ušće Zapadne Morave u Veliku Moravu",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.724,
+   "lon": 21.3624
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-608",
+   "name": "Šljivik — Stragari",
+   "local": "Шљивик — Страгари",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Rasinski okrug, Trstenik, Stragari u dolini Zapadne Morave",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.6459,
+   "lon": 21.1377
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-609",
+   "name": "Lazarev grad — Kruševac",
+   "local": "Лазарев град — Крушевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Rasinski okrug, Kruševac, dolina Rasine",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.5806,
+   "lon": 21.3283
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-610",
+   "name": "Vitkovačko polje",
+   "local": "Витковачко поље",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Rasinski okrug, Aleksandrovac, Vitkovo u Župi",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.4555,
+   "lon": 21.1049
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-611",
+   "name": "Kraljevo polje — Ivankovac",
+   "local": "Краљево поље — Иванковац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Ćuprija, dolina Velike Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.9734,
+   "lon": 21.4353
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-612",
+   "name": "Briketnica — Ćuprija",
+   "local": "Брикетница — Ћуприја",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Ćuprija, dolina Velike Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.9275,
+   "lon": 21.37
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-613",
+   "name": "Lukićki breg — Vitoševac",
+   "local": "Лукићки брег — Витошевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Ražanj, podnožje Bukovika",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.7471,
+   "lon": 21.5815
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-614",
+   "name": "Šetka — Ražanj",
+   "local": "Шетка — Ражањ",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Ražanj, zaseok Šetka u dolini Južne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.7217,
+   "lon": 21.5527
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-615",
+   "name": "Lađarište — Vrnjci",
+   "local": "Лађариште — Врњци",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Raški okrug, Vrnjačka Banja, Vrnjci u dolini Zapadne Morave",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.6446,
+   "lon": 20.9229
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-616",
+   "name": "Okruglica — Čukojevac",
+   "local": "Округлица — Чукојевац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Raški okrug, grad Kraljevo, dolina Zapadne Morave",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.7111,
+   "lon": 20.8362
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-617",
+   "name": "Šupljaja — Poljna",
+   "local": "Шупљаја — Пољна",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Rasinski okrug, Trstenik, Poljna na padinama Juhora",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.7229,
+   "lon": 21.0967
+  },
+  {
+   "file": "data-vinca-srbija-pomoravlje.js",
+   "id": "vin-618",
+   "name": "Lazac",
+   "local": "Лазац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Raški okrug, grad Kraljevo, Ibarska dolina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.7411,
+   "lon": 20.4792
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-701",
+   "name": "Matejski brod",
+   "local": "Матејски брод",
+   "culture": "vin",
+   "phase": "rana vinčanska faza i Vinča–Pločnik",
+   "country": "Srbija",
+   "region": "Srednjobanatski okrug, Novi Bečej, staro korito Malog Begeja",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 45.6504,
+   "lon": 20.1775
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-702",
+   "name": "Aradac",
+   "local": "Арадац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Srednjobanatski okrug, grad Zrenjanin, dolina Begeja",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 45.3767,
+   "lon": 20.3008
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-703",
+   "name": "Jarkovac",
+   "local": "Јарковац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Srednjobanatski okrug, Sečanj, južni Banat",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 45.2682,
+   "lon": 20.7643
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-704",
+   "name": "Vranin salaš — Pančevo",
+   "local": "Вранин салаш — Панчево",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, grad Pančevo, leva obala Tamiša",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.8718,
+   "lon": 20.6417
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-705",
+   "name": "Preko Slatine — Omoljica",
+   "local": "Преко Слатине — Омољица",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, grad Pančevo, alluvijalna ravan Slatine",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7589,
+   "lon": 20.7341
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-706",
+   "name": "Jabuka",
+   "local": "Јабука",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, grad Pančevo, dolina Tamiša",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.947,
+   "lon": 20.595
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-707",
+   "name": "Gradište — Iđoš",
+   "local": "Градиште — Иђош",
+   "culture": "vin",
+   "phase": "rana vinčanska faza i mlađi vinčanski horizont",
+   "country": "Srbija",
+   "region": "Severnobanatski okrug, grad Kikinda, Iđoš u severnom Banatu",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 45.8541,
+   "lon": 20.3909
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-708",
+   "name": "Klisa",
+   "local": "Клиса",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Južnobački okrug, grad Novi Sad, leva obala Dunava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 45.2903,
+   "lon": 19.8353
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-709",
+   "name": "Boljevci",
+   "local": "Бољевци",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Surčin, Srem, leva obala Save",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.722,
+   "lon": 20.2202
+  },
+  {
+   "file": "data-vinca-srbija-vojvodina.js",
+   "id": "vin-710",
+   "name": "Gardoš — Zemun",
+   "local": "Гардош — Земун",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Grad Beograd, Zemun, lesna uzvišica nad Dunavom",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.8458,
+   "lon": 20.4052
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-801",
+   "name": "Štitar",
+   "local": "Штитар",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Mačvanski okrug, grad Šabac, Mačva",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.7905,
+   "lon": 19.5936
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-802",
+   "name": "Grad—Grnčarac — Jalovik",
+   "local": "Град—Грнчарац — Јаловик",
+   "culture": "vin",
+   "phase": "Vinča–Pločnik (Vinča C–D)",
+   "country": "Srbija",
+   "region": "Mačvanski okrug, Vladimirci, Jalovik u Posavo-tamnavskom kraju",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 44.6085,
+   "lon": 19.7695
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-803",
+   "name": "Kik — Svileuva",
+   "local": "Кик — Свилеува",
+   "culture": "vin",
+   "phase": "finalna faza vinčanske kulture",
+   "country": "Srbija",
+   "region": "Kolubarski okrug, Koceljeva, Svileuva u Tamnavi",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 44.5392,
+   "lon": 19.857
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-804",
+   "name": "Crkvine — Kalenić",
+   "local": "Црквине — Каленић",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Kolubarski okrug, Ub, ugljenokop Tamnava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.4926,
+   "lon": 20.2024
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-805",
+   "name": "Trlić",
+   "local": "Трлић",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Kolubarski okrug, Ub, Tamnava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.4611,
+   "lon": 19.973
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-806",
+   "name": "Kalinovac",
+   "local": "Калиновац",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Kolubarski okrug, Ub, Tamnava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.5016,
+   "lon": 19.9544
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-807",
+   "name": "Brgule",
+   "local": "Бргуле",
+   "culture": "vin",
+   "phase": "nije utvrđena",
+   "country": "Srbija",
+   "region": "Kolubarski okrug, Ub, Tamnava",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.5234,
+   "lon": 20.1749
+  },
+  {
+   "file": "data-vinca-srbija-zapad.js",
+   "id": "vin-808",
+   "name": "Velika gradina — Stapari",
+   "local": "Велика градина — Стапари",
+   "culture": "vin",
+   "phase": "Vinča–Pločnik (Vinča C–D)",
+   "country": "Srbija",
+   "region": "Zlatiborski okrug, grad Užice, klanac Đetinje",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 43.8611,
+   "lon": 19.744
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-001",
+   "name": "Vinča — Belo Brdo",
+   "local": "Винча — Бело брдо",
+   "culture": "vin",
+   "phase": "Vinča A–D (i starčevački sloj u podini)",
+   "country": "Srbija",
+   "region": "Grad Beograd, Grocka, desna obala Dunava",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 44.7561,
+   "lon": 20.6156
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-002",
+   "name": "Pločnik",
+   "local": "Плочник",
+   "culture": "vin",
+   "phase": "Vinča B2–C",
+   "country": "Srbija",
+   "region": "Toplički okrug, Prokuplje, dolina Toplice",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.175,
+   "lon": 21.4361
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-003",
+   "name": "Selevac — Staro Selo",
+   "local": "Селевац — Старо село",
+   "culture": "vin",
+   "phase": "Vinča B1–C",
+   "country": "Srbija",
+   "region": "Podunavski okrug, Smederevska Palanka",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.4181,
+   "lon": 20.9569
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-004",
+   "name": "Divostin",
+   "local": "Дивостин",
+   "culture": "vin",
+   "phase": "Starčevo (Divostin I) i Vinča B–C (Divostin II)",
+   "country": "Srbija",
+   "region": "Šumadijski okrug, Kragujevac",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.9975,
+   "lon": 20.8397
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-005",
+   "name": "Gomolava",
+   "local": "Гомолава",
+   "culture": "vin",
+   "phase": "Vinča C–D (Gomolava I) i mlađi slojevi do gvozdenog doba",
+   "country": "Srbija",
+   "region": "Južnobački okrug, Hrtkovci, leva obala Save",
+   "conf": "visoka",
+   "sitetype": "tel",
+   "lat": 44.9089,
+   "lon": 19.7864
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-006",
+   "name": "Crnokalačka Bara",
+   "local": "Црнокалачка бара",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Rujište kod Ražnja, dolina Južne Morave",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.6486,
+   "lon": 21.5556
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-007",
+   "name": "Banjica",
+   "local": "Бањица",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Grad Beograd, Voždovac",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.7614,
+   "lon": 20.4681
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-008",
+   "name": "Grivac",
+   "local": "Гривац",
+   "culture": "vin",
+   "phase": "Starčevo i Vinča A–C",
+   "country": "Srbija",
+   "region": "Šumadijski okrug, Knić, dolina Gruže",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.9333,
+   "lon": 20.7167
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-009",
+   "name": "Drenovac — Turska česma",
+   "local": "Дреновац — Турска чесма",
+   "culture": "vin",
+   "phase": "Starčevo i Vinča A–C",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Paraćin, dolina Velike Morave",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.8756,
+   "lon": 21.4092
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-010",
+   "name": "Motel — Slatina",
+   "local": "Мотел — Слатина",
+   "culture": "vin",
+   "phase": "Starčevo i Vinča A–B",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Paraćin, dolina Velike Morave",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.8642,
+   "lon": 21.4022
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-011",
+   "name": "Belovode",
+   "local": "Беловоде",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Braničevski okrug, Veliko Laole kod Petrovca na Mlavi",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.3833,
+   "lon": 21.5167
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-012",
+   "name": "Rudna Glava",
+   "local": "Рудна Глава",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Borski okrug, Majdanpek, istočna Srbija",
+   "conf": "visoka",
+   "sitetype": "ostava",
+   "lat": 44.3311,
+   "lon": 22.0169
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-013",
+   "name": "Crkvine — Stubline",
+   "local": "Црквине — Стублине",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Grad Beograd, Obrenovac, Posavina",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.5219,
+   "lon": 20.1189
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-014",
+   "name": "Jakovo — Kormadin",
+   "local": "Јаково — Кормадин",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Grad Beograd, Surčin, Srem",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.7856,
+   "lon": 20.2439
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-015",
+   "name": "Opovo — Ugar Bajbuk",
+   "local": "Опово — Угар Бајбук",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, Opovo, južni Banat",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.0533,
+   "lon": 20.4292
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-016",
+   "name": "Botoš — Živanićeva dolja",
+   "local": "Ботош — Живанићева доља",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Srednjobanatski okrug, Zrenjanin, srednji Banat",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 45.305,
+   "lon": 20.65
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-017",
+   "name": "Potporanj — Kremenjak",
+   "local": "Потпорањ — Кременјак",
+   "culture": "vin",
+   "phase": "Starčevo i Vinča A–B",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, Vršac, podnožje Vršačkih planina",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 45.1,
+   "lon": 21.2
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-018",
+   "name": "Vršac — At",
+   "local": "Вршац — Ат",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Južnobanatski okrug, Vršac",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 45.1097,
+   "lon": 21.3247
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-019",
+   "name": "Divlje polje — Ratina",
+   "local": "Дивље поље — Ратина",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Raški okrug, Ratina kod Kraljeva, dolina Ibra",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.6906,
+   "lon": 20.7136
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-020",
+   "name": "Gradac — Zlokućane",
+   "local": "Градац — Злокућане",
+   "culture": "vin",
+   "phase": "Vinča C (tipsko nalazište gradačke faze)",
+   "country": "Srbija",
+   "region": "Jablanički okrug, Zlokućane kod Leskovca, ušće Jašunjske reke u Južnu Moravu",
+   "conf": "visoka",
+   "sitetype": "naselje",
+   "lat": 43.0615,
+   "lon": 21.9793
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-021",
+   "name": "Bubanj — Hum",
+   "local": "Бубањ — Хум",
+   "culture": "vin",
+   "phase": "Vinča C–D, pa bubanjsko-humska grupa",
+   "country": "Srbija",
+   "region": "Nišavski okrug, Niš, dolina Nišave",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.3081,
+   "lon": 21.8636
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-022",
+   "name": "Supska — Stublina",
+   "local": "Супска — Стублина",
+   "culture": "vin",
+   "phase": "Vinča B2–C",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Ćuprija, dolina Velike Morave",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 43.9236,
+   "lon": 21.3564
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-023",
+   "name": "Medvednjak",
+   "local": "Медведњак",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Podunavski okrug, Smederevska Palanka",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.3583,
+   "lon": 20.9139
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-024",
+   "name": "Petnica",
+   "local": "Петница",
+   "culture": "vin",
+   "phase": "Vinča B–C",
+   "country": "Srbija",
+   "region": "Kolubarski okrug, Valjevo, dolina Kolubare",
+   "conf": "srednja",
+   "sitetype": "naselje",
+   "lat": 44.2589,
+   "lon": 19.9319
+  },
+  {
+   "file": "data-vinca-srbija.js",
+   "id": "vin-025",
+   "name": "Beletinci — Obrež",
+   "local": "Белетинци — Обреж",
+   "culture": "vin",
+   "phase": "Vinča C–D",
+   "country": "Srbija",
+   "region": "Južnobački okrug, Obrež kod Pećinaca, Srem",
+   "conf": "niska",
+   "sitetype": "naselje",
+   "lat": 44.8256,
+   "lon": 19.9531
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-001",
+   "name": "Muzej cucutenske eneolitske umetnosti, Piatra Neamț",
+   "local": "Muzeul de Artă Eneolitică Cucuteni",
+   "culture": "cuc",
+   "phase": "Cucuteni A–B, predmeti bez zabeleženog nalazišta",
+   "country": "Rumunija",
+   "region": "Županija Neamț, Piatra Neamț — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 46.9278,
+   "lon": 26.3703
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-002",
+   "name": "Gumelnițka i bojanska zbirka, Piatra Neamț",
+   "local": "",
+   "culture": "kar",
+   "phase": "Gumelnița A–B i Boian, predmeti bez zabeleženog nalazišta",
+   "country": "Rumunija",
+   "region": "Županija Neamț, Piatra Neamț — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 46.9271,
+   "lon": 26.3716
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-003",
+   "name": "Nacionalni muzej istorije Moldavije, Kišinjev",
+   "local": "Muzeul Național de Istorie a Moldovei",
+   "culture": "cuc",
+   "phase": "Cucuteni–Tripolje, predmeti bez zabeleženog nalazišta",
+   "country": "Moldavija",
+   "region": "Kišinjev — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 47.0244,
+   "lon": 28.8317
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-004",
+   "name": "Prirodnjački muzej u Beču — cucutenska zbirka",
+   "local": "Naturhistorisches Museum Wien",
+   "culture": "cuc",
+   "phase": "Cucuteni A–B, predmeti bez zabeleženog nalazišta",
+   "country": "Austrija",
+   "region": "Beč — Prirodnjački muzej, praistorijsko odeljenje",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 48.2053,
+   "lon": 16.3597
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-005",
+   "name": "Zbirka Platar, Kijev",
+   "local": "Колекція Платар",
+   "culture": "cuc",
+   "phase": "Tripolje B–C, predmeti bez zabeleženog nalazišta",
+   "country": "Ukrajina",
+   "region": "Kijev — privatna zbirka, izlagana u zemlji i inostranstvu",
+   "conf": "srednja",
+   "sitetype": "zbirka",
+   "lat": 50.4501,
+   "lon": 30.5234
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-006",
+   "name": "Nacionalni muzej istorije Rumunije, Bukurešt",
+   "local": "Muzeul Național de Istorie a României",
+   "culture": "kar",
+   "phase": "Gumelnița, predmeti bez zabeleženog nalazišta",
+   "country": "Rumunija",
+   "region": "Bukurešt, Kalea Viktorijej — zgrada muzeja, riznica",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 44.4318,
+   "lon": 26.0987
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-007",
+   "name": "Muzej grada Bukurešta — palata Șuțu",
+   "local": "Muzeul Municipiului Bucureşti — Palatul Șuțu",
+   "culture": "kar",
+   "phase": "Gumelnița, predmeti bez zabeleženog nalazišta",
+   "country": "Rumunija",
+   "region": "Bukurešt, Univerzitetski trg — palata Șuțu",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 44.4322,
+   "lon": 26.103
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-008",
+   "name": "Istorijski muzej Nova Zagora",
+   "local": "Исторически музей Нова Загора",
+   "culture": "kar",
+   "phase": "Karanovo I–VI, predmeti bez zabeleženog nalazišta",
+   "country": "Bugarska",
+   "region": "Oblast Sliven, Nova Zagora — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 42.4925,
+   "lon": 26.0136
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-009",
+   "name": "Muzej gumelnicke civilizacije, Olteniţa",
+   "local": "Muzeul Civilizației Gumelnița",
+   "culture": "kar",
+   "phase": "Gumelnița A–B, predmeti bez zabeleženog nalazišta",
+   "country": "Rumunija",
+   "region": "Județ Călărași, Olteniţa — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 44.0869,
+   "lon": 26.6383
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-010",
+   "name": "Muzej Kosova, Priština",
+   "local": "Muzeu i Kosovës",
+   "culture": "vin",
+   "phase": "Vinča B–D, predmeti bez zabeleženog nalazišta",
+   "country": "Kosovo",
+   "region": "Priština — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 42.664,
+   "lon": 21.1638
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-011",
+   "name": "Muzej grada Novog Sada, Petrovaradin",
+   "local": "",
+   "culture": "vin",
+   "phase": "Vinča B–D, predmeti bez zabeleženog nalazišta",
+   "country": "Srbija",
+   "region": "Južnobački okrug, Petrovaradinska tvrđava",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 45.2477,
+   "lon": 19.8636
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-012",
+   "name": "Zavičajni muzej u Jagodini",
+   "local": "",
+   "culture": "vin",
+   "phase": "Vinča B–D, predmeti bez zabeleženog nalazišta",
+   "country": "Srbija",
+   "region": "Pomoravski okrug, Jagodina — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 43.9772,
+   "lon": 21.2612
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-013",
+   "name": "Narodni muzej Toplice, Prokuplje",
+   "local": "",
+   "culture": "vin",
+   "phase": "Vinča B2–C, predmeti bez zabeleženog nalazišta",
+   "country": "Srbija",
+   "region": "Toplički okrug, Prokuplje — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 43.234,
+   "lon": 21.5878
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-014",
+   "name": "Muzej umetnosti u Klivlendu — vinčanske figurine",
+   "local": "Cleveland Museum of Art",
+   "culture": "vin",
+   "phase": "Vinča B–C, predmeti bez zabeleženog nalazišta",
+   "country": "Sjedinjene Države",
+   "region": "Ohajo, Klivlend — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 41.5085,
+   "lon": -81.612
+  },
+  {
+   "file": "data-zbirke.js",
+   "id": "zbr-015",
+   "name": "Arheološki muzej u Varni — hamangijska plastika",
+   "local": "Regionalen arheologičeski muzej Varna",
+   "culture": "ham",
+   "phase": "Hamangia III–IV, predmeti bez zabeleženog nalazišta",
+   "country": "Bugarska",
+   "region": "Varnenska oblast, Varna — zgrada muzeja",
+   "conf": "visoka",
+   "sitetype": "zbirka",
+   "lat": 43.2088,
+   "lon": 27.9166
+  }
+ ],
+ "keys": {
+  "aleksinac": [
+   "vin-902"
+  ],
+  "amzabegovo": [
+   "sta-016"
+  ],
+  "an svojnovo": [
+   "vin-606"
+  ],
+  "anzabegovo": [
+   "sta-016"
+  ],
+  "anzabegovo amzabegovo": [
+   "sta-016"
+  ],
+  "aradac": [
+   "vin-702"
+  ],
+  "arheoloski muzej": [
+   "zbr-015"
+  ],
+  "arheoloski muzej u varni hamangijska plastika": [
+   "zbr-015"
+  ],
+  "ariusd": [
+   "cuc-010"
+  ],
+  "ariusd dealul tyiszk": [
+   "cuc-010"
+  ],
+  "ariusd madj erosd": [
+   "cuc-010"
+  ],
+  "azmaska mogila": [
+   "kar-007"
+  ],
+  "azmaska seli na mogila": [
+   "kar-007"
+  ],
+  "b l ce": [
+   "cuc-021"
+  ],
+  "b l ce zolote": [
+   "cuc-021"
+  ],
+  "baia": [
+   "ham-002"
+  ],
+  "baia hamangia": [
+   "ham-002"
+  ],
+  "baia hamangia golovita": [
+   "ham-002"
+  ],
+  "baiceni": [
+   "cuc-001"
+  ],
+  "balta popii": [
+   "cuc-004"
+  ],
+  "balta sarata": [
+   "vin-111"
+  ],
+  "balta sarata caransebes": [
+   "vin-111"
+  ],
+  "banjica": [
+   "vin-007"
+  ],
+  "barajevo": [
+   "vin-521"
+  ],
+  "batal njive": [
+   "vin-602"
+  ],
+  "batal njive medojevac": [
+   "vin-602"
+  ],
+  "becu": [
+   "zbr-004"
+  ],
+  "beletinci": [
+   "vin-025"
+  ],
+  "beletinci obrez": [
+   "vin-025"
+  ],
+  "belo brdo": [
+   "vin-001"
+  ],
+  "belovode": [
+   "vin-011"
+  ],
+  "bilce": [
+   "cuc-017",
+   "cuc-021"
+  ],
+  "bilce zolote": [
+   "cuc-021"
+  ],
+  "biserna obala": [
+   "sta-008"
+  ],
+  "blagotin": [
+   "sta-004"
+  ],
+  "blagotin poljna": [
+   "sta-004"
+  ],
+  "bobiste": [
+   "vin-921",
+   "vin-922",
+   "vin-923"
+  ],
+  "bodesti": [
+   "cuc-020"
+  ],
+  "bodesti frumusica": [
+   "cuc-020"
+  ],
+  "bojnik": [
+   "vin-927"
+  ],
+  "boljetin": [
+   "lep-011"
+  ],
+  "boljevci": [
+   "vin-709"
+  ],
+  "botos": [
+   "vin-016"
+  ],
+  "botos zivaniceva dolja": [
+   "vin-016"
+  ],
+  "bozja bara": [
+   "vin-925"
+  ],
+  "bozja bara mrstane": [
+   "vin-925"
+  ],
+  "brad": [
+   "cuc-011"
+  ],
+  "brad negri": [
+   "cuc-011"
+  ],
+  "brad zanoaga": [
+   "cuc-011"
+  ],
+  "bradarac": [
+   "vin-901"
+  ],
+  "bratmilovce": [
+   "vin-924"
+  ],
+  "brgule": [
+   "vin-807"
+  ],
+  "briketnica": [
+   "vin-612"
+  ],
+  "briketnica cuprija": [
+   "vin-612"
+  ],
+  "bubanj": [
+   "vin-021"
+  ],
+  "bubanj hum": [
+   "vin-021"
+  ],
+  "bukurest": [
+   "zbr-006"
+  ],
+  "buljicka bara": [
+   "vin-519"
+  ],
+  "buljicka bara veliki popovic": [
+   "vin-519"
+  ],
+  "butmir": [
+   "but-001"
+  ],
+  "butmir ilidza": [
+   "but-001"
+  ],
+  "cair": [
+   "vin-502"
+  ],
+  "cair kostolac": [
+   "vin-502"
+  ],
+  "calarasi": [
+   "kar-023"
+  ],
+  "caransebes": [
+   "vin-111"
+  ],
+  "carcea": [
+   "sta-012"
+  ],
+  "carcea hanuri": [
+   "sta-012"
+  ],
+  "cardako": [
+   "kar-010"
+  ],
+  "cascioarele": [
+   "kar-015"
+  ],
+  "cascioarele ostrovel": [
+   "kar-015"
+  ],
+  "caunita de sus": [
+   "vin-110"
+  ],
+  "ceamurlia de jos": [
+   "ham-003"
+  ],
+  "cekmin": [
+   "vin-914",
+   "vin-915",
+   "vin-916",
+   "vin-917"
+  ],
+  "centar sela": [
+   "vin-516"
+  ],
+  "centar sela simicevo": [
+   "vin-516"
+  ],
+  "cerak vinogradi": [
+   "vin-526"
+  ],
+  "cernavoda": [
+   "ham-001"
+  ],
+  "cernavoda columbia d": [
+   "ham-001"
+  ],
+  "cetatuia": [
+   "cuc-001"
+  ],
+  "ciganski potok": [
+   "vin-604"
+  ],
+  "ciganski potok tecic": [
+   "vin-604"
+  ],
+  "cikot": [
+   "vin-601"
+  ],
+  "cleveland museum of art": [
+   "zbr-014"
+  ],
+  "cocoasa": [
+   "ham-006"
+  ],
+  "columbia d": [
+   "ham-001"
+  ],
+  "crkvine": [
+   "sta-006",
+   "vin-804",
+   "vin-013"
+  ],
+  "crkvine kalenic": [
+   "vin-804"
+  ],
+  "crkvine stubline": [
+   "vin-013"
+  ],
+  "crnokalacka bara": [
+   "vin-006"
+  ],
+  "cucuteni": [
+   "cuc-001"
+  ],
+  "cucuteni cetatuia": [
+   "cuc-001"
+  ],
+  "cucuteni cetatuia baiceni": [
+   "cuc-001"
+  ],
+  "cucutenska zbirka": [
+   "zbr-004"
+  ],
+  "cuina turcului": [
+   "lep-005"
+  ],
+  "cuka": [
+   "vin-601"
+  ],
+  "cuka cikot": [
+   "vin-601"
+  ],
+  "cukar": [
+   "vin-936"
+  ],
+  "cukar donji pavlovac": [
+   "vin-936"
+  ],
+  "cukojevac": [
+   "vin-616"
+  ],
+  "cunga": [
+   "vin-928"
+  ],
+  "cunga gornje brijanje": [
+   "vin-928"
+  ],
+  "cuprija": [
+   "vin-612"
+  ],
+  "d kovo": [
+   "kar-020"
+  ],
+  "dealul bodesti": [
+   "cuc-003"
+  ],
+  "dealul draghici": [
+   "cuc-005"
+  ],
+  "dealul ghindaru": [
+   "cuc-002"
+  ],
+  "dealul tyiszk": [
+   "cuc-010"
+  ],
+  "divlje polje": [
+   "vin-019"
+  ],
+  "divlje polje ratina": [
+   "vin-019"
+  ],
+  "divostin": [
+   "vin-004"
+  ],
+  "dizaljka": [
+   "vin-511"
+  ],
+  "dizaljka lipovac": [
+   "vin-511"
+  ],
+  "djakovo": [
+   "kar-020"
+  ],
+  "djurica vinogradi": [
+   "vin-524"
+  ],
+  "djurica vinogradi grabovac": [
+   "vin-524"
+  ],
+  "donja branjevina": [
+   "sta-002"
+  ],
+  "donje grbice": [
+   "vin-512"
+  ],
+  "donje mostre": [
+   "but-006"
+  ],
+  "donje vranje": [
+   "vin-934"
+  ],
+  "donje vranje vranje": [
+   "vin-934"
+  ],
+  "donji pavlovac": [
+   "vin-935",
+   "vin-936",
+   "vin-937"
+  ],
+  "draguseni": [
+   "cuc-008"
+  ],
+  "draguseni ostrov": [
+   "cuc-008"
+  ],
+  "drenovac": [
+   "vin-009"
+  ],
+  "drenovac turska cesma": [
+   "vin-009"
+  ],
+  "drmno": [
+   "vin-504"
+  ],
+  "drugo okno": [
+   "vin-902"
+  ],
+  "drugo okno aleksinac": [
+   "vin-902"
+  ],
+  "dubocaj": [
+   "vin-522"
+  ],
+  "dubocaj grocka": [
+   "vin-522"
+  ],
+  "dubrava": [
+   "vin-904"
+  ],
+  "dubrava 1": [
+   "vin-911"
+  ],
+  "dubrava 1 knjazevac": [
+   "vin-911"
+  ],
+  "dubrava vele polje": [
+   "vin-904"
+  ],
+  "dubravica": [
+   "vin-505"
+  ],
+  "durankulak": [
+   "ham-004"
+  ],
+  "durankulak golemi t ostrov": [
+   "ham-004"
+  ],
+  "durankulak golemija ostrov": [
+   "ham-004"
+  ],
+  "dva brata": [
+   "vin-932"
+  ],
+  "dva brata ranutovac": [
+   "vin-932"
+  ],
+  "endrod 119": [
+   "sta-010"
+  ],
+  "fafos": [
+   "vin-203"
+  ],
+  "fafos i i ii": [
+   "vin-203"
+  ],
+  "fafos kosovska mitrovica": [
+   "vin-203"
+  ],
+  "foeni": [
+   "vin-109"
+  ],
+  "foeni salas": [
+   "vin-109"
+  ],
+  "frumusica": [
+   "cuc-020"
+  ],
+  "g l bnik": [
+   "kar-019"
+  ],
+  "galabnik": [
+   "kar-019"
+  ],
+  "galovo": [
+   "sta-015"
+  ],
+  "galovo slavonski brod": [
+   "sta-015"
+  ],
+  "gardos": [
+   "vin-710"
+  ],
+  "gardos zemun": [
+   "vin-710"
+  ],
+  "ghelaiesti": [
+   "cuc-009"
+  ],
+  "ghelaiesti nedeia": [
+   "cuc-009"
+  ],
+  "gol mo delcevo": [
+   "kar-005"
+  ],
+  "goleme livade": [
+   "vin-931"
+  ],
+  "goleme livade tesoviste": [
+   "vin-931"
+  ],
+  "golemi t ostrov": [
+   "ham-004"
+  ],
+  "golemija ostrov": [
+   "ham-004"
+  ],
+  "golemo selo": [
+   "vin-930"
+  ],
+  "goljamo delcevo": [
+   "kar-005"
+  ],
+  "golokut": [
+   "sta-003"
+  ],
+  "golokut vizic": [
+   "sta-003"
+  ],
+  "golovita": [
+   "ham-002"
+  ],
+  "gomolava": [
+   "vin-005"
+  ],
+  "gornea": [
+   "vin-110"
+  ],
+  "gornea caunita de sus": [
+   "vin-110"
+  ],
+  "gornja slatina": [
+   "vin-920"
+  ],
+  "gornja tuzla": [
+   "vin-207"
+  ],
+  "gornje brijanje": [
+   "vin-928"
+  ],
+  "gornje polje": [
+   "but-002"
+  ],
+  "grabovac": [
+   "vin-524"
+  ],
+  "grad": [
+   "sta-001",
+   "vin-802"
+  ],
+  "grad grncarac jalovik": [
+   "vin-802"
+  ],
+  "gradac": [
+   "vin-020"
+  ],
+  "gradac zlokucane": [
+   "vin-020"
+  ],
+  "gradesnica": [
+   "kar-009"
+  ],
+  "gradina": [
+   "vin-603"
+  ],
+  "gradina locika": [
+   "vin-603"
+  ],
+  "gradiste": [
+   "vin-707"
+  ],
+  "gradiste idjos": [
+   "vin-707"
+  ],
+  "grcac": [
+   "vin-507"
+  ],
+  "grivac": [
+   "vin-008"
+  ],
+  "grncarac": [
+   "vin-802"
+  ],
+  "grocka": [
+   "vin-522"
+  ],
+  "gumelnita": [
+   "kar-012"
+  ],
+  "gumelnita oltenita": [
+   "kar-012"
+  ],
+  "gumelnitka i bojanska zbirka": [
+   "zbr-002"
+  ],
+  "gumelnitka i bojanska zbirka piatra neamt": [
+   "zbr-002"
+  ],
+  "gumniste": [
+   "vin-935"
+  ],
+  "gumniste donji pavlovac": [
+   "vin-935"
+  ],
+  "gura baciului": [
+   "sta-011"
+  ],
+  "habasesti": [
+   "cuc-006"
+  ],
+  "habasesti holm": [
+   "cuc-006"
+  ],
+  "hajducka vodenica": [
+   "lep-004"
+  ],
+  "hamangia": [
+   "ham-002"
+  ],
+  "hamangijska plastika": [
+   "zbr-015"
+  ],
+  "hanuri": [
+   "sta-012"
+  ],
+  "harsova": [
+   "kar-017"
+  ],
+  "harsova tel": [
+   "kar-017"
+  ],
+  "hisar": [
+   "vin-205"
+  ],
+  "hisar suva reka suhareke": [
+   "vin-205"
+  ],
+  "hodoni": [
+   "vin-108"
+  ],
+  "hodoni pocioroane": [
+   "vin-108"
+  ],
+  "holm": [
+   "cuc-006"
+  ],
+  "hotnica": [
+   "kar-003"
+  ],
+  "hrastova humka": [
+   "vin-501"
+  ],
+  "hrastova humka klicevac": [
+   "vin-501"
+  ],
+  "icoana": [
+   "lep-006"
+  ],
+  "idjos": [
+   "vin-707"
+  ],
+  "ilidza": [
+   "but-001"
+  ],
+  "isaiia": [
+   "cuc-004"
+  ],
+  "isaiia balta popii": [
+   "cuc-004"
+  ],
+  "istoriceski muze nova zagora": [
+   "zbr-008"
+  ],
+  "istorijski muzej nova zagora": [
+   "zbr-008"
+  ],
+  "istria": [
+   "ham-005"
+  ],
+  "istria pod": [
+   "ham-005"
+  ],
+  "istria pod kod histrije": [
+   "ham-005"
+  ],
+  "ivankovac": [
+   "vin-611"
+  ],
+  "izvor": [
+   "vin-921"
+  ],
+  "izvor bobiste": [
+   "vin-921"
+  ],
+  "jablanica": [
+   "vin-509"
+  ],
+  "jablanica medjuluzje": [
+   "vin-509"
+  ],
+  "jabuka": [
+   "vin-706"
+  ],
+  "jagnjilo": [
+   "vin-510"
+  ],
+  "jagodini": [
+   "zbr-012"
+  ],
+  "jakovo": [
+   "vin-014"
+  ],
+  "jakovo kormadin": [
+   "vin-014"
+  ],
+  "jalovik": [
+   "vin-802"
+  ],
+  "jarkovac": [
+   "vin-703"
+  ],
+  "jasenje": [
+   "vin-523"
+  ],
+  "jasenje vukicevica": [
+   "vin-523"
+  ],
+  "jela": [
+   "sta-007"
+  ],
+  "jezero": [
+   "vin-927"
+  ],
+  "jezero bojnik": [
+   "vin-927"
+  ],
+  "junacite": [
+   "kar-008"
+  ],
+  "kacamacke njive": [
+   "vin-938"
+  ],
+  "kacamacke njive slatina klinovac": [
+   "vin-938"
+  ],
+  "kalenic": [
+   "vin-804"
+  ],
+  "kalinovac": [
+   "vin-806"
+  ],
+  "karanovo": [
+   "kar-001"
+  ],
+  "karanovo tel": [
+   "kar-001"
+  ],
+  "katun": [
+   "vin-903"
+  ],
+  "kijev": [
+   "zbr-005"
+  ],
+  "kik svileuva": [
+   "vin-803"
+  ],
+  "kisinjev": [
+   "zbr-003"
+  ],
+  "klicevac": [
+   "vin-501"
+  ],
+  "klinovac": [
+   "vin-938"
+  ],
+  "klisa": [
+   "vin-708"
+  ],
+  "klivlendu": [
+   "zbr-014"
+  ],
+  "knjazevac": [
+   "vin-911"
+  ],
+  "kobilje": [
+   "vin-515"
+  ],
+  "kod histrije": [
+   "ham-005"
+  ],
+  "kolekc platar": [
+   "zbr-005"
+  ],
+  "konarevo": [
+   "sta-006"
+  ],
+  "konarevo crkvine": [
+   "sta-006"
+  ],
+  "konjusica": [
+   "vin-517"
+  ],
+  "konjusica vitezevo": [
+   "vin-517"
+  ],
+  "koraj": [
+   "vin-208"
+  ],
+  "korbovo": [
+   "vin-912"
+  ],
+  "kormadin": [
+   "vin-014"
+  ],
+  "kosovska mitrovica": [
+   "vin-203"
+  ],
+  "kostolac": [
+   "vin-502",
+   "vin-503"
+  ],
+  "kovacke njive": [
+   "vin-937"
+  ],
+  "kovacke njive donji pavlovac": [
+   "vin-937"
+  ],
+  "kraljevine": [
+   "but-005"
+  ],
+  "kraljevine novi seher": [
+   "but-005"
+  ],
+  "kraljevo polje": [
+   "vin-611"
+  ],
+  "kraljevo polje ivankovac": [
+   "vin-611"
+  ],
+  "kremen": [
+   "vin-913"
+  ],
+  "kremen macina": [
+   "vin-913"
+  ],
+  "kremenite njive": [
+   "vin-521"
+  ],
+  "kremenite njive barajevo": [
+   "vin-521"
+  ],
+  "kremenjak": [
+   "vin-017"
+  ],
+  "krnjevski put": [
+   "vin-507"
+  ],
+  "krnjevski put grcac": [
+   "vin-507"
+  ],
+  "krusevac": [
+   "vin-609"
+  ],
+  "kucerine": [
+   "vin-510"
+  ],
+  "kucerine jagnjilo": [
+   "vin-510"
+  ],
+  "kuciste": [
+   "vin-914"
+  ],
+  "kuciste cekmin": [
+   "vin-914"
+  ],
+  "ladjariste": [
+   "vin-615"
+  ],
+  "ladjariste vrnjci": [
+   "vin-615"
+  ],
+  "lazac": [
+   "vin-618"
+  ],
+  "lazarev grad": [
+   "vin-609"
+  ],
+  "lazarev grad krusevac": [
+   "vin-609"
+  ],
+  "ledine": [
+   "vin-520"
+  ],
+  "ledine zarkovo": [
+   "vin-520"
+  ],
+  "lepenski vir": [
+   "lep-001"
+  ],
+  "lipe": [
+   "vin-506"
+  ],
+  "lipovac": [
+   "vin-511"
+  ],
+  "lisicici": [
+   "but-007"
+  ],
+  "liubcova": [
+   "vin-106"
+  ],
+  "liubcova ornita": [
+   "vin-106"
+  ],
+  "livade i sastavci": [
+   "vin-605"
+  ],
+  "livade i sastavci svojnovo": [
+   "vin-605"
+  ],
+  "locika": [
+   "vin-603"
+  ],
+  "lugovi": [
+   "vin-504"
+  ],
+  "lugovi drmno": [
+   "vin-504"
+  ],
+  "lukicki breg": [
+   "vin-613"
+  ],
+  "lukicki breg vitosevac": [
+   "vin-613"
+  ],
+  "lunca": [
+   "vin-101"
+  ],
+  "ma danec ke": [
+   "cuc-015"
+  ],
+  "ma danec ke maidanetske": [
+   "cuc-015"
+  ],
+  "macina": [
+   "vin-913"
+  ],
+  "madj alsotatarlaka": [
+   "vin-102"
+  ],
+  "madj erosd": [
+   "cuc-010"
+  ],
+  "madj tordos": [
+   "vin-101"
+  ],
+  "magura fetelor": [
+   "kar-013"
+  ],
+  "magura gorgana": [
+   "kar-016"
+  ],
+  "magura jilavei": [
+   "kar-022"
+  ],
+  "maidanetske": [
+   "cuc-015"
+  ],
+  "majdanecko": [
+   "cuc-015"
+  ],
+  "mala grabovnica": [
+   "vin-926"
+  ],
+  "malca": [
+   "vin-906"
+  ],
+  "malu rosu": [
+   "kar-014"
+  ],
+  "manastirea": [
+   "kar-023"
+  ],
+  "manastirea calarasi": [
+   "kar-023"
+  ],
+  "matejski brod": [
+   "vin-701"
+  ],
+  "medgidia": [
+   "ham-006"
+  ],
+  "medgidia cocoasa": [
+   "ham-006"
+  ],
+  "medjuluzje": [
+   "vin-509"
+  ],
+  "medojevac": [
+   "vin-602"
+  ],
+  "medvednjak": [
+   "vin-023"
+  ],
+  "mehtelek": [
+   "sta-009"
+  ],
+  "mehtelek nadas": [
+   "sta-009"
+  ],
+  "minine vode": [
+   "vin-513"
+  ],
+  "minine vode pozarevac": [
+   "vin-513"
+  ],
+  "motel": [
+   "vin-010"
+  ],
+  "motel slatina": [
+   "vin-010"
+  ],
+  "mrstane": [
+   "vin-925"
+  ],
+  "muldava": [
+   "kar-018"
+  ],
+  "mustajbegovo polje": [
+   "vin-905"
+  ],
+  "mustajbegovo polje pasipoljana": [
+   "vin-905"
+  ],
+  "muzej cucutenske eneolitske umetnosti": [
+   "zbr-001"
+  ],
+  "muzej cucutenske eneolitske umetnosti piatra neamt": [
+   "zbr-001"
+  ],
+  "muzej grada bukuresta": [
+   "zbr-007"
+  ],
+  "muzej grada bukuresta palata sutu": [
+   "zbr-007"
+  ],
+  "muzej grada novog sada": [
+   "zbr-011"
+  ],
+  "muzej grada novog sada petrovaradin": [
+   "zbr-011"
+  ],
+  "muzej gumelnicke civilizacije": [
+   "zbr-009"
+  ],
+  "muzej gumelnicke civilizacije oltenita": [
+   "zbr-009"
+  ],
+  "muzej kosova": [
+   "zbr-010"
+  ],
+  "muzej kosova pristina": [
+   "zbr-010"
+  ],
+  "muzej umetnosti": [
+   "zbr-014"
+  ],
+  "muzej umetnosti u klivlendu vincanske figurine": [
+   "zbr-014"
+  ],
+  "muzeu i kosoves": [
+   "zbr-010"
+  ],
+  "muzeul civilizatiei gumelnita": [
+   "zbr-009"
+  ],
+  "muzeul de arta eneolitica cucuteni": [
+   "zbr-001"
+  ],
+  "muzeul municipiului bucuresti": [
+   "zbr-007"
+  ],
+  "muzeul municipiului bucuresti palatul sutu": [
+   "zbr-007"
+  ],
+  "muzeul national de istorie a moldovei": [
+   "zbr-003"
+  ],
+  "muzeul national de istorie a romaniei": [
+   "zbr-006"
+  ],
+  "na kamen": [
+   "vin-918"
+  ],
+  "na kamen priboj": [
+   "vin-918"
+  ],
+  "nacionalni muzej istorije moldavije": [
+   "zbr-003"
+  ],
+  "nacionalni muzej istorije moldavije kisinjev": [
+   "zbr-003"
+  ],
+  "nacionalni muzej istorije rumunije": [
+   "zbr-006"
+  ],
+  "nacionalni muzej istorije rumunije bukurest": [
+   "zbr-006"
+  ],
+  "nacite": [
+   "kar-008"
+  ],
+  "nadas": [
+   "sta-009"
+  ],
+  "narodni muzej toplice": [
+   "zbr-013"
+  ],
+  "narodni muzej toplice prokuplje": [
+   "zbr-013"
+  ],
+  "naturhistorisches museum wien": [
+   "zbr-004"
+  ],
+  "nebel vka": [
+   "cuc-016"
+  ],
+  "nebel vka nebelivka": [
+   "cuc-016"
+  ],
+  "nebelivka": [
+   "cuc-016"
+  ],
+  "nebo": [
+   "but-004"
+  ],
+  "nebo pavljac kod travnika": [
+   "but-004"
+  ],
+  "nedeia": [
+   "cuc-009"
+  ],
+  "negri": [
+   "cuc-011"
+  ],
+  "neine njive": [
+   "vin-903"
+  ],
+  "neine njive katun": [
+   "vin-903"
+  ],
+  "nekropola": [
+   "kar-002"
+  ],
+  "nem neuhof": [
+   "vin-104"
+  ],
+  "nem sipinci": [
+   "cuc-018"
+  ],
+  "neolitni zili a": [
+   "kar-021"
+  ],
+  "neolitska stanovanja": [
+   "kar-021"
+  ],
+  "nisevac": [
+   "vin-910"
+  ],
+  "nosa": [
+   "sta-008"
+  ],
+  "nosa biserna obala": [
+   "sta-008"
+  ],
+  "novi seher": [
+   "but-005"
+  ],
+  "novo selo": [
+   "vin-525"
+  ],
+  "novo selo stubline": [
+   "vin-525"
+  ],
+  "obre i": [
+   "sta-014"
+  ],
+  "obre i raskrsce": [
+   "sta-014"
+  ],
+  "obre ii": [
+   "but-002"
+  ],
+  "obre ii gornje polje": [
+   "but-002"
+  ],
+  "obrez": [
+   "vin-025"
+  ],
+  "okoliste": [
+   "but-003"
+  ],
+  "okruglica": [
+   "vin-616"
+  ],
+  "okruglica cukojevac": [
+   "vin-616"
+  ],
+  "oltenita": [
+   "kar-012",
+   "zbr-009"
+  ],
+  "omoljica": [
+   "vin-705"
+  ],
+  "opovo": [
+   "vin-015"
+  ],
+  "opovo ugar bajbuk": [
+   "vin-015"
+  ],
+  "orasje": [
+   "vin-505"
+  ],
+  "orasje dubravica": [
+   "vin-505"
+  ],
+  "oreskovica": [
+   "vin-518"
+  ],
+  "ornita": [
+   "vin-106"
+  ],
+  "osmakovo": [
+   "vin-907"
+  ],
+  "ostrov": [
+   "cuc-008"
+  ],
+  "ostrovel": [
+   "kar-015"
+  ],
+  "ostrovul corbului": [
+   "lep-009"
+  ],
+  "ovcarovo": [
+   "kar-004"
+  ],
+  "padina": [
+   "lep-002"
+  ],
+  "palata sutu": [
+   "zbr-007"
+  ],
+  "palatul sutu": [
+   "zbr-007"
+  ],
+  "pancevo": [
+   "vin-704"
+  ],
+  "parta": [
+   "vin-103"
+  ],
+  "parta svetiliste": [
+   "vin-103"
+  ],
+  "pasipoljana": [
+   "vin-905"
+  ],
+  "pavljac kod travnika": [
+   "but-004"
+  ],
+  "petnica": [
+   "vin-024"
+  ],
+  "petren": [
+   "cuc-012"
+  ],
+  "petren petreni": [
+   "cuc-012"
+  ],
+  "petreni": [
+   "cuc-012"
+  ],
+  "petrlaska pecina": [
+   "vin-908"
+  ],
+  "petrovaradin": [
+   "zbr-011"
+  ],
+  "piatra neamt": [
+   "zbr-001",
+   "zbr-002"
+  ],
+  "pietrele": [
+   "kar-016"
+  ],
+  "pietrele magura gorgana": [
+   "kar-016"
+  ],
+  "plocnik": [
+   "vin-002"
+  ],
+  "pocioroane": [
+   "vin-108"
+  ],
+  "poduri": [
+   "cuc-002"
+  ],
+  "poduri dealul ghindaru": [
+   "cuc-002"
+  ],
+  "poljana": [
+   "vin-514"
+  ],
+  "poljna": [
+   "sta-004",
+   "vin-617"
+  ],
+  "potporanj": [
+   "vin-017"
+  ],
+  "potporanj kremenjak": [
+   "vin-017"
+  ],
+  "pozarevac": [
+   "vin-513"
+  ],
+  "predionica": [
+   "vin-201"
+  ],
+  "predionica tjerrtorja pristina": [
+   "vin-201"
+  ],
+  "preko slatine": [
+   "vin-705"
+  ],
+  "preko slatine omoljica": [
+   "vin-705"
+  ],
+  "prekonoska pecina": [
+   "vin-909"
+  ],
+  "priboj": [
+   "vin-918"
+  ],
+  "prirodnjacki muzej": [
+   "zbr-004"
+  ],
+  "prirodnjacki muzej u becu cucutenska zbirka": [
+   "zbr-004"
+  ],
+  "pristina": [
+   "vin-201",
+   "zbr-010"
+  ],
+  "prkljivica": [
+   "vin-920"
+  ],
+  "prkljivica gornja slatina": [
+   "vin-920"
+  ],
+  "progon": [
+   "vin-926"
+  ],
+  "progon mala grabovnica": [
+   "vin-926"
+  ],
+  "prokuplje": [
+   "zbr-013"
+  ],
+  "putiste": [
+   "vin-922"
+  ],
+  "putiste bobiste": [
+   "vin-922"
+  ],
+  "radacje": [
+   "vin-906"
+  ],
+  "radacje malca": [
+   "vin-906"
+  ],
+  "rajac": [
+   "vin-512"
+  ],
+  "rajac donje grbice": [
+   "vin-512"
+  ],
+  "ranutovac": [
+   "vin-932"
+  ],
+  "rasina okucnica": [
+   "vin-933"
+  ],
+  "rasina okucnica vranje": [
+   "vin-933"
+  ],
+  "raskrsce": [
+   "sta-014"
+  ],
+  "rast": [
+   "vin-107"
+  ],
+  "ratari": [
+   "vin-508"
+  ],
+  "ratina": [
+   "vin-019"
+  ],
+  "razanj": [
+   "vin-614"
+  ],
+  "razvrata": [
+   "lep-007"
+  ],
+  "redzov vis": [
+   "vin-929"
+  ],
+  "redzov vis tulare": [
+   "vin-929"
+  ],
+  "regionalen arheologiceski muzej varna": [
+   "zbr-015"
+  ],
+  "rudna glava": [
+   "vin-012"
+  ],
+  "rudnik": [
+   "vin-204"
+  ],
+  "rudnik kosovski": [
+   "vin-204"
+  ],
+  "rudnik runik": [
+   "vin-204"
+  ],
+  "ruginoasa": [
+   "cuc-005"
+  ],
+  "ruginoasa dealul draghici": [
+   "cuc-005"
+  ],
+  "runik": [
+   "vin-204"
+  ],
+  "ruse": [
+   "kar-006"
+  ],
+  "ruse tel": [
+   "kar-006"
+  ],
+  "rusenska seli na mogila": [
+   "kar-006"
+  ],
+  "sabac": [
+   "sta-007"
+  ],
+  "sabac jela": [
+   "sta-007"
+  ],
+  "salas": [
+   "vin-109"
+  ],
+  "sastanci": [
+   "vin-915",
+   "vin-923"
+  ],
+  "sastanci bobiste": [
+   "vin-923"
+  ],
+  "sastanci cekmin": [
+   "vin-915"
+  ],
+  "scanteia": [
+   "cuc-003"
+  ],
+  "scanteia dealul bodesti": [
+   "cuc-003"
+  ],
+  "schela cladovei": [
+   "lep-008"
+  ],
+  "selevac": [
+   "vin-003"
+  ],
+  "selevac staro selo": [
+   "vin-003"
+  ],
+  "seliste": [
+   "vin-916",
+   "vin-919",
+   "vin-924",
+   "vin-503",
+   "vin-518",
+   "vin-607"
+  ],
+  "seliste bratmilovce": [
+   "vin-924"
+  ],
+  "seliste cekmin": [
+   "vin-916"
+  ],
+  "seliste kostolac": [
+   "vin-503"
+  ],
+  "seliste varvarin": [
+   "vin-607"
+  ],
+  "seliste vinarce": [
+   "vin-919"
+  ],
+  "semensko drvo": [
+   "vin-930"
+  ],
+  "semensko drvo golemo selo": [
+   "vin-930"
+  ],
+  "setka": [
+   "vin-614"
+  ],
+  "setka razanj": [
+   "vin-614"
+  ],
+  "sevarike": [
+   "vin-917"
+  ],
+  "sevarike cekmin": [
+   "vin-917"
+  ],
+  "siljakovac": [
+   "vin-508"
+  ],
+  "siljakovac ratari": [
+   "vin-508"
+  ],
+  "simicevo": [
+   "vin-516"
+  ],
+  "sipenci": [
+   "cuc-018"
+  ],
+  "sipenit": [
+   "cuc-018"
+  ],
+  "sipinc": [
+   "cuc-018"
+  ],
+  "sipinc sipenit nem sipinci": [
+   "cuc-018"
+  ],
+  "slatina": [
+   "vin-938",
+   "vin-010"
+  ],
+  "slatino": [
+   "kar-010"
+  ],
+  "slatino cardako": [
+   "kar-010"
+  ],
+  "slavonski brod": [
+   "sta-015"
+  ],
+  "sljivik": [
+   "vin-608"
+  ],
+  "sljivik stragari": [
+   "vin-608"
+  ],
+  "srednje polje": [
+   "vin-901"
+  ],
+  "srednje polje bradarac": [
+   "vin-901"
+  ],
+  "stapari": [
+   "vin-808"
+  ],
+  "stara zagora": [
+   "kar-021"
+  ],
+  "stara zagora neolitni zili a": [
+   "kar-021"
+  ],
+  "stara zagora neolitska stanovanja": [
+   "kar-021"
+  ],
+  "starcevo": [
+   "sta-001"
+  ],
+  "starcevo grad": [
+   "sta-001"
+  ],
+  "staricino": [
+   "vin-515"
+  ],
+  "staricino kobilje": [
+   "vin-515"
+  ],
+  "staro selo": [
+   "vin-003"
+  ],
+  "stitar": [
+   "vin-801"
+  ],
+  "stragari": [
+   "vin-608"
+  ],
+  "stranje": [
+   "vin-907"
+  ],
+  "stranje osmakovo": [
+   "vin-907"
+  ],
+  "stublina": [
+   "vin-022"
+  ],
+  "stubline": [
+   "vin-525",
+   "vin-013"
+  ],
+  "suhareke": [
+   "vin-205"
+  ],
+  "sultana": [
+   "kar-014"
+  ],
+  "sultana malu rosu": [
+   "kar-014"
+  ],
+  "supljaja": [
+   "vin-617"
+  ],
+  "supljaja poljna": [
+   "vin-617"
+  ],
+  "supska": [
+   "vin-022"
+  ],
+  "supska stublina": [
+   "vin-022"
+  ],
+  "susk vka": [
+   "cuc-022"
+  ],
+  "suskivka": [
+   "cuc-022"
+  ],
+  "suva reka": [
+   "vin-205"
+  ],
+  "svetiliste": [
+   "vin-103"
+  ],
+  "svileuva": [
+   "vin-803"
+  ],
+  "svinjaricka cuka": [
+   "sta-005"
+  ],
+  "svojnovo": [
+   "vin-605",
+   "vin-606"
+  ],
+  "tal nki": [
+   "cuc-014"
+  ],
+  "tal nki talianki": [
+   "cuc-014"
+  ],
+  "talianki": [
+   "cuc-014"
+  ],
+  "taljanki": [
+   "cuc-014"
+  ],
+  "tarpesti": [
+   "cuc-019"
+  ],
+  "tartaria": [
+   "vin-102"
+  ],
+  "tartaria madj alsotatarlaka": [
+   "vin-102"
+  ],
+  "techirghiol": [
+   "ham-007"
+  ],
+  "tecic": [
+   "vin-604"
+  ],
+  "tesoviste": [
+   "vin-931"
+  ],
+  "timakum majus": [
+   "vin-910"
+  ],
+  "timakum majus nisevac": [
+   "vin-910"
+  ],
+  "tjerrtorja": [
+   "vin-201"
+  ],
+  "trestiana": [
+   "sta-013"
+  ],
+  "trip ll": [
+   "cuc-013"
+  ],
+  "trip ll trypillia": [
+   "cuc-013"
+  ],
+  "tripolje": [
+   "cuc-013"
+  ],
+  "trlic": [
+   "vin-805"
+  ],
+  "trusesti": [
+   "cuc-007"
+  ],
+  "trusesti tuguieta": [
+   "cuc-007"
+  ],
+  "trypillia": [
+   "cuc-013"
+  ],
+  "tuguieta": [
+   "cuc-007"
+  ],
+  "tulare": [
+   "vin-929"
+  ],
+  "turdas": [
+   "vin-101"
+  ],
+  "turdas lunca": [
+   "vin-101"
+  ],
+  "turdas madj tordos": [
+   "vin-101"
+  ],
+  "turska cesma": [
+   "vin-009"
+  ],
+  "ugar bajbuk": [
+   "vin-015"
+  ],
+  "uivar": [
+   "vin-104"
+  ],
+  "uivar nem neuhof": [
+   "vin-104"
+  ],
+  "valac": [
+   "vin-202"
+  ],
+  "valac vallac": [
+   "vin-202"
+  ],
+  "vallac": [
+   "vin-202"
+  ],
+  "varna": [
+   "kar-002"
+  ],
+  "varna nekropola": [
+   "kar-002"
+  ],
+  "varnenski halkoliten nekropol": [
+   "kar-002"
+  ],
+  "varni": [
+   "zbr-015"
+  ],
+  "varos": [
+   "vin-208"
+  ],
+  "varos koraj": [
+   "vin-208"
+  ],
+  "varvarin": [
+   "vin-607"
+  ],
+  "vele polje": [
+   "vin-904"
+  ],
+  "velesnica": [
+   "lep-010"
+  ],
+  "velika gradina": [
+   "vin-808"
+  ],
+  "velika gradina stapari": [
+   "vin-808"
+  ],
+  "veliki popovic": [
+   "vin-519"
+  ],
+  "verteba": [
+   "cuc-017"
+  ],
+  "verteba verteba bilce zolote": [
+   "cuc-017"
+  ],
+  "vidra": [
+   "kar-013"
+  ],
+  "vidra magura fetelor": [
+   "kar-013"
+  ],
+  "vinarce": [
+   "vin-919"
+  ],
+  "vinca": [
+   "vin-001"
+  ],
+  "vinca belo brdo": [
+   "vin-001"
+  ],
+  "vincanske figurine": [
+   "zbr-014"
+  ],
+  "vinica": [
+   "kar-011"
+  ],
+  "vitezevo": [
+   "vin-517"
+  ],
+  "vitkovacko polje": [
+   "vin-610"
+  ],
+  "vitosevac": [
+   "vin-613"
+  ],
+  "vizic": [
+   "sta-003"
+  ],
+  "vlasac": [
+   "lep-003"
+  ],
+  "vranin salas": [
+   "vin-704"
+  ],
+  "vranin salas pancevo": [
+   "vin-704"
+  ],
+  "vranje": [
+   "vin-933",
+   "vin-934"
+  ],
+  "vrnjci": [
+   "vin-615"
+  ],
+  "vrsac": [
+   "vin-018"
+  ],
+  "vrsac at": [
+   "vin-018"
+  ],
+  "vukicevica": [
+   "vin-523"
+  ],
+  "zanoaga": [
+   "cuc-011"
+  ],
+  "zarkovo": [
+   "vin-520"
+  ],
+  "zavicajni muzej": [
+   "zbr-012"
+  ],
+  "zavicajni muzej u jagodini": [
+   "zbr-012"
+  ],
+  "zbegoviste": [
+   "vin-518"
+  ],
+  "zbegoviste seliste oreskovica": [
+   "vin-518"
+  ],
+  "zbirka platar": [
+   "zbr-005"
+  ],
+  "zbirka platar kijev": [
+   "zbr-005"
+  ],
+  "zbradila": [
+   "vin-912"
+  ],
+  "zbradila korbovo": [
+   "vin-912"
+  ],
+  "zelenikovo": [
+   "vin-206"
+  ],
+  "zemun": [
+   "vin-710"
+  ],
+  "zitkovac": [
+   "vin-939"
+  ],
+  "zivaniceva dolja": [
+   "vin-016"
+  ],
+  "zlokucane": [
+   "vin-020"
+  ],
+  "zolote": [
+   "cuc-017",
+   "cuc-021"
+  ],
+  "zorlentu mare": [
+   "vin-105"
+  ]
+ }
+}

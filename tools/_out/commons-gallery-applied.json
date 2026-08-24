@@ -1,0 +1,244 @@
+{
+  "applied": 23,
+  "bySite": {
+    "vin-001": 2,
+    "vuc-001": 1,
+    "vin-201": 11,
+    "vin-205": 1,
+    "zbr-014": 6,
+    "vin-8294": 1,
+    "vin-538": 1
+  },
+  "items": [
+    {
+      "commons": "München-Lehel Archäologische Staatssammlung Vinča-Idol 700.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "GFreihalter",
+      "title": "München-Lehel Archäologische Staatssammlung Vinča-Idol 700",
+      "suggestedSiteId": "vin-001",
+      "score": 7,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Vinca clay figure 2010-08-01.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Unknown artistUnknown artist",
+      "title": "Vinca clay figure",
+      "suggestedSiteId": "vin-001",
+      "score": 7,
+      "query": "Turdaş OR Turdas OR Tărtăria OR Tartaria tablet OR figurine Vinča"
+    },
+    {
+      "commons": "Golubica.jpg",
+      "culture": "vuc",
+      "license": "CC BY-SA 4.0",
+      "credit": "Zeljko",
+      "title": "Golubica",
+      "suggestedSiteId": "vuc-001",
+      "score": 5,
+      "query": "Butmir figurine OR Vučedol OR Vucedol dove"
+    },
+    {
+      "commons": "Hyjnesha dhe artefakte tjera.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "MeritaKoqi",
+      "title": "Hyjnesha dhe artefakte tjera",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha muze.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arbenllapashtica",
+      "title": "Hyjnesha muze",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha në fron 2.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 3.0",
+      "credit": "Arben Llapashtica",
+      "title": "Hyjnesha në fron 2",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "HYJNESHA NE FRON PHOTO ARBEN LLAPASHTICA.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arbenllapashtica",
+      "title": "HYJNESHA NE FRON PHOTO ARBEN LLAPASHTICA",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne fron-Koka.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shkurte ramushi",
+      "title": "Hyjnesha ne fron-Koka",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne fron-profil.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shkurte ramushi",
+      "title": "Hyjnesha ne fron-profil",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne Fron, Muzeu i Kosoves.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Lulzimmakolli",
+      "title": "Hyjnesha ne Fron, Muzeu i Kosoves",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha ne fron.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shkurte ramushi",
+      "title": "Hyjnesha ne fron",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Hyjnesha.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "MeritaKoqi",
+      "title": "Hyjnesha",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Ne fron Hyjnesha.JPG",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ardianlumi",
+      "title": "Ne fron Hyjnesha",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Prishtina Goddess on the Throne (cropped).jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Albinfo",
+      "title": "Prishtina Goddess on the Throne (cropped)",
+      "suggestedSiteId": "vin-201",
+      "score": 5,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Kilia type idol heads, Kulaksızlar, Akhisar, Manisa (Akhisar Museum).jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Pragdon",
+      "title": "Kilia type idol heads, Kulaksızlar, Akhisar, Manisa (Akhisar Museum)",
+      "suggestedSiteId": "vin-205",
+      "score": 4,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "AST6 Limba Neolithic clay figurine - c0335cb94158444b9a201b7e6929f0b5.jpg",
+      "culture": "vin",
+      "license": "CC BY 4.0",
+      "credit": "Calin Suteu",
+      "title": "AST6 Limba Neolithic clay figurine - c0335cb94158444b9a201b7e6929f0b5",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Turdaş OR Turdas OR Tărtăria OR Tartaria tablet OR figurine Vinča"
+    },
+    {
+      "commons": "Female stone idol from Khinisli.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 3.0",
+      "credit": "Urek Meniashvili",
+      "title": "Female stone idol from Khinisli",
+      "suggestedSiteId": "vin-8294",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Idol, Mali Akač.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "Dušan Marinković",
+      "title": "Idol, Mali Akač",
+      "suggestedSiteId": "vin-538",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Metal idol-standard depicting master of animals 9th-8th century BCE, Luristan, British Museum.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "SpeakingArch",
+      "title": "Metal idol-standard depicting master of animals 9th-8th century BCE, Luristan, British Museum",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Metal idol-standard depicting master of animals, 9th-8th century BCE, Luristan, British Museum.jpg",
+      "culture": "vin",
+      "license": "CC BY-SA 4.0",
+      "credit": "SpeakingArch",
+      "title": "Metal idol-standard depicting master of animals, 9th-8th century BCE, Luristan, British Museum",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "PhoenicianGoddess(Astarte )onThrone ViennaKunsthistorischesMuseum cropped FaustynaE.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Faustyna E.",
+      "title": "PhoenicianGoddess(Astarte )onThrone ViennaKunsthistorischesMuseum cropped FaustynaE",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vidovdanka OR \"Lady of Vinca\" OR Predionica OR Hyjnesha"
+    },
+    {
+      "commons": "Treelike idol - Itkul culture - State Historical Museum of the Southern Urals.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Лапоть",
+      "title": "Treelike idol - Itkul culture - State Historical Museum of the Southern Urals",
+      "suggestedSiteId": "zbr-014",
+      "score": 2,
+      "query": "Vinča OR Vinca figurine OR idol -map -svg"
+    },
+    {
+      "commons": "Promachon-Topolnica-idol-PhaseI-Building2.jpg",
+      "culture": "vin",
+      "license": "CC0",
+      "credit": "Vajsov",
+      "title": "Promachon-Topolnica-idol-PhaseI-Building2",
+      "suggestedSiteId": "zbr-014",
+      "score": 0,
+      "query": "Category:Vinča culture"
+    }
+  ]
+}

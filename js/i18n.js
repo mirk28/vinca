@@ -1,6 +1,7 @@
-/* JEZIK — srpski / engleski sučelje
+/* JEZIK — sučelje (sr / en / de / it / fr / ru / zh)
  *
- * Katalog (name, local, desc, digs, museum, src, phase) ostaje na srpskom.
+ * Katalog (name, local, digs, museum, src, phase) ostaje na srpskom/izvornom.
+ * Opisi: desc + descEn (+ opcioni descDe…); strani jezici padaju na descEn.
  * Ovaj modul prevodi chrome, META oznake u UI i metodološku stranicu.
  * Ćirilica/latinica važi samo dok je jezik srpski.
  */
@@ -9,6 +10,24 @@
 
   var KEY = 'vinca.lang';
   var lang = 'sr';
+  var FOREIGN = { en: 1, de: 1, it: 1, fr: 1, ru: 1, zh: 1 };
+  var HTML_LANG = {
+    sr: 'sr-Latn',
+    en: 'en',
+    de: 'de',
+    it: 'it',
+    fr: 'fr',
+    ru: 'ru',
+    zh: 'zh-Hans'
+  };
+  var DESC_SUFFIX = {
+    en: 'En',
+    de: 'De',
+    it: 'It',
+    fr: 'Fr',
+    ru: 'Ru',
+    zh: 'Zh'
+  };
 
   var SR = {
     'doc.title': 'Vinča — koreni evropske civilizacije',
@@ -91,6 +110,7 @@
     'filter.only_img': 'samo nalazišta sa slikom',
     'filter.sitetype': 'Tip nalazišta',
     'filter.museum': 'Muzej i zbirka',
+    'filter.show_museums': 'prikaži muzeje na karti',
     'filter.basemap': 'Podloga',
     'filter.export': 'Izvoz filtriranog skupa',
     'filter.all': 'sve',
@@ -106,7 +126,10 @@
     'bce': '{a}–{b}. p.n.e.',
     'legend.title': 'Legenda — kultura',
     'legend.hollow': 'šupalj marker = broj figurina nije objavljen',
+    'legend.museums': 'muzej / zbirka (zgrada)',
     'legend.note': 'Oblik markera označava tip nalazišta, a veličina obim zbirke figurina. Pređite mišem za brzi pregled, kliknite za predmete i izvore.',
+    'museum.tip.sites': 'Nalazišta u katalogu: ',
+    'museum.tip.cta': 'klik — filtriraj nalazišta ovog muzeja',
     'tip.duration': 'Trajanje: ',
     'tip.finds': 'Predmeta u katalogu: ',
     'tip.with_image': ' · sa slikom: ',
@@ -312,6 +335,7 @@
     'filter.only_img': 'sites with images only',
     'filter.sitetype': 'Site type',
     'filter.museum': 'Museum and collection',
+    'filter.show_museums': 'show museums on map',
     'filter.basemap': 'Basemap',
     'filter.export': 'Export filtered set',
     'filter.all': 'all',
@@ -327,7 +351,10 @@
     'bce': '{a}–{b} BCE',
     'legend.title': 'Legend — culture',
     'legend.hollow': 'hollow marker = figurine count unpublished',
+    'legend.museums': 'museum / collection (building)',
     'legend.note': 'Marker shape shows site type; size shows figurine-collection scale. Hover for a quick look, click for objects and sources.',
+    'museum.tip.sites': 'Sites in catalogue: ',
+    'museum.tip.cta': 'click — filter sites held here',
     'tip.duration': 'Duration: ',
     'tip.finds': 'Objects in catalogue: ',
     'tip.with_image': ' · with image: ',
@@ -642,43 +669,48 @@
     });
   }
 
+  function lookup(key) {
+    var d = DICT[lang];
+    if (d && d[key] !== undefined) return d[key];
+    if (lang !== 'sr' && lang !== 'en' && EN[key] !== undefined) return EN[key];
+    if (SR[key] !== undefined) return SR[key];
+    return undefined;
+  }
+
   function t(key, vars) {
-    var d = DICT[lang] || SR;
-    var s = d[key];
-    if (s === undefined) s = SR[key];
+    var s = lookup(key);
     if (s === undefined) return key;
     return fill(s, vars);
   }
 
   function cultureField(k, field) {
-    if (lang === 'en') {
-      var ek = 'culture.' + k + '.' + field;
-      if (EN[ek] !== undefined) return EN[ek];
-    }
+    var ek = 'culture.' + k + '.' + field;
+    var hit = lookup(ek);
+    if (hit !== undefined) return hit;
     var cu = (window.VINCA && window.VINCA.meta && window.VINCA.meta.cultures[k]) || {};
     return cu[field] || '';
   }
 
   function sitetypeField(k, field) {
     var key = 'sitetype.' + k + '.' + field;
-    if (lang === 'en' && EN[key] !== undefined) return EN[key];
-    if (lang === 'sr' && SR[key] !== undefined) return SR[key];
+    var hit = lookup(key);
+    if (hit !== undefined) return hit;
     var st = (window.VINCA && window.VINCA.meta && window.VINCA.meta.sitetypes[k]) || {};
     return st[field] || k;
   }
 
   function findtypeLabel(k) {
     var key = 'findtype.' + k;
-    if (lang === 'en' && EN[key] !== undefined) return EN[key];
-    if (lang === 'sr' && SR[key] !== undefined) return SR[key];
+    var hit = lookup(key);
+    if (hit !== undefined) return hit;
     var ft = (window.VINCA && window.VINCA.meta && window.VINCA.meta.findtypes[k]) || {};
     return ft.label || k;
   }
 
   function confLabel(k) {
     var key = 'conf.' + k;
-    if (DICT[lang][key] !== undefined) return DICT[lang][key];
-    return SR[key] || k;
+    var hit = lookup(key);
+    return hit !== undefined ? hit : k;
   }
 
   function nfigLabel(band) {
@@ -692,8 +724,43 @@
 
   function countryName(name) {
     var key = 'country.' + name;
-    if (DICT[lang][key] !== undefined) return DICT[lang][key];
-    return name;
+    var hit = lookup(key);
+    return hit !== undefined ? hit : name;
+  }
+
+  function registerDict(code, dict) {
+    if (!code || !dict || !FOREIGN[code]) return;
+    DICT[code] = dict;
+  }
+
+  function isForeign(code) {
+    return !!(FOREIGN[code || lang]);
+  }
+
+  function descSuffix(code) {
+    return DESC_SUFFIX[code || lang] || '';
+  }
+
+  function htmlLang(code) {
+    code = code || lang;
+    if (code === 'sr') {
+      var p = window.VINCA_PISMO && window.VINCA_PISMO.tekuće();
+      return p === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
+    }
+    return HTML_LANG[code] || code;
+  }
+
+  function numberLocale(code) {
+    code = code || lang;
+    return ({
+      sr: 'sr-RS',
+      en: 'en-GB',
+      de: 'de-DE',
+      it: 'it-IT',
+      fr: 'fr-FR',
+      ru: 'ru-RU',
+      zh: 'zh-CN'
+    })[code] || 'en-GB';
   }
 
   function applyDom() {
@@ -734,7 +801,7 @@
   var pendingScript = null; /* set by setLocale before setLang('sr') */
 
   function localeCode() {
-    if (lang === 'en') return 'en';
+    if (FOREIGN[lang]) return lang;
     var p = window.VINCA_PISMO && window.VINCA_PISMO.tekuće();
     return p === 'lat' ? 'sr-lat' : 'sr-cyr';
   }
@@ -747,9 +814,9 @@
   }
 
   function setLocale(code, persist) {
-    if (code === 'en') {
+    if (FOREIGN[code]) {
       pendingScript = null;
-      setLang('en', persist);
+      setLang(code, persist);
       return;
     }
     pendingScript = code === 'sr-lat' ? 'lat' : 'cyr';
@@ -761,22 +828,16 @@
   }
 
   function setLang(next, persist) {
-    if (next !== 'sr' && next !== 'en') next = 'sr';
+    if (next !== 'sr' && !FOREIGN[next]) next = 'sr';
     lang = next;
 
-    /* Engleski pre DOM-a: MutationObserver inače može da „preslovi” engleski
-       dok je pismo još ćirilica — skupo i pogrešno. */
-    if (lang === 'en' && window.VINCA_PISMO && window.VINCA_PISMO.postavi) {
+    /* Strani jezik pre DOM-a: MutationObserver inače može da „preslovi”
+       tekst dok je pismo još ćirilica — skupo i pogrešno. */
+    if (FOREIGN[lang] && window.VINCA_PISMO && window.VINCA_PISMO.postavi) {
       window.VINCA_PISMO.postavi('lat', false);
     }
 
-    if (lang === 'en') {
-      document.documentElement.lang = 'en';
-    } else if (window.VINCA_PISMO && window.VINCA_PISMO.tekuće() === 'cyr') {
-      document.documentElement.lang = 'sr-Cyrl';
-    } else {
-      document.documentElement.lang = 'sr-Latn';
-    }
+    document.documentElement.lang = htmlLang(lang);
     applyDom();
     syncLangSelect();
     if (persist) {
@@ -801,10 +862,30 @@
     }
   }
 
+  /* Jezik iz putanje /{lang}/… ima prioritet nad localStorage. */
+  function localeFromPath() {
+    var path = location.pathname || '';
+    try { path = decodeURIComponent(path); } catch (e) { /* keep */ }
+    var parts = path.replace(/\/+$/, '').split('/').filter(Boolean);
+    if (parts[0] === 'index.html') parts.shift();
+    var code = parts[0] && String(parts[0]).toLowerCase();
+    if (!code) return null;
+    if (code === 'sr' || code === 'sr-cyr') return 'sr-cyr';
+    if (code === 'sr-lat') return 'sr-lat';
+    if (FOREIGN[code]) return code;
+    return null;
+  }
+
   function start() {
-    var saved = null;
-    try { saved = localStorage.getItem(KEY); } catch (e) { /* private */ }
-    setLang(saved === 'en' ? 'en' : 'sr', false);
+    var fromUrl = localeFromPath();
+    if (fromUrl) {
+      setLocale(fromUrl, true);
+    } else {
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) { /* private */ }
+      if (saved === 'sr' || FOREIGN[saved]) setLang(saved, false);
+      else setLang('sr', false);
+    }
 
     var sel = document.getElementById('lang-select');
     if (sel) {
@@ -822,6 +903,10 @@
     localeCode: localeCode,
     syncLangSelect: syncLangSelect,
     tekući: function () { return lang; },
+    isForeign: isForeign,
+    descSuffix: descSuffix,
+    numberLocale: numberLocale,
+    registerDict: registerDict,
     apply: applyDom,
     cultureField: cultureField,
     sitetypeField: sitetypeField,

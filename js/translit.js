@@ -247,23 +247,35 @@
     }
   }
 
+  function jeStraniJezik() {
+    return window.VINCA_I18N && window.VINCA_I18N.isForeign
+      ? window.VINCA_I18N.isForeign()
+      : !!(window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en');
+  }
+
   function postavi(novo, pamti) {
-    var jezikEn = window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en';
-    if (jezikEn) {
+    var strani = jeStraniJezik();
+    if (strani) {
       novo = 'lat';
       pamti = false;
     }
     var prethodno = pismo;
     pismo = novo === 'lat' ? 'lat' : 'cyr';
-    if (jezikEn) document.documentElement.lang = 'en';
-    else document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
+    if (strani && window.VINCA_I18N && window.VINCA_I18N.tekući) {
+      var code = window.VINCA_I18N.tekući();
+      document.documentElement.lang = ({
+        en: 'en', de: 'de', it: 'it', fr: 'fr', ru: 'ru', zh: 'zh-Hans'
+      })[code] || 'en';
+    } else {
+      document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';
+    }
     primeni(document.body);
 
     // Naslov kartice u pregledaču nije u body-ju, pa se ažurira posebno.
     if (document.__latTitle === undefined) {
       document.__latTitle = document.title;
     }
-    document.title = (!jezikEn && pismo === 'cyr') ? uĆirilicu(document.__latTitle) : document.__latTitle;
+    document.title = (!strani && pismo === 'cyr') ? uĆirilicu(document.__latTitle) : document.__latTitle;
 
     var dugmad = document.querySelectorAll('#pismo button[data-pismo]');
     for (var i = 0; i < dugmad.length; i++) {
@@ -290,7 +302,7 @@
     if (s == null) return '';
     s = String(s);
     if (pismo !== 'cyr') return s;
-    if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') return s;
+    if (jeStraniJezik()) return s;
     return uĆirilicu(s);
   }
 
@@ -300,7 +312,7 @@
     var sačuvano = null;
     try { sačuvano = localStorage.getItem(KEY); } catch (e) { /* privatni režim */ }
 
-    if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') {
+    if (jeStraniJezik()) {
       postavi('lat', false);
     } else {
       postavi(sačuvano || 'cyr', false);
@@ -309,7 +321,7 @@
     var prekidač = document.getElementById('pismo');
     if (prekidač) {
       prekidač.addEventListener('click', function (e) {
-        if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') return;
+        if (jeStraniJezik()) return;
         var b = e.target.closest ? e.target.closest('button[data-pismo]') : null;
         if (b) postavi(b.getAttribute('data-pismo'), true);
       });
@@ -319,7 +331,7 @@
     document.addEventListener('vinca:lang', function (e) {
       /* setLang u i18n.js već usklađuje pismo pre/posle događaja. */
       var lang = e.detail && e.detail.lang;
-      if (lang === 'en' && pismo !== 'lat') postavi('lat', false);
+      if (lang && lang !== 'sr' && pismo !== 'lat') postavi('lat', false);
     });
 
     // Karta, galerija, tabele i detaljni panel se stalno iscrtavaju iznova, a
@@ -330,7 +342,7 @@
       new MutationObserver(function (izmene) {
         if (window.__VINCA_MUTE_PISMO) return;
         if (pismo !== 'cyr') return;
-        if (window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en') return;
+        if (jeStraniJezik()) return;
         for (var i = 0; i < izmene.length; i++) {
           var dodati = izmene[i].addedNodes;
           for (var j = 0; j < dodati.length; j++) primeni(dodati[j]);

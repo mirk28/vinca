@@ -36,12 +36,23 @@ const chain = obj => Object.assign(obj, {
 const L = {
   map: () => chain({
     setView() { return this; }, invalidateSize() {}, flyTo() {}, setMaxBounds() {},
-    addLayer() {}, removeLayer() {}, getZoom: () => 6, fitBounds() {}
+    addLayer() { return this; }, removeLayer() { return this; },
+    hasLayer() { return true; },
+    getZoom: () => 6, fitBounds() {}
   }),
   tileLayer: () => chain({}),
   control: { layers: () => chain({}), scale: () => chain({}), attribution: () => chain({}) },
   divIcon: o => ({ html: o.html, size: o.iconSize }),
-  marker: (latlng, o) => chain({ latlng, options: o, icon: o && o.icon }),
+  marker: (latlng, o) => chain({
+    latlng, options: o, icon: o && o.icon,
+    setIcon(i) { this.icon = i; return this; },
+    setOpacity() { return this; }
+  }),
+  layerGroup: () => chain({
+    clearLayers() {},
+    addLayer(m) { return this; },
+    eachLayer() {}
+  }),
   markerClusterGroup: () => chain({
     clearLayers() { created.clusterLayers = []; },
     addLayers(ms) { created.clusterLayers = ms; created.markers = ms; },
@@ -136,6 +147,16 @@ ok(FILES.indexOf('stats.js') < FILES.indexOf('app.js'),
   'stats.js mora da se učita pre app.js');
 ok(FILES.indexOf('gallery-external.js') < FILES.indexOf('app.js'),
   'gallery-external.js mora da se učita pre app.js');
+ok(FILES.includes('data-museums.js'), 'index.html ne učitava data-museums.js');
+ok(FILES.indexOf('data-museums.js') < FILES.indexOf('app.js'),
+  'data-museums.js mora da se učita pre app.js');
+ok(FILES.includes('router.js'), 'index.html ne učitava router.js');
+ok(FILES.indexOf('i18n.js') < FILES.indexOf('router.js') &&
+  FILES.indexOf('router.js') < FILES.indexOf('app.js'),
+  'router.js mora da stoji posle i18n.js i pre app.js');
+ok(fs.existsSync(path.join(ROOT, '404.html')), 'nedostaje 404.html za SPA fallback');
+ok(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').includes('<base href="/">'),
+  'index.html nema <base href="/">');
 let tekući = '';
 try {
   for (const f of FILES) { tekući = f; load(f); }
@@ -146,7 +167,13 @@ try {
 
 const $ = s => window.document.querySelector(s);
 const $$ = s => [...window.document.querySelectorAll(s)];
-const klik = el => el.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+const klik = el => el.dispatchEvent(new window.MouseEvent('click', {
+  bubbles: true, cancelable: true, button: 0
+}));
+
+ok(Array.isArray(window.VINCA_MUSEUMS) && window.VINCA_MUSEUMS.length >= 100,
+  `muzeji na karti: očekivano ≥100, ima ${window.VINCA_MUSEUMS && window.VINCA_MUSEUMS.length}`);
+ok($('#f-show-museums'), 'nedostaje checkbox #f-show-museums za muzejski sloj');
 const setLocale = code => {
   ok($('#lang-select'), 'nedostaje #lang-select');
   if (window.VINCA_I18N && window.VINCA_I18N.setLocale) {
@@ -324,8 +351,17 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
   ok($('#lang-select'), 'nedostaje padajući meni jezika #lang-select');
   ok($('#lang-select option[value="sr-cyr"]') &&
      $('#lang-select option[value="sr-lat"]') &&
-     $('#lang-select option[value="en"]'),
-    'padajući meni nema opcije SR ћир / SR lat / EN');
+     $('#lang-select option[value="en"]') &&
+     $('#lang-select option[value="de"]') &&
+     $('#lang-select option[value="it"]') &&
+     $('#lang-select option[value="fr"]') &&
+     $('#lang-select option[value="ru"]') &&
+     $('#lang-select option[value="zh"]'),
+    'padajući meni nema opcije SR ћир / SR lat / EN / DE / IT / FR / RU / ZH');
+
+  ok(FILES.includes('i18n-locales.js'), 'index.html ne učitava i18n-locales.js');
+  ok(FILES.indexOf('i18n.js') < FILES.indexOf('i18n-locales.js'),
+    'i18n-locales.js mora da se učita posle i18n.js');
 
   /* Bez punog rebuild-a tabele: inače jsdom potroši heap na 2× 679 redova. */
   window.__VINCA_SKIP_LANG_UI = true;
@@ -344,11 +380,28 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
     ok($('#legend-title').textContent === 'Legend — culture',
       `EN legenda: "${$('#legend-title').textContent}"`);
 
+    setLocale('de');
+    ok($('#tab-map').textContent === 'Karte',
+      `DE ne menja jezičak karte: "${$('#tab-map').textContent}"`);
+    ok(window.document.documentElement.lang === 'de',
+      `html[lang] nije de: "${window.document.documentElement.lang}"`);
+    ok($('#lang-select').value === 'de',
+      `padajući meni nije na DE: "${$('#lang-select').value}"`);
+    ok(window.VINCA_I18N.isForeign(), 'DE nije označen kao strani jezik');
+
+    setLocale('zh');
+    ok($('#tab-map').textContent.length > 0 && $('#tab-map').textContent !== 'Karta' &&
+       $('#tab-map').textContent !== 'Map',
+      `ZH ne menja jezičak karte: "${$('#tab-map').textContent}"`);
+    ok(window.document.documentElement.lang === 'zh-Hans',
+      `html[lang] nije zh-Hans: "${window.document.documentElement.lang}"`);
+
     setLocale('sr-lat');
     ok($('#tab-map').textContent === 'Karta',
       `povratak na SR ne vraća jezičak: "${$('#tab-map').textContent}"`);
     ok($('#lang-select').value === 'sr-lat',
       `povratak na SR · lat nije izabran: "${$('#lang-select').value}"`);
+    ok(!window.VINCA_I18N.isForeign(), 'SR ne sme da bude strani jezik');
     ok(window.document.documentElement.lang === 'sr-Latn',
       `povratak na SR treba da vrati sačuvano latinično pismo: "${window.document.documentElement.lang}"`);
   } finally {
@@ -440,10 +493,12 @@ ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva na
     `legenda ne najavljuje kulturu: "${$('#legend-title').textContent}"`);
   const legendOrder = [...$('#legend-list').querySelectorAll('li')]
     .map(li => li.textContent.trim())
-    .filter(t => !t.startsWith('šupalj'));
+    .filter(t => !t.startsWith('šupalj') && !/muzej\s*\/\s*zbirka/i.test(t));
   const wanted = CUL.map(k => META.cultures[k].label);
   ok(JSON.stringify(legendOrder) === JSON.stringify(wanted),
     `redosled legende je ${legendOrder.join(' | ')}, očekivano ${wanted.join(' | ')}`);
+  ok($('#legend-list').textContent.toLowerCase().includes('muzej'),
+    'legenda ne pominje muzejski sloj');
 }
 
 /* --- 6. Ostali filteri: tip nalazišta, savremena država, tip predmeta, muzej --- */
@@ -941,6 +996,73 @@ const pretraga = async (v, najmanje, opis) => {
   ok(kpiReset === N, `reset kulture ne vraća KPI na ${N} (dobijeno ${kpiReset})`);
 
   klik($('#tab-map'));
+}
+
+/* --- 13c. Deljivi URL-ovi (jezik + strana) --- */
+{
+  const R = window.VINCA_ROUTER;
+  ok(R && typeof R.parse === 'function' && typeof R.setPage === 'function',
+    'VINCA_ROUTER nije izložen');
+
+  const pEn = R.parse('/en/statistics');
+  ok(pEn.valid && pEn.lang === 'en' && pEn.page === 'statistics',
+    `parse(/en/statistics) = ${JSON.stringify(pEn)}`);
+  const pSr = R.parse('/sr/gallery');
+  ok(pSr.valid && pSr.lang === 'sr-cyr' && pSr.page === 'gallery',
+    `parse(/sr/gallery) alias = ${JSON.stringify(pSr)}`);
+  ok(R.build('de', 'methodology') === '/de/methodology',
+    `build(de, methodology) = ${R.build('de', 'methodology')}`);
+
+  R.navigate('en', 'statistics', { replace: true });
+  ok(window.location.pathname === '/en/statistics',
+    `navigate ne postavlja path: ${window.location.pathname}`);
+  ok($('#view-stats').classList.contains('active') && $('#tab-stats').classList.contains('active'),
+    'navigate(en, statistics) ne aktivira #view-stats');
+  ok(window.VINCA_I18N.localeCode() === 'en',
+    `navigate ne postavlja jezik EN: ${window.VINCA_I18N.localeCode()}`);
+  ok($('#tab-stats').getAttribute('href') === '/en/statistics',
+    `href taba statistike: ${$('#tab-stats').getAttribute('href')}`);
+
+  klik($('#tab-gallery'));
+  ok(window.location.pathname === '/en/gallery',
+    `klik na Galeriju ne menja URL: ${window.location.pathname}`);
+  ok($('#view-gallery').classList.contains('active'),
+    'klik na Galeriju ne aktivira #view-gallery');
+
+  setLocale('sr-lat');
+  ok(window.location.pathname === '/sr-lat/gallery',
+    `promena jezika ne ažurira URL: ${window.location.pathname}`);
+  ok(window.VINCA_I18N.localeCode() === 'sr-lat',
+    `setLocale(sr-lat) nije primenjen: ${window.VINCA_I18N.localeCode()}`);
+
+  /* Deep link pri učitavanju: samo i18n + router na /en/statistics */
+  {
+    const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+    const dom2 = new JSDOM(html, {
+      url: 'http://localhost/en/statistics',
+      runScripts: 'outside-only'
+    });
+    const w2 = dom2.window;
+    w2.matchMedia = () => ({
+      matches: false, media: '', addEventListener() {}, removeEventListener() {},
+      addListener() {}, removeListener() {}
+    });
+    const load2 = f => w2.eval(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'));
+    load2('core.js');
+    load2('i18n.js');
+    load2('i18n-locales.js');
+    load2('router.js');
+    ok(w2.VINCA_I18N.localeCode() === 'en',
+      `deep link ne postavlja EN: ${w2.VINCA_I18N && w2.VINCA_I18N.localeCode()}`);
+    ok(w2.VINCA_ROUTER.current().page === 'statistics' &&
+      w2.VINCA_ROUTER.current().lang === 'en',
+      `deep link current = ${JSON.stringify(w2.VINCA_ROUTER && w2.VINCA_ROUTER.current())}`);
+    ok(w2.location.pathname === '/en/statistics',
+      `deep link pathname = ${w2.location.pathname}`);
+  }
+
+  R.navigate('sr-cyr', 'map', { replace: true });
+  setLocale('sr-cyr');
 }
 
 /* --- 14. Ponašanje na uskom ekranu --- */

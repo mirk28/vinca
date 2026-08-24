@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<title>Vinča</title>
+<script>
+/* GitHub Pages i slični statički hostovi: nepoznata putanja → 404.html.
+   Sačuvaj pun URL, pa učitaj index da router primeni /{lang}/{page}. */
+(function () {
+  try {
+    sessionStorage.setItem('vinca.spa.redirect', location.href);
+  } catch (e) { /* private */ }
+  location.replace('/');
+})();
+</script>
+</head>
+<body></body>
+</html>

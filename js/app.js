@@ -28,12 +28,14 @@
   function confTxt(k) { return I18N ? I18N.confLabel(k) : META.conf[k].label; }
   function zemlja(name) { return I18N ? I18N.countryName(name) : name; }
   function bandLabel(bd) { return I18N ? I18N.nfigLabel(bd) : bd.label; }
-  /* Katalogski prose (desc, digs…) ostaje srpski dok nema *En polja. */
+  /* Katalogski prose: native *En/*De… polje, pa descEn za strani jezik, pa SR. */
   function katalogTekst(s, polje) {
-    if (I18N && I18N.tekući() === 'en') {
-      var en = s[polje + 'En'];
-      if (en) return en;
-    }
+    if (!I18N) return s[polje] || '';
+    var code = I18N.tekući();
+    if (code === 'sr') return s[polje] || '';
+    var suf = I18N.descSuffix ? I18N.descSuffix(code) : (code === 'en' ? 'En' : '');
+    if (suf && s[polje + suf]) return s[polje + suf];
+    if (code !== 'en' && s[polje + 'En']) return s[polje + 'En'];
     return s[polje] || '';
   }
 
@@ -441,6 +443,96 @@
 
   var markerIndex = {};
   ALL.forEach(function (s) { markerIndex[s.id] = markerFor(s); });
+
+  /* ============================ MUZEJI (sloj) ============================ */
+
+  var MUSEUMS = window.VINCA_MUSEUMS || [];
+  var museumLayer = L.layerGroup().addTo(map);
+  var museumIndex = {};
+
+  function museumTipHtml(m) {
+    return '<div class="t-name" data-lat>' + esc(m.name) + '</div>' +
+      (m.country ? '<div class="t-modern" data-lat>' + esc(zemlja(m.country) || m.country) + '</div>' : '') +
+      '<div class="t-meta">' + t('museum.tip.sites') + '<b>' + (m.sites || 0) + '</b></div>' +
+      '<div class="t-coord">' + m.lat.toFixed(4) + ', ' + m.lon.toFixed(4) + '</div>' +
+      '<div class="t-cta">' + t('museum.tip.cta') + '</div>';
+  }
+
+  function museumIcon(active) {
+    return L.divIcon({
+      className: '',
+      html: '<div class="pin-museum' + (active ? ' is-active' : '') + '"></div>',
+      iconSize: [14, 14],
+      iconAnchor: [7, 7]
+    });
+  }
+
+  function museumMatchesFilter(m) {
+    if (!state.museum.size) return true;
+    var hit = false;
+    state.museum.forEach(function (sel) {
+      if (m.name === sel || (m.aliases && m.aliases.indexOf(sel) >= 0)) hit = true;
+    });
+    return hit;
+  }
+
+  function filterSitesByMuseum(name) {
+    var sel = padajuci.museum;
+    state.museum.clear();
+    state.museum.add(name);
+    if (sel) sel.value = name;
+    apply();
+  }
+
+  MUSEUMS.forEach(function (m) {
+    var mk = L.marker([m.lat, m.lon], {
+      icon: museumIcon(false),
+      riseOnHover: true,
+      zIndexOffset: 200
+    });
+    mk.bindTooltip(function () { return museumTipHtml(m); },
+      { className: 'tip', direction: 'auto', sticky: false });
+    mk.on('click', function () {
+      var canon = m.name;
+      if (m.aliases && m.aliases.length) {
+        /* Prefer alias that exists in the museum select options. */
+        var sel = padajuci.museum;
+        if (sel) {
+          for (var i = 0; i < m.aliases.length; i++) {
+            if ([].some.call(sel.options, function (o) { return o.value === m.aliases[i]; })) {
+              canon = m.aliases[i];
+              break;
+            }
+          }
+        }
+      }
+      filterSitesByMuseum(canon);
+    });
+    mk.museumRef = m;
+    museumIndex[m.id] = mk;
+    museumLayer.addLayer(mk);
+  });
+
+  function syncMuseumLayer() {
+    var show = $('#f-show-museums');
+    var on = !show || show.checked;
+    if (on) {
+      if (!map.hasLayer(museumLayer)) map.addLayer(museumLayer);
+    } else if (map.hasLayer(museumLayer)) {
+      map.removeLayer(museumLayer);
+    }
+    Object.keys(museumIndex).forEach(function (id) {
+      var mk = museumIndex[id];
+      var m = mk.museumRef;
+      var active = state.museum.size > 0 && museumMatchesFilter(m);
+      mk.setIcon(museumIcon(active));
+      mk.setOpacity(state.museum.size && !active ? 0.35 : 1);
+    });
+  }
+
+  if ($('#f-show-museums')) {
+    $('#f-show-museums').addEventListener('change', syncMuseumLayer);
+  }
 
   /* ============================ PREDMETI ============================ */
 
@@ -936,6 +1028,7 @@
     osveziPanel();
     cluster.clearLayers();
     cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
+    syncMuseumLayer();
     var predmeta = state.filtered.reduce(function (n, s) {
       return n + (s._findsVisible || s._finds).length;
     }, 0);
@@ -959,7 +1052,7 @@
     } finally {
       window.__VINCA_MUTE_PISMO = false;
       if (window.VINCA_PISMO && window.VINCA_PISMO.tekuće() === 'cyr' &&
-          !(window.VINCA_I18N && window.VINCA_I18N.tekući() === 'en')) {
+          !(window.VINCA_I18N && window.VINCA_I18N.isForeign && window.VINCA_I18N.isForeign())) {
         window.VINCA_PISMO.postavi('cyr', false);
       }
     }
@@ -1144,7 +1237,7 @@
   /* ============================ METODOLOGIJA ============================ */
 
   function renderAbout() {
-    var en = I18N && I18N.tekući() === 'en';
+    var strani = I18N && I18N.isForeign && I18N.isForeign();
     var n = ALL.length;
     var byCul = facet('culture'), byType = facet('sitetype');
     var predmeta = ALL.reduce(function (a, s) {
@@ -1156,7 +1249,7 @@
     ALL.forEach(function (s) { s.country.split('/').forEach(function (c) { drzave.add(c.trim()); }); });
     var muzeja = Object.keys(muCounts).length;
     var bezSlike = ALL.filter(function (s) { return !s._slike.length; }).length;
-    var loc = en ? 'en-GB' : 'sr-RS';
+    var loc = (I18N && I18N.numberLocale) ? I18N.numberLocale() : (strani ? 'en-GB' : 'sr-RS');
 
     var cultTable =
       '<table class="meta"><thead><tr><th>' + t('about.th.culture') + '</th><th>' + t('about.th.duration') +
@@ -1228,7 +1321,7 @@
       '</div>';
 
     var body;
-    if (en) {
+    if (strani) {
       body =
         t('about.unit', { bez: bezSlike, n: n }) +
         t('about.cultures_h') + t('about.cultures_p') + cultTable + cultList +
@@ -1395,36 +1488,60 @@
     download('vinca-corpus.geojson', JSON.stringify(gj, null, 2), 'application/geo+json');
   });
 
-  /* ============================ VIEW SWITCH ============================ */
-
-  var tabs = {
-    '#tab-map': '#view-map', '#tab-gallery': '#view-gallery',
-    '#tab-table': '#view-table', '#tab-stats': '#view-stats',
-    '#tab-about': '#view-about'
-  };
-  Object.keys(tabs).forEach(function (t) {
-    $(t).addEventListener('click', function () {
-      Object.keys(tabs).forEach(function (x) {
-        $(x).classList.toggle('active', x === t);
-        $(tabs[x]).classList.toggle('active', x === t);
-      });
-      if (t === '#tab-map') setTimeout(function () { map.invalidateSize(); }, 30);
-      if (t === '#tab-stats' && window.VINCA_STATS) {
-        try { window.VINCA_STATS.render(state.filtered, true); } catch (err) {
-          console.warn('VINCA_STATS', err);
-        }
-        setTimeout(function () {
-          try { window.VINCA_STATS.resize(); } catch (err) { /* ignore */ }
-        }, 40);
-      }
-      if (uzak.matches) zatvoriFioku();
-    });
-  });
-
   /* ======================= FIOKA I LEGENDA ======================= */
 
   var uzak = window.matchMedia('(max-width: 900px)');
   var telefon = window.matchMedia('(max-width: 700px)');
+
+  /* ============================ VIEW SWITCH ============================ */
+
+  function showView(page) {
+    var R = window.VINCA_ROUTER;
+    var pages = (R && R.PAGES) || {
+      map: { tab: '#tab-map', view: '#view-map' },
+      gallery: { tab: '#tab-gallery', view: '#view-gallery' },
+      tables: { tab: '#tab-table', view: '#view-table' },
+      statistics: { tab: '#tab-stats', view: '#view-stats' },
+      methodology: { tab: '#tab-about', view: '#view-about' }
+    };
+    if (!pages[page]) page = 'map';
+
+    Object.keys(pages).forEach(function (p) {
+      var meta = pages[p];
+      var tabEl = $(meta.tab);
+      var viewEl = $(meta.view);
+      if (tabEl) tabEl.classList.toggle('active', p === page);
+      if (viewEl) viewEl.classList.toggle('active', p === page);
+    });
+
+    if (page === 'map') setTimeout(function () { map.invalidateSize(); }, 30);
+    if (page === 'statistics' && window.VINCA_STATS) {
+      try { window.VINCA_STATS.render(state.filtered, true); } catch (err) {
+        console.warn('VINCA_STATS', err);
+      }
+      setTimeout(function () {
+        try { window.VINCA_STATS.resize(); } catch (err) { /* ignore */ }
+      }, 40);
+    }
+    if (uzak.matches) zatvoriFioku();
+  }
+
+  if (window.VINCA_ROUTER) {
+    window.VINCA_ROUTER.onPage(showView);
+    showView(window.VINCA_ROUTER.current().page);
+    Object.keys(window.VINCA_ROUTER.PAGES).forEach(function (page) {
+      var tabEl = $(window.VINCA_ROUTER.PAGES[page].tab);
+      if (!tabEl) return;
+      tabEl.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        if (e.button != null && e.button !== 0) return;
+        e.preventDefault();
+        window.VINCA_ROUTER.setPage(page);
+      });
+    });
+  } else {
+    showView('map');
+  }
 
   function osveziKartu() {
     setTimeout(function () { map.invalidateSize(); }, 220);
@@ -1509,7 +1626,8 @@
       return '<li><span class="dot" style="background:' + cu.color + '"></span>' + esc(culLabel(k)) + '</li>';
     }).join('') +
       '<li><span class="dot" style="background:transparent;border:2px solid var(--fg-dim)"></span>' +
-      t('legend.hollow') + '</li>';
+      t('legend.hollow') + '</li>' +
+      '<li><span class="legend-museum-swatch"></span>' + t('legend.museums') + '</li>';
     $('#legend-note').textContent = t('legend.note');
   }
 

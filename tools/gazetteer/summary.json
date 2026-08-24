@@ -1,0 +1,51 @@
+{
+ "generated": "2026-08-21",
+ "catalogue_records_at_start": 246,
+ "records_by_file": {
+  "nwserbia-364-sites.ndjson": 364,
+  "ap-index-sites.ndjson": 241,
+  "milanovic-starinar69-sites.ndjson": 142,
+  "nkd-register-sites.ndjson": 84,
+  "agsrb-coord-sites.ndjson": 293,
+  "agsrb-district-sites.ndjson": 569,
+  "agsrb-maplist-sites.ndjson": 902,
+  "maric-vrsac-sites.ndjson": 41,
+  "aleksinac-sites.ndjson": 20
+ },
+ "records_total": 2656,
+ "distinct_findspot_keys": 1882,
+ "records_sharing_a_key_with_another_record": 691,
+ "new_to_catalogue": 2305,
+ "already_in_catalogue": 351,
+ "with_any_coordinate": 663,
+ "with_a_coordinate_published_by_the_source": 418,
+ "with_a_coordinate_retrieved_from_a_naming_authority": 245,
+ "coordinate_retrieval_by_authority": {
+  "GeoNames": 176,
+  "OpenStreetMap": 55,
+  "IS NKD heritage register": 14
+ },
+ "still_without_a_coordinate": 1993,
+ "still_without_a_coordinate_but_village_located": 1279,
+ "with_a_register_coordinate_candidate": 76,
+ "coordinate_candidates_by_match_quality": {
+  "findspot name agrees and is unique in the register, settlement not confirmed": 52,
+  "findspot name and settlement both agree": 24
+ },
+ "with_findspot_name_distinct_from_settlement": 2416,
+ "nwserbia_position_precision": {
+  "very approximately": 70,
+  "precise": 185,
+  "approximately": 109
+ },
+ "on_chapman_1981_vinca_list": 156,
+ "records_the_source_calls_vinca": 235,
+ "records_dated_neolithic_or_eneolithic": 576,
+ "neolithic_or_eneolithic_with_a_coordinate": 222,
+ "how_to_read_a_coordinate": {
+  "published by the source": "lat/lon present and no coordinate_authority field",
+  "retrieved from a naming authority": "lat/lon present and coordinate_authority names GeoNames, OpenStreetMap or the IS NKD heritage register; coordinate_match says how safe the match is",
+  "not placed": "lat/lon null. coordinate_match says why; coordinate_candidates lists rejected name matches; settlement_coordinate, when present, is the village centre and NOT the findspot"
+ },
+ "nothing_is_interpolated": "No coordinate in this file was estimated, averaged or read off a printed map. Every one is either published by the source or is the position a named authority gives for the same toponym."
+}

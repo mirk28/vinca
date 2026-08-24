@@ -1,0 +1,690 @@
+[
+  {
+    "name": "Arheologičeski muzej Varna",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Arheološka zbirka Filozofskog fakulteta u Beogradu",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Arheološki institut, Beograd",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Arheološki muzej Krakov",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Arheološki muzej na Makedonija, Skopje",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Arheološki muzej u Zagrebu",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Arheološki muzej, Krakov",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Centar za konzervaciju i arheologiju Crne Gore",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Černovački muzej",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Cleveland Museum of Art",
+    "sites": 1,
+    "zbirka": {
+      "id": "zbr-014",
+      "lat": 41.5085,
+      "lon": -81.612,
+      "name": "Muzej umetnosti u Klivlendu — vinčanske figurine",
+      "country": "Sjedinjene Države",
+      "region": "Ohajo, Klivlend — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Complexul Muzeal „Iulian Antonescu\", Bacău",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Complexul Muzeal Național Moldova, Iași",
+    "sites": 5,
+    "zbirka": null
+  },
+  {
+    "name": "Complexul Muzeal Național Neamț, Piatra Neamț",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Deutsches Archäologisches Institut, studijska zbirka",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Freie Universität Berlin, studijska zbirka",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Gradski muzej Odžaci",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Gradski muzej Subotica",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Gradski muzej Vinkovci",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Gradski muzej Vukovar",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Institut arheologije NANU, Kijev",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Institut za arheologiju, Beograd",
+    "sites": 4,
+    "zbirka": null
+  },
+  {
+    "name": "Institut za arheologiju, Zagreb",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Institutul de Arheologie „Vasile Pârvan\", Bucureşti",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Institutul de Cercetări Eco-Muzeale, Tulcea",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Istoričeski muzej Dupnica",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Istoričeski muzej Nova Zagora",
+    "sites": 2,
+    "zbirka": {
+      "id": "zbr-008",
+      "lat": 42.4925,
+      "lon": 26.0136,
+      "name": "Istorijski muzej Nova Zagora",
+      "country": "Bugarska",
+      "region": "Oblast Sliven, Nova Zagora — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Janus Pannonius Múzeum, Pécs",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Jósa András Múzeum, Nyíregyháza",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Magyar Nemzeti Múzeum, Budapest",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Munkácsy Mihály Múzeum, Békéscsaba",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej „Neolitni žilišta\", Stara Zagora",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej Borščiv",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej Brodskog Posavlja, Slavonski Brod",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej cucutenske eneolitske umetnosti, Piatra Neamț",
+    "sites": 4,
+    "zbirka": {
+      "id": "zbr-001",
+      "lat": 46.9278,
+      "lon": 26.3703,
+      "name": "Muzej cucutenske eneolitske umetnosti, Piatra Neamț",
+      "country": "Rumunija",
+      "region": "Županija Neamț, Piatra Neamț — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Muzej grada Beograda",
+    "sites": 15,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej grada Novog Sada",
+    "sites": 1,
+    "zbirka": {
+      "id": "zbr-011",
+      "lat": 45.2477,
+      "lon": 19.8636,
+      "name": "Muzej grada Novog Sada, Petrovaradin",
+      "country": "Srbija",
+      "region": "Južnobački okrug, Petrovaradinska tvrđava"
+    }
+  },
+  {
+    "name": "Muzej istočne Bosne, Tuzla",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej Kosova, Priština",
+    "sites": 6,
+    "zbirka": {
+      "id": "zbr-010",
+      "lat": 42.664,
+      "lon": 21.1638,
+      "name": "Muzej Kosova, Priština",
+      "country": "Kosovo",
+      "region": "Priština — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Muzej Krajine, Negotin",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej Lepenski Vir, Donji Milanovac",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej Slavonije, Osijek",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej tripoljske kulture, Bilče-Zolote",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej tripoljske kulture, Perejaslav",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej u Kosovskoj Mitrovici",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej u Majdanpeku",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej u Smederevskoj Palanci",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej u Talnom",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej Vojvodine, Novi Sad",
+    "sites": 5,
+    "zbirka": null
+  },
+  {
+    "name": "Muzej vučedolske kulture, Vučedol",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul „Vasile Pârvan\", Bârlad",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Banatului Montan, Reșița",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Banatului, Timișoara",
+    "sites": 5,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Cetatea Histria",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Civilizației Dacice și Romane, Deva",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Civilizaţiei Gumelniţa, Olteniţa",
+    "sites": 2,
+    "zbirka": {
+      "id": "zbr-009",
+      "lat": 44.0869,
+      "lon": 26.6383,
+      "name": "Muzej gumelnicke civilizacije, Olteniţa",
+      "country": "Rumunija",
+      "region": "Județ Călărași, Olteniţa — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Muzeul Cucuteni, Băiceni",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul de Istorie Națională și Arheologie Constanța",
+    "sites": 5,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Dunării de Jos, Călărași",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Județean Botoșani",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Județean de Etnografie și al Regimentului de Graniță, Caransebeș",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Județean Teohari Antonescu, Giurgiu",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Municipiului Bucureşti",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Municipiului Bucureşti — palata Șuțu",
+    "sites": 2,
+    "zbirka": {
+      "id": "zbr-007",
+      "lat": 44.4322,
+      "lon": 26.103,
+      "name": "Muzej grada Bukurešta — palata Șuțu",
+      "country": "Rumunija",
+      "region": "Bukurešt, Univerzitetski trg — palata Șuțu"
+    }
+  },
+  {
+    "name": "Muzeul Național de Istorie a Moldovei, Chișinău",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Național de Istorie a României, Bucureşti",
+    "sites": 12,
+    "zbirka": {
+      "id": "zbr-006",
+      "lat": 44.4318,
+      "lon": 26.0987,
+      "name": "Nacionalni muzej istorije Rumunije, Bukurešt",
+      "country": "Rumunija",
+      "region": "Bukurešt, Kalea Viktorijej — zgrada muzeja, riznica"
+    }
+  },
+  {
+    "name": "Muzeul Național de Istorie a Transilvaniei, Cluj",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Național Secuiesc, Sfântu Gheorghe",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Olteniei, Craiova",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Muzeul Regiunii Porților de Fier, Drobeta-Turnu Severin",
+    "sites": 6,
+    "zbirka": null
+  },
+  {
+    "name": "Nacionalni muzej istorije Moldavije, Kišinjev",
+    "sites": 1,
+    "zbirka": {
+      "id": "zbr-003",
+      "lat": 47.0244,
+      "lon": 28.8317,
+      "name": "Nacionalni muzej istorije Moldavije, Kišinjev",
+      "country": "Moldavija",
+      "region": "Kišinjev — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Nacionalni muzej istorije Ukrajine, Kijev",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "NAIM, Sofija",
+    "sites": 8,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Crne Gore",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Kikinda",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Kragujevac",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Kraljevo",
+    "sites": 4,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Kruševac",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Leskovac",
+    "sites": 18,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Niš",
+    "sites": 6,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Pančevo",
+    "sites": 5,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Požarevac",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Šabac",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Toplice, Prokuplje",
+    "sites": 2,
+    "zbirka": {
+      "id": "zbr-013",
+      "lat": 43.234,
+      "lon": 21.5878,
+      "name": "Narodni muzej Toplice, Prokuplje",
+      "country": "Srbija",
+      "region": "Toplički okrug, Prokuplje — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Narodni muzej u Beogradu",
+    "sites": 26,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Užice",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Valjevo",
+    "sites": 6,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Vranje",
+    "sites": 9,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Vršac",
+    "sites": 3,
+    "zbirka": null
+  },
+  {
+    "name": "Narodni muzej Zrenjanin",
+    "sites": 4,
+    "zbirka": null
+  },
+  {
+    "name": "Naturhistorisches Museum, Beč",
+    "sites": 2,
+    "zbirka": {
+      "id": "zbr-004",
+      "lat": 48.2053,
+      "lon": 16.3597,
+      "name": "Prirodnjački muzej u Beču — cucutenska zbirka",
+      "country": "Austrija",
+      "region": "Beč — Prirodnjački muzej, praistorijsko odeljenje"
+    }
+  },
+  {
+    "name": "Naturhistorisches Museum, Wien",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "nije objavljeno",
+    "sites": 461,
+    "zbirka": null
+  },
+  {
+    "name": "Odeski arheološki muzej",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Peabody Museum, Harvard",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen arheologičeski muzej Plovdiv",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen arheologičeski muzej Varna",
+    "sites": 1,
+    "zbirka": {
+      "id": "zbr-015",
+      "lat": 43.2088,
+      "lon": 27.9166,
+      "name": "Arheološki muzej u Varni — hamangijska plastika",
+      "country": "Bugarska",
+      "region": "Varnenska oblast, Varna — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Regionalen istoričeski muzej Dobrič",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Kjustendil",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Pazardžik",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Pernik",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Ruse",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Stara Zagora",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Šumen",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Targovište",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Veliko Tarnovo",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Regionalen istoričeski muzej Vraca",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "UCLA, studijska zbirka",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Univerzitet u Kilu, studijska zbirka",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Zamak kulture Belimarković, Vrnjačka Banja",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Zavičajni muzej Ćuprija",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Zavičajni muzej Knjaževac",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Zavičajni muzej Paraćin",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Zavičajni muzej Ruma",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Zavičajni muzej Trstenik",
+    "sites": 2,
+    "zbirka": null
+  },
+  {
+    "name": "Zavičajni muzej u Jagodini",
+    "sites": 1,
+    "zbirka": {
+      "id": "zbr-012",
+      "lat": 43.9772,
+      "lon": 21.2612,
+      "name": "Zavičajni muzej u Jagodini",
+      "country": "Srbija",
+      "region": "Pomoravski okrug, Jagodina — zgrada muzeja"
+    }
+  },
+  {
+    "name": "Zavičajni muzej Župe, Aleksandrovac",
+    "sites": 1,
+    "zbirka": null
+  },
+  {
+    "name": "Zbirka Platar, Kijev",
+    "sites": 1,
+    "zbirka": {
+      "id": "zbr-005",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "name": "Zbirka Platar, Kijev",
+      "country": "Ukrajina",
+      "region": "Kijev — privatna zbirka, izlagana u zemlji i inostranstvu"
+    }
+  },
+  {
+    "name": "Zemaljski muzej Bosne i Hercegovine, Sarajevo",
+    "sites": 10,
+    "zbirka": null
+  }
+]

@@ -64,13 +64,14 @@ html, body {
 .brand em { color: var(--accent); font-style: normal; }
 
 .viewswitch { display: flex; gap: 2px; background: var(--bg3); padding: 3px; border-radius: var(--radius); }
-.viewswitch button {
+.viewswitch a {
   background: transparent; border: 0; color: var(--fg-dim);
   padding: 7px 14px; border-radius: 6px; cursor: pointer;
   font-family: inherit; font-size: 13px; white-space: nowrap;
+  text-decoration: none; display: inline-block;
 }
-.viewswitch button:hover { color: var(--fg); }
-.viewswitch button.active { background: var(--accent); color: #12151b; font-weight: 600; }
+.viewswitch a:hover { color: var(--fg); }
+.viewswitch a.active { background: var(--accent); color: #12151b; font-weight: 600; }
 
 .topright { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 
@@ -293,6 +294,27 @@ body.filters-closed #sidebar {
 .pin.zbirka {
   border-radius: 1px; border-style: dashed;
   box-shadow: 0 0 0 1px rgba(0,0,0,.45), 0 1px 4px rgba(0,0,0,.6);
+}
+/* Muzejski sloj — zgrada ustanove, ne nalazište. */
+.pin-museum {
+  width: 14px; height: 14px;
+  background: #c9a227;
+  border: 2px solid rgba(18,21,27,.92);
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(201,162,39,.55), 0 1px 5px rgba(0,0,0,.65);
+}
+.pin-museum.is-active {
+  background: #f0d060;
+  box-shadow: 0 0 0 2px #f0d060, 0 2px 8px rgba(0,0,0,.75);
+}
+.legend-museum-swatch {
+  display: inline-block;
+  width: 11px; height: 11px;
+  background: #c9a227;
+  border: 1.5px solid rgba(18,21,27,.9);
+  border-radius: 2px;
+  vertical-align: -1px;
+  margin-right: .35rem;
 }
 /* Šupalj marker = nalazište bez ijedne objavljene figurine (obim neobjavljen). */
 .pin.hollow { box-shadow: 0 0 0 1px rgba(0,0,0,.75), 0 1px 5px rgba(0,0,0,.7); }
@@ -732,8 +754,8 @@ td.ds { color: var(--fg-dim); max-width: 44ch; }
     background: #12151b; border-top: 1px solid var(--line);
     padding-bottom: env(safe-area-inset-bottom);
   }
-  .viewswitch button { flex: 1; border-radius: 0; padding: 14px 1px; font-size: 10.5px; }
-  .viewswitch button.active { background: transparent; color: var(--accent); box-shadow: inset 0 2px 0 var(--accent); }
+  .viewswitch a { flex: 1; border-radius: 0; padding: 14px 1px; font-size: 10.5px; text-align: center; }
+  .viewswitch a.active { background: transparent; color: var(--accent); box-shadow: inset 0 2px 0 var(--accent); }
 
   .lang-dd select { padding: 8px 26px 8px 10px; font-size: 12px; min-height: 36px; }
 

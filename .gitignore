@@ -5,3 +5,5 @@ __pycache__/
 npm-debug.log*
 .DS_Store
 Thumbs.db
+# Siovi PDF/HTML izvori za gazetteer — preveliki za GitHub.
+tools/gazetteer/_raw/

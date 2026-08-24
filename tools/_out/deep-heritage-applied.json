@@ -1,0 +1,18 @@
+{
+  "commonsApplied": 3,
+  "europeanaApplied": 49,
+  "commonsBySite": {
+    "vin-001": 1,
+    "cuc-001": 1,
+    "kar-001": 1
+  },
+  "europeanaBySite": {
+    "cuc-001": 6,
+    "ham-002": 3,
+    "ham-001": 31,
+    "sta-001": 1,
+    "kar-012": 1,
+    "kar-001": 6,
+    "vuc-001": 1
+  }
+}
