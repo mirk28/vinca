@@ -470,7 +470,26 @@ body.filters-closed #sidebar {
 }
 .d-site-link .d-site-meta {
   margin-left: auto; color: var(--fg-dim); font-size: 11px;
+  display: inline-flex; align-items: center; gap: 6px;
 }
+.d-site-link .d-site-nfig {
+  color: var(--accent); font-family: var(--mono); font-size: 10.5px;
+}
+.d-cul-split {
+  list-style: none; padding: 0; margin: 0 0 14px;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.d-cul-split li {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; padding: 4px 2px;
+}
+.d-cul-split .dot {
+  width: 9px; height: 9px; border-radius: 50%; flex: 0 0 9px;
+}
+.d-cul-split b {
+  margin-left: auto; font-family: var(--mono); font-size: 13px;
+}
+.tip .t-cul-split { margin-top: 2px; line-height: 1.55; }
 .d-src li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); }
 .d-links { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
 .d-links a {

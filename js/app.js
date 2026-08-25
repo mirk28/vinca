@@ -463,9 +463,23 @@
   var museumFilterFromMap = false;
 
   function museumTipHtml(m) {
+    var nalazista = sitesForMuseum(m);
+    var predmeti = findsForMuseum(m);
+    var byCul = nfigByCultureForMuseum(m, nalazista);
+    var figurina = byCul.reduce(function (a, x) { return a + x.n; }, 0);
+    var culLine = byCul.map(function (c) {
+      return '<span style="color:' + c.color + '">' + esc(c.short) + '</span>&nbsp;<b>' + c.n + '</b>';
+    }).join(' · ');
     return '<div class="t-name" data-lat>' + esc(m.name) + '</div>' +
       (m.country ? '<div class="t-modern" data-lat>' + esc(zemlja(m.country) || m.country) + '</div>' : '') +
-      '<div class="t-meta">' + t('museum.tip.sites') + '<b>' + (m.sites || 0) + '</b></div>' +
+      '<div class="t-meta">' + t('museum.tip.sites') + '<b>' + nalazista.length + '</b></div>' +
+      (figurina
+        ? '<div class="t-meta">' + t('museum.tip.nfig') + '<b>' + figurina + '</b></div>' +
+          (culLine ? '<div class="t-meta t-cul-split">' + culLine + '</div>' : '')
+        : '') +
+      (predmeti.length
+        ? '<div class="t-meta">' + t('museum.tip.finds') + '<b>' + predmeti.length + '</b></div>'
+        : '') +
       '<div class="t-coord">' + m.lat.toFixed(4) + ', ' + m.lon.toFixed(4) + '</div>' +
       '<div class="t-cta">' + t('museum.tip.cta') + '</div>';
   }
@@ -695,6 +709,50 @@
     });
   }
 
+  /* Obim zbirke (nfig) po nalazištima koja navode ovaj muzej — uključuje i
+     građu koja nije izdvojena kao pojedinačni katalogski predmet. Kad nalazište
+     deli građu na više ustanova, udeo nije poznat pa se nfig deli ravnomerno. */
+  function nfigShareForSite(s, names) {
+    if (!s.nfig) return 0;
+    var museums = s.museum || [];
+    var hit = 0;
+    museums.forEach(function (name) { if (names[name]) hit++; });
+    if (!hit) return 0;
+    if (museums.length <= 1) return s.nfig;
+    return Math.max(1, Math.round(s.nfig * hit / museums.length));
+  }
+
+  function nfigByCultureForMuseum(m, nalazista) {
+    var names = museumNames(m);
+    var list = nalazista || sitesForMuseum(m);
+    var by = {};
+    list.forEach(function (s) {
+      var share = nfigShareForSite(s, names);
+      if (!share) return;
+      by[s.culture] = (by[s.culture] || 0) + share;
+    });
+    return CUL_KEYS.filter(function (k) { return by[k]; }).map(function (k) {
+      var cu = META.cultures[k];
+      return { key: k, n: by[k], color: cu.color, short: cu.short, label: culLabel(k) };
+    });
+  }
+
+  function nfigForMuseum(m, nalazista) {
+    return nfigByCultureForMuseum(m, nalazista).reduce(function (a, x) { return a + x.n; }, 0);
+  }
+
+  function museumCultureSplitHtml(byCul) {
+    if (!byCul.length) return '';
+    return '<div class="d-section-title">' + t('detail.museum_by_culture') + '</div>' +
+      '<ul class="d-cul-split">' + byCul.map(function (c) {
+        return '<li>' +
+          '<span class="dot" style="background:' + c.color + '"></span>' +
+          '<span data-lat>' + esc(c.label) + '</span>' +
+          '<b style="color:' + c.color + '">' + c.n + '</b>' +
+          '</li>';
+      }).join('') + '</ul>';
+  }
+
   function openDetail(s) {
     otvoreno = s;
     otvorenoMuzej = null;
@@ -746,6 +804,8 @@
     otvorenoMuzej = m;
     var nalazista = sitesForMuseum(m);
     var predmeti = findsForMuseum(m);
+    var byCul = nfigByCultureForMuseum(m, nalazista);
+    var figurina = byCul.reduce(function (a, x) { return a + x.n; }, 0);
     var saSlikom = predmeti.filter(function (f) { return f._mala; }).length;
     var wikiQ = encodeURIComponent(m.name.replace(/\s*\(.*?\)\s*/g, '').split('—')[0].trim());
     var html =
@@ -756,6 +816,10 @@
       '<div class="d-badges">' +
         '<span class="d-badge" style="background:rgba(98,195,232,.14);color:var(--museum);border:1px solid rgba(98,195,232,.35)">' +
           t('detail.museum_sites_n', { n: nalazista.length }) + '</span>' +
+        (figurina
+          ? '<span class="d-badge" style="background:rgba(201,162,39,.14);color:var(--accent);border:1px solid rgba(201,162,39,.35)">' +
+              t('detail.museum_nfig_n', { n: figurina }) + '</span>'
+          : '') +
         '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' +
           t('detail.museum_finds_n', { n: predmeti.length }) + '</span>' +
         (saSlikom
@@ -767,6 +831,10 @@
               esc(confTxt(m.conf)) + '</span>'
           : '') +
       '</div>' +
+      (figurina
+        ? '<p class="d-desc" style="color:var(--fg-dim)">' + t('detail.museum_nfig_note', { n: figurina }) + '</p>'
+        : '') +
+      museumCultureSplitHtml(byCul) +
       (predmeti.length
         ? '<div class="d-section-title">' + t('detail.finds', { n: predmeti.length }) + '</div>' +
           '<div class="finds">' + predmeti.map(function (f) {
@@ -777,10 +845,13 @@
         ? '<div class="d-section-title">' + t('detail.museum_sites', { n: nalazista.length }) + '</div>' +
           '<ul class="d-src d-museum-sites">' + nalazista.map(function (s) {
             var cu = META.cultures[s.culture];
+            var nfigTxt = s.nfig
+              ? '<span class="d-site-nfig">' + t('detail.museum_site_nfig', { n: s.nfig }) + '</span>'
+              : '';
             return '<li><button type="button" class="d-site-link" data-open-site="' + esc(s.id) + '">' +
               '<span class="dot" style="background:' + cu.color + '"></span>' +
               '<span data-lat>' + esc(s.name) + '</span>' +
-              '<span class="d-site-meta">' + esc(culLabel(s.culture)) + '</span>' +
+              '<span class="d-site-meta">' + esc(culLabel(s.culture)) + nfigTxt + '</span>' +
               '</button></li>';
           }).join('') + '</ul>'
         : '') +
@@ -789,6 +860,8 @@
         '<dt>' + t('detail.coords') + '</dt><dd class="d-coord">' +
           m.lat.toFixed(5) + ', ' + m.lon.toFixed(5) + '<br>' +
           dms(m.lat, true) + ' &nbsp; ' + dms(m.lon, false) + '</dd>' +
+        '<dt>' + t('detail.nfig') + '</dt><dd>' +
+          (figurina ? t('detail.nfig_n', { n: figurina }) : t('detail.nfig_none')) + '</dd>' +
       '</dl>' +
       '<div class="d-links">' +
         '<a href="https://www.openstreetmap.org/?mlat=' + m.lat + '&mlon=' + m.lon + '#map=15/' + m.lat + '/' + m.lon + '" target="_blank" rel="noopener" data-lat>OpenStreetMap</a>' +
