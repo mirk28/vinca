@@ -509,6 +509,7 @@
           }
         }
       }
+      openMuseumDetail(m);
       filterSitesByMuseum(canon);
     });
     mk.museumRef = m;
@@ -573,13 +574,17 @@
       rows.join('') + '</ul></div>';
   }
 
-  function findCard(f, klasa) {
+  function findCard(f, klasa, opts) {
+    opts = opts || {};
     var ft = META.findtypes[f.type] || { label: f.type, icon: '·' };
     var tip = ftLabel(f.type);
     var slika = f._mala
       ? '<img src="' + esc(f._mala) + '" alt="' + esc(f.title) + '" loading="lazy">'
       : '<div class="noimg">' + ft.icon + '</div>';
     var mere = [f.material, f.h ? f.h + ' cm' : ''].filter(Boolean).join(' · ');
+    var kontekst = opts.fromMuseum
+      ? (f._site ? '<br><span data-lat>' + esc(f._site.name) + '</span>' : '')
+      : (f.museum ? '<br><span data-lat>' + esc(f.museum) + '</span>' : '');
     return '<div class="' + klasa + '" data-fid="' + esc(f.fid) + '" data-site="' + esc(f._site.id) + '">' +
       slika +
       '<div class="fmeta">' +
@@ -587,7 +592,7 @@
         '<div class="fsub">' + ft.icon + ' ' + esc(tip.toLowerCase()) +
           (mere ? '<br>' + esc(mere) : '') +
           (f.dating ? '<br><span data-lat>' + esc(f.dating) + '</span>' : '') +
-          (f.museum ? '<br><span data-lat>' + esc(f.museum) + '</span>' : '') +
+          kontekst +
           (f.inv ? ' <span data-lat>' + esc(f.inv) + '</span>' : '') + '</div>' +
         '<div class="flic">' + (f._free
           ? '<span data-lat>' + esc(f.credit) + ' · ' + esc(f.license) + '</span>'
@@ -633,9 +638,45 @@
   /* ============================ DETALJ ============================ */
 
   var otvoreno = null;
+  var otvorenoMuzej = null;
+
+  function museumNames(m) {
+    var names = {};
+    names[m.name] = 1;
+    (m.aliases || []).forEach(function (a) { if (a) names[a] = 1; });
+    return names;
+  }
+
+  function findsForMuseum(m) {
+    var names = museumNames(m);
+    var out = [];
+    ALL.forEach(function (s) {
+      (s._findsVisible || s._finds).forEach(function (f) {
+        if (f.museum && names[f.museum]) out.push(f);
+      });
+    });
+    out.sort(function (a, b) {
+      return (b._mala ? 1 : 0) - (a._mala ? 1 : 0) ||
+        culOrder(a._site.culture) - culOrder(b._site.culture) ||
+        a._site.name.localeCompare(b._site.name, 'sr') ||
+        String(a.fid).localeCompare(String(b.fid));
+    });
+    return out;
+  }
+
+  function sitesForMuseum(m) {
+    var names = museumNames(m);
+    return ALL.filter(function (s) {
+      return (s.museum || []).some(function (name) { return names[name]; });
+    }).sort(function (a, b) {
+      return culOrder(a.culture) - culOrder(b.culture) ||
+        a.name.localeCompare(b.name, 'sr');
+    });
+  }
 
   function openDetail(s) {
     otvoreno = s;
+    otvorenoMuzej = null;
     var cu = META.cultures[s.culture], st = META.sitetypes[s.sitetype], bd = band(s.nfig);
     var wikiQ = encodeURIComponent(s.name.replace(/\s*\(.*?\)\s*/g, '').split('—')[0].trim());
     var html =
@@ -679,6 +720,65 @@
     $('#detail').classList.add('open');
   }
 
+  function openMuseumDetail(m) {
+    otvoreno = null;
+    otvorenoMuzej = m;
+    var nalazista = sitesForMuseum(m);
+    var predmeti = findsForMuseum(m);
+    var saSlikom = predmeti.filter(function (f) { return f._mala; }).length;
+    var wikiQ = encodeURIComponent(m.name.replace(/\s*\(.*?\)\s*/g, '').split('—')[0].trim());
+    var html =
+      '<span class="d-culture" data-lat style="color:var(--museum);border-color:rgba(98,195,232,.4)">' +
+        esc(t('detail.museum_badge')) + '</span>' +
+      '<h2 data-lat>' + esc(m.name) + '</h2>' +
+      (m.country ? '<div class="d-local" data-lat>' + esc(zemlja(m.country) || m.country) + '</div>' : '') +
+      '<div class="d-badges">' +
+        '<span class="d-badge" style="background:rgba(98,195,232,.14);color:var(--museum);border:1px solid rgba(98,195,232,.35)">' +
+          t('detail.museum_sites_n', { n: nalazista.length }) + '</span>' +
+        '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' +
+          t('detail.museum_finds_n', { n: predmeti.length }) + '</span>' +
+        (saSlikom
+          ? '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' +
+              t('detail.museum_images_n', { n: saSlikom }) + '</span>'
+          : '') +
+        (m.conf
+          ? '<span class="d-badge" style="background:#ffffff10;color:var(--fg-dim);border:1px solid var(--line)">' +
+              esc(confTxt(m.conf)) + '</span>'
+          : '') +
+      '</div>' +
+      (predmeti.length
+        ? '<div class="d-section-title">' + t('detail.finds', { n: predmeti.length }) + '</div>' +
+          '<div class="finds">' + predmeti.map(function (f) {
+            return findCard(f, 'find', { fromMuseum: true });
+          }).join('') + '</div>'
+        : '<p class="d-desc" style="color:var(--fg-dim)">' + t('detail.museum_finds_empty') + '</p>') +
+      (nalazista.length
+        ? '<div class="d-section-title">' + t('detail.museum_sites', { n: nalazista.length }) + '</div>' +
+          '<ul class="d-src d-museum-sites">' + nalazista.map(function (s) {
+            var cu = META.cultures[s.culture];
+            return '<li><button type="button" class="d-site-link" data-open-site="' + esc(s.id) + '">' +
+              '<span class="dot" style="background:' + cu.color + '"></span>' +
+              '<span data-lat>' + esc(s.name) + '</span>' +
+              '<span class="d-site-meta">' + esc(culLabel(s.culture)) + '</span>' +
+              '</button></li>';
+          }).join('') + '</ul>'
+        : '') +
+      '<dl class="d-grid">' +
+        '<dt>' + t('detail.location') + '</dt><dd data-lat>' + esc(zemlja(m.country) || m.country || '—') + '</dd>' +
+        '<dt>' + t('detail.coords') + '</dt><dd class="d-coord">' +
+          m.lat.toFixed(5) + ', ' + m.lon.toFixed(5) + '<br>' +
+          dms(m.lat, true) + ' &nbsp; ' + dms(m.lon, false) + '</dd>' +
+      '</dl>' +
+      '<div class="d-links">' +
+        '<a href="https://www.openstreetmap.org/?mlat=' + m.lat + '&mlon=' + m.lon + '#map=15/' + m.lat + '/' + m.lon + '" target="_blank" rel="noopener" data-lat>OpenStreetMap</a>' +
+        '<a href="https://www.google.com/maps/search/?api=1&query=' + m.lat + ',' + m.lon + '" target="_blank" rel="noopener" data-lat>Google Maps</a>' +
+        '<a href="https://www.google.com/search?q=' + wikiQ + '" target="_blank" rel="noopener">' + t('detail.wiki') + '</a>' +
+      '</div>';
+
+    $('#detail-body').innerHTML = html;
+    $('#detail').classList.add('open');
+  }
+
   $('#detail-close').addEventListener('click', function () { $('#detail').classList.remove('open'); });
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
@@ -687,6 +787,12 @@
   });
   $('#detail-body').addEventListener('click', function (e) {
     if (e.target.closest('a')) return;
+    var siteBtn = e.target.closest('[data-open-site]');
+    if (siteBtn) {
+      var site = ALL.find(function (x) { return x.id === siteBtn.getAttribute('data-open-site'); });
+      if (site) openDetail(site);
+      return;
+    }
     var k = e.target.closest('.find');
     if (k) otvoriSliku(nadjiPredmet(k.dataset.site, k.dataset.fid));
   });
@@ -1758,7 +1864,10 @@
       renderLegend();
       renderAbout();
       apply();
-      if (otvoreno && $('#detail').classList.contains('open')) openDetail(otvoreno);
+      if ($('#detail').classList.contains('open')) {
+        if (otvorenoMuzej) openMuseumDetail(otvorenoMuzej);
+        else if (otvoreno) openDetail(otvoreno);
+      }
     } finally {
       window.__VINCA_MUTE_PISMO = false;
     }
