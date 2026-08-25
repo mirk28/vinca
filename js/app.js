@@ -452,6 +452,8 @@
   var MUSEUMS = window.VINCA_MUSEUMS || [];
   var museumLayer = L.layerGroup().addTo(map);
   var museumIndex = {};
+  /* Filter muzeja postavljen klikom na marker — briše se kad se zatvori panel. */
+  var museumFilterFromMap = false;
 
   function museumTipHtml(m) {
     return '<div class="t-name" data-lat>' + esc(m.name) + '</div>' +
@@ -487,6 +489,15 @@
     apply();
   }
 
+  function clearMuseumMapFilter() {
+    if (!museumFilterFromMap) return;
+    museumFilterFromMap = false;
+    state.museum.clear();
+    var sel = padajuci.museum;
+    if (sel) sel.value = '';
+    apply();
+  }
+
   MUSEUMS.forEach(function (m) {
     var mk = L.marker([m.lat, m.lon], {
       icon: museumIcon(false),
@@ -510,6 +521,7 @@
         }
       }
       openMuseumDetail(m);
+      museumFilterFromMap = true;
       filterSitesByMuseum(canon);
     });
     mk.museumRef = m;
@@ -779,11 +791,19 @@
     $('#detail').classList.add('open');
   }
 
-  $('#detail-close').addEventListener('click', function () { $('#detail').classList.remove('open'); });
+  function closeDetail() {
+    var clearMuzej = museumFilterFromMap;
+    $('#detail').classList.remove('open');
+    otvoreno = null;
+    otvorenoMuzej = null;
+    if (clearMuzej) clearMuseumMapFilter();
+  }
+
+  $('#detail-close').addEventListener('click', closeDetail);
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
     if (!$('#lightbox').hidden) { zatvoriSliku(); return; }
-    $('#detail').classList.remove('open');
+    if ($('#detail').classList.contains('open')) closeDetail();
   });
   $('#detail-body').addEventListener('click', function (e) {
     if (e.target.closest('a')) return;
