@@ -342,6 +342,9 @@ body.filters-closed #sidebar {
   background: var(--museum-hot);
   box-shadow: 0 0 0 2px var(--museum-hot), 0 2px 8px rgba(0,0,0,.75);
 }
+/* Muzeji ispod markera nalazišta / klastera (markerPane = 600). */
+.leaflet-museums-pane { z-index: 350 !important; }
+.leaflet-marker-pane { z-index: 650 !important; }
 .legend-museum-swatch {
   display: inline-block;
   width: 11px; height: 11px;

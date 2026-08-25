@@ -450,12 +450,14 @@
   /* ============================ MUZEJI (sloj) ============================ */
 
   var MUSEUMS = window.VINCA_MUSEUMS || [];
-  /* Poseban pane ispod markerPane (600), da muzeji ne prekriju nalazišta. */
-  if (!map.getPane('museums')) {
-    map.createPane('museums');
-    map.getPane('museums').style.zIndex = 450;
+  /* Pane ispod markerPane (600) i shadowPane (500) — muzeji ostaju iza
+     nalazišta i klastera. createPane postoji u Leafletu; u smoke stubu takođe. */
+  var museumPaneName = 'museums';
+  if (typeof map.createPane === 'function' && !map.getPane(museumPaneName)) {
+    map.createPane(museumPaneName);
+    map.getPane(museumPaneName).style.zIndex = 350;
   }
-  var museumLayer = L.layerGroup({ pane: 'museums' }).addTo(map);
+  var museumLayer = L.layerGroup().addTo(map);
   var museumIndex = {};
   /* Filter muzeja postavljen klikom na marker — briše se kad se zatvori panel. */
   var museumFilterFromMap = false;
@@ -506,8 +508,10 @@
   MUSEUMS.forEach(function (m) {
     var mk = L.marker([m.lat, m.lon], {
       icon: museumIcon(false),
-      pane: 'museums',
-      riseOnHover: true
+      pane: museumPaneName,
+      /* Dodatni pojas ako pane nije dostupan — ispod podrazumevanog zIndex-a. */
+      zIndexOffset: -2000,
+      riseOnHover: false
     });
     mk.bindTooltip(function () { return museumTipHtml(m); },
       { className: 'tip', direction: 'auto', sticky: false });

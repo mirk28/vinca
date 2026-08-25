@@ -20,48 +20,54 @@ const dom = new JSDOM(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'), {
 });
 const { window } = dom;
 
-/* --- Minimalni Leaflet stub: beleži šta app.js traži od mape --- */
-const created = { markers: [], icons: [], tooltips: 0, clusterLayers: [] };
-const chain = obj => Object.assign(obj, {
-  addTo() { return this; }, on() { return this; }, off() { return this; },
-  setIcon(i) { this.icon = i; created.icons.push(i); return this; },
-  bindTooltip(html) {
-    created.tooltips++;
-    this.tip = typeof html === 'function' ? html : html;
-    return this;
-  },
-  unbindTooltip() { this.tip = null; return this; },
-  openPopup() { return this; }
-});
-const L = {
-  map: () => chain({
-    setView() { return this; }, invalidateSize() {}, flyTo() {}, setMaxBounds() {},
-    addLayer() { return this; }, removeLayer() { return this; },
-    hasLayer() { return true; },
-    getZoom: () => 6, fitBounds() {}
-  }),
-  tileLayer: () => chain({}),
-  control: { layers: () => chain({}), scale: () => chain({}), attribution: () => chain({}) },
-  divIcon: o => ({ html: o.html, size: o.iconSize }),
-  marker: (latlng, o) => chain({
-    latlng, options: o, icon: o && o.icon,
-    setIcon(i) { this.icon = i; return this; },
-    setOpacity() { return this; }
-  }),
-  layerGroup: () => chain({
-    clearLayers() {},
-    addLayer(m) { return this; },
-    eachLayer() {}
-  }),
-  markerClusterGroup: () => chain({
-    clearLayers() { created.clusterLayers = []; },
-    addLayers(ms) { created.clusterLayers = ms; created.markers = ms; },
-    addLayer(m) { created.clusterLayers.push(m); }
-  }),
-  latLngBounds: (...a) => ({ a }),
-  latLng: (...a) => ({ a }),
-  Browser: {}, DomEvent: { stop() {}, disableClickPropagation() {} }
-};
+  /* --- Minimalni Leaflet stub: beleži šta app.js traži od mape --- */
+  const created = { markers: [], icons: [], tooltips: 0, clusterLayers: [] };
+  const stubPanes = {};
+  const chain = obj => Object.assign(obj, {
+    addTo() { return this; }, on() { return this; }, off() { return this; },
+    setIcon(i) { this.icon = i; created.icons.push(i); return this; },
+    bindTooltip(html) {
+      created.tooltips++;
+      this.tip = typeof html === 'function' ? html : html;
+      return this;
+    },
+    unbindTooltip() { this.tip = null; return this; },
+    openPopup() { return this; }
+  });
+  const L = {
+    map: () => chain({
+      setView() { return this; }, invalidateSize() {}, flyTo() {}, setMaxBounds() {},
+      addLayer() { return this; }, removeLayer() { return this; },
+      hasLayer() { return true; },
+      getZoom: () => 6, fitBounds() {},
+      createPane(name) {
+        stubPanes[name] = stubPanes[name] || { style: { zIndex: '' } };
+        return stubPanes[name];
+      },
+      getPane(name) { return stubPanes[name] || null; }
+    }),
+    tileLayer: () => chain({}),
+    control: { layers: () => chain({}), scale: () => chain({}), attribution: () => chain({}) },
+    divIcon: o => ({ html: o.html, size: o.iconSize }),
+    marker: (latlng, o) => chain({
+      latlng, options: o, icon: o && o.icon,
+      setIcon(i) { this.icon = i; return this; },
+      setOpacity() { return this; }
+    }),
+    layerGroup: () => chain({
+      clearLayers() {},
+      addLayer(m) { return this; },
+      eachLayer() {}
+    }),
+    markerClusterGroup: () => chain({
+      clearLayers() { created.clusterLayers = []; },
+      addLayers(ms) { created.clusterLayers = ms; created.markers = ms; },
+      addLayer(m) { created.clusterLayers.push(m); }
+    }),
+    latLngBounds: (...a) => ({ a }),
+    latLng: (...a) => ({ a }),
+    Browser: {}, DomEvent: { stop() {}, disableClickPropagation() {} }
+  };
 
 window.L = L;
 window.URL.createObjectURL = () => 'blob:stub';
