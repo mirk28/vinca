@@ -450,7 +450,12 @@
   /* ============================ MUZEJI (sloj) ============================ */
 
   var MUSEUMS = window.VINCA_MUSEUMS || [];
-  var museumLayer = L.layerGroup().addTo(map);
+  /* Poseban pane ispod markerPane (600), da muzeji ne prekriju nalazišta. */
+  if (!map.getPane('museums')) {
+    map.createPane('museums');
+    map.getPane('museums').style.zIndex = 450;
+  }
+  var museumLayer = L.layerGroup({ pane: 'museums' }).addTo(map);
   var museumIndex = {};
   /* Filter muzeja postavljen klikom na marker — briše se kad se zatvori panel. */
   var museumFilterFromMap = false;
@@ -501,8 +506,8 @@
   MUSEUMS.forEach(function (m) {
     var mk = L.marker([m.lat, m.lon], {
       icon: museumIcon(false),
-      riseOnHover: true,
-      zIndexOffset: 200
+      pane: 'museums',
+      riseOnHover: true
     });
     mk.bindTooltip(function () { return museumTipHtml(m); },
       { className: 'tip', direction: 'auto', sticky: false });
