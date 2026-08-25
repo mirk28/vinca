@@ -340,6 +340,9 @@
     country: new Set(), museum: new Set(),
     from: META.span.from, to: META.span.to,
     onlyImg: false,
+    onlyFinds: false,
+    showSites: true,
+    showMuseums: true,
     filtered: ALL
   };
 
@@ -515,8 +518,8 @@
 
   function syncMuseumLayer() {
     var show = $('#f-show-museums');
-    var on = !show || show.checked;
-    if (on) {
+    if (show) show.checked = state.showMuseums;
+    if (state.showMuseums) {
       if (!map.hasLayer(museumLayer)) map.addLayer(museumLayer);
     } else if (map.hasLayer(museumLayer)) {
       map.removeLayer(museumLayer);
@@ -530,8 +533,19 @@
     });
   }
 
+  function syncSiteLayer() {
+    if (state.showSites) {
+      if (!map.hasLayer(cluster)) map.addLayer(cluster);
+    } else if (map.hasLayer(cluster)) {
+      map.removeLayer(cluster);
+    }
+  }
+
   if ($('#f-show-museums')) {
-    $('#f-show-museums').addEventListener('change', syncMuseumLayer);
+    $('#f-show-museums').addEventListener('change', function (e) {
+      state.showMuseums = e.target.checked;
+      apply();
+    });
   }
 
   /* ============================ PREDMETI ============================ */
@@ -886,6 +900,65 @@
     apply();
   });
 
+  function countVisibleMuseums() {
+    return MUSEUMS.filter(museumMatchesFilter).length;
+  }
+
+  function renderResultCount(predmeta, slika) {
+    var muzeja = countVisibleMuseums();
+    function item(key, body, pressed, muted) {
+      var cls = 'rc-item';
+      if (pressed && (key === 'finds' || key === 'images')) cls += ' is-on';
+      if (muted) cls += ' is-off';
+      return '<button type="button" class="' + cls + '" data-map-filter="' + key +
+        '" title="' + esc(t('results.tip.' + key)) + '" aria-pressed="' +
+        (pressed ? 'true' : 'false') + '">' + body + '</button>';
+    }
+    $('#resultcount').innerHTML =
+      item('sites',
+        '<b>' + state.filtered.length + '</b> / ' + ALL.length + ' ' + t('results.sites'),
+        state.showSites, !state.showSites) +
+      '<span class="rc-sep" aria-hidden="true">·</span>' +
+      item('finds',
+        '<b>' + predmeta + '</b> ' + t('results.finds'),
+        state.onlyFinds, false) +
+      '<span class="rc-sep" aria-hidden="true">·</span>' +
+      item('images',
+        '<b>' + slika + '</b> ' + t('results.images'),
+        state.onlyImg, false) +
+      '<span class="rc-sep" aria-hidden="true">·</span>' +
+      item('museums',
+        '<b>' + muzeja + '</b> ' + t('results.museums'),
+        state.showMuseums, !state.showMuseums);
+  }
+
+  $('#resultcount').addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-map-filter]');
+    if (!btn || !$('#resultcount').contains(btn)) return;
+    var key = btn.getAttribute('data-map-filter');
+    if (key === 'sites') {
+      state.showSites = !state.showSites;
+      apply();
+      return;
+    }
+    if (key === 'museums') {
+      state.showMuseums = !state.showMuseums;
+      apply();
+      return;
+    }
+    if (key === 'finds') {
+      state.onlyFinds = !state.onlyFinds;
+      apply();
+      return;
+    }
+    if (key === 'images') {
+      state.onlyImg = !state.onlyImg;
+      var imgBox = $('#only-img');
+      if (imgBox) imgBox.checked = state.onlyImg;
+      apply();
+    }
+  });
+
   var qEl = $('#q'), qTimer;
   qEl.addEventListener('input', function () {
     clearTimeout(qTimer);
@@ -933,6 +1006,7 @@
 
   function vanGrupa(s) {
     if (state.onlyImg && !s._slike.length) return false;
+    if (state.onlyFinds && !(s._findsVisible || s._finds).length) return false;
     if (state.q) {
       var hay = [s.name, s.local, s.phase, s.country, s.region, s.desc, s.digs,
                  META.cultures[s.culture].label, META.sitetypes[s.sitetype].label,
@@ -958,7 +1032,7 @@
      zapis koji pada na tačno jednu ulazi samo u nju. Isti prolaz meri i
      hronološki raspon za granice klizača. */
   function rasponOstalih() {
-    var imaFilter = state.onlyImg || !!state.q;
+    var imaFilter = state.onlyImg || state.onlyFinds || !!state.q;
     for (var g = 0; g < GRUPE.length; g++) {
       if (state[GRUPE[g].key].size) { imaFilter = true; break; }
     }
@@ -1027,18 +1101,16 @@
     state.filtered = ALL.filter(matches);
     osveziPanel();
     cluster.clearLayers();
-    cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
+    if (state.showSites) {
+      cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
+    }
+    syncSiteLayer();
     syncMuseumLayer();
     var predmeta = state.filtered.reduce(function (n, s) {
       return n + (s._findsVisible || s._finds).length;
     }, 0);
     var slika = state.filtered.reduce(function (n, s) { return n + s._slike.length; }, 0);
-    $('#resultcount').innerHTML = t('results.count', {
-      filtered: state.filtered.length,
-      total: ALL.length,
-      finds: predmeta,
-      images: slika
-    });
+    renderResultCount(predmeta, slika);
     // Dno fioke na telefonu: brojač je na vrhu, van vidokruga posle biranja
     // filtera, pa se ponavlja na dugmetu kojim se fioka zatvara.
     $('#drawer-apply').innerHTML = t('filter.apply_n', { n: state.filtered.length });

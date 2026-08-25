@@ -7,6 +7,8 @@
   --fg-dim: #98a1b0;
   --accent: #c9a227;
   --accent2: #4a90d9;
+  --museum: #62c3e8;
+  --museum-hot: #8ad6f0;
   --radius: 8px;
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
   --sans: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
@@ -171,8 +173,35 @@ body.filters-closed #sidebar {
 }
 .filter-select { cursor: pointer; }
 .panel .switchrow { margin-top: 10px; }
-.resultcount { margin-top: 8px; font-size: 12px; color: var(--fg-dim); }
+.resultcount {
+  margin-top: 8px; font-size: 12px; color: var(--fg-dim);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 0;
+}
 .resultcount b { color: var(--accent); font-family: var(--mono); }
+.resultcount .rc-sep { margin: 0 .45em; opacity: .55; }
+.resultcount .rc-item {
+  display: inline; margin: 0; padding: 1px 2px; border: 0; border-radius: 3px;
+  background: transparent; color: inherit; font: inherit; cursor: pointer;
+  line-height: 1.45; text-align: left;
+  transition: opacity .12s, background .12s, box-shadow .12s;
+}
+.resultcount .rc-item:hover { background: rgba(255,255,255,.06); color: var(--fg); }
+.resultcount .rc-item:focus-visible {
+  outline: 1px solid var(--accent); outline-offset: 1px;
+}
+.resultcount .rc-item.is-off { opacity: .38; }
+.resultcount .rc-item.is-on {
+  background: rgba(201,162,39,.12);
+  box-shadow: inset 0 -1px 0 var(--accent);
+}
+.resultcount .rc-item[data-map-filter="museums"] b { color: var(--museum); }
+.resultcount .rc-item[data-map-filter="museums"].is-on {
+  background: rgba(98,195,232,.12);
+  box-shadow: inset 0 -1px 0 var(--museum);
+}
+.resultcount .rc-item[data-map-filter="museums"]:focus-visible {
+  outline-color: var(--museum);
+}
 
 .chips { display: flex; flex-wrap: wrap; gap: 5px; }
 /* Spiskovi država i muzeja su predugački za nesputan panel. */
@@ -299,22 +328,24 @@ body.filters-closed #sidebar {
   border-radius: 1px; border-style: dashed;
   box-shadow: 0 0 0 1px rgba(0,0,0,.45), 0 1px 4px rgba(0,0,0,.6);
 }
-/* Muzejski sloj — zgrada ustanove, ne nalazište. */
+/* Muzejski sloj — zgrada ustanove, ne nalazište. Boja je namerno van
+   palete kultura (zlatna Vinča i plava Karanovo), da se ustanove ne mešaju
+   sa nalazištima. */
 .pin-museum {
   width: 14px; height: 14px;
-  background: #c9a227;
+  background: var(--museum);
   border: 2px solid rgba(18,21,27,.92);
   border-radius: 2px;
-  box-shadow: 0 0 0 1px rgba(201,162,39,.55), 0 1px 5px rgba(0,0,0,.65);
+  box-shadow: 0 0 0 1px rgba(98,195,232,.55), 0 1px 5px rgba(0,0,0,.65);
 }
 .pin-museum.is-active {
-  background: #f0d060;
-  box-shadow: 0 0 0 2px #f0d060, 0 2px 8px rgba(0,0,0,.75);
+  background: var(--museum-hot);
+  box-shadow: 0 0 0 2px var(--museum-hot), 0 2px 8px rgba(0,0,0,.75);
 }
 .legend-museum-swatch {
   display: inline-block;
   width: 11px; height: 11px;
-  background: #c9a227;
+  background: var(--museum);
   border: 1.5px solid rgba(18,21,27,.9);
   border-radius: 2px;
   vertical-align: -1px;
