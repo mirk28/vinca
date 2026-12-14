@@ -254,6 +254,83 @@ window.VINCA.sites.push(
     'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
     'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
   ]
-}
+},
 
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+
+{
+  id: 'ham-008',
+  name: 'Cheia — Vatra satului',
+  local: 'Cheia, Vatra satului',
+  culture: 'ham',
+  phase: 'Hamangia III',
+  from: -5200, to: -4800,
+  country: 'Rumunija',
+  region: 'Județ Constanța, opština Grădina, klisure Cheile Dobrogei, središnja Dobrudža',
+  lat: 44.5125, lon: 28.4328,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Valentina Voinea (Muzeul de Istorie Națională și Arheologie Constanța) sa Georgeom Neaguom, sistematski od 2001; izveštaji i za 2016. i 2022.',
+  digsEn: 'Valentina Voinea (Museum of National History and Archaeology, Constanța) with George Neagu, systematically since 2001; reports also for 2016 and 2022.',
+  museum: ['Muzeul de Istorie Națională și Arheologie Constanța'],
+  nfig: 0,
+  desc: 'Hamangijsko naselje u samom selu Cheia, u krečnjačkim klisurama središnje Dobrudže, danas najbolje dokumentovano naselje ove kulture u Rumuniji. Iskopano je oko 750 kvadratnih metara, sa kućama i jamama u četiri uzastopna naseljavanja, sva iz faze Hamangia III; rasprostiranje nalaza ukazuje na površinu od oko sedam hektara. Radiokarbonski datumi stavljaju početak u 53–51. vek, a mlađu etapu u 50–48. vek p.n.e., što je i oslonac za novo datovanje Berciuovih naselja kod Baje (v. ham-002, ham-003). Odavde je najveći arheozoološki uzorak kulture i uvezena keramika Boian. Broj figurina u proverenim izveštajima nije naveden. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'Hamangia settlement within the village of Cheia itself, in the limestone gorges of central Dobruja, today the best-documented settlement of this culture in Romania. About 750 square metres have been excavated, with houses and pits in four successive occupations, all of the Hamangia III phase; the spread of finds indicates an area of about seven hectares. Radiocarbon dates put the start in the 53rd–51st centuries and the younger stage in the 50th–48th centuries BCE, which also underpins the new dating of Berciu\'s settlements near Baia (see ham-002, ham-003). The largest archaeozoological sample of the culture and imported Boian pottery come from here. The number of figurines is not given in the reports checked. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Voinea, V. i Neagu, G. 2008. Izveštaj o istraživanjima hamangijskog naselja u Cheii, kampanje 2004–2008. Pontica 41 (naslov naveden opisno)',
+    'Cronica Cercetărilor Arheologice din România — izveštaji za Cheia, punct Vatra satului (kampanje 2007, 2016, 2022). cIMeC, București',
+    'Carozza, L., Micu, C. i dr. 2020. Pour une relecture des collections archéologiques néolithiques et chalcolithiques dans la zone de Hamangia-Baia: nouvelles données chronologiques relatives aux recherches conduites par Dumitru Berciu. Cercetări Arheologice XXVII',
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
+  ]
+},
+
+{
+  id: 'ham-009',
+  name: 'Mangalia — naselje i nekropola',
+  local: 'Mangalia',
+  culture: 'ham',
+  phase: 'pozna Hamangia (III–IV)',
+  from: -4900, to: -4500,
+  country: 'Rumunija',
+  region: 'Județ Constanța, južna Dobrudža, uz Mangalijsko jezero, crnomorska obala',
+  lat: 43.817, lon: 28.583,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Nekropola poznata od 1960-ih (Berciu je navodi 1967); naselje u četvrti „Dobrogea I“ jugozapadno od grada istraživali Ion Pâslaru i Sorin Colesniuc 2006–2007.',
+  digsEn: 'Cemetery known since the 1960s (cited by Berciu in 1967); the settlement in the "Dobrogea I" quarter south-west of the town was investigated by Ion Pâslaru and Sorin Colesniuc in 2006–2007.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Hamangijski nalazi na području antičkog Kalatisa: nekropola koju Berciu navodi uz Cernavodu (v. ham-001) i Limanu kao jedno od tri tada poznata groblja kulture, sa masivnim narukvicama kakve su nađene i u Cernavodi, i naselje otkriveno 2006. pri gradnji stambene četvrti kod jezera. U naselju su istražena staništa i poluzemunice, sa keramikom, kremenom industrijom i figurinama najmlađe etape kulture. Drugo naselje zabeleženo je 2007. kod manastira na levoj obali jezera Tatlageac, pa autori računaju sa najmanje tri neolitska nalazišta oko Mangalije. Broj figurina nije objavljen u proverenom sažetku. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'Hamangia finds in the area of ancient Callatis: a cemetery which Berciu cites with Cernavodă (see ham-001) and Limanu as one of the three cemeteries of the culture then known, with massive bracelets like those found at Cernavodă, and a settlement discovered in 2006 during construction of a residential quarter by the lake. Dwellings and sunken huts were investigated in the settlement, with pottery, a flint industry and figurines of the latest stage of the culture. A second settlement was recorded in 2007 near the monastery on the left bank of Lake Tatlageac, so the authors reckon with at least three Neolithic sites around Mangalia. The number of figurines is not published in the abstract checked. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Pâslaru, I. i Colesniuc, S. 2007. Noi date despre aşezarea culturii Hamangia din zona Mangaliei. Materiale şi Cercetări Arheologice s.n. 3',
+    'Berciu, D. 1967. La civilisation néolithique de Hamangia dans le cadre de l\'horizon «cardial» oriental et méditerranéen. Bulletin de la Société Royale Belge d\'Anthropologie et de Préhistoire 78',
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
+  ]
+},
+
+{
+  id: 'ham-010',
+  name: 'Limanu',
+  local: 'Limanu',
+  culture: 'ham',
+  phase: 'Hamangia III',
+  from: -5000, to: -4600,
+  country: 'Rumunija',
+  region: 'Județ Constanța, južna Dobrudža, uz Mangalijsko jezero',
+  lat: 43.7989, lon: 28.5281,
+  conf: 'srednja',
+  sitetype: 'nekropola',
+  digs: 'Iskopavanja 1960-ih; u literaturi se kao objavljivači navode V. Volschi i M. Irimia (1968) i D. Galbenu (1970) — ti podaci nisu provereni u ovom pregledu.',
+  digsEn: 'Excavations in the 1960s; the literature names V. Volschi and M. Irimia (1968) and D. Galbenu (1970) as publishers — these data were not verified in this review.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Nekropola i naselje kod sela Limanu, severoistočno od nasipa na Mangalijskom jezeru, jedno od tri hamangijska groblja koja Berciu navodi 1967, uz Cernavodu (v. ham-001) i Mangaliju. Zajedno sa Durankulakom (v. ham-004) to su nalazišta po kojima je poznat pogrebni obred faze Hamangia III. Limanu je i na Berciuovoj karti rasprostiranja kulture jedna od četiri ucrtane tačke, kao njen južni oslonac na rumunskoj obali. Broj figurina u proverenim izvorima nije naveden. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'Cemetery and settlement near the village of Limanu, north-east of the dam on Lake Mangalia, one of the three Hamangia cemeteries cited by Berciu in 1967, with Cernavodă (see ham-001) and Mangalia. Together with Durankulak (see ham-004) these are the sites from which the burial rite of the Hamangia III phase is known. On Berciu\'s distribution map of the culture Limanu is one of the four plotted points, its southern anchor on the Romanian coast. The number of figurines is not given in the sources checked. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Berciu, D. 1967. La civilisation néolithique de Hamangia dans le cadre de l\'horizon «cardial» oriental et méditerranéen. Bulletin de la Société Royale Belge d\'Anthropologie et de Préhistoire 78',
+    'Berciu, D. 1966. Cultura Hamangia I. Bucureşti: Editura Academiei',
+    'Haşotti, P. 1997. Epoca neolitică în Dobrogea. Constanța'
+  ]
+}
 );

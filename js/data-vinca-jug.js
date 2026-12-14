@@ -249,6 +249,104 @@ window.VINCA.sites.push(
     'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo',
     'Čović, B. (ur.) 1988. Arheološki leksikon Bosne i Hercegovine. Sarajevo: Zemaljski muzej'
   ]
-}
+},
 
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+
+{
+  id: 'vin-209',
+  name: 'Szederkény — Kukorica-dűlő',
+  local: 'Szederkény-Kukorica-dűlő',
+  culture: 'vin',
+  phase: 'Vinča A, uz Ražište i ranu linearnotrakastu keramiku',
+  from: -5350, to: -5200,
+  country: 'Mađarska',
+  region: 'Županija Baranya, pobrđe južne Baranje',
+  lat: 45.9995, lon: 18.4536,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Zaštitna iskopavanja na trasi puta, približno 2005–2008; obrada: János Jakucs i Vanda Voicsek.',
+  digsEn: 'Rescue excavations along a road route, roughly 2005–2008; analysis: János Jakucs and Vanda Voicsek.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Najsevernija tačka rane vinčanske kulture u dolini Dunava: veliko naselje sa keramikom Vinče A na tlu Mađarske. Ranovinčanska keramika grupiše se u istočnom i središnjem delu naselja, keramika tipa Ražište u zapadnom, a kuće su dugačke, kakve inače gradi linearnotrakasta kultura. Zato istraživači ne govore o „hibridu", nego o spajanju dve tradicije u jednoj zajednici; naselje je datovano u 54–53. vek p.n.e. Koordinata je središte naselja, ne tačka samog nalazišta.',
+  descEn: 'The northernmost point of the early Vinča culture in the Danube valley: a large settlement with Vinča A pottery on Hungarian soil. The early Vinča pottery clusters in the eastern and central parts of the settlement, Ražište-type pottery in the western part, and the houses are longhouses of the kind otherwise built by the Linear Pottery culture. The researchers therefore speak not of a “hybrid” but of two traditions combined in one community; the settlement is dated to the 54th–53rd centuries BC. The coordinate is the centre of the settlement, not the point of the site itself.',
+  src: [
+    'Jakucs, J. i Voicsek, V. 2015. The northernmost distribution of the early Vinča culture in the Danube valley: a preliminary study from Szederkény-Kukorica-dűlő (Baranya County, southern Hungary). Antaeus 33',
+    'Jakucs, J. et al. 2016. Between the Vinča and Linearbandkeramik worlds: the diversity of practices and identities in the 54th–53rd centuries cal BC in southwest Hungary and beyond. Journal of World Prehistory 29'
+  ]
+},
+
+{
+  id: 'vin-210',
+  name: 'Versend — Gilencsa',
+  local: 'Versend-Gilencsa',
+  culture: 'vin',
+  phase: 'Vinča A / Ražište, uz ranu linearnotrakastu i starčevačku keramiku',
+  from: -5250, to: -5100,
+  country: 'Mađarska',
+  region: 'Županija Baranya, pobrđe južne Baranje',
+  lat: 45.9945, lon: 18.5136,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Janus Pannonius Múzeum (Pečuj), zaštitna iskopavanja na trasi autoputa M6 2006–2007; traka duga 1,2 km, preko 6,5 ha.',
+  digsEn: 'Janus Pannonius Múzeum (Pécs), rescue excavations along the M6 motorway route 2006–2007; a strip 1.2 km long, over 6.5 ha.',
+  museum: ['Janus Pannonius Múzeum, Pécs'],
+  nfig: 0,
+  desc: 'Naselje manje od 3 km istočno od Szederkénya, sa jasnim redovima dugih kuća i keramikom četiri stila: vinčanskog, ražištanskog, rano linearnotrakastog i starčevačkog. Radiokarbonsko modelovanje pokazuje da je počelo kasnije od Szederkénya, tek u poslednjoj trećini 53. veka p.n.e., i da su kuće kratko trajale. Sa Szederkényem pokazuje da granica vinčanskog i linearnotrakastog sveta u južnoj Transdanubiji nije bila oštra. Koordinata je središte naselja, ne tačka samog nalazišta.',
+  descEn: 'A settlement less than 3 km east of Szederkény, with clear rows of longhouses and pottery of four styles: Vinča, Ražište, early Linear Pottery and Starčevo. Radiocarbon modelling shows it began later than Szederkény, only in the last third of the 53rd century BC, and that the houses were short-lived. With Szederkény it shows that the boundary between the Vinča and Linear Pottery worlds in southern Transdanubia was not a sharp one. The coordinate is the centre of the settlement, not the point of the site itself.',
+  src: [
+    'Jakucs, J. et al. 2016. Between the Vinča and Linearbandkeramik worlds: the diversity of practices and identities in the 54th–53rd centuries cal BC in southwest Hungary and beyond. Journal of World Prehistory 29',
+    'Jakucs, J. et al. 2018. Rows with the neighbours: the short lives of longhouses at the Neolithic site of Versend-Gilencsa. Antiquity 92'
+  ]
+},
+
+{
+  id: 'vin-211',
+  name: 'Beran Krš',
+  local: 'Беран крш',
+  culture: 'vin',
+  phase: 'Vinča-Tordoš I–II (horizonti Ia–Id), Vinča-Pločnik I–II (IIa–IIc)',
+  from: -5300, to: -4500,
+  country: 'Crna Gora',
+  region: 'Opština Berane, severoistočni obod Beranske kotline, gornje Polimlje',
+  lat: 42.8571, lon: 19.8628,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Prve sondaže 1966. vodili Lj. Dašić i J. Glišić; iskopavanja u više kampanja do 1976; građu objavio Čedomir Marković.',
+  digsEn: 'First soundings in 1966 directed by Lj. Dašić and J. Glišić; excavations in several campaigns until 1976; material published by Čedomir Marković.',
+  museum: ['Polimski muzej, Berane'],
+  nfig: 0,
+  desc: 'Glavno vinčansko naselje u Crnoj Gori, na jugozapadnom obodu vinčanskog kruga: potkovičast plato od 300–350 m², zaštićen stenama, oko 3 km od Berana, sa kulturnim slojem debelim 4,20 m. Stariji stratum (horizonti Ia–Id) odgovara fazama Vinča-Tordoš I i II, sa vezama ka kosovskoj varijanti i danilskoj kulturi; mlađi (IIa–IIc) fazama Vinča-Pločnik, uz jak uticaj jadranske kulture Hvar-Lisičići. Plastika je malobrojna: ulomak prosopomorfnog poklopca i noge stojećih figura (Ib), torzo i noga (Ic), glava figurine (IIa) i žrtvenik (IIc), sa shematskim, ptičjim licem. Koordinata je središte naselja, ne tačka samog nalazišta.',
+  descEn: 'The main Vinča settlement in Montenegro, on the south-western rim of the Vinča circle: a horseshoe-shaped plateau of 300–350 m², protected by rocks, about 3 km from Berane, with a cultural layer 4.20 m thick. The older stratum (horizons Ia–Id) corresponds to phases Vinča-Tordoš I and II, with links to the Kosovo variant and the Danilo culture; the younger (IIa–IIc) to the Vinča-Pločnik phases, with strong influence from the Adriatic Hvar-Lisičići culture. Plastic art is scarce: a fragment of a prosopomorphic lid and legs of standing figures (Ib), a torso and leg (Ic), a figurine head (IIa) and an altar (IIc), with a schematic, bird-like face. The coordinate is the centre of the settlement, not the point of the site itself.',
+  src: [
+    'Marković, Č. 1985. Neolit Crne Gore. Beograd',
+    'Marković, Č. 2006. Arheologija Crne Gore. Podgorica'
+  ]
+},
+
+{
+  id: 'vin-212',
+  name: 'Bapska — Gradac',
+  local: 'Bapska — Gradac',
+  culture: 'vin',
+  phase: 'sopotska kultura sa vinčanskim slojem i uvozom (pozna Vinča)',
+  from: -5000, to: -4300,
+  country: 'Hrvatska',
+  region: 'Vukovarsko-srijemska županija, grad Ilok, zapadni Srem',
+  lat: 45.197, lon: 19.262,
+  conf: 'srednja',
+  sitetype: 'tel',
+  digs: 'Robert Rudolf Schmidt 1938–1939; Filozofski fakultet u Zagrebu (Marcel Burić) od 2006.',
+  digsEn: 'Robert Rudolf Schmidt 1938–1939; Faculty of Humanities and Social Sciences, Zagreb (Marcel Burić) from 2006.',
+  museum: ['Arheološki muzej u Zagrebu'],
+  nfig: 0,
+  desc: 'Tel u zapadnom Sremu na kome se neposredno dodiruju sopotska i vinčanska kultura. Sloj je podeljen u dva glavna horizonta — stariji, sa sopotskom građom i vinčanskim uvozom, i mlađi, kasnosopotski. Nova iskopavanja od 2006, pokrenuta zbog ugroženosti slojeva, govore o dve kulture na Gracu, sopotskoj i vinčanskoj, uz moguće starčevačko prisustvo. Zapis stoji pod vinčanskom kulturom jer katalog nema sopotsku. Koordinata je središte naselja, ne tačka samog nalazišta.',
+  descEn: 'A tell in western Syrmia where the Sopot and Vinča cultures meet directly. The deposit was divided into two main horizons — an older one with Sopot material and Vinča imports, and a younger, late Sopot one. New excavations since 2006, prompted by the threat to the layers, speak of two cultures at Gradac, Sopot and Vinča, with a possible Starčevo presence. The record stands under the Vinča culture because the catalogue has no Sopot culture. The coordinate is the centre of the settlement, not the point of the site itself.',
+  src: [
+    'Dimitrijević, S. 1968. Sopotsko-lenđelska kultura. Monographiae Archaeologicae 1. Zagreb',
+    'Burić, M. 2009. Crtice o povijesti arheološkog istraživanja Gradca u Bapskoj i njegovih istraživača. Vjesnik Arheološkog muzeja u Zagrebu 42',
+    'Burić, M. i Težak-Gregl, T. 2009. Bapska, a Late Neolithic settlement in eastern Croatia – a new project. U: Drașovean, F., Ciobotaru, D. L. i Maddison, M. (ur.), Ten Years After: The Neolithic of the Balkans, as Uncovered by the Last Decade of Research. Timișoara'
+  ]
+}
 );

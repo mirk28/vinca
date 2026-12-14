@@ -1,0 +1,27 @@
+# DATA-RESEARCH 2026-12 — dopuna sa Commons-a (v. RESEARCH.md)
+# commons fajl | id | naslov | tip | isečak x,y,š,v u % | materijal | datovanje | muzej | inv
+#
+# Kandidate je pregledao istraživački agent (umanjeni snimci), licence se čitaju
+# iz extmetadata pri žetvi. Izostavljeni: Durankulak Gr.1162 i Gr.738 (isti grobovi
+# već su u img/ham-004 kao JPG), „Neolithic female figure b" (Méhtelek samo po
+# kategoriji), Lepenski Vir 2026 (moguće kopije u postavci), Pločnik sa
+# modernim replikama, i svi predmeti bez nalazišta u bazi.
+
+Ceramic mold for blades - Archaeological Museum in Zagreb P 7915.jpg | vuc-003 | Keramički kalup za livenje sečiva | orudje | | pečena zemlja | vučedolska kultura | Arheološki muzej u Zagrebu | P 7915
+Ceramic mold for blades - Archaeological Museum in Zagreb P 7916.jpg | vuc-003 | Keramički kalup za livenje sečiva, drugi primerak | orudje | | pečena zemlja | vučedolska kultura | Arheološki muzej u Zagrebu | P 7916
+Copper axe head in ceramic mold - Archaeological Museum in Zagreb P-Vč 8012-8103.jpg | vuc-001 | Bakarna sekira u keramičkom kalupu | orudje | | bakar, pečena zemlja | vučedolska kultura | Arheološki muzej u Zagrebu | P-Vč 8012, 8103
+VenusFigurine.jpg | sta-009 | Steatopigna ženska figurina | antropomorfna | | pečena zemlja | körös kultura | |
+Crvenokosa boginja, neolit, Donja Branjevina.tif | sta-002 | „Crvenokosa boginja" | antropomorfna | | pečena zemlja, slikano | starčevačka kultura | Muzej Vojvodine, Novi Sad |
+Благотинска богиња (краћа).jpg | sta-004 | Blagotinska boginja plodnosti | antropomorfna | | pečena zemlja | starčevačka kultura | Zavičajni muzej Trstenik |
+Богиња плодности (цела).jpg | sta-004 | Boginja plodnosti, cela figura | antropomorfna | | pečena zemlja | starčevačka kultura | Zavičajni muzej Trstenik |
+Неолитске антропоморфне фигурине из Благотина.jpg | sta-004 | Antropomorfne figurine iz Blagotina | antropomorfna | | pečena zemlja | starčevačka kultura | Zavičajni muzej Trstenik |
+Неолитски амулети из Благотина.jpg | sta-004 | Amuleti iz Blagotina | nakit | | | starčevačka kultura | Zavičajni muzej Trstenik |
+Неолитски накит са Благотина.jpg | sta-004 | Niske perli i prsten iz Blagotina | nakit | | | starčevačka kultura | Zavičajni muzej Trstenik |
+Коштана шила, Благотин.jpg | sta-004 | Koštana šila | orudje | | kost | starčevačka kultura | Zavičajni muzej Trstenik |
+Неолитска керамичка здела.jpg | sta-004 | Zdela sa barbotinom | posuda | | pečena zemlja | starčevačka kultura | Zavičajni muzej Trstenik |
+Sultana gold hoard - The Museum of Gumelnița Culture 8651-8656.jpg | kar-014 | Zlatna ostava iz Sultane | nakit | | zlato | 4500–4000. p.n.e. | Muzeul Civilizației Gumelnița, Oltenița | 8651–8656
+Керамичен жертвеник - с. Слатино, ранен халколит.jpg | kar-010 | Keramički žrtvenik | zrtvenik | | pečena zemlja | rani halkolit | Istorijski muzej Dupnica |
+Copper bracelets - Neamț County Museum Complex 17576-17577.jpg | cuc-011 | Bakarne narukvice iz ostave | nakit | | bakar | 4200–4050. p.n.e. | Complexul Muzeal Național Neamț | 17576–17577
+Copper necklaces - Neamț County Museum Complex 22181-22207, 22215-22474.jpg | cuc-011 | Niske bakarnih perli iz ostave | nakit | | bakar | 4200–4050. p.n.e. | Complexul Muzeal Național Neamț | 22181–22207, 22215–22474
+Deer teeth necklacs and copper axehead - Neamț County Museum Complex 17575, 22475-22656.jpg | cuc-011 | Ogrlica od jelenskih zuba i bakarna sekira | nakit | | jelenski zubi, bakar | 4200–4050. p.n.e. | Complexul Muzeal Național Neamț | 17575, 22475–22656
+Gold and copper appliqué - Neamț County Museum Complex 17573-17574, 17578-17580.jpg | cuc-011 | Zlatne i bakarne aplikacije iz ostave | nakit | | zlato, bakar | 4200–4050. p.n.e. | Complexul Muzeal Național Neamț | 17573–17574, 17578–17580

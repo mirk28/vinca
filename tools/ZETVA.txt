@@ -92,6 +92,11 @@ tools/zetva/vin-01.txt                Vinča: postavka na Belom brdu, Pločnik,
 tools/zetva/ham-01.txt                Hamangia izvan Durankulaka, zbirka muzeja
                                       u Varni, butmirske table iz literature
                                       1901. i 1912.
+tools/zetva/dr-01.txt                 Dopuna data-research 2026-12: Vučedol
+                                      (kalupi, Zagreb), Blagotin, Donja
+                                      Branjevina, Méhtelek, Sultana, Slatino,
+                                      ostava Brad; 18 slika. Europeana: 37
+                                      predmeta u js/data-europeana-gallery.js
 
 ŠTA JE ISCRPLJENO
 -----------------
