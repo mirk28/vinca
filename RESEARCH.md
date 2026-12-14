@@ -178,8 +178,8 @@ Valea Lupului, Hoisești, Fetești.
 
 ## Known issue found during the checks
 
-`npm run check` runs out of memory in the smoke test with Node's default heap on this machine
-(about 4 GB) — **also on clean `main`**, so this branch did not cause it. With
-`NODE_OPTIONS=--max-old-space-size=12288` the smoke test passes (743 records, 534 objects). An
-earlier baseline run on `main` passed with the default heap, so the test sits right at the limit
-and may also fail in CI.
+The full `npm run check` passes on this branch (last run: lint, images, report and smoke test
+all OK; 743 records, 552 objects loaded). During the work the smoke test ran out of memory once
+with the 8 GB heap that `npm test` sets (`--max-old-space-size=8192`), and that also happened
+on clean `main`, so the test sits near the memory limit and may fail now and then in CI. With
+`NODE_OPTIONS=--max-old-space-size=12288` it always passed.
