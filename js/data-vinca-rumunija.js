@@ -340,6 +340,57 @@ window.VINCA.sites.push(
     'Lazarovici, Gh. 1979. Neoliticul Banatului. Cluj-Napoca',
     'Lazarovici, Gh. i Săcărin, C. 1979. Așezarea de la Balta Sărată. Banatica 5'
   ]
-}
+},
 
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+
+{
+  id: 'vin-112',
+  name: 'Alba Iulia — Lumea Nouă',
+  local: 'Alba Iulia — Lumea Nouă',
+  culture: 'vin',
+  phase: 'Vinča B–C; zatim grupa Foeni i Petrești',
+  from: -5200, to: -4500,
+  country: 'Rumunija',
+  region: 'Județ Alba, grad Alba Iulia, srednji Mureș',
+  lat: 46.0669, lon: 23.57,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Otkriveno slučajno 1942; Ion Berciu 1944–1947; Iuliu Paul i Ioan Al. Aldea 1995–1996; Mihai Gligor, zaštitna iskopavanja 2002–2008.',
+  digsEn: 'Discovered by chance in 1942; Ion Berciu 1944–1947; Iuliu Paul and Ioan Al. Aldea 1995–1996; Mihai Gligor, rescue excavations 2002–2008.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Prostrano neolitsko i eneolitsko naselje — više od 40 ha — u istoimenoj četvrti Alba Iulije, sa slojevima Vinče B i C, grupe Foeni i petreštske kulture. U literaturi se vezuje i za pojam „kulture slikane keramike". Gligorova iskopavanja otkrila su razglobljene ljudske ostatke više osoba, koji su postali posebna tema pogrebne arheologije Erdelja. Zajednice grupe Foeni ostavile su ovde i antropomorfne i zoomorfne figurine od pečene zemlje. Koordinata je središte naselja, ne tačka samog nalazišta.',
+  descEn: 'An extensive Neolithic and Eneolithic settlement — more than 40 ha — in the district of the same name in Alba Iulia, with layers of Vinča B and C, the Foeni group and the Petrești culture. In the literature it is also linked to the notion of a “painted pottery culture”. Gligor\'s excavations uncovered disarticulated human remains of several individuals, which have become a topic of their own in the funerary archaeology of Transylvania. The Foeni group communities also left anthropomorphic and zoomorphic terracotta figurines here. The coordinate is the centre of the settlement, not the point of the site itself.',
+  src: [
+    'Berciu, D. i Berciu, I. 1949. Săpături și cercetări arheologice în anii 1944–1947. Apulum 3',
+    'Gligor, M. 2009. Așezarea neolitică și eneolitică de la Alba Iulia-Lumea Nouă în lumina noilor cercetări. Cluj-Napoca',
+    'Kogălniceanu, R., Gligor, M. i Curcă, R.-G. (ur.) 2015. Homines, Funera, Astra 2: Life Beyond Death in Ancient Times (Romanian Case Studies). Oxford: Archaeopress'
+  ],
+  wiki: 'https://en.wikipedia.org/wiki/Lumea_Nou%C4%83'
+},
+
+{
+  id: 'vin-113',
+  name: 'Orăștie — Dealul Pemilor, punct X2',
+  local: 'Orăștie — Dealul Pemilor (punct X2)',
+  culture: 'vin',
+  phase: 'Turdaș',
+  from: -5000, to: -4600,
+  country: 'Rumunija',
+  region: 'Județ Hunedoara, dolina Mureșa',
+  lat: 45.8368, lon: 23.1958,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Sabin Adrian Luca 1992–1997, ponovo 2000.',
+  digsEn: 'Sabin Adrian Luca 1992–1997, again in 2000.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Turdaško naselje u istom delu doline Mureșa kao eponimni Turdaș (v. vin-101), istraženo devedesetih godina sa zatvorenim celinama. Radiokarbonski datumi iz zemunica B1 i B2 (kampanja 1994) među najstarijima su za Turdaș i jedan su od oslonaca Lucine hronologije kulture. Luca je objavio i ritualni kompleks sa nalazišta. Koordinata je središte naselja, ne tačka samog nalazišta.',
+  descEn: 'A Turdaș settlement in the same stretch of the Mureș valley as the eponymous Turdaș (see vin-101), investigated in the 1990s with closed contexts. Radiocarbon dates from pit houses B1 and B2 (1994 campaign) are among the oldest for Turdaș and are one of the supports of Luca\'s chronology of the culture. Luca also published a ritual complex from the site. The coordinate is the centre of the settlement, not the point of the site itself.',
+  src: [
+    'Luca, S. A. 1997. Așezări neolitice pe valea Mureșului (I). Habitatul turdășean de la Orăștie-Dealul Pemilor (punct X2). Bibliotheca Musei Apulensis 4. Alba Iulia',
+    'Luca, S. A. 2001. Așezări neolitice pe valea Mureșului II: Turdaș-Luncă. Alba Iulia'
+  ]
+}
 );
