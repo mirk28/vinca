@@ -13,6 +13,7 @@ Branch `maplibre-migration`. Baseline and audit: [MAP_AUDIT.md](MAP_AUDIT.md). N
   - OpenTopoMap and OpenStreetMap, as raster layers.
   - Every layer carries its attribution.
 - **Raster fallback:** if OpenFreeMap fails (an error, or no vector tile within 12 s on a visible page), the map switches to the OSM raster by itself, and the basemap menu follows.
+- **Slow connections:** when the browser reports Save-Data or a 2g/3g connection (Network Information API, Chromium-based browsers), the map starts on the OSM raster instead of a vector style. The basemap menu shows it, and any basemap can still be picked. `lightOnSlow: false` in `MapGL.create()` turns this off.
 - **Relief switch:** hillshade from Mapzen Terrain Tiles (AWS Open Data, Terrarium encoding). It is off by default.
 - **Points:** one GeoJSON source per set (`sites` and `museums`), using MapLibre's built-in clustering.
   - Filters only replace the data with `setData`; layers are never rebuilt.
@@ -53,6 +54,7 @@ Local server, cold cache, median of 3 runs (2 for throttled), Chrome via Playwri
 | Map ready, mobile 390 px | 599 ms | 1012 ms |
 | DOMContentLoaded, throttled | 6462 ms | 5823 ms |
 | Map ready, throttled | 6577 ms | 11579 ms |
+| Map ready, throttled, browser reports 3g | — | 9156 ms (OSM raster start) |
 | Map library | 56 KB | 282 KB (lazy) |
 | Tiles + fonts, desktop | 51 KB | 1478 KB |
 | Tiles + fonts, mobile | 31 KB | 968 KB |
@@ -87,7 +89,9 @@ To add a basemap:
 
 ## Known issues
 
-- **First view on a slow connection is slower** than with Leaflet: about 11.6 s against 6.6 s on the throttled profile. The cause is vector tile size, not code. One option, not implemented, is to start on the OSM raster when the browser reports Save-Data or a 2g/3g connection.
+- **First view on a slow connection is slower** than with Leaflet: about 11.6 s against 6.6 s on the throttled profile. The cause is vector tile size, not code.
+  - When the browser reports Save-Data or 2g/3g, the map starts on the OSM raster: about 9.2 s. It is still above Leaflet, because the 282 KB library loads after the page.
+  - Firefox and Safari do not report the connection type, so their users always get the vector default.
 - **MapLibre needs WebGL.** Without it, or if both CDNs fail, the map area shows a message, and every other view works.
 - **Cluster counts need OpenFreeMap's glyph server**, also on the raster basemaps. If OpenFreeMap is down, cluster circles still show, but without numbers.
 - **Label language depends on OSM data.** Places without a `name:xx` tag fall back to the Latin or local name. OpenFreeMap's own styles (Liberty, Positron, Dark) keep their built-in labels.
