@@ -6,8 +6,8 @@ modeli kuća, pločice sa znacima, posude, nakit, oruđe i grobni inventar — s
 unutar zapisa o nalazištu, sa slikom gde je slika slobodna i sa vezom ka izvoru
 gde nije.
 
-Trenutno stanje baze: **686 nalazišta** i **15 muzejskih zbirki** u **13 država**,
-**8 kultura**, **448 predmeta** u katalogu, od toga **436 sa slobodnom slikom**,
+Trenutno stanje baze: **728 nalazišta** i **15 muzejskih zbirki** u **14 država i teritorija**,
+**8 kultura**, **471 predmet** u katalogu, od toga **459 sa slobodnom slikom**,
 sve slike na lokalnom hostingu. Tačni brojevi posle svake izmene stoje u
 [IZVESTAJ.md](IZVESTAJ.md), koji se generiše iz baze.
 
