@@ -20,56 +20,58 @@ const dom = new JSDOM(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'), {
 });
 const { window } = dom;
 
-  /* --- Minimalni Leaflet stub: beleži šta app.js traži od mape --- */
-  const created = { markers: [], icons: [], tooltips: 0, clusterLayers: [] };
-  const stubPanes = {};
-  const chain = obj => Object.assign(obj, {
-    addTo() { return this; }, on() { return this; }, off() { return this; },
-    setIcon(i) { this.icon = i; created.icons.push(i); return this; },
-    bindTooltip(html) {
-      created.tooltips++;
-      this.tip = typeof html === 'function' ? html : html;
+  /* --- Minimalni MapLibre stub: beleži izvore, slojeve i stilove koje
+     js/map-gl.js postavlja. Sam crtež se ne proverava (nema WebGL-a u jsdom-u);
+     markeri se čitaju iz GeoJSON izvora koji modul drži (VINCA_MAP). --- */
+  const gl = { sources: {}, layers: [], styles: [], built: 0 };
+  class StubMap {
+    constructor(o) {
+      this.o = o; this.h = {}; this.st = { layers: [] }; gl.built++; gl.styles.push(o.style);
+      this.touchZoomRotate = { disableRotation() {} };
+    }
+    on(ev, fn) {
+      (this.h[ev] = this.h[ev] || []).push(fn);
+      if (ev === 'style.load') fn();
+      if (ev === 'data') fn({ sourceId: 'openmaptiles', tile: {} });   // vektorske pločice „stigle"
       return this;
-    },
-    unbindTooltip() { this.tip = null; return this; },
-    openPopup() { return this; }
-  });
-  const L = {
-    map: () => chain({
-      setView() { return this; }, invalidateSize() {}, flyTo() {}, setMaxBounds() {},
-      addLayer() { return this; }, removeLayer() { return this; },
-      hasLayer() { return true; },
-      getZoom: () => 6, fitBounds() {},
-      createPane(name) {
-        stubPanes[name] = stubPanes[name] || { style: { zIndex: '' } };
-        return stubPanes[name];
-      },
-      getPane(name) { return stubPanes[name] || null; }
-    }),
-    tileLayer: () => chain({}),
-    control: { layers: () => chain({}), scale: () => chain({}), attribution: () => chain({}) },
-    divIcon: o => ({ html: o.html, size: o.iconSize }),
-    marker: (latlng, o) => chain({
-      latlng, options: o, icon: o && o.icon,
-      setIcon(i) { this.icon = i; return this; },
-      setOpacity() { return this; }
-    }),
-    layerGroup: () => chain({
-      clearLayers() {},
-      addLayer(m) { return this; },
-      eachLayer() {}
-    }),
-    markerClusterGroup: () => chain({
-      clearLayers() { created.clusterLayers = []; },
-      addLayers(ms) { created.clusterLayers = ms; created.markers = ms; },
-      addLayer(m) { created.clusterLayers.push(m); }
-    }),
-    latLngBounds: (...a) => ({ a }),
-    latLng: (...a) => ({ a }),
-    Browser: {}, DomEvent: { stop() {}, disableClickPropagation() {} }
+    }
+    once() { return this; }
+    addControl() { return this; }
+    addSource(id, d) { gl.sources[id] = Object.assign({ setData(fc) { this.data = fc; } }, d); }
+    getSource(id) { return gl.sources[id]; }
+    addLayer(l) { gl.layers.push(l); this.st.layers.push(l); }
+    getLayer(id) { return gl.layers.find(l => l.id === id); }
+    removeLayer(id) { gl.layers = gl.layers.filter(l => l.id !== id); this.st.layers = gl.layers.slice(); }
+    setLayoutProperty(id, k, v) { const l = this.getLayer(id); if (l) { l.layout = l.layout || {}; l.layout[k] = v; } }
+    getStyle() { return this.st; }
+    isStyleLoaded() { return true; }
+    setStyle(st) {
+      gl.styles.push(st); gl.sources = {}; gl.layers = []; this.st = { layers: [] };
+      (this.h['style.load'] || []).forEach(f => f());
+      (this.h.data || []).forEach(f => f({ sourceId: 'openmaptiles', tile: {} }));
+    }
+    hasImage() { return false; } addImage() {} resize() {}
+    getCanvas() { return { style: {} }; }
+    queryRenderedFeatures() { return []; }
+    getMaxZoom() { return 18; } easeTo() {}
+  }
+  class StubPopup {
+    setLngLat() { return this; } setHTML() { return this; } addTo() { return this; } remove() {}
+    getElement() { return window.document.createElement('div'); }
+  }
+  const created = {
+    get markers() { return window.VINCA_MAP ? window.VINCA_MAP.getPoints('sites').features : []; },
+    get museums() { return window.VINCA_MAP ? window.VINCA_MAP.getPoints('museums').features : []; },
+    get tooltips() {
+      const set = window.VINCA_MAP.options.sets.find(x => x.id === 'sites');
+      return this.markers.filter(f => String(set.tooltip(f.properties.id)).includes('t-name')).length;
+    }
   };
 
-window.L = L;
+window.maplibregl = {
+  Map: StubMap, Popup: StubPopup,
+  NavigationControl: class {}, AttributionControl: class {}, ScaleControl: class {}
+};
 window.URL.createObjectURL = () => 'blob:stub';
 window.URL.revokeObjectURL = () => {};
 
@@ -295,7 +297,8 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
 
   ok($('#exp-geojson').textContent === 'GeoJSON',
     `dugme za izvoz je preslovljeno: "${$('#exp-geojson').textContent}"`);
-  ok($('#basemap').textContent.includes('CartoDB') && $('#basemap').textContent.includes('Тамна'),
+  ok($('#basemap').textContent.includes('OpenFreeMap') && $('#basemap').textContent.includes('OpenTopoMap') &&
+    $('#basemap').textContent.includes('Тамна') && !$('#basemap').textContent.includes('ОпенФрее'),
     `izbor podloge nije tačno preslovljen: "${$('#basemap').textContent.replace(/\s+/g, ' ').trim()}"`);
 
   // Digraf mora da se raspozna od slučajnog susreta d+ž, l+j, n+j.
@@ -480,19 +483,19 @@ ok(created.markers.length === N, 'poništavanje filtera kulture ne vraća sva na
 /* --- 5. Boja i veličina markera --- */
 {
   const culColors = CUL.map(k => META.cultures[k].color);
-  const poKulturi = created.markers.filter(m => culColors.some(c => m.icon.html.includes(c))).length;
+  const poKulturi = created.markers.filter(m => culColors.includes(m.properties.color)).length;
   ok(poKulturi === N, `${poKulturi}/${N} markera koristi boju kulture`);
-  ok(created.markers.some(m => m.icon.html.includes('hollow')),
+  ok(created.markers.some(m => m.properties.hollow),
     'nijedan marker nije šupalj — nalazište bez objavljenog broja figurina se ne raspoznaje');
   for (const k of CUL) {
-    ok(created.markers.some(m => m.icon.html.includes(META.cultures[k].color)),
+    ok(created.markers.some(m => m.properties.color === META.cultures[k].color),
       `nijedan marker ne koristi boju kulture "${k}" (${META.cultures[k].color})`);
     ok($('#legend-list').textContent.includes(META.cultures[k].label),
       `legenda ne prikazuje kulturu "${k}"`);
   }
 
   // Veličina markera prati opseg zbirke, pa najveće i najmanje ne smeju biti iste.
-  const veličine = new Set(created.markers.map(m => m.icon.size[0]));
+  const veličine = new Set(created.markers.map(m => m.properties.size));
   ok(veličine.size >= 3, `markeri imaju ${veličine.size} različitih veličina, očekivano bar 3`);
 
   ok($('#legend-title').textContent.includes('kultur'),
@@ -1216,6 +1219,67 @@ const pretraga = async (v, najmanje, opis) => {
     ok($('#lightbox-cap').textContent.includes(f.credit),
       `autor u lightboxu je preslovljen: "${$('#lightbox-cap').textContent}"`);
     klik($('#lightbox-close'));
+  }
+
+  /* --- 16. Karta (MapLibre preko js/map-gl.js) --- */
+  ok(!FILES.some(f => /leaflet/i.test(f)) && !/leaflet/i.test(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')),
+    'index.html još učitava Leaflet');
+  ok(FILES.indexOf('map-gl.js') >= 0 && FILES.indexOf('map-gl.js') < FILES.indexOf('app.js'),
+    'map-gl.js mora da se učita pre app.js');
+  ok(gl.built === 1, `karta je napravljena ${gl.built} puta, očekivano jednom`);
+  ok(gl.sources['set-sites'] && gl.sources['set-sites'].cluster === true, 'izvor nalazišta nije klasterovan');
+  ok(gl.sources['set-museums'] && !gl.sources['set-museums'].cluster, 'izvor muzeja ne sme biti klasterovan');
+  const slojevi = gl.layers.map(l => l.id);
+  ok(slojevi.indexOf('museums-points') >= 0 && slojevi.indexOf('museums-points') < slojevi.indexOf('sites-clusters'),
+    `muzeji moraju biti ispod nalazišta: ${slojevi.join(', ')}`);
+  ok(slojevi.includes('hillshade'), 'nema sloja za senčenje reljefa');
+  ok(gl.sources['set-sites'].data.features.length === created.markers.length,
+    'izvor na karti i stanje filtera nisu usklađeni');
+  ok(created.museums.length === window.VINCA_MUSEUMS.length,
+    `muzeja na karti ${created.museums.length}, očekivano ${window.VINCA_MUSEUMS.length}`);
+  ok(fs.existsSync(path.join(ROOT, 'styles', 'dark-historic.json')) &&
+    fs.existsSync(path.join(ROOT, 'styles', 'light-historic.json')), 'nedostaju stilovi karte u styles/');
+  {
+    const sel = $('#basemap');
+    sel.value = 'light-historic';
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    ok(String(gl.styles[gl.styles.length - 1]).endsWith('styles/light-historic.json'),
+      `promena podloge ne menja stil: ${gl.styles[gl.styles.length - 1]}`);
+    ok(gl.sources['set-sites'] && gl.layers.some(l => l.id === 'sites-points'),
+      'posle promene podloge nalazišta nisu vraćena na kartu');
+    sel.value = 'topo';
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    const topo = gl.styles[gl.styles.length - 1];
+    ok(topo && topo.sources && /opentopomap/.test(topo.sources.raster.tiles[0]) &&
+      /OpenStreetMap/.test(topo.sources.raster.attribution) && /OpenTopoMap/.test(topo.sources.raster.attribution),
+      'OpenTopoMap nema ispravnu atribuciju');
+    sel.value = 'dark-historic';
+    sel.dispatchEvent(new window.Event('change', { bubbles: true }));
+    const hs = $('#hillshade');
+    hs.checked = true; hs.dispatchEvent(new window.Event('change', { bubbles: true }));
+    ok(gl.layers.find(l => l.id === 'hillshade').layout.visibility === 'visible', 'reljef se ne uključuje');
+    hs.checked = false; hs.dispatchEvent(new window.Event('change', { bubbles: true }));
+  }
+  {
+    // Klik na muzej filtrira nalazišta i ističe muzej; ostali se prigušuju.
+    const muzSet = window.VINCA_MAP.options.sets.find(x => x.id === 'museums');
+    const m = window.VINCA_MUSEUMS.find(x => window.VINCA.sites.some(s => (s.museum || []).includes(x.name)));
+    if (m) {
+      muzSet.onClick(m.id);
+      const f = created.museums.find(x => x.properties.id === m.id);
+      ok(f && f.properties.shape === 'museum-active', 'izabrani muzej nije istaknut');
+      ok(created.museums.some(x => x.properties.opacity < 1), 'ostali muzeji nisu prigušeni');
+      ok(created.markers.length < N, 'klik na muzej ne sužava nalazišta');
+      klik($('#detail-close'));
+      ok(created.markers.length === N, 'zatvaranje panela muzeja ne vraća sva nalazišta');
+    }
+  }
+  {
+    // Natpisi na karti prate jezik stranice.
+    setLocale('de');
+    const lbl = gl.layers.find(l => l.metadata && l.metadata['historic:label']);
+    ok(!lbl || JSON.stringify(lbl.layout['text-field']).includes('name:de'), 'natpisi karte ne prate nemački');
+    setLocale('sr-cyr');
   }
 
   izveštaj();

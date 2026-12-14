@@ -94,6 +94,7 @@
     // ustanove, formati i marke u sučelju
     'commons wikimedia europeana creative csv json geojson ' +
     'openstreetmap opentopomap cartodb carto positron google maps leaflet ' +
+    'openfreemap openmaptiles maplibre liberty dark ' +
     'contributors inv cat fig pl tab ' +
     // latinski i strani izrazi u prozi metodologije
     'en violon terra sigillata ante quem post horizon ' +
@@ -201,10 +202,11 @@
   // kao oblici i zato ostaju latinicom.
   var PRESKOČI = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, CODE: 1 };
 
-  // Leafletovo sopstveno sučelje je tuđi tekst pun imena marki (OpenStreetMap,
-  // CARTO) i ne tiče nas se. Oblačići nad markerima nisu ovde jer oni jesu naš
-  // sadržaj i treba da se preslovljavaju.
-  var PRESKOČI_KLASE = ['leaflet-control-attribution', 'leaflet-control-layers'];
+  // Sučelje karte (atribucija, razmera, dugmad) je tuđi tekst pun imena marki
+  // (OpenStreetMap, OpenFreeMap, OpenTopoMap) i ne tiče nas se. Oblačići nad
+  // markerima nisu ovde jer oni jesu naš sadržaj i treba da se preslovljavaju.
+  var PRESKOČI_KLASE = ['maplibregl-ctrl-attrib', 'maplibregl-ctrl-scale', 'maplibregl-ctrl-group',
+    'leaflet-control-attribution', 'leaflet-control-layers'];
   var pismo = 'cyr';
 
   function zaštićen(čvor) {
