@@ -1,0 +1,2 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+sta-002-crvenokosa-boginja.jpg | „Crvenokosa boginja" | Muzej Vojvodine (autor snimka nepoznat) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Crvenokosa_boginja%2C_neolit%2C_Donja_Branjevina.tif | antropomorfna | pečena zemlja, slikano | starčevačka kultura | Muzej Vojvodine, Novi Sad | 
