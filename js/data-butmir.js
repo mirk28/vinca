@@ -218,6 +218,59 @@ window.VINCA.sites.push(
     'Benac, A. 1958. Neolitsko naselje u Lisičićima kod Konjica. Sarajevo: Naučno društvo BiH',
     'Benac, A. 1979. Prelazna zona. U: Praistorija jugoslavenskih zemalja II. Sarajevo'
   ]
-}
+},
 
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+
+{
+  id: 'but-008',
+  name: 'Zagrebnice — Donja Papratnica',
+  local: 'Zagrebnice, Donja Papratnica',
+  culture: 'but',
+  phase: 'Butmir (iznad sloja kakanjske kulture)',
+  from: -5100, to: -4500,
+  country: 'Bosna i Hercegovina',
+  region: 'Kakanj, leva obala Bosne, centralna Bosna',
+  lat: 44.0797, lon: 18.1044,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Otkriveno 1972. pri gradnji puta Sarajevo–Zenica; geomagnetna prospekcija i iskopavanje Zemaljskog muzeja i Univerziteta u Kilu (Z. Kujundžić-Vejzagić, N. Müller-Scheeßel, R. Hofmann) u kampanji 2008.',
+  digsEn: 'Discovered in 1972 during construction of the Sarajevo–Zenica road; geomagnetic survey and excavation by the National Museum and Kiel University (Z. Kujundžić-Vejzagić, N. Müller-Scheeßel, R. Hofmann) in the 2008 campaign.',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 0,
+  desc: 'Naselje od oko jednog hektara u uskoj probojnici Bosne nizvodno od Okolišta (v. but-003), na terasi iznad leve obale, sa slojem kakanjske i butmirske kulture. Izabrano je za iskopavanje u okviru projekta o naseljskoj mreži visočke kotline zato što leži na prometnom mestu, a ima malo obradive zemlje. Iznad bogatog butmirskog sloja sa dobro očuvanim ostacima kuća otkrivena su četiri spaljena groba, od kojih je jedan u loncu badenskog tipa ukopanom u ruševine butmirske kuće. Veći deo naselja uništen je gradnjom puta, a broj figurina u proverenim izvorima nije izdvojen, pa se ovde ne navodi. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'Settlement of about one hectare in the narrow Bosna gorge downstream from Okolište (see but-003), on a terrace above the left bank, with a Kakanj and a Butmir layer. It was chosen for excavation within the project on the settlement network of the Visoko basin because it lies on a traffic route but has little arable land. Above the rich Butmir layer with well-preserved house remains four cremation graves were found, one of them in a Baden-type pot dug into the ruins of a Butmir house. Most of the settlement was destroyed by road building, and the number of figurines is not given separately in the sources checked, so none is stated here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Müller-Scheeßel, N. i Hofmann, R. 2013. Der Fundplatz Zagrebnice bei Papratnica. U: Müller, J. i dr. (ur.), Okolište 1. Bonn: Habelt',
+    'Hofmann, R. 2013. Okolište — Spätneolithische Keramik und Siedlungsentwicklung in Zentralbosnien: Ergebnisse und Interpretationen. Godišnjak CBI ANUBiH 42',
+    'Kujundžić-Vejzagić, Z. Prilog proučavanju rane metalurgije u centralnoj Bosni. Godišnjak CBI ANUBiH (svezak i godinu proveriti; oko 2010–2011)'
+  ],
+  wiki: 'https://bs.wikipedia.org/wiki/Donja_Papratnica'
+},
+
+{
+  id: 'but-009',
+  name: 'Kundruci — Radovlje',
+  local: 'Kundruci, Radovlje',
+  culture: 'but',
+  phase: 'pozni Butmir (Butmir 3)',
+  from: -4850, to: -4500,
+  country: 'Bosna i Hercegovina',
+  region: 'Visoko, dolina Radovljanke, centralna Bosna',
+  lat: 44.0373, lon: 18.1295,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Zemaljski muzej i Univerzitet u Kilu (Martin Furholt, Z. Kujundžić-Vejzagić) u okviru projekta 2002–2008; iskopavanje u kampanji 2008.',
+  digsEn: 'National Museum and Kiel University (Martin Furholt, Z. Kujundžić-Vejzagić) within the 2002–2008 project; excavation in the 2008 campaign.',
+  museum: ['Zemaljski muzej Bosne i Hercegovine, Sarajevo'],
+  nfig: 0,
+  desc: 'Malo naselje od svega 0,3 hektara na uzvišenju iznad Radovljanke, pritoke Bosne koja se uliva kod Okolišta (v. but-003). Predstavlja grupu sitnih poznobutmirskih naselja na zaštićenim jezičcima u bočnim dolinama zapadno od visočke kotline, osnovanih kad se veliko Okolište već smanjivalo. U naselju se iz rečnih nanosa vadio gorski kristal, otkrivena je neobično velika kuća, a fina keramika je oskudna i slabo ukrašena, pa je Kujundžić-Vejzagić ovde govorila o „zakasnelom neolitu“. Mali broj žrvnjeva i visok sadržaj fosfora u slojevima upućuju na stočarsku specijalizaciju. Broj figurina u proverenim izvorima nije naveden. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A small settlement of only 0.3 hectares on a rise above the Radovljanka, a tributary that joins the Bosna at Okolište (see but-003). It represents a group of tiny late Butmir settlements on protected spurs in the side valleys west of the Visoko basin, founded when large Okolište was already shrinking. Rock crystal was extracted from river deposits within the settlement, an unusually large house was uncovered, and fine pottery is scarce and poorly decorated, which led Kujundžić-Vejzagić to speak of a "retarded Neolithic" here. The low number of querns and the high phosphorus content of the layers point to a specialisation in stock-keeping. The number of figurines is not given in the sources checked. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Furholt, M. 2013. Abseits des Weges — Prospektionen und Ausgrabungen in Kundruci. U: Müller, J. i dr. (ur.), Okolište 1. Bonn: Habelt',
+    'Furholt, M. 2012. Kundruci: Development of social space in a Late Neolithic tell settlement in Central Bosnia. U: Hofmann, R. i dr. (ur.), UPA 207. Bonn: Habelt',
+    'Hofmann, R. 2013. Okolište — Spätneolithische Keramik und Siedlungsentwicklung in Zentralbosnien: Ergebnisse und Interpretationen. Godišnjak CBI ANUBiH 42',
+    'Kujundžić-Vejzagić, Z. Prilog proučavanju rane metalurgije u centralnoj Bosni. Godišnjak CBI ANUBiH (svezak i godinu proveriti; oko 2010–2011)'
+  ]
+}
 );
