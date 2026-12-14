@@ -14,7 +14,7 @@ sve slike na lokalnom hostingu. Tačni brojevi posle svake izmene stoje u
 ## Pokretanje
 
 Aplikacija je statična — nema build koraka, nema servera, nema zavisnosti u
-prikazu osim Leafleta sa CDN-a. Dovoljno je otvoriti `index.html`. Za lokalni
+prikazu osim MapLibre GL sa CDN-a (učitava se tek kad se otvori karta). Dovoljno je otvoriti `index.html`. Za lokalni
 server:
 
 ```
@@ -44,7 +44,9 @@ npm run check      # lint + manifest slika + provera integriteta + smoke test
 | `tools/scan-images.js` | Čita `img/`, piše `js/data-images.js` |
 | `tools/check-commons.js` | Proverava da nazivi fajlova sa Commons-a stvarno postoje (traži internet) |
 | `tools/harvest.py` | Preuzima slike sa Commons-a po kuracionom spisku, seče vitrine na pojedinačne predmete i dopisuje `IZVORI.txt` — v. [tools/ZETVA.txt](tools/ZETVA.txt) |
-| `tools/smoke-test.js` | Pokreće `app.js` u jsdom-u sa Leaflet stubom i proverava prikaz |
+| `tools/smoke-test.js` | Pokreće `app.js` u jsdom-u sa MapLibre stubom i proverava prikaz |
+| `tools/build-map-styles.js` | Pravi `styles/dark-historic.json` i `styles/light-historic.json` iz OpenFreeMap Positron stila — v. [CHANGES.md](CHANGES.md) |
+| `js/map-gl.js` | Zajednički modul karte (MapLibre, podloge, klasteri, reljef); ista kopija je u srb.do.rs |
 | `img/` | Lokalne slike, po folderima nazvanim identifikatorom nalazišta — v. [img/UPUTSTVO.txt](img/UPUTSTVO.txt) |
 
 ## Obim baze

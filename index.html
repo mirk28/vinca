@@ -19,9 +19,8 @@
   } catch (e) { /* private */ }
 })();
 </script>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
-<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -139,12 +138,19 @@
 
     <div class="panel">
       <span class="fieldlabel" data-i18n="filter.basemap">Podloga</span>
-      <select id="basemap">
-        <option value="carto" data-i18n="basemap.carto">Tamna (CartoDB)</option>
-        <option value="osm" data-i18n="basemap.osm">OpenStreetMap</option>
+      <select id="basemap" autocomplete="off" data-i18n-aria="filter.basemap" aria-label="Podloga">
+        <option value="dark-historic" data-i18n="basemap.dark_historic">Tamna istorijska (OpenFreeMap)</option>
+        <option value="light-historic" data-i18n="basemap.light_historic">Svetla istorijska (OpenFreeMap)</option>
+        <option value="liberty" data-i18n="basemap.liberty">OpenFreeMap Liberty</option>
+        <option value="positron" data-i18n="basemap.positron">Svetla (OpenFreeMap Positron)</option>
+        <option value="dark" data-i18n="basemap.dark">Tamna (OpenFreeMap Dark)</option>
         <option value="topo" data-i18n="basemap.topo">Topografska (OpenTopoMap)</option>
-        <option value="light" data-i18n="basemap.light">Svetla (CartoDB Positron)</option>
+        <option value="osm" data-i18n="basemap.osm">OpenStreetMap</option>
       </select>
+      <label class="switchrow">
+        <input id="hillshade" type="checkbox" autocomplete="off">
+        <span data-i18n="filter.hillshade">reljef (senčenje terena)</span>
+      </label>
     </div>
 
     <div class="panel export">
@@ -206,8 +212,6 @@
   </figure>
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="js/core.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/i18n-locales.js"></script>
@@ -235,6 +239,7 @@
 <script src="js/stats.js"></script>
 <script src="js/gallery-external.js"></script>
 <script src="js/router.js"></script>
+<script src="js/map-gl.js"></script>
 <script src="js/app.js"></script>
 <script src="js/translit.js"></script>
 </body>

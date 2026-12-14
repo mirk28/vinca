@@ -348,30 +348,58 @@
 
   /* ============================ MAPA ============================ */
 
-  var TILES = {
-    carto: ['https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', '&copy; OpenStreetMap, &copy; CARTO'],
-    light: ['https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', '&copy; OpenStreetMap, &copy; CARTO'],
-    osm: ['https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', '&copy; OpenStreetMap contributors'],
-    topo: ['https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', '&copy; OpenTopoMap (CC-BY-SA)']
-  };
+  /* MapLibre GL preko js/map-gl.js (zajednički modul sa srb.do.rs). Biblioteka
+     se učitava tek kad se prvi put otvori karta (showView → mapa.ensure()), pa
+     galerija, tabele i statistika ne plaćaju njenu težinu. Tačke su jedan
+     GeoJSON izvor sa ugrađenim klasterovanjem; filteri samo zamenjuju podatke
+     (setData), slojevi se ne prave ponovo. */
 
-  var map = L.map('map', { worldCopyJump: true, zoomControl: true, minZoom: 3 })
-    .setView([44.6, 20.8], 7);
+  var siteById = {};
+  ALL.forEach(function (s) { siteById[s.id] = s; });
+  var MUSEUMS = window.VINCA_MUSEUMS || [];
+  var museumById = {};
+  MUSEUMS.forEach(function (m) { museumById[m.id] = m; });
 
-  var tileLayer = L.tileLayer(TILES.carto[0], { attribution: TILES.carto[1], maxZoom: 18 }).addTo(map);
+  function jezikKarte() {
+    return I18N && I18N.localeCode ? I18N.localeCode() : 'sr-cyr';
+  }
 
-  $('#basemap').addEventListener('change', function (e) {
-    var t = TILES[e.target.value];
-    map.removeLayer(tileLayer);
-    tileLayer = L.tileLayer(t[0], { attribution: t[1], maxZoom: 18 }).addTo(map);
+  var mapa = window.MapGL.create({
+    container: 'map',
+    center: [20.8, 44.6],
+    zoom: 6,
+    minZoom: 2,
+    basemap: $('#basemap').value || 'dark-historic',
+    stylesBase: 'styles/',
+    labelLang: jezikKarte(),
+    sets: [
+      { id: 'museums', cluster: false,
+        tooltip: function (id) { return museumTipHtml(museumById[id]); },
+        onClick: function (id) { museumKlik(museumById[id]); },
+        stackLabel: function (id) {
+          var m = museumById[id];
+          return { name: m.name, color: '#62c3e8', sub: zemlja(m.country) || m.country || '' };
+        } },
+      { id: 'sites', cluster: true, clusterRadius: 40, clusterMaxZoom: 8,
+        tooltip: function (id) { return tipHtml(siteById[id]); },
+        onClick: function (id) { openDetail(siteById[id]); },
+        stackLabel: function (id) {
+          var s = siteById[id];
+          return { name: s.name, color: pinColor(s), sub: META.cultures[s.culture].short + ' · ' + stShort(s.sitetype) };
+        } }
+    ],
+    text: {
+      stack: function (n) { return t('map.stack', { n: n }); },
+      stackHint: function (n) { return t('map.stack_hint', { n: n }); },
+      failed: t('map.failed')
+    }
   });
+  window.VINCA_MAP = mapa;
 
-  var cluster = L.markerClusterGroup({
-    maxClusterRadius: 40,
-    spiderfyOnMaxZoom: true,
-    showCoverageOnHover: false,
-    disableClusteringAtZoom: 10
-  }).addTo(map);
+  $('#basemap').addEventListener('change', function (e) { mapa.setBasemap(e.target.value); });
+  /* Ako OpenFreeMap ne odgovori, modul sam prelazi na rasterski OSM; izbor to prati. */
+  mapa.on('basemap', function (e) { $('#basemap').value = e.key; });
+  $('#hillshade').addEventListener('change', function (e) { mapa.setHillshade(e.target.checked); });
 
   function dms(v, isLat) {
     var hemi = isLat ? (v >= 0 ? 'N' : 'S') : (v >= 0 ? 'E' : 'W');
@@ -390,29 +418,24 @@
   function pinColor(s) { return META.cultures[s.culture].color; }
   function pinSize(s) { return band(s.nfig).size; }
 
-  function pinHtml(s) {
-    var color = pinColor(s);
-    var d = pinSize(s);
-    var hollow = !s.nfig;
-    var oblik = s.sitetype;
-    // Tel i svetilište su isečeni clip-path-om pa nemaju ivicu koja bi nosila
-    // „šuplji" prikaz; za njih se homonim prazne zbirke označava prozirnom
-    // ispunom uz obojen obris.
-    var isecen = oblik === 'tel' || oblik === 'svetiliste';
-    var style = 'width:' + d + 'px;height:' + d + 'px;';
-    if (!hollow) {
-      style += 'background:' + color + (isecen ? ';outline-color:' + color : '');
-    } else if (isecen) {
-      style += 'background:' + color + '40;outline-color:' + color;
-    } else {
-      style += 'background:transparent;border-color:' + color + ';border-width:3px';
-    }
-    return '<div class="pin ' + oblik + (hollow ? ' hollow' : '') + '" style="' + style + '"></div>';
-  }
+  /* Oblik nosi tip nalazišta, kao ranije CSS klase .pin.{tip}. */
+  var OBLIK = {
+    naselje: 'circle', tel: 'triangle', nekropola: 'diamond', pecina: 'halfdisc',
+    svetiliste: 'star', ostava: 'square', zbirka: 'dashedsq'
+  };
 
-  function ikona(s) {
-    var d = pinSize(s);
-    return L.divIcon({ className: '', html: pinHtml(s), iconSize: [d, d], iconAnchor: [d / 2, d / 2] });
+  function siteFeature(s) {
+    return {
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: [s.lon, s.lat] },
+      properties: {
+        id: s.id,
+        shape: OBLIK[s.sitetype] || 'circle',
+        color: pinColor(s),
+        hollow: !s.nfig,
+        size: pinSize(s)
+      }
+    };
   }
 
   function tipHtml(s) {
@@ -435,30 +458,12 @@
       '<div class="t-cta">' + t('tip.cta') + '</div>';
   }
 
-  function markerFor(s) {
-    var m = L.marker([s.lat, s.lon], { icon: ikona(s), riseOnHover: true });
-    m.bindTooltip(function () { return tipHtml(s); },
-      { className: 'tip', direction: 'auto', offset: [0, 0], sticky: false });
-    m.on('click', function () { openDetail(s); });
-    m.siteRef = s;
-    return m;
-  }
-
-  var markerIndex = {};
-  ALL.forEach(function (s) { markerIndex[s.id] = markerFor(s); });
+  var featureIndex = {};
+  ALL.forEach(function (s) { featureIndex[s.id] = siteFeature(s); });
 
   /* ============================ MUZEJI (sloj) ============================ */
 
-  var MUSEUMS = window.VINCA_MUSEUMS || [];
-  /* Pane ispod markerPane (600) i shadowPane (500) — muzeji ostaju iza
-     nalazišta i klastera. createPane postoji u Leafletu; u smoke stubu takođe. */
-  var museumPaneName = 'museums';
-  if (typeof map.createPane === 'function' && !map.getPane(museumPaneName)) {
-    map.createPane(museumPaneName);
-    map.getPane(museumPaneName).style.zIndex = 350;
-  }
-  var museumLayer = L.layerGroup().addTo(map);
-  var museumIndex = {};
+  /* Muzeji su poseban skup tačaka ispod nalazišta (prvi u `sets`), bez klastera. */
   /* Filter muzeja postavljen klikom na marker — briše se kad se zatvori panel. */
   var museumFilterFromMap = false;
 
@@ -484,13 +489,19 @@
       '<div class="t-cta">' + t('museum.tip.cta') + '</div>';
   }
 
-  function museumIcon(active) {
-    return L.divIcon({
-      className: '',
-      html: '<div class="pin-museum' + (active ? ' is-active' : '') + '"></div>',
-      iconSize: [14, 14],
-      iconAnchor: [7, 7]
-    });
+  function museumFeature(m) {
+    var active = state.museum.size > 0 && museumMatchesFilter(m);
+    return {
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: [m.lon, m.lat] },
+      properties: {
+        id: m.id,
+        shape: active ? 'museum-active' : 'museum',
+        color: active ? '#8ad6f0' : '#62c3e8',
+        size: 11,
+        opacity: state.museum.size && !active ? 0.35 : 1
+      }
+    };
   }
 
   function museumMatchesFilter(m) {
@@ -519,62 +530,34 @@
     apply();
   }
 
-  MUSEUMS.forEach(function (m) {
-    var mk = L.marker([m.lat, m.lon], {
-      icon: museumIcon(false),
-      pane: museumPaneName,
-      /* Dodatni pojas ako pane nije dostupan — ispod podrazumevanog zIndex-a. */
-      zIndexOffset: -2000,
-      riseOnHover: false
-    });
-    mk.bindTooltip(function () { return museumTipHtml(m); },
-      { className: 'tip', direction: 'auto', sticky: false });
-    mk.on('click', function () {
-      var canon = m.name;
-      if (m.aliases && m.aliases.length) {
-        /* Prefer alias that exists in the museum select options. */
-        var sel = padajuci.museum;
-        if (sel) {
-          for (var i = 0; i < m.aliases.length; i++) {
-            if ([].some.call(sel.options, function (o) { return o.value === m.aliases[i]; })) {
-              canon = m.aliases[i];
-              break;
-            }
+  function museumKlik(m) {
+    var canon = m.name;
+    if (m.aliases && m.aliases.length) {
+      /* Prefer alias that exists in the museum select options. */
+      var sel = padajuci.museum;
+      if (sel) {
+        for (var i = 0; i < m.aliases.length; i++) {
+          if ([].some.call(sel.options, function (o) { return o.value === m.aliases[i]; })) {
+            canon = m.aliases[i];
+            break;
           }
         }
       }
-      openMuseumDetail(m);
-      museumFilterFromMap = true;
-      filterSitesByMuseum(canon);
-    });
-    mk.museumRef = m;
-    museumIndex[m.id] = mk;
-    museumLayer.addLayer(mk);
-  });
+    }
+    openMuseumDetail(m);
+    museumFilterFromMap = true;
+    filterSitesByMuseum(canon);
+  }
 
   function syncMuseumLayer() {
     var show = $('#f-show-museums');
     if (show) show.checked = state.showMuseums;
-    if (state.showMuseums) {
-      if (!map.hasLayer(museumLayer)) map.addLayer(museumLayer);
-    } else if (map.hasLayer(museumLayer)) {
-      map.removeLayer(museumLayer);
-    }
-    Object.keys(museumIndex).forEach(function (id) {
-      var mk = museumIndex[id];
-      var m = mk.museumRef;
-      var active = state.museum.size > 0 && museumMatchesFilter(m);
-      mk.setIcon(museumIcon(active));
-      mk.setOpacity(state.museum.size && !active ? 0.35 : 1);
-    });
+    mapa.setVisible('museums', state.showMuseums);
+    mapa.setPoints('museums', MUSEUMS.map(museumFeature));
   }
 
   function syncSiteLayer() {
-    if (state.showSites) {
-      if (!map.hasLayer(cluster)) map.addLayer(cluster);
-    } else if (map.hasLayer(cluster)) {
-      map.removeLayer(cluster);
-    }
+    mapa.setVisible('sites', state.showSites);
   }
 
   if ($('#f-show-museums')) {
@@ -1308,10 +1291,9 @@
 
     state.filtered = ALL.filter(matches);
     osveziPanel();
-    cluster.clearLayers();
-    if (state.showSites) {
-      cluster.addLayers(state.filtered.map(function (s) { return markerIndex[s.id]; }));
-    }
+    mapa.setPoints('sites', state.showSites
+      ? state.filtered.map(function (s) { return featureIndex[s.id]; })
+      : []);
     syncSiteLayer();
     syncMuseumLayer();
     var predmeta = state.filtered.reduce(function (n, s) {
@@ -1794,7 +1776,11 @@
       if (viewEl) viewEl.classList.toggle('active', p === page);
     });
 
-    if (page === 'map') setTimeout(function () { map.invalidateSize(); }, 30);
+    if (page === 'map') {
+      mapa.setLabelLang(jezikKarte()); // pismo je možda promenjeno posle pravljenja karte
+      mapa.ensure().then(function () { mapa.resize(); }, function () { /* poruka je u #map */ });
+      setTimeout(function () { mapa.resize(); }, 30);
+    }
     if (page === 'statistics' && window.VINCA_STATS) {
       try { window.VINCA_STATS.render(state.filtered, true); } catch (err) {
         console.warn('VINCA_STATS', err);
@@ -1834,7 +1820,7 @@
   }
 
   function osveziKartu() {
-    setTimeout(function () { map.invalidateSize(); }, 220);
+    setTimeout(function () { mapa.resize(); }, 220);
   }
 
   function otvoriFioku() {
@@ -1952,6 +1938,7 @@
   }
 
   function osveziJezik() {
+    mapa.setLabelLang(jezikKarte());
     /* Smoke test može da isključi težak refresh (tabela 600+ redova × 2)
        i da proveri samo chrome. U pregledaču zastavica nije postavljena. */
     if (window.__VINCA_SKIP_LANG_UI) {
@@ -1976,6 +1963,8 @@
   }
 
   document.addEventListener('vinca:lang', osveziJezik);
+  // Prelaz ćirilica ↔ latinica ne menja jezik, ali menja pismo imena na karti.
+  document.addEventListener('vinca:pismo', function () { mapa.setLabelLang(jezikKarte()); });
 
   ispisiOpseg();
   renderLegend();
