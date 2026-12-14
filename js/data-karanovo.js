@@ -692,6 +692,235 @@ window.VINCA.sites.push(
     'Șerbănescu, D. i Comșa, A. 2004. Descoperiri arheologice în județul Călărași. Cultură și Civilizație la Dunărea de Jos 21',
     'Comșa, E. 1995. Figurinele antropomorfe din epoca neolitică pe teritoriul României. Bucureşti'
   ]
-}
+},
 
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+
+{
+  id: 'kar-024',
+  name: 'Kodžadermen',
+  local: 'Коджадерменска могила',
+  culture: 'kar',
+  phase: 'pozni eneolit, Kodžadermen–Gumelnița–Karanovo VI (eponimno nalazište)',
+  from: -4500, to: -4000,
+  country: 'Bugarska',
+  region: 'Oblast Šumen, potes Kodžadermen, oko 6,5 km od Šumena na putu ka Razgradu i Silistri',
+  lat: 43.33, lon: 26.93,
+  conf: 'niska',
+  sitetype: 'tel',
+  digs: 'Rafail Popov, 1914, sredstvima Narodnog muzeja u Sofiji.',
+  digsEn: 'Rafail Popov, 1914, funded by the National Museum in Sofia.',
+  museum: ['NAIM, Sofija'],
+  nfig: 0,
+  desc: 'Tel po kome nosi ime severni deo kompleksa Kodžadermen–Gumelnița–Karanovo VI, kopan još 1914. godine. Najpoznatiji nalaz je glineni model kuće, jedan od najvećih i najbolje očuvanih na Balkanu: zgrada sa vertikalnim zidovima i dvoslivnim krovom, sa okruglim otvorima koji verovatno predstavljaju prozore i vrata. Zidovi su bogato ukrašeni urezanim spiralama i crvenom bojom, a paralelni urezi na krovu verovatno prikazuju njegovu konstrukciju. Model se tumači ili kao predmet kućnog obreda ili kao prikaz građevine posebne namene; plastika sa tela objavljena je u Popovljevom izveštaju iz 1919, ali broj figurina ovde nije proveren. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'The tell that gives its name to the northern part of the Kodzhadermen–Gumelnița–Karanovo VI complex, excavated as early as 1914. Its best-known find is a clay house model, one of the largest and best preserved in the Balkans: a building with vertical walls and a gabled roof, with round openings probably standing for windows and a door. The walls are richly decorated with incised spirals and red paint, and parallel incisions on the roof probably show its construction. The model is read either as an object of household ritual or as the image of a building with a special purpose; the plastic art from the tell was published in Popov’s 1919 report, but the number of figurines was not checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Popov, R. 1919. Kodža-Dermenskata mogila pri gr. Šumen. Izvestija na Bălgarskoto arheologičesko družestvo VI (1916–1918)',
+    'Radunčeva, A. 1973. Doistoričeskoe iskusstvo v Bolgarii (pjatoe–vtoroe tysjačeletie do n. e.). Sofija',
+    'Todorova, H. 1986. Kamenno-mednata epoha v Bălgarija. Sofija'
+  ]
+},
+
+{
+  id: 'kar-025',
+  name: 'Drama — Merdžumekja',
+  local: 'Драма — Мерджумекя',
+  culture: 'kar',
+  phase: 'Karanovo V (Marica) i Karanovo VI',
+  from: -4700, to: -4200,
+  country: 'Bugarska',
+  region: 'Oblast Jambol, opština Tundža, dolina Kalnice (pritoka Tundže)',
+  lat: 42.2432, lon: 26.4354,
+  conf: 'srednja',
+  sitetype: 'tel',
+  digs: 'Bugarsko-nemački projekat univerziteta u Sofiji i Sarbrikenu, 1983–1999 (nastavljen do 2003): Aleksandar Fol, Rumen Katinčarov, Ilja Iliev; Rolf Hachmann 1983–1985, Jan Lichardus od 1986.',
+  digsEn: 'Bulgarian–German project of the universities of Sofia and Saarbrücken, 1983–1999 (continued to 2003): Alexander Fol, Rumen Katinčarov, Ilja Iliev; Rolf Hachmann 1983–1985, Jan Lichardus from 1986.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naseobinska humka površine veće od 13.000 kvadratnih metara, jedno od retkih eneolitskih naselja Trakije otkopanih gotovo u celini. Sloj Karanovo V dao je oko 65 osnova kuća u više građevinskih faza, opasanih rovom, sa keramikom klasične faze kulture Marica; iznad njega je u celini istraženo rano naselje Karanovo VI sa 25 kuća. Stratigrafski najmlađi je kultni objekat poznog Karanova VI, sa građevinama, instalacijama i depozitima — retko dokumentovan primer prostora izdvojenog za obred u ovom kompleksu. Figurine i kultni predmeti objavljeni su u izveštajima Rimsko-germanske komisije; broj nije nađen u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A settlement mound of more than 13,000 square metres, one of the few Chalcolithic settlements of Thrace excavated almost in full. The Karanovo V layer gave about 65 house plans in several building phases, enclosed by a ditch, with pottery of the classic phase of the Maritsa culture; above it an early Karanovo VI settlement with 25 houses was excavated completely. Stratigraphically latest is a cult installation of later Karanovo VI, with buildings, installations and deposits — a rarely documented example of a space set apart for ritual in this complex. Figurines and cult objects are published in the reports of the Römisch-Germanische Kommission; no count was found in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Fol, A., Katinčarov, R., Lichardus, J., Bertemes, F. i Iliev, I. K. 1989. Bericht über die bulgarisch-deutschen Ausgrabungen in Drama (1983–1988). Bericht der Römisch-Germanischen Kommission 70',
+    'Lichardus, J., Fol, A. i dr. 1996. Bericht über die bulgarisch-deutschen Ausgrabungen in Drama (1989–1995). Bericht der Römisch-Germanischen Kommission 77',
+    'Lichardus, J., Fol, A., Getov, L., Bertemes, F., Echt, R., Katinčarov, R. i Iliev, I. K. 2001. Izsledvanija v mikroregiona na s. Drama (Jugoiztočna Bălgarija). Obobštenie na osnovnite rezultati na bălgaro-germanskite razkopki ot 1983 do 1999 g. Sofija'
+  ]
+},
+
+{
+  id: 'kar-026',
+  name: 'Dolnoslav',
+  local: 'Долнослав — Лопките',
+  culture: 'kar',
+  phase: 'pozni eneolit, Karanovo VI',
+  from: -4500, to: -4100,
+  country: 'Bugarska',
+  region: 'Oblast Plovdiv, opština Asenovgrad, podnožje Rodopa',
+  lat: 41.9322, lon: 24.9825,
+  conf: 'srednja',
+  sitetype: 'tel',
+  digs: 'Ana Radunčeva i Bistra Koleva, devet kampanja 1983–1991.',
+  digsEn: 'Ana Raduncheva and Bistra Koleva, nine seasons 1983–1991.',
+  museum: ['nije objavljeno'],
+  nfig: 500,
+  desc: 'Tel u podnožju Rodopa, četrdesetak kilometara južno od Plovdiva, sa više od 500 glinenih antropomorfnih figurina — jednom od najvećih zbirki plastike poznog eneolita na Balkanu. Radunčeva i Koleva tumače pozni sloj kao hramski kompleks, pozivajući se na izostanak uobičajenog alata; to tumačenje nije opšte prihvaćeno, a potpun izveštaj o iskopavanjima nije objavljen. Čepmen i Gajdarska su na ovoj zbirci razradili studiju namernog lomljenja: figurine su treća najbrojnija vrsta nalaza na telu, a delovi većine nedostaju, što znači da su komadi odnošeni sa naselja ili su na njega stizali već polomljeni. Dolnoslav je zato ključno nalazište za pitanje šta se sa figurinom dešavalo posle izrade. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A tell at the foot of the Rhodopes, some forty kilometres south of Plovdiv, with more than 500 clay anthropomorphic figurines — one of the largest collections of Late Chalcolithic plastic art in the Balkans. Raduncheva and Koleva read the late layer as a temple complex, pointing to the absence of ordinary tools; that reading is not generally accepted, and a full excavation report has not been published. On this assemblage Chapman and Gaydarska worked out their study of deliberate fragmentation: figurines are the third most numerous class of find on the tell and parts of most are missing, meaning that pieces were taken off site or arrived already broken. Dolnoslav is therefore the key site for the question of what happened to a figurine after it was made. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Chapman, J. i Gaydarska, B. 2007. Parts and Wholes: Fragmentation in Prehistoric Context. Oxford',
+    'Gaydarska, B., Chapman, J., Raduncheva, A. i Koleva, B. 2007. The châine opératoire approach to prehistoric figurines: an example from Dolnoslav, Bulgaria. U: Renfrew, C. i Morley, I. (ur.), Image and Imagination. Cambridge',
+    'Radunčeva, A. 2003. Kăsnoeneolitnoto obštestvo v bălgarskite zemi. Razkopki i proučvanija 32. Sofija'
+  ],
+  wiki: 'https://bg.wikipedia.org/wiki/%D0%95%D0%BD%D0%B5%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD_%D1%85%D1%80%D0%B0%D0%BC%D0%BE%D0%B2_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%94%D0%BE%D0%BB%D0%BD%D0%BE%D1%81%D0%BB%D0%B0%D0%B2'
+},
+
+{
+  id: 'kar-027',
+  name: 'Košarna — tel',
+  local: 'Кошарна — Кайнак дере',
+  culture: 'kar',
+  phase: 'pozni eneolit, Gumelnița / KGK VI, faze II–III',
+  from: -4600, to: -4000,
+  country: 'Bugarska',
+  region: 'Oblast Ruse, opština Slivo Pole, potes Kajnak Dere',
+  lat: 43.8819, lon: 26.2965,
+  conf: 'niska',
+  sitetype: 'tel',
+  digs: 'Dimitar Černakov (Regionalen istoričeski muzej Ruse), 2006–2010, konsultant Javor Bojadžiev; nekropola kopana i posle 2009.',
+  digsEn: 'Dimitar Chernakov (Regional Historical Museum Ruse), 2006–2010, consultant Yavor Boyadzhiev; cemetery excavated after 2009 as well.',
+  museum: ['Regionalen istoričeski muzej Ruse'],
+  nfig: 0,
+  desc: 'Naseobinska humka visoka oko šest metara, tri kilometra zapadno od sela, sa manjom „ćerkom" humkom dvadesetak metara dalje i vanselišnom nekropolom nekoliko stotina metara zapadno. Otkopana su četiri građevinska horizonta poznog eneolita, od kojih su gornja dva stradala u požaru; datumi iz kuće 2 i jame 1 padaju između 4600. i 4000. p.n.e. Od plastike su objavljene koštane figurine — jedna cela iz ruševine najmlađeg horizonta i jedna fragmentovana iz jame — zatim glineni falus i glineni „žrtvenik" iz kuće 2. Pod podom iste kuće nađen je grob odojčeta u velikoj posudi, a u posudi u kući ostava od 23 kremena sečiva. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A settlement mound about six metres high, three kilometres west of the village, with a smaller “daughter” mound some twenty metres away and an extramural cemetery a few hundred metres to the west. Four Late Chalcolithic building levels were excavated, the upper two destroyed by fire; dates from House 2 and Pit 1 fall between 4600 and 4000 BC. The published plastic art consists of bone figurines — one complete, from the debris of the latest level, and one fragmentary, from a pit — together with a clay phallus and a clay “altar” from House 2. Beneath the floor of the same house an infant burial in a large vessel was found, and in a vessel inside the house a cache of 23 flint blades. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Chernakov, D. 2016. Settlement mound near the village of Kosharna. U: Tsirtsoni, Z. (ur.), The Human Face of Radiocarbon. Lyon',
+    'Tsirtsoni, Z. (ur.) 2016. The Human Face of Radiocarbon: Reassessing Chronology in Prehistoric Greece and Bulgaria, 5000–3000 cal BC. Travaux de la Maison de l\'Orient 69. Lyon',
+    'Todorova, H. 1986. Kamenno-mednata epoha v Bălgarija. Sofija'
+  ]
+},
+
+{
+  id: 'kar-028',
+  name: 'Smjadovo — nekropola',
+  local: 'Смядово — Горломова кория',
+  culture: 'kar',
+  phase: 'eneolit, KGK VI (uz grobove prelaznog perioda i ranog bronzanog doba)',
+  from: -4700, to: -4300,
+  country: 'Bugarska',
+  region: 'Oblast Šumen, opština Smjadovo, potes Gorlomova korija',
+  lat: 43.0642, lon: 27.0176,
+  conf: 'niska',
+  sitetype: 'nekropola',
+  digs: 'Stefan Čohadžiev i Svetlana Venelinova, 2005–2008 (nekropola); susedni tel kopao Nedelčo Popov 1974–1990.',
+  digsEn: 'Stefan Chohadzhiev and Svetlana Venelinova, 2005–2008 (cemetery); the neighbouring tell excavated by Nedelcho Popov 1974–1990.',
+  museum: ['Regionalen istoričeski muzej Šumen'],
+  nfig: 0,
+  desc: 'Nekropola oko 200 metara severozapadno od tela Djado Zlateva (Nazlamova) mogila, čiji slojevi pripadaju fazama II i III kompleksa Kodžadermen–Gumelnița–Karanovo VI. Do 2008. otkopano je oko 3100 kvadratnih metara sa 32 groba i 37 pokojnika; eneolitski grobovi datovani su između približno 4900. i 4330. p.n.e., a deo pripada ranom bronzanom dobu. U grobu 3 nađena je trakasta bakarna narukvica i trinaest perli od spondilusa i kosti. Figurina u objavljenim grobovima nema, i upravo zato je nalazište korisno za katalog: pokazuje da grobna plastika kakvu daju Varna (v. kar-002) i Durankulak (v. ham-004) u unutrašnjosti nije pravilo. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A cemetery about 200 metres north-west of the tell Dyado Zlateva (Nazlamova) mogila, whose layers belong to phases II and III of the Kodzhadermen–Gumelnița–Karanovo VI complex. By 2008 about 3100 square metres had been excavated, with 32 graves and 37 individuals; the Chalcolithic graves date between roughly 4900 and 4330 BC, and some belong to the Early Bronze Age. Grave 3 contained a band-shaped copper bracelet and thirteen beads of Spondylus and bone. There are no figurines in the published graves, and that is precisely why the site is useful for the catalogue: it shows that the funerary plastic art of Varna (see kar-002) and Durankulak (see ham-004) is not the rule inland. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Chohadzhiev, S. 2016. The prehistoric cemetery at Smyadovo, Shumen district. U: Tsirtsoni, Z. (ur.), The Human Face of Radiocarbon. Lyon',
+    'Tsirtsoni, Z. (ur.) 2016. The Human Face of Radiocarbon: Reassessing Chronology in Prehistoric Greece and Bulgaria, 5000–3000 cal BC. Travaux de la Maison de l\'Orient 69. Lyon',
+    'Todorova, H. 1986. Kamenno-mednata epoha v Bălgarija. Sofija'
+  ]
+},
+
+{
+  id: 'kar-029',
+  name: 'Provadija — Solnicata',
+  local: 'Провадия-Солницата',
+  culture: 'kar',
+  phase: 'pozni neolit i eneolit (Karanovo, Hamangija, Varna, KGK VI)',
+  from: -4700, to: -4200,
+  country: 'Bugarska',
+  region: 'Oblast Varna, kod grada Provadije',
+  lat: 43.1284, lon: 27.4725,
+  conf: 'visoka',
+  sitetype: 'tel',
+  digs: 'Vasil Nikolov (NAIM–BAN), od 2005. godine, i dalje u toku.',
+  digsEn: 'Vassil Nikolov (NAIM–BAS), since 2005, still in progress.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Tel uz ležište kamene soli kod Provadije, najstarije poznato središte proizvodnje soli u kontinentalnoj Evropi (oko 5500–4200. p.n.e.). U poznom eneolitu, između oko 4700. i 4200. p.n.e., naselje je opasano kamenim bedemima, što ga čini jednim od najstarijih utvrđenih naselja Evrope; Nikolov u kontroli soli vidi izvor bogatstva koje se ogleda u varnenskoj nekropoli (v. kar-002). Uz tel je poznoeneolitska nekropola iz koje potiču sitni zlatni predmeti. Od plastike se izdvaja glineni predmet trouglastog oblika sa antropomorfnim licem, nalik maski; broj figurina nije nađen u izvorima koji su ovde provereni.',
+  descEn: 'A tell beside the rock-salt deposit near Provadia, the oldest known salt-production centre in continental Europe (c. 5500–4200 BC). In the Late Chalcolithic, between about 4700 and 4200 BC, the settlement was enclosed by stone walls, making it one of the oldest fortified settlements in Europe; Nikolov sees in the control of salt the source of the wealth reflected in the Varna cemetery (see kar-002). Beside the tell lies a Late Chalcolithic cemetery that has yielded small gold objects. Among the plastic art a triangular clay object with an anthropomorphic face, resembling a mask, stands out; no figurine count was found in the sources checked here.',
+  src: [
+    'Nikolov, V. 2016. The prehistoric salt-production and urban center of Provadia-Solnitsata, Northeastern Bulgaria. Méditerranée 126',
+    'Nikolov, V. (ur.) 2008. Praistoričeski solodobivan centăr Provadija-Solnicata. Razkopki 2005–2007 g. Sofija',
+    'Nikolov, V. i Bacvarov, K. (ur.) 2012. Salt and Gold: The Role of Salt in Prehistoric Europe. Provadia–Veliko Tarnovo'
+  ],
+  wiki: 'https://en.wikipedia.org/wiki/Solnitsata'
+},
+
+{
+  id: 'kar-030',
+  name: 'Bordușani — Popină',
+  local: 'Bordușani — Popină (Popina Mare)',
+  culture: 'kar',
+  phase: 'Gumelnița A2',
+  from: -4500, to: -4250,
+  country: 'Rumunija',
+  region: 'Județ Ialomița, Balta Ialomiței, uz rukavac Borcea',
+  lat: 44.4998, lon: 27.9268,
+  conf: 'srednja',
+  sitetype: 'tel',
+  digs: 'Silvia Marinescu-Bîlcu sa Gh. Trohanijem i Gh. Mateijem (rekognosciranje 1980, sistematski radovi nastavljeni 1986); Dragomir Popovici od 1987; Radian Andreescu, Florin Vlad i saradnici od 1990; rumunsko-francuska saradnja po metodi iz Hârșove od 1993.',
+  digsEn: 'Silvia Marinescu-Bîlcu with Gh. Trohani and Gh. Matei (survey 1980, systematic work resumed 1986); Dragomir Popovici from 1987; Radian Andreescu, Florin Vlad and colleagues from 1990; Romanian–French collaboration using the Hârșova method from 1993.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Tel visok oko 15 metara, osnove 150 × 80 metara, u plavnoj zoni Dunava, oko 2,5 kilometra severoistočno od sela; uz njega je i manji drugi tel. Gumelnički slojevi pripadaju fazi A2 i datovani su u 4490–4263. p.n.e. Bordușani su, uz Hârșovu (v. kar-017), mesto na kome je razvijena mikrostratigrafska metoda iskopavanja telova, pa su konteksti nalaza ovde dokumentovani preciznije nego na starijim gumelničkim nalazištima. Plastika se navodi u izveštajima, ali broj figurina nije nađen u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A tell about 15 metres high, with a base of 150 × 80 metres, in the Danube floodplain some 2.5 kilometres north-east of the village; a smaller second tell lies beside it. The Gumelnița layers belong to phase A2 and are dated to 4490–4263 BC. Bordușani, together with Hârșova (see kar-017), is where the microstratigraphic method of tell excavation was developed, so find contexts here are documented more precisely than on older Gumelnița sites. Plastic art is mentioned in the reports, but no figurine count was found in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Marinescu-Bîlcu, S., Popovici, D. i dr. 1997. Archaeological researches at Bordușani-Popină (Ialomița county). Preliminary report 1993–1994. Cercetări Arheologice 10',
+    'Popovici, D., Randoin, B., Rialland, Y. i dr. 2003. Archaeological Pluridisciplinary Researches at Bordușani-Popină. Târgoviște',
+    'Cronica cercetărilor arheologice din România — izveštaji Bordușani, punct Popină (cod RAN 92998.01), cIMeC'
+  ]
+},
+
+{
+  id: 'kar-031',
+  name: 'Vitănești — Măgurice',
+  local: 'Vitănești — Măgurice',
+  culture: 'kar',
+  phase: 'Gumelnița A2–B1',
+  from: -4500, to: -4000,
+  country: 'Rumunija',
+  region: 'Județ Teleorman, dolina Teleormana',
+  lat: 44.0115, lon: 25.4179,
+  conf: 'srednja',
+  sitetype: 'tel',
+  digs: 'Radian Andreescu (MNIR) sa Pavelom Mireom, Ionom Torcicom i saradnicima (Muzeul Județean Teleorman), od 1993.',
+  digsEn: 'Radian Andreescu (MNIR) with Pavel Mirea, Ion Torcică and colleagues (Teleorman County Museum), since 1993.',
+  museum: ['Muzeul Național de Istorie a României, Bucureşti', 'Muzeul Județean Teleorman, Alexandria'],
+  nfig: 0,
+  desc: 'Gumelnički tel u dolini Teleormana, kopan neprekidno od 1993. u okviru projekta o neo-eneolitskom naseljavanju te doline. Daje jednu od najraznovrsnijih zbirki gumelničke plastike: antropomorfne figurine od gline i od kosti, zoomorfne glinene figurine, šest ornitomorfnih predstava među kojima je jedinstvena figura pola čoveka, pola ptice, i posudu sa antropomorfnim odlikama. Među novijim nalazima su gornji deo figurine tipa „Mislilac" sa očima od komadića školjke i prizmatična koštana figurina sa bakarnom karikom oko trupa. Zbirni broj figurina nije objavljen u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A Gumelnița tell in the Teleorman valley, excavated continuously since 1993 as part of a project on Neo-Eneolithic settlement in that valley. It provides one of the most varied collections of Gumelnița plastic art: anthropomorphic figurines of clay and of bone, zoomorphic clay figurines, six ornithomorphic representations including a unique half-man, half-bird figure, and a vessel with anthropomorphic features. More recent finds include the upper part of a “Thinker”-type figurine with eyes made of shell pieces and a prismatic bone figurine with a copper link around the torso. No total figurine count is given in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Bîrzu, Moldoveanu, Torcică i Mirea 2023. Noi figurine antropomorfe recent descoperite în așezarea gumelnițeană de tip tell de la Vitănești „Măgurice". Cercetări Arheologice 30/2',
+    'Andreescu, R. i dr. 2022. Cercetări arheologice la Vitănești „Măgurice" (2009–2019). Cercetări Arheologice 29/2',
+    'Andreescu, R. Reprezentări ornitomorfe descoperite în așezarea de la Vitănești „Măgurice", jud. Teleorman (CEEOL id 255043)',
+    'Andreescu, R.-R. 2002. Plastica antropomorfă gumelnițeană. Analiză primară. București'
+  ]
+},
+
+{
+  id: 'kar-032',
+  name: 'Luncavița — Cetățuia',
+  local: 'Luncavița — Cetățuia',
+  culture: 'kar',
+  phase: 'Gumelnița A2',
+  from: -4500, to: -4200,
+  country: 'Rumunija',
+  region: 'Județ Tulcea, severna Dobrudža, dolina Cetățuia',
+  lat: 45.2869, lon: 28.277,
+  conf: 'niska',
+  sitetype: 'tel',
+  digs: 'Eugen Comșa 1951. i 1959 (sonda B, novembar 1959, uz Gh. Cantacuzina i G. Simiona); novi program od 1998: Cristian Micu (ICEM Tulcea) sa francuskim saradnicima.',
+  digsEn: 'Eugen Comșa 1951 and 1959 (Trench B, November 1959, with Gh. Cantacuzino and G. Simion); new programme from 1998: Cristian Micu (ICEM Tulcea) with French colleagues.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Tel-naselje kulture Gumelnița u severnoj Dobrudži, sa šest nivoa stanovanja koji svi pripadaju fazi A2. Stara Comșina iskopavanja dala su ostatke gorelih i negorelih kuća, keramiku, glačani kamen i alatke od kosti i roga; od 1998. nalazište je središte programa koji proučava celu mikrozonu oko tela. Za katalog je važno kao krajnja severoistočna tačka gumelničkog kruga, prema Stoicani–Aldeni aspektu i cucutenijskom svetu. Figurine sa Luncavițe nisu potvrđene u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A tell settlement of the Gumelnița culture in northern Dobruja, with six occupation levels all belonging to phase A2. Comșa’s old excavations produced the remains of burnt and unburnt houses, pottery, polished stone and tools of bone and antler; since 1998 the site has been the centre of a programme studying the whole microzone around the tell. For the catalogue it matters as the far north-eastern point of the Gumelnița circle, towards the Stoicani–Aldeni aspect and the Cucuteni world. Figurines from Luncavița are not confirmed in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Ștefan i Florea 2008. Așezarea eneolitică de la Luncavița – „Cetățuie". Considerații preliminare asupra vechilor săpături. Materiale și Cercetări Arheologice',
+    'Mihail, F. i Micu, C. 2018. Materialul litic atribuit culturii Gumelnița descoperit în așezarea-tell de la Luncavița, punctul Cetățuia, în anul 1959. Peuce',
+    'Micu, C. i Maille, M. 2021. Le tell de Luncavița dans la Vallée de Cetățuia: premières données chrono-stratigraphiques. Peuce'
+  ]
+}
 );

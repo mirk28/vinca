@@ -660,6 +660,311 @@ window.VINCA.sites.push(
     'Bibikov, S. N. 1953. Rannetripolskoe selišče Luka-Vrublevecka. Moskva–Leningrad',
     'Videiko, M. Ju. (ur.) 2004. Enciklopedija tripiljskoj civilizaciji I–II. Kijev'
   ]
-}
+},
 
+/* ---------- DOPUNA 2026-12: istraživanje data-research (v. RESEARCH.md) ---------- */
+
+{
+  id: 'cuc-023',
+  name: 'Traian — Dealul Fântânilor',
+  local: 'Traian — Dealul Fântânilor',
+  culture: 'cuc',
+  phase: 'Cucuteni A-B',
+  from: -4100, to: -3800,
+  country: 'Rumunija',
+  region: 'Județ Neamț, opština Zănești, dolina Bistrice',
+  lat: 46.8333, lon: 26.5762,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Vladimir Dumitrescu 1936, 1938. i 1940; Hortensia i Vladimir Dumitrescu 1951–1961 (raspon posleratnih kampanja nije proveren na izvoru).',
+  digsEn: 'Vladimir Dumitrescu 1936, 1938 and 1940; Hortensia and Vladimir Dumitrescu 1951–1961 (range of the post-war campaigns not checked against the source).',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Najveće sistematski kopano naselje faze Cucuteni A-B u Rumuniji i mesto na kome je ta prelazna faza najpotpunije dokumentovana. Vladimir Dumitrescu je, pošto je ovde vodio prva sistematska iskopavanja, razradio stilske grupe slikane keramike faze A-B, kojima se i danas datuju naselja između Karpata i Pruta. Monografska obrada starih iskopavanja izašla je tek u knjizi Cătălina Bema. Plastika iz Trajana ulazi u opštu literaturu o cucutenijskim figurinama, ali zbirni broj nije nađen u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'The largest systematically excavated settlement of the Cucuteni A-B phase in Romania and the place where this transitional phase is most fully documented. Vladimir Dumitrescu, having directed the first systematic excavations here, worked out the stylistic groups of A-B painted pottery, still used to date settlements between the Carpathians and the Prut. A monographic treatment of the old excavations appeared only in Cătălin Bem’s book. The plastic art from Traian enters the general literature on Cucuteni figurines, but no total was found in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Dumitrescu, Vl. 1945. La station préhistorique de Traian (dép. de Neamț, Moldavie): fouilles de 1936, 1938 et 1940. Dacia 9–10 (1941–1944)',
+    'Bem, C. 2007. Traian–Dealul Fântânilor. Fenomenul Cucuteni A-B. Muzeul Național de Istorie a României',
+    'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
+  ]
+},
+
+{
+  id: 'cuc-024',
+  name: 'Izvoare',
+  local: 'Izvoare — Piatra Neamț',
+  culture: 'cuc',
+  phase: 'Precucuteni II–III i Cucuteni A',
+  from: -4900, to: -4300,
+  country: 'Rumunija',
+  region: 'Județ Neamț, opština Dumbrava Roșie, dolina Bistrice kod Piatra Neamța',
+  lat: 46.9144, lon: 26.4662,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Radu Vulpe, uz Constantina Mătasu, 1936–1948 (probni rov 1931).',
+  digsEn: 'Radu Vulpe, assisted by Constantin Mătasă, 1936–1948 (test trench 1931).',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Nalazište na kome je 1936. prvi put izdvojen sloj stariji od Cucutenija A, po kome je cela prethodna kultura dobila ime Precucuteni. Vulpeova monografija iz 1957, prva sveska serije Biblioteca de arheologie, objavljuje građu oba sloja, pa je Izvoare mesto na kome se prati prelaz od precucutenijske plastike sa urezanim ornamentom ka slikanoj cucutenijskoj. Naselje leži u dolini Bistrice, nedaleko od Piatra Neamța. Broj figurina nije naveden u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'The site where, in 1936, a layer older than Cucuteni A was first isolated, after which the whole preceding culture was named Precucuteni. Vulpe’s 1957 monograph, the first volume of the Biblioteca de arheologie series, publishes the material of both layers, so Izvoare is where one follows the passage from Precucuteni plastic art with incised ornament to painted Cucuteni work. The settlement lies in the Bistrița valley, not far from Piatra Neamț. The number of figurines is not given in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Vulpe, R. 1957. Izvoare. Săpăturile din 1936–1948. Biblioteca de arheologie I. București',
+    'Marinescu-Bîlcu, S. 1974. Cultura Precucuteni pe teritoriul României. București',
+    'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
+  ]
+},
+
+{
+  id: 'cuc-025',
+  name: 'Târgu Frumos — Baza Pătule',
+  local: 'Târgu Frumos — Baza Pătule',
+  culture: 'cuc',
+  phase: 'Precucuteni III',
+  from: -4750, to: -4500,
+  country: 'Rumunija',
+  region: 'Județ Iași, grad Târgu Frumos, moldavsko pobrđe',
+  lat: 47.2097, lon: 27.0131,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Nicolae Ursulescu, Dumitru Boghian i Vasile Cotiugă, 1990–2005.',
+  digsEn: 'Nicolae Ursulescu, Dumitru Boghian and Vasile Cotiugă, 1990–2005.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Veliko naselje faze Precucuteni III, sistematski kopano šesnaest godina, do kampanje 2005. kojom je završeno istraživanje središnjeg dela. Najvažniji nalaz za ovaj katalog je kuća 11, građevina sa platformom od drveta i gline koju istraživači tumače kao svetilište i kao prvu veću kultnu građevinu sa monumentalnom arhitekturom u kompleksu Cucuteni–Tripolje. Iz naselja potiču ženske antropomorfne figurine i stočići-žrtvenici; samo za kampanju 2005. izveštaj navodi šest fragmenata ženskih figurina i nogu stočića-žrtvenika. Zbirni broj plastike nije nađen u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A large Precucuteni III settlement, systematically excavated for sixteen years, up to the 2005 campaign that concluded work in the central sector. The key find for this catalogue is House 11, a building with a platform of wood and clay which the excavators read as a sanctuary and as the first larger cult building with monumental architecture in the Cucuteni–Trypillia complex. The settlement yielded female anthropomorphic figurines and altar-tables; for the 2005 campaign alone the report lists six fragments of female figurines and the leg of an altar-table. No total for the plastic art was found in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Ursulescu, N., Boghian, D. i Cotiugă, V. — izveštaji „Târgu Frumos, punct Baza Pătule". Cronica cercetărilor arheologice din România (kampanje 1990–2005), cIMeC',
+    'Ursulescu, N., Boghian, D. i Cotiugă, V. 2005. Problèmes de la culture Précucuteni à la lumière des recherches de Târgu Frumos. U: Scripta praehistorica. Iași (navod neproveren)',
+    'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
+  ]
+},
+
+{
+  id: 'cuc-026',
+  name: 'Dumești — Între Pâraie',
+  local: 'Dumești — Între Pâraie',
+  culture: 'cuc',
+  phase: 'Cucuteni A3',
+  from: -4400, to: -4200,
+  country: 'Rumunija',
+  region: 'Județ Vaslui, opština Dumești, Brladska visoravan',
+  lat: 46.8475, lon: 27.2978,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Ruxandra Maxim-Alaiba, 1982–1990 (po drugom navodu do 1991).',
+  digsEn: 'Ruxandra Maxim-Alaiba, 1982–1990 (1991 according to another reference).',
+  museum: ['nije objavljeno'],
+  nfig: 12,
+  desc: 'Naselje faze Cucuteni A3 na Brladskoj visoravni, sa dvanaest celih ili delimično istraženih kuća. Poznato je po grupnom nalazu od dvanaest figurina iz jedne građevine, na koju je prvo naišao meštanin, a koju je potom iskopala Ruxandra Maxim-Alaiba. Skup iz Dumeștija se u literaturi navodi uz „Savet boginja" iz Podurija (v. cuc-002) i komplekse iz Ghelăieștija (v. cuc-009) kao dokaz da su figurine korišćene u grupama; Bejli mu je posvetio poglavlje svoje knjige o praistorijskim figurinama. Broj 12 odnosi se samo na taj skup, ne na svu plastiku naselja. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A Cucuteni A3 settlement on the Bârlad Plateau, with twelve houses excavated wholly or in part. It is known for a group find of twelve figurines from a single building, first come upon by a local resident and then excavated by Ruxandra Maxim-Alaiba. The Dumești set is cited alongside the “Council of Goddesses” from Poduri (see cuc-002) and the Ghelăiești complexes (see cuc-009) as evidence that figurines were used in groups; Bailey devoted a chapter of his book on prehistoric figurines to it. The number 12 refers to that set alone, not to all the plastic art of the settlement. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Maxim-Alaiba, R. 1987. Le complexe de culte de la phase Cucuteni A3 de Dumești (Vaslui). U: La civilisation de Cucuteni en contexte européen. Iași',
+    'Bailey, D. W. 2005. Prehistoric Figurines: Representation and Corporeality in the Neolithic. London–New York',
+    'Monah, D. 1997. Plastica antropomorfă a culturii Cucuteni–Tripolie. Piatra Neamț'
+  ]
+},
+
+{
+  id: 'cuc-027',
+  name: 'Vorniceni — Pod Ibăneasa',
+  local: 'Vorniceni — Pod Ibăneasa',
+  culture: 'cuc',
+  phase: 'Cucuteni A-B1',
+  from: -4100, to: -3800,
+  country: 'Rumunija',
+  region: 'Județ Botoșani, opština Vorniceni, sever rumunske Moldavije',
+  lat: 47.9761, lon: 26.6731,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Paul Șadurschi i Maria Diaconescu sa saradnicima, početkom 2000-ih; objavljeni izveštaji za kampanje 2002–2004.',
+  digsEn: 'Paul Șadurschi and Maria Diaconescu with colleagues, early 2000s; reports published for the 2002–2004 campaigns.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Naselje faze Cucuteni A-B1 na severu rumunske Moldavije, kopano početkom 2000-ih godina. Antropomorfnu plastiku iz Vornicenija posebno je objavila Maria Diaconescu, koja je ranije obradila i cucutenijske figurine u muzejima županije Botoșani. Sa nalazišta potiču i novi radiokarbonski datumi za fazu A-B. Broj figurina nije naveden u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A Cucuteni A-B1 settlement in the north of Romanian Moldavia, excavated in the early 2000s. The anthropomorphic plastic art from Vorniceni was published separately by Maria Diaconescu, who had earlier treated the Cucuteni figurines in the museums of Botoșani County. The site has also provided new radiocarbon dates for the A-B phase. The number of figurines is not given in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Diaconescu, M. 2005. Elemente noi în plastica antropomorfă de la Vorniceni–Pod Ibăneasa, jud. Botoșani, str. 353–368 (naziv zbornika proveriti)',
+    'Șadurschi, P., Diaconescu, M. i dr. 2004. Vorniceni, com. Vorniceni, jud. Botoșani, punct: Pod Ibăneasa. Cronica cercetărilor arheologice din România, campania 2003. București, 373',
+    'Diaconescu, M. 2001. Plastica antropomorfă cucuteniană din colecțiile muzeelor din județul Botoșani'
+  ]
+},
+
+{
+  id: 'cuc-028',
+  name: 'Păuleni-Ciuc — Dâmbul Cetății',
+  local: 'Păuleni-Ciuc / Ciomortan — Dâmbul Cetății (Várdomb)',
+  culture: 'cuc',
+  phase: 'Cucuteni–Ariușd (Cucuteni A2)',
+  from: -4500, to: -4000,
+  country: 'Rumunija',
+  region: 'Județ Harghita, selo Șoimeni, Čukska kotlina, istočni Erdelj',
+  lat: 46.3944, lon: 25.8528,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'Starija iskopavanja Zoltána Székelyja (sredina 20. veka, godine neproverene); novi sistematski radovi: Valerii Kavruk, Dan-Lucian Buzea i saradnici (preliminarni izveštaj za 2003–2005, kampanja i 2022).',
+  digsEn: 'Older excavations by Zoltán Székely (mid-20th century, years unchecked); new systematic work by Valerii Kavruk, Dan-Lucian Buzea and colleagues (preliminary report for 2003–2005, a campaign also in 2022).',
+  museum: ['Muzeul Național al Carpaților Răsăriteni, Sfântu Gheorghe'],
+  nfig: 0,
+  desc: 'Naselje na malom prirodnom rtu u sedlu Čukskih planina, oko osam kilometara severoistočno od Miercurea-Ciuca i kilometar od sela Șoimeni; u literaturi se javlja i pod imenima Ciomortan i Várdomb. Najstariji sloj pripada erdeljskoj varijanti Cucutenija, grupi Ariușd (v. cuc-010), a njen pozni horizont datovan je radiokarbonski u 4210–4050. p.n.e. Posebno su objavljeni glineni žrtvenici i minijaturni stočići, kao i velike antropomorfne statuete. Nalazište je ponovo naseljeno u ranom i srednjem bronzanom dobu. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A settlement on a small natural promontory in a saddle of the Ciuc Mountains, about eight kilometres north-east of Miercurea-Ciuc and one kilometre from the village of Șoimeni; in the literature it also appears as Ciomortan and Várdomb. The earliest layer belongs to the Transylvanian variant of Cucuteni, the Ariușd group (see cuc-010), whose late horizon is radiocarbon-dated to 4210–4050 BC. Clay altars and miniature tables have been published separately, as have large anthropomorphic statuettes. The site was reoccupied in the Early and Middle Bronze Age. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Whitlow, R., Kavruk, V., Buzea, D.-L. i Briewig, B. 2013. Radiocarbon data from the Cucuteni–Ariușd levels at Păuleni-Ciuc (Ciomortan) „Dâmbul Cetății", Harghita County. Acta Terrae Septemcastrensis 12',
+    'Buzea, D. i Lazarovici, Gh. 2005. Descoperirile Cucuteni–Ariușd de la Păuleni Ciuc–Ciomortan „Dâmbul Cetății". Campaniile 2003–2005. Raport preliminar. Angustia 9',
+    'Cronica cercetărilor arheologice din România — izveštaji Păuleni-Ciuc (Șoimeni), cIMeC'
+  ]
+},
+
+{
+  id: 'cuc-029',
+  name: 'Cărbuna — ostava',
+  local: 'Cărbuna (Карбуна)',
+  culture: 'cuc',
+  phase: 'Tripolje A / Precucuteni III',
+  from: -4700, to: -4500,
+  country: 'Moldavija',
+  region: 'Rajon Ialoveni, južna Moldavija',
+  lat: 46.7122, lon: 28.9517,
+  conf: 'srednja',
+  sitetype: 'ostava',
+  digs: 'Nalaz iz 1961. na naselju Cărbuna I; objavio G. P. Sergejev 1963; reviziju ostave dao V. A. Dergačev 1998.',
+  digsEn: 'Found in 1961 on the Cărbuna I settlement; published by G. P. Sergeev in 1963; revised by V. A. Dergachev in 1998.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Najveća ostava ranog Tripolja i jedan od ključnih nalaza za početke upotrebe bakra istočno od Karpata: 851 predmet, šesnaest tipova od šest različitih sirovina, nađen 1961. na naselju Cărbuna I. Najveći deo čine bakarni predmeti, pretežno nakit. Ostava je u katalogu zato što pokazuje isti obrazac kao Varna (v. kar-002) i Hotnica (v. kar-003): vredni predmeti izlaze iz kuće i sklanjaju se zajedno. Antropomorfni privesci iz ostave navode se u literaturi, ali ovde nisu provereni na izvoru. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'The largest hoard of Early Trypillia and one of the key finds for the beginnings of copper use east of the Carpathians: 851 objects, sixteen types in six different raw materials, found in 1961 on the Cărbuna I settlement. Most are copper objects, chiefly jewellery. The hoard is in the catalogue because it shows the same pattern as Varna (see kar-002) and Hotnitsa (see kar-003): valuables leave the house and are put away together. Anthropomorphic pendants from the hoard are mentioned in the literature but were not checked against the source here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Sergeev, G. P. 1963. Rannetripol\'skij klad u s. Karbuna. Sovetskaja arheologija 1963/1',
+    'Dergačev, V. A. 1998. Kărbunskij klad. Kišinev',
+    'New finds from the Precucuteni settlements Cărbuna I and Cărbuna XI (Ialoveni district, Republic of Moldova). Tyragetia, Muzeul Național de Istorie a Moldovei (CEEOL id 513110)'
+  ],
+  wiki: 'https://en.wikipedia.org/wiki/C%C4%83rbuna'
+},
+
+{
+  id: 'cuc-030',
+  name: 'Luka-Vrublivecka',
+  local: 'Лука-Врублівецька',
+  culture: 'cuc',
+  phase: 'Tripolje A',
+  from: -4800, to: -4500,
+  country: 'Ukrajina',
+  region: 'Hmeljnicka oblast, Kamjanec-Podiljski rajon, leva obala Dnjestra (potopljeno akumulacijom)',
+  lat: 48.6136, lon: 26.7553,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Sergej Bibikov (uz Pavla Boriskovskog za paleolitski sloj), 1946–1950 (po drugom navodu 1945–1950).',
+  digsEn: 'Sergei Bibikov (with Pavel Boriskovsky for the Palaeolithic layer), 1946–1950 (1945–1950 according to another reference).',
+  museum: ['nije objavljeno'],
+  nfig: 250,
+  desc: 'Ranotripoljsko naselje na levoj obali Dnjestra, 22 kilometra jugoistočno od Kamjanec-Podiljskog, danas pod vodom akumulacije. Bibikov je otkopao sedam poluukopanih stambenih objekata, od kojih je najveći dug 45 metara i ima jedanaest ognjišta u nizu. Nađeno je oko 250 terakotnih figurina ljudi i životinja, jedna od najvećih zbirki plastike ranog Tripolja. Na građi iz Bibikovljeve monografije iz 1953. zasnovano je tumačenje figurina kao dela kulta plodnosti, koje je dugo vladalo sovjetskom literaturom. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'An Early Trypillia settlement on the left bank of the Dniester, 22 kilometres south-east of Kamianets-Podilskyi, today under the waters of the reservoir. Bibikov uncovered seven semi-subterranean dwellings, the largest of them 45 metres long with eleven hearths in a row. About 250 terracotta figurines of humans and animals were found, one of the largest collections of Early Trypillia plastic art. On the material of Bibikov’s 1953 monograph rests the reading of figurines as part of a fertility cult, long dominant in Soviet literature. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Bibikov, S. N. 1953. Rannetripol\'skoe poselenie Luka-Vrubleveckaja na Dnestre. Materialy i issledovanija po arheologii SSSR 38. Moskva–Leningrad',
+    'Burdo, N. B. Luka-Vrublevec\'ka, Luka-Vrublivec\'ka. U: Encyklopedija istoriji Ukrajiny. Kyjiv',
+    'Encyclopedia of Ukraine (ur. V. Kubijovyč i D. H. Struk), Toronto 1984–1993, odrednica o nalazištu'
+  ],
+  wiki: 'https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D0%BA%D0%B0-%D0%92%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B2%D0%B5%D1%86%D1%8C%D0%BA%D0%B0'
+},
+
+{
+  id: 'cuc-031',
+  name: 'Bernašivka I',
+  local: 'Бернашівка I',
+  culture: 'cuc',
+  phase: 'Tripolje A (rani horizont)',
+  from: -4900, to: -4600,
+  country: 'Ukrajina',
+  region: 'Vinicka oblast, Mogiliv-Podiljski rajon, ušće Žvana u Dnjestar',
+  lat: 48.5685, lon: 27.4712,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Vladimir Zbenovič 1972–1975 (po drugom navodu 1969–1975); Dmitro Čornovol 2009. i 2013–2015.',
+  digsEn: 'Volodymyr Zbenovych 1972–1975 (1969–1975 according to another reference); Dmytro Chornovol 2009 and 2013–2015.',
+  museum: ['Arheološki muzej Instituta arheologije NAN Ukrajine, Kijev'],
+  nfig: 0,
+  desc: 'Jedno od najstarijih tripoljskih naselja, na malom uzvišenju kod ušća Žvana u Dnjestar. Zbenovič je otkopao oko 1000 kvadratnih metara sa ostacima sedam kuća, a novija iskopavanja Čornovola dodala su još oko 2000 kvadratnih metara. Za katalog je važno kao početna tačka tripoljske plastike na Dnjestru, pre Luke-Vrublivecke. Broj figurina nije naveden u izvorima koji su ovde provereni.',
+  descEn: 'One of the earliest Trypillia settlements, on a small rise at the mouth of the Zhvan on the Dniester. Zbenovych uncovered about 1000 square metres with the remains of seven houses, and Chornovol’s more recent excavations added a further 2000 square metres or so. For the catalogue it matters as the starting point of Trypillia plastic art on the Dniester, before Luka-Vrublivetska. The number of figurines is not given in the sources checked here.',
+  src: [
+    'Zbenovič, V. G. 1980. Poselenie Bernaševka na Dnestre (k proishoždeniju tripol\'skoj kul\'tury). Kiev',
+    'Burdo, N. Interpretation of the cultural layer of the early Trypillian site of Bernashevka I (CEEOL id 590325)',
+    'Čornovol, D. Poselenie tripol\'skoj kul\'tury Bernaševka I (CEEOL id 481225)'
+  ]
+},
+
+{
+  id: 'cuc-032',
+  name: 'Sabatinivka II',
+  local: 'Сабатинівка II',
+  culture: 'cuc',
+  phase: 'Tripolje A (Precucuteni III)',
+  from: -4700, to: -4500,
+  country: 'Ukrajina',
+  region: 'Kirovogradska oblast, Golovanivski rajon, sliv Južnog Buga',
+  lat: 48.1825, lon: 30.1806,
+  conf: 'visoka',
+  sitetype: 'naselje',
+  digs: 'Mihajlo Makarevič i Valentin Danilenko, 1947–1949.',
+  digsEn: 'Mykhailo Makarevych and Valentyn Danylenko, 1947–1949.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Ranotripoljsko naselje na trećoj terasi iznad Sinice, pritoke Južnog Buga, sa tri izgorele kuće i jednom jamom. Kuću 3 je Makarevič rekonstruisao kao svetilište sa peći, uzdignutim žrtvenikom i glinenim sedištem, i ta slika je decenijama prenošena iz knjige u knjigu bez provere. Natalija Burdo je 2018. pokazala da za peć, žrtvenik, sedište i „obred pečenja hleba" nema osnova u dokumentaciji: reč je o spratnoj kući, a brojne figurine pripadaju njenom gornjem spratu; ostaje trag obrednog spaljivanja građevine. Nalazište je zato u katalogu i kao zbirka figurina i kao upozorenje o tome kako nastaju „svetilišta".',
+  descEn: 'An Early Trypillia settlement on the third terrace above the Synytsia, a tributary of the Southern Bug, with three burnt houses and one pit. House 3 was reconstructed by Makarevych as a sanctuary with an oven, a raised altar and a clay seat, and for decades that picture was passed from book to book unverified. In 2018 Nataliia Burdo showed that the oven, the altar, the seat and the “bread-baking ritual” have no basis in the documentation: this was a two-storey house, and the numerous figurines belong to its upper floor; what remains is the trace of a ritual burning of the building. The site is therefore in the catalogue both as a figurine assemblage and as a warning about how “sanctuaries” come into being.',
+  src: [
+    'Makarevič, M. L. 1954. Statuetki tripol\'skogo poselenija Sabatinovka II. Kratkie soobščenija Instituta arheologii AN USSR 3',
+    'Danylenko, V. M. i Makarevyč, M. L. 1956. Doslidžennja na II Sabatynivs\'komu poselenni v 1949 r.',
+    'Burdo, N. B. 2018. Rannetripol\'skoe svjatilišče v Sabatinovke II. Problema interpretacii stroitel\'nyh ostatkov tripol\'ja. Arheologija i davnja istorija Ukrajiny 3 (28)'
+  ],
+  wiki: 'https://uk.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B1%D0%B0%D1%82%D0%B8%D0%BD%D1%96%D0%B2%D0%BA%D0%B0_II'
+},
+
+{
+  id: 'cuc-033',
+  name: 'Volodimirivka',
+  local: 'Володимирівка',
+  culture: 'cuc',
+  phase: 'Tripolje B II (volodimirivska grupa)',
+  from: -4100, to: -3900,
+  country: 'Ukrajina',
+  region: 'Kirovogradska oblast, nekadašnji Novoarhangelski rajon, desna obala Sinjuhe',
+  lat: 48.5706, lon: 30.7481,
+  conf: 'srednja',
+  sitetype: 'naselje',
+  digs: 'M. K. Jakimovič (Umanjski muzej) 1927–1928; Silvestr Magura 1930-ih; Tatjana Passek 1940. i 1946–1947; zaštitna iskopavanja 1989–1990.',
+  digsEn: 'M. K. Yakymovych (Uman Museum) 1927–1928; Sylvestr Magura in the 1930s; Tatiana Passek 1940 and 1946–1947; rescue excavations 1989–1990.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Veliko naselje srednjeg Tripolja na visokoj obali Sinjuhe, eponim volodimirivske grupe i jedno od prvih na kojima je uočen raspored kuća u koncentričnim krugovima. Passekova ekspedicija istražila je 22 građevine i zabeležila ostatke još oko 150; na toj slici je kasnije izgrađeno tumačenje tripoljskih „protogradova" (v. cuc-014, cuc-015). Među nalazima su glinene ženske figurine i modeli kuća, a iz kuće 3 potiču fragmenti glinenog modela građevine. Broj figurina nije naveden u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A large Middle Trypillia settlement on the high bank of the Syniukha, eponym of the Volodymyrivka group and one of the first where houses were seen to be arranged in concentric circles. Passek’s expedition investigated 22 structures and recorded the remains of about 150 more; on that picture the later reading of Trypillia “proto-cities” was built (see cuc-014, cuc-015). The finds include clay female figurines and house models, and fragments of a clay building model come from House 3. The number of figurines is not given in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Passek, T. S. 1949. Periodizacija tripol\'skih poselenij (III–II tysjačeletie do n. e.). Materialy i issledovanija po arheologii SSSR 10. Moskva–Leningrad',
+    'Encyclopedia of Ukraine (ur. V. Kubijovyč i D. H. Struk), Toronto 1984–1993, odrednica o nalazištu',
+    'Müller, J., Rassmann, K. i Videiko, M. (ur.) 2016. Trypillia Mega-Sites and European Prehistory 4100–3400 BCE. London–New York'
+  ],
+  wiki: 'https://uk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%96%D0%B2%D0%BA%D0%B0_(%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BC%D1%96%D1%81%D1%82%D0%BE)'
+},
+
+{
+  id: 'cuc-034',
+  name: 'Kolomijščina I',
+  local: 'Коломийщина I',
+  culture: 'cuc',
+  phase: 'pozno Tripolje (C I); susedna Kolomijščina II — srednje Tripolje',
+  from: -4000, to: -3500,
+  country: 'Ukrajina',
+  region: 'Kijevska oblast, Obuhivski rajon, kod sela Halepja, desna obala Dnjepra',
+  lat: 50.1162, lon: 30.8177,
+  conf: 'niska',
+  sitetype: 'naselje',
+  digs: 'Tatjana Passek, Silvestr Magura i saradnici (Tripoljska ekspedicija), 1934–1939.',
+  digsEn: 'Tatiana Passek, Sylvestr Magura and colleagues (Trypillia Expedition), 1934–1939.',
+  museum: ['nije objavljeno'],
+  nfig: 0,
+  desc: 'Tripoljsko naselje otkopano u celini i zato decenijama udžbenički primer tripoljskog sela: 39 nadzemnih građevina poređanih u dva koncentrična kruga oko središta sa zajedničkim zgradama. Kuće su imale više prostorija i peći, a Passek i Kričevski su 1946. objavili rekonstrukciju celog naselja. Susedna Kolomijščina II, iz srednjeg Tripolja, ima sličan raspored u jednom krugu. Nalazište je u katalogu kao kontekst za plastiku srednjeg Podnjeprovlja (v. cuc-013); figurine sa same Kolomijščine nisu potvrđene u izvorima koji su ovde provereni. Koordinata je približna, ne tačka samog nalazišta.',
+  descEn: 'A Trypillia settlement excavated in its entirety and therefore for decades the textbook example of a Trypillia village: 39 above-ground buildings set in two concentric circles around a centre with communal buildings. The houses had several rooms and ovens, and in 1946 Passek and Krichevsky published a reconstruction of the whole settlement. The neighbouring Kolomyishchyna II, of Middle Trypillia date, has a similar layout in a single circle. The site is in the catalogue as context for the plastic art of the Middle Dnieper region (see cuc-013); figurines from Kolomyishchyna itself are not confirmed in the sources checked here. The coordinate is approximate, not the point of the site itself.',
+  src: [
+    'Passek, T. S. i Kričevskij, E. Ju. 1946. Tripol\'skoe poselenie Kolomijščina (opyt rekonstrukcii). Kratkie soobščenija IIMK 12',
+    'Passek, T. S. 1949. Periodizacija tripol\'skih poselenij (III–II tysjačeletie do n. e.). Materialy i issledovanija po arheologii SSSR 10. Moskva–Leningrad',
+    'Encyclopedia of Ukraine (ur. V. Kubijovyč i D. H. Struk), Toronto 1984–1993, odrednica o nalazištu'
+  ]
+}
 );
