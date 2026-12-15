@@ -82,18 +82,27 @@
     });
   }
 
+  /* Boje grafikona čitaju CSS promenljive teme, pa prate svetlu i tamnu. */
+  function cssVar(name, fallback) {
+    try {
+      var v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      return v || fallback;
+    } catch (e) { return fallback; }
+  }
+  function gridC() { return cssVar('--line-soft', '#21262f'); }
+
   function themeDefaults() {
     if (typeof Chart === 'undefined') return;
-    Chart.defaults.color = '#9aa3b2';
-    Chart.defaults.borderColor = '#2a313c';
+    Chart.defaults.color = cssVar('--fg-dim', '#9aa3b2');
+    Chart.defaults.borderColor = cssVar('--line', '#2a313c');
     Chart.defaults.font.family = 'Segoe UI, Inter, system-ui, sans-serif';
-    Chart.defaults.font.size = 11;
+    Chart.defaults.font.size = 13;
     Chart.defaults.plugins.legend.labels.boxWidth = 12;
     Chart.defaults.plugins.legend.labels.boxHeight = 12;
-    Chart.defaults.plugins.tooltip.backgroundColor = '#1a1f28';
-    Chart.defaults.plugins.tooltip.titleColor = '#e8ebf0';
-    Chart.defaults.plugins.tooltip.bodyColor = '#cdd3dc';
-    Chart.defaults.plugins.tooltip.borderColor = '#313846';
+    Chart.defaults.plugins.tooltip.backgroundColor = cssVar('--bg2', '#1a1f28');
+    Chart.defaults.plugins.tooltip.titleColor = cssVar('--fg', '#e8ebf0');
+    Chart.defaults.plugins.tooltip.bodyColor = cssVar('--fg-soft', '#cdd3dc');
+    Chart.defaults.plugins.tooltip.borderColor = cssVar('--line', '#313846');
     Chart.defaults.plugins.tooltip.borderWidth = 1;
     Chart.defaults.plugins.tooltip.callbacks = Chart.defaults.plugins.tooltip.callbacks || {};
     Chart.defaults.plugins.tooltip.callbacks.label = tipLabelAbsPct;
@@ -245,7 +254,7 @@
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { position: 'right', labels: { font: { size: 11 } } },
+          legend: { position: 'right', labels: { font: { size: 13 } } },
           tooltip: {
             callbacks: {
               label: tipLabelAbsPct,
@@ -383,12 +392,12 @@
       plugins: { legend: { display: false } },
       scales: {
         x: {
-          grid: { color: '#21262f' },
+          grid: { color: gridC() },
           title: xTitle ? { display: true, text: scr(xTitle) } : undefined,
           ticks: { autoSkip: true, maxRotation: 0 }
         },
         y: {
-          grid: { color: '#21262f' },
+          grid: { color: gridC() },
           title: yTitle ? { display: true, text: scr(yTitle) } : undefined,
           beginAtZero: true,
           ticks: { precision: 0 }
@@ -402,7 +411,7 @@
       responsive: true,
       maintainAspectRatio: false,
       plugins: {
-        legend: { position: 'right', labels: { font: { size: 10 } } }
+        legend: { position: 'right', labels: { font: { size: 12 } } }
       }
     };
   }
@@ -487,18 +496,18 @@
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { position: 'top', labels: { font: { size: 11 } } }
+          legend: { position: 'top', labels: { font: { size: 13 } } }
         },
         scales: {
           x: {
-            grid: { color: '#21262f' },
-            ticks: { font: { size: 12, weight: '600' } }
+            grid: { color: gridC() },
+            ticks: { font: { size: 14, weight: '600' } }
           },
           y: {
             type: 'linear',
             position: 'left',
             beginAtZero: true,
-            grid: { color: '#21262f' },
+            grid: { color: gridC() },
             title: {
               display: true,
               text: ct('stats.rsro.sites'),
@@ -582,7 +591,7 @@
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { position: 'right', labels: { font: { size: 11 } } }
+          legend: { position: 'right', labels: { font: { size: 13 } } }
         }
       }
     });
@@ -753,19 +762,19 @@
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { position: 'bottom', labels: { font: { size: 10 } } }
+          legend: { position: 'bottom', labels: { font: { size: 12 } } }
         },
         scales: {
           x: {
             stacked: true,
-            grid: { color: '#21262f' },
+            grid: { color: gridC() },
             title: { display: true, text: ct('stats.axis.bce') },
             ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 18 }
           },
           y: {
             stacked: true,
             beginAtZero: true,
-            grid: { color: '#21262f' },
+            grid: { color: gridC() },
             title: { display: true, text: ct('stats.axis.sites') },
             ticks: { precision: 0 }
           }
@@ -810,17 +819,17 @@
         maintainAspectRatio: false,
         indexAxis: 'y',
         plugins: {
-          legend: { position: 'bottom', labels: { font: { size: 10 } } }
+          legend: { position: 'bottom', labels: { font: { size: 12 } } }
         },
         scales: {
           x: {
             stacked: true,
             beginAtZero: true,
-            grid: { color: '#21262f' },
+            grid: { color: gridC() },
             title: { display: true, text: ct('stats.axis.sites') },
             ticks: { precision: 0 }
           },
-          y: { stacked: true, grid: { color: '#21262f' } }
+          y: { stacked: true, grid: { color: gridC() } }
         }
       }
     });
@@ -930,6 +939,7 @@
 
   window.VINCA_STATS = {
     render: render,
+    kpi: kpi,
     destroy: destroyAll,
     resize: resize
   };

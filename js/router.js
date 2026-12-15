@@ -6,6 +6,7 @@
   };
 
   var PAGES = {
+    home: { tab: '#tab-home', view: '#view-home' },
     map: { tab: '#tab-map', view: '#view-map' },
     gallery: { tab: '#tab-gallery', view: '#view-gallery' },
     tables: { tab: '#tab-table', view: '#view-table' },
@@ -13,7 +14,7 @@
     methodology: { tab: '#tab-about', view: '#view-about' }
   };
 
-  var DEFAULT_PAGE = 'map';
+  var DEFAULT_PAGE = 'home';
   var DEFAULT_LANG = 'sr-cyr';
   var cur = { lang: DEFAULT_LANG, page: DEFAULT_PAGE };
   var pageListeners = [];
@@ -36,6 +37,7 @@
     var lang = normalizeLang(parts[0]);
     var page = null;
     if (lang && parts[1] && PAGES[parts[1]]) page = parts[1];
+    if (page === null && lang && parts[1] === 'home') page = 'home';
     else if (lang && !parts[1]) page = DEFAULT_PAGE;
 
     return {
@@ -48,7 +50,8 @@
   function build(lang, page) {
     lang = normalizeLang(lang) || DEFAULT_LANG;
     page = PAGES[page] ? page : DEFAULT_PAGE;
-    return '/' + lang + '/' + page;
+    /* Početna je koren jezika: /en/, ne /en/home. */
+    return '/' + lang + '/' + (page === 'home' ? '' : page);
   }
 
   function defaultLang() {

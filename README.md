@@ -7,7 +7,7 @@ unutar zapisa o nalazištu, sa slikom gde je slika slobodna i sa vezom ka izvoru
 gde nije.
 
 Trenutno stanje baze: **728 nalazišta** i **15 muzejskih zbirki** u **14 država i teritorija**,
-**8 kultura**, **471 predmet** u katalogu, od toga **459 sa slobodnom slikom**,
+**8 kultura**, **469 predmeta** u katalogu, od toga **457 sa slobodnom slikom**,
 sve slike na lokalnom hostingu. Tačni brojevi posle svake izmene stoje u
 [IZVESTAJ.md](IZVESTAJ.md), koji se generiše iz baze.
 

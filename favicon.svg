@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Vinča</title>
+  <rect width="64" height="64" rx="14" fill="#1f3560"/>
+  <path fill="none" stroke="#f6f1e7" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" d="M32 10v44M20 21.5l12 9 12-9M20 35l12 9 12-9"/>
+</svg>

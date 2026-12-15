@@ -8,7 +8,7 @@
 | **STA** — Starčevo–Körös–Criș | 6200–5300. p.n.e. | 112 | 0 | 20 | 471 |
 | **LEP** — Lepenski Vir i đerdapski krug | 9500–5500. p.n.e. | 18 | 0 | 69 | 143 |
 | **BUT** — Butmirska kultura | 5100–4500. p.n.e. | 9 | 0 | 18 | 360 |
-| **HAM** — Hamangia | 5250–4500. p.n.e. | 10 | 1 | 47 | 270 |
+| **HAM** — Hamangia | 5250–4500. p.n.e. | 10 | 1 | 45 | 270 |
 | **CUC** — Cucuteni–Tripolje | 5050–3500. p.n.e. | 34 | 4 | 97 | 2.374 |
 | **KAR** — Karanovo–Gumelnița–Kodžadermen | 4700–3900. p.n.e. | 32 | 5 | 108 | 2.350 |
 | **VUC** — Vučedolska kultura | 3000–2200. p.n.e. | 12 | 0 | 5 | 43 |
@@ -23,8 +23,8 @@
 |---|---|
 | Nalazišta | **728** |
 | Muzejskih zbirki bez dokumentovanog nalazišta | 15 |
-| Predmeta u katalogu | **471** |
-| Predmeta sa slobodnom slikom | 459 |
+| Predmeta u katalogu | **469** |
+| Predmeta sa slobodnom slikom | 457 |
 | Predmeta samo sa vezom ka izvoru | 12 |
 | Predmeta bez datovanja i inventarskog broja | 119 |
 | Objavljenih figurina ukupno (približno) | **10.180** |
@@ -40,7 +40,7 @@ Jedan zapis je jedno **nalazište**; pojedinačni predmeti stoje unutar njega, u
 
 | Tip | Predmeta |
 |---|---|
-| ☖ Antropomorfna figurina | 136 |
+| ☖ Antropomorfna figurina | 134 |
 | ☗ Zoomorfna figurina | 22 |
 | ☻ Prozopomorfni poklopac ili maska | 12 |
 | ☯ Hibridna predstava (čovek–životinja, čovek–riba) | 11 |
@@ -67,7 +67,7 @@ Nijedna slika u bazi ne postoji bez polja `credit` i `license`; generator prekid
 | `CC BY-SA 3.0` | dopušteno | 99 |
 | `CC BY 3.0` | dopušteno | 41 |
 | `CC BY` | dopušteno | 0 |
-| `CC BY-SA` | dopušteno | 57 |
+| `CC BY-SA` | dopušteno | 55 |
 | `javno dobro` | dopušteno | 28 |
 | `slobodna` | dopušteno | 26 |
 | `zaštićeno` | samo veza ka izvoru | 12 |
@@ -921,7 +921,7 @@ Najmanja porodica u katalogu, a sadrži najpoznatiji pojedinačni predmet celog 
 
 Kultura Dobrudže, između Dunava i Crnog mora, sa najverovatnijim poreklom u anadolsko-egejskom krugu a ne u balkanskom. Nekropola u Černavodi dala je „Mislioca" i „Sedeću ženu" — par figurina iz istog groba koji je postao vizuelni simbol evropskog neolita. Za razliku od vinčanske, hamangijska plastika je grobni inventar, statična i bez ornamenta, sa telom svedenim na geometrijske mase.
 
-*11 nalazišta · 270 objavljenih figurina · 47 predmeta u katalogu*
+*11 nalazišta · 270 objavljenih figurina · 45 predmeta u katalogu*
 
 ## HAM · Bugarska
 
@@ -929,7 +929,7 @@ Kultura Dobrudže, između Dunava i Crnog mora, sa najverovatnijim poreklom u an
 
 | Nalazište | Faza / trajanje | Tip | Oblast i koordinate | Figurina | Zbirka, muzej i izvori |
 |---|---|---|---|---|---|
-| Durankulak — Golemija ostrov<br>*Дуранкулак — Големият остров*<br>`ham-004` | Hamangia I–IV, pa Varna i Kodžadermen u nadslojevima<br>5250–4300. p.n.e. | naselje<br>*ubikacija sigurna* | Oblast Dobrič, Durankulaško jezero, crnomorska obala<br>`43.6833, 28.5333` | **150** | Najveće i najbolje istraženo hamangijsko nalazište, sa naseljem na ostrvu u jezeru i sa nekropolom od preko hiljadu dvesta grobova — najvećom praistorijskom nekropolom Evrope. Todorova je ovde istražila neprekinut niz od rane Hamangije do eneolitskih kultura, pa je Durankulak hronološki i tipološki repar za celu istočnu obalu. Za katalog je najvažnije to što je plastika nalažena u grobovima sa poznatim polom i uzrastom pokojnika, pa je jedino ovde moguće pitanje o vezi figurine i pokojnika postaviti statistički, a ne nagađanjem.<br><br>**Iskopavanja:** Henrieta Todorova 1974–1997<br>**Čuva se:** Regionalen istoričeski muzej Dobrič; Arheologičeski muzej Varna; NAIM, Sofija<br><br>**Predmeti:** Nekropola u Durankulaku (antropomorfna, slika); Grobni inventar iz Durankulaka (nakit, slika); Ženska figurina od pečene zemlje (antropomorfna, slika); Ženske figurine od zemlje, slonovače i kosti (antropomorfna, slika); Kamena građevina na Velikom ostrvu (model-kuce, slika); Amfora sa urezanim spiralnim ornamentom (posuda, slika); Antropomorfna figurina iz građevine 12/V (antropomorfna, slika); Glinene figurine iz groba 626 (antropomorfna, slika); Grob 1, iskopavanje 1979. (grob, slika); Grob 1084, iskopavanje 1989. (grob, slika); Grob 1162, iskopavanje 1990. (grob, slika); Grob 197, pozni eneolit, kultura Varna I (grob, slika); Grob 245, žena, Varna II–III (grob, slika); Grob 341, iskopavanje 1983. (grob, slika); Grob 366, iskopavanje 1983. (grob, slika); Grob 453, iskopavanje 1984. (grob, slika); Grob 46, muškarac, Hamangia I–II (grob, slika); Grob 593, iskopavanje 1985. (grob, slika); Grob 738, iskopavanje 1986. (grob, slika); Grob 825, iskopavanje 1987. (grob, slika); Grob 972 — ostaci pogrebne gozbe (grob, slika); Grobovi 626 i 634, žena i muškarac, Hamangia III (grob, slika); Kantaros iz jame 106 (posuda, slika); Kupa sa slikanim ornamentom (posuda, slika); Manji sud sa urezanim ornamentom (posuda, slika); Masivne narukvice od školjke spondilus, grob 644 (nakit, slika); Nakit od školjke spondilus iz tri groba (nakit, slika); Nizovi školjki dentalijuma iz groba 609 (nakit, slika); Ogrlica hamangijske faze (nakit, slika); Ogrlica od mlečnih zuba jelena, grob 49 (nakit, slika); Ogrlica sa zlatnim i halcedonskim perlama, grob 211 (nakit, slika); Rekonstrukcija pojasa od jelenjih zuba, grob 49 (nakit, slika); Skelet i prilozi iz groba 245 u postavci u Sofiji (grob, slika); Zlatne antropomorfne aplikacije (nakit, slika)<br><br>**Izvori:** Todorova, H. (ur.) 2002. Durankulak II: Die prähistorischen Gräberfelder. Sofia–Berlin; Todorova, H. 1986. Kamenno-mednata epoha v Bălgarija. Sofija: Nauka i izkustvo; Avramova, M. 2002. Der Schmuck aus den Gräbern von Durankulak. U: Durankulak II |
+| Durankulak — Golemija ostrov<br>*Дуранкулак — Големият остров*<br>`ham-004` | Hamangia I–IV, pa Varna i Kodžadermen u nadslojevima<br>5250–4300. p.n.e. | naselje<br>*ubikacija sigurna* | Oblast Dobrič, Durankulaško jezero, crnomorska obala<br>`43.6833, 28.5333` | **150** | Najveće i najbolje istraženo hamangijsko nalazište, sa naseljem na ostrvu u jezeru i sa nekropolom od preko hiljadu dvesta grobova — najvećom praistorijskom nekropolom Evrope. Todorova je ovde istražila neprekinut niz od rane Hamangije do eneolitskih kultura, pa je Durankulak hronološki i tipološki repar za celu istočnu obalu. Za katalog je najvažnije to što je plastika nalažena u grobovima sa poznatim polom i uzrastom pokojnika, pa je jedino ovde moguće pitanje o vezi figurine i pokojnika postaviti statistički, a ne nagađanjem.<br><br>**Iskopavanja:** Henrieta Todorova 1974–1997<br>**Čuva se:** Regionalen istoričeski muzej Dobrič; Arheologičeski muzej Varna; NAIM, Sofija<br><br>**Predmeti:** Nekropola u Durankulaku (antropomorfna, slika); Grobni inventar iz Durankulaka (nakit, slika); Kamena građevina na Velikom ostrvu (model-kuce, slika); Amfora sa urezanim spiralnim ornamentom (posuda, slika); Antropomorfna figurina iz građevine 12/V (antropomorfna, slika); Glinene figurine iz groba 626 (antropomorfna, slika); Grob 1, iskopavanje 1979. (grob, slika); Grob 1084, iskopavanje 1989. (grob, slika); Grob 1162, iskopavanje 1990. (grob, slika); Grob 197, pozni eneolit, kultura Varna I (grob, slika); Grob 245, žena, Varna II–III (grob, slika); Grob 341, iskopavanje 1983. (grob, slika); Grob 366, iskopavanje 1983. (grob, slika); Grob 453, iskopavanje 1984. (grob, slika); Grob 46, muškarac, Hamangia I–II (grob, slika); Grob 593, iskopavanje 1985. (grob, slika); Grob 738, iskopavanje 1986. (grob, slika); Grob 825, iskopavanje 1987. (grob, slika); Grob 972 — ostaci pogrebne gozbe (grob, slika); Grobovi 626 i 634, žena i muškarac, Hamangia III (grob, slika); Kantaros iz jame 106 (posuda, slika); Kupa sa slikanim ornamentom (posuda, slika); Manji sud sa urezanim ornamentom (posuda, slika); Masivne narukvice od školjke spondilus, grob 644 (nakit, slika); Nakit od školjke spondilus iz tri groba (nakit, slika); Nizovi školjki dentalijuma iz groba 609 (nakit, slika); Ogrlica hamangijske faze (nakit, slika); Ogrlica od mlečnih zuba jelena, grob 49 (nakit, slika); Ogrlica sa zlatnim i halcedonskim perlama, grob 211 (nakit, slika); Rekonstrukcija pojasa od jelenjih zuba, grob 49 (nakit, slika); Skelet i prilozi iz groba 245 u postavci u Sofiji (grob, slika); Zlatne antropomorfne aplikacije (nakit, slika)<br><br>**Izvori:** Todorova, H. (ur.) 2002. Durankulak II: Die prähistorischen Gräberfelder. Sofia–Berlin; Todorova, H. 1986. Kamenno-mednata epoha v Bălgarija. Sofija: Nauka i izkustvo; Avramova, M. 2002. Der Schmuck aus den Gräbern von Durankulak. U: Durankulak II |
 | Arheološki muzej u Varni — hamangijska plastika<br>*Regionalen arheologičeski muzej Varna*<br>`zbr-015` | Hamangia III–IV, predmeti bez zabeleženog nalazišta<br>5250–4200. p.n.e. | zbirka<br>*ubikacija sigurna* | Varnenska oblast, Varna — zgrada muzeja<br>`43.2088, 27.9166` | — | Muzej varnenske nekropole čuva i hamangijski materijal starijih iskopavanja i nalaza iz Varnenskog jezera, kome legenda navodi kulturu i period ali ne i naselje. Tu spada i glava u prirodnoj veličini izvučena sa potopljenog dna jezera — jedan od najneobičnijih predmeta celog kruga, jer je hamangijska plastika inače sitna i grobna. Nalazišta na dnu jezera postoje i poznata su, ali koje je od njih dalo ovu glavu nije objavljeno.<br><br>**Iskopavanja:** nije nalazište — muzejski fond Varnenskog zaliva<br>**Čuva se:** Regionalen arheologičeski muzej Varna<br><br>**Predmeti:** Glava u prirodnoj veličini sa dna Varnenskog jezera (antropomorfna, slika); Ženska figurina od pečene zemlje (antropomorfna, slika); Ženske figurine od zemlje, slonovače i kosti (antropomorfna, slika)<br><br>**Izvori:** Todorova, H. 2002. Durankulak II. Die prähistorischen Gräberfelder. Sofia; Postavka Regionalnog arheološkog muzeja u Varni |
 
 
@@ -1384,8 +1384,6 @@ Svaka slika u katalogu, sa autorom i licencom. Predmeti bez slobodne fotografije
 | Dve kremene strelice sa trnom, nalaz 1896. | Kraljevine — Novi Šeher | Tomo Dragičević | `CC BY-SA 4.0` |
 | Nekropola u Durankulaku | Durankulak — Golemija ostrov | Wikimedia Commons | `slobodna` |
 | Grobni inventar iz Durankulaka | Durankulak — Golemija ostrov | Wikimedia Commons | `slobodna` |
-| Ženska figurina od pečene zemlje | Durankulak — Golemija ostrov | Wikimedia Commons | `CC BY-SA` |
-| Ženske figurine od zemlje, slonovače i kosti | Durankulak — Golemija ostrov | Wikimedia Commons | `CC BY-SA` |
 | Kamena građevina na Velikom ostrvu | Durankulak — Golemija ostrov | Wikimedia Commons | `slobodna` |
 | Amfora sa urezanim spiralnim ornamentom | Durankulak — Golemija ostrov | Vajsov | `CC BY-SA 4.0` |
 | Antropomorfna figurina iz građevine 12/V | Durankulak — Golemija ostrov | 1926Bubi57 | `CC0` |

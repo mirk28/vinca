@@ -7,3 +7,13 @@ npm-debug.log*
 Thumbs.db
 # Siovi PDF/HTML izvori za gazetteer — preveliki za GitHub.
 tools/gazetteer/_raw/
+
+# Generiše tools/build-pages.js u koraku objave (deploy.yml)
+/sr-cyr/
+/sr-lat/
+/en/
+/de/
+/it/
+/fr/
+/ru/
+/zh/

@@ -1031,12 +1031,20 @@ const pretraga = async (v, najmanje, opis) => {
     `navigate ne postavlja jezik EN: ${window.VINCA_I18N.localeCode()}`);
   ok($('#tab-stats').getAttribute('href') === '/en/statistics',
     `href taba statistike: ${$('#tab-stats').getAttribute('href')}`);
-  ok($('#brand-home') && $('#brand-home').getAttribute('href') === '/en/map',
+  ok($('#brand-home') && $('#brand-home').getAttribute('href') === '/en/',
     `brand home href: ${$('#brand-home') && $('#brand-home').getAttribute('href')}`);
 
   klik($('#brand-home'));
-  ok(window.location.pathname === '/en/map' && $('#view-map').classList.contains('active'),
-    `klik na brand ne vraća na mapu: ${window.location.pathname}`);
+  ok(window.location.pathname === '/en/' && $('#view-home').classList.contains('active') &&
+     window.document.body.classList.contains('page-home'),
+    `klik na brand ne vraća na početnu: ${window.location.pathname}`);
+  ok($('#homewrap h1') && $('#homewrap h1').textContent.length > 0,
+    'početna strana nema naslov');
+
+  klik($('#tab-map'));
+  ok(window.location.pathname === '/en/map' && $('#view-map').classList.contains('active') &&
+     !window.document.body.classList.contains('page-home'),
+    `klik na Kartu sa početne ne otvara mapu: ${window.location.pathname}`);
 
   R.navigate('en', 'statistics', { replace: true });
   klik($('#tab-gallery'));
