@@ -9,6 +9,11 @@ Thumbs.db
 tools/gazetteer/_raw/
 
 # Generiše tools/build-pages.js u koraku objave (deploy.yml)
+/map.html
+/gallery.html
+/tables.html
+/statistics.html
+/methodology.html
 /sr-cyr/
 /sr-lat/
 /en/

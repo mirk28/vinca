@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://vinca.do.rs/sr-cyr/</loc>
+    <loc>https://vinca.do.rs/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -20,7 +20,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -35,7 +35,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -50,7 +50,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -65,7 +65,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -80,7 +80,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -95,7 +95,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -110,7 +110,7 @@
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/"/>
@@ -121,11 +121,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/"/>
   </url>
   <url>
-    <loc>https://vinca.do.rs/sr-cyr/map</loc>
+    <loc>https://vinca.do.rs/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -133,14 +133,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/sr-lat/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -148,14 +148,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/en/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -163,14 +163,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/de/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -178,14 +178,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/it/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -193,14 +193,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/fr/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -208,14 +208,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/ru/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -223,14 +223,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/zh/map</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/map"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/map"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/map"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/map"/>
@@ -238,14 +238,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/map"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/map"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/map"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/map"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/map"/>
   </url>
   <url>
-    <loc>https://vinca.do.rs/sr-cyr/gallery</loc>
+    <loc>https://vinca.do.rs/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -253,14 +253,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/sr-lat/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -268,14 +268,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/en/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -283,14 +283,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/de/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -298,14 +298,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/it/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -313,14 +313,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/fr/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -328,14 +328,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/ru/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -343,14 +343,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/zh/gallery</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/gallery"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/gallery"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/gallery"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/gallery"/>
@@ -358,14 +358,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/gallery"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/gallery"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/gallery"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/gallery"/>
   </url>
   <url>
-    <loc>https://vinca.do.rs/sr-cyr/tables</loc>
+    <loc>https://vinca.do.rs/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -373,14 +373,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/sr-lat/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -388,14 +388,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/en/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -403,14 +403,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/de/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -418,14 +418,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/it/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -433,14 +433,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/fr/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -448,14 +448,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/ru/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -463,14 +463,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/zh/tables</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/tables"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/tables"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/tables"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/tables"/>
@@ -478,14 +478,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/tables"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/tables"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/tables"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/tables"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/tables"/>
   </url>
   <url>
-    <loc>https://vinca.do.rs/sr-cyr/statistics</loc>
+    <loc>https://vinca.do.rs/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -493,14 +493,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/sr-lat/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -508,14 +508,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/en/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -523,14 +523,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/de/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -538,14 +538,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/it/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -553,14 +553,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/fr/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -568,14 +568,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/ru/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -583,14 +583,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/zh/statistics</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/statistics"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/statistics"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/statistics"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/statistics"/>
@@ -598,14 +598,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/statistics"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/statistics"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/statistics"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/statistics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/statistics"/>
   </url>
   <url>
-    <loc>https://vinca.do.rs/sr-cyr/methodology</loc>
+    <loc>https://vinca.do.rs/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -613,14 +613,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/sr-lat/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -628,14 +628,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/en/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -643,14 +643,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/de/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -658,14 +658,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/it/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -673,14 +673,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/fr/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -688,14 +688,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/ru/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -703,14 +703,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
   <url>
     <loc>https://vinca.do.rs/zh/methodology</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="sr-Cyrl" href="https://vinca.do.rs/methodology"/>
     <xhtml:link rel="alternate" hreflang="sr-Latn" href="https://vinca.do.rs/sr-lat/methodology"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vinca.do.rs/en/methodology"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://vinca.do.rs/de/methodology"/>
@@ -718,6 +718,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://vinca.do.rs/fr/methodology"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://vinca.do.rs/ru/methodology"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vinca.do.rs/zh/methodology"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/sr-cyr/methodology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vinca.do.rs/methodology"/>
   </url>
 </urlset>
