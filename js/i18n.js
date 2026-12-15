@@ -918,18 +918,17 @@
     }
   }
 
-  /* Jezik iz putanje /{lang}/… ima prioritet nad localStorage. */
+  /* Jezik iz putanje /{lang}/… ima prioritet nad localStorage.
+     Putanja bez prefiksa (/, /map…) je srpska ćirilica. */
   function localeFromPath() {
     var path = location.pathname || '';
     try { path = decodeURIComponent(path); } catch (e) { /* keep */ }
     var parts = path.replace(/\/+$/, '').split('/').filter(Boolean);
     if (parts[0] === 'index.html') parts.shift();
     var code = parts[0] && String(parts[0]).toLowerCase();
-    if (!code) return null;
-    if (code === 'sr' || code === 'sr-cyr') return 'sr-cyr';
     if (code === 'sr-lat') return 'sr-lat';
-    if (FOREIGN[code]) return code;
-    return null;
+    if (code && FOREIGN[code]) return code;
+    return 'sr-cyr';
   }
 
   function start() {

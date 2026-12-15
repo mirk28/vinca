@@ -1021,6 +1021,18 @@ const pretraga = async (v, najmanje, opis) => {
     `parse(/sr/gallery) alias = ${JSON.stringify(pSr)}`);
   ok(R.build('de', 'methodology') === '/de/methodology',
     `build(de, methodology) = ${R.build('de', 'methodology')}`);
+  /* Ćirilica je koren bez prefiksa; stare /sr-cyr/ adrese se i dalje čitaju. */
+  ok(R.build('sr-cyr', 'home') === '/' && R.build('sr-cyr', 'map') === '/map',
+    `build(sr-cyr) = ${R.build('sr-cyr', 'home')} ${R.build('sr-cyr', 'map')}`);
+  const pRoot = R.parse('/gallery');
+  ok(pRoot.valid && pRoot.lang === 'sr-cyr' && pRoot.page === 'gallery',
+    `parse(/gallery) = ${JSON.stringify(pRoot)}`);
+  const pOld = R.parse('/sr-cyr/map');
+  ok(pOld.valid && pOld.lang === 'sr-cyr' && pOld.page === 'map',
+    `parse(/sr-cyr/map) = ${JSON.stringify(pOld)}`);
+  const pHome = R.parse('/');
+  ok(pHome.valid && pHome.lang === 'sr-cyr' && pHome.page === 'home',
+    `parse(/) = ${JSON.stringify(pHome)}`);
 
   R.navigate('en', 'statistics', { replace: true });
   ok(window.location.pathname === '/en/statistics',

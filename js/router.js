@@ -1,4 +1,4 @@
-/* Deljivi URL-ovi: /{lang}/{page} npr. /en/statistics, /sr-cyr/map */
+/* Deljivi URL-ovi: /{page} za ćirilicu (npr. /map), /{lang}/{page} za ostale (npr. /en/statistics) */
 (function () {
   var LANGS = {
     'sr-cyr': 1, 'sr-lat': 1,
@@ -28,6 +28,9 @@
     return null;
   }
 
+  /* Srpska ćirilica je podrazumevana i nema prefiks: /, /map, /gallery…
+     Ostali jezici: /{lang}/, /{lang}/{page}. Stare /sr-cyr/… adrese se i dalje
+     prepoznaju, a writeUrl ih prepisuje u čist oblik. */
   function parse(pathname) {
     var path = String(pathname || '');
     try { path = decodeURIComponent(path); } catch (e) { /* keep raw */ }
@@ -35,23 +38,28 @@
     if (parts[0] === 'index.html') parts.shift();
 
     var lang = normalizeLang(parts[0]);
+    if (lang) parts.shift();
+    else lang = DEFAULT_LANG;
+    var seg = parts[0] && String(parts[0]).replace(/\.html$/, '');
+    if (seg === 'index') seg = '';
+
     var page = null;
-    if (lang && parts[1] && PAGES[parts[1]]) page = parts[1];
-    if (page === null && lang && parts[1] === 'home') page = 'home';
-    else if (lang && !parts[1]) page = DEFAULT_PAGE;
+    if (!seg) page = DEFAULT_PAGE;
+    else if (PAGES[seg]) page = seg;
 
     return {
       lang: lang,
       page: page,
-      valid: !!(lang && page)
+      valid: !!page
     };
   }
 
   function build(lang, page) {
     lang = normalizeLang(lang) || DEFAULT_LANG;
     page = PAGES[page] ? page : DEFAULT_PAGE;
-    /* Početna je koren jezika: /en/, ne /en/home. */
-    return '/' + lang + '/' + (page === 'home' ? '' : page);
+    /* Početna je koren jezika: / i /en/, ne /home i /en/home. */
+    var tail = page === 'home' ? '' : page;
+    return lang === DEFAULT_LANG ? '/' + tail : '/' + lang + '/' + tail;
   }
 
   function defaultLang() {
@@ -87,10 +95,12 @@
     }
   }
 
-  function writeUrl(lang, page, replace) {
-    var url = build(lang, page);
+  function writeUrl(lang, page, replace, keepQuery) {
+    var path = build(lang, page);
+    /* Pri učitavanju zadrži ?upit i #sidro (utm, #faq…). */
+    var url = keepQuery ? path + location.search + location.hash : path;
     var state = { lang: lang, page: page };
-    if (location.pathname === url) {
+    if (location.pathname === path) {
       try { history.replaceState(state, '', url); } catch (e) { /* ignore */ }
       return;
     }
@@ -116,7 +126,7 @@
         window.VINCA_I18N.setLocale(lang, opts.persist !== false);
       }
       updateTabHrefs();
-      if (!opts.skipUrl) writeUrl(lang, page, !!opts.replace);
+      if (!opts.skipUrl) writeUrl(lang, page, !!opts.replace, !!opts.keepQuery);
       if (pageChanged || opts.forcePage) notifyPage(page);
     } finally {
       applying = false;
@@ -139,7 +149,7 @@
     });
   }
 
-  function syncLangFromI18n() {
+  function syncLangFromI18n(e) {
     if (applying || !window.VINCA_I18N) return;
     var code = normalizeLang(window.VINCA_I18N.localeCode());
     if (!code || code === cur.lang) {
@@ -148,7 +158,10 @@
     }
     cur.lang = code;
     updateTabHrefs();
-    writeUrl(cur.lang, cur.page, false);
+    /* i18n šalje vinca:lang pre nego što postavi pismo, pa srpski posle
+       stranog jezika stigne kao sr-lat, a ćirilica tek uz vinca:pismo.
+       Taj drugi korak zamenjuje adresu umesto da doda još jedan unos. */
+    writeUrl(cur.lang, cur.page, !!(e && e.type === 'vinca:pismo'));
   }
 
   function start() {
@@ -157,6 +170,7 @@
     var page = parsed.page || DEFAULT_PAGE;
     apply(lang, page, {
       replace: true,
+      keepQuery: true,
       persist: !!parsed.lang,
       forcePage: true
     });
@@ -169,10 +183,11 @@
         skipUrl: true,
         forcePage: true
       });
-      writeUrl(cur.lang, cur.page, true);
+      writeUrl(cur.lang, cur.page, true, true);
     });
 
     document.addEventListener('vinca:lang', syncLangFromI18n);
+    document.addEventListener('vinca:pismo', syncLangFromI18n);
   }
 
   window.VINCA_ROUTER = {

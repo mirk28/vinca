@@ -640,8 +640,10 @@
     return s;
   }
 
+  /* Srpska ćirilica je koren sajta bez prefiksa: /, /map; ostali /en/, /en/map. */
   function pagePath(locale, page) {
-    return '/' + locale + '/' + (page === 'home' ? '' : page);
+    var tail = page === 'home' ? '' : page;
+    return locale === 'sr-cyr' ? '/' + tail : '/' + locale + '/' + tail;
   }
 
   function pageUrl(locale, page) {
@@ -896,7 +898,7 @@
     });
     headEl('link[rel="alternate"][hreflang="x-default"]', function () {
       var l = doc.createElement('link'); l.rel = 'alternate'; l.setAttribute('hreflang', 'x-default'); return l;
-    }).setAttribute('href', ORIGIN + (page === 'home' ? '/' : pagePath('sr-cyr', page)));
+    }).setAttribute('href', pageUrl('sr-cyr', page));
   }
 
   /* ---------------- Početna ---------------- */

@@ -3,16 +3,19 @@
  * Statične ulazne stranice za pretraživače i društvene mreže.
  *
  * Sajt je SPA: jedan index.html, a ruter (js/router.js) bira jezik i prikaz iz
- * putanje /{lang}/{page}. Pretraživači i pregledi linkova (Facebook, X,
+ * putanje. Srpska ćirilica je koren bez prefiksa (/, /map…), ostali jezici
+ * /{lang}/{page}. Pretraživači i pregledi linkova (Facebook, X,
  * Viber…) često ne pokreću JS, pa za svaku kombinaciju jezika i stranice
  * ovde nastaje kopija index.html sa sopstvenim <title>, opisom, canonical,
  * hreflang i OG oznakama. Početna dobija i unapred iscrtan sadržaj.
  *
- *   node tools/build-pages.js          → {lang}/index.html, {lang}/{page}.html,
+ *   node tools/build-pages.js          → {page}.html u korenu (ćirilica),
+ *                                        {lang}/index.html, {lang}/{page}.html,
+ *                                        sr-cyr/* preusmerenja na stare adrese,
  *                                        sitemap.xml i SEO blok u index.html
  *   node tools/build-pages.js --check  → samo index.html i sitemap.xml, bez kopija
  *
- * GitHub Pages služi /en/map iz en/map.html i /en/ iz en/index.html. Kopije se
+ * GitHub Pages služi /en/map iz en/map.html, /en/ iz en/index.html i /map iz map.html. Kopije se
  * ne čuvaju u repozitorijumu (.gitignore); pravi ih korak objave u deploy.yml.
  * Tekstovi su u js/site.js.
  */
@@ -76,7 +79,7 @@ function seoBlock(L, page, canonical) {
     lines.push('<link rel="alternate" hreflang="' + site.HREFLANG[loc] + '" href="' + site.pageUrl(loc, page) + '">');
   }
   lines.push('<link rel="alternate" hreflang="x-default" href="' +
-    (page === 'home' ? site.ORIGIN + '/' : site.pageUrl('sr-cyr', page)) + '">');
+    site.pageUrl('sr-cyr', page) + '">');
   lines.push(
     '<meta property="og:type" content="website">',
     '<meta property="og:site_name" content="Vinča">',
@@ -122,6 +125,23 @@ const VIEW_ID = {
   tables: 'view-table', statistics: 'view-stats', methodology: 'view-about'
 };
 
+const TAB_PAGE = {
+  home: 'home', map: 'map', gallery: 'gallery',
+  table: 'tables', stats: 'statistics', about: 'methodology'
+};
+
+/* Stara adresa /sr-cyr/… → nova bez prefiksa, uz upit i #. */
+function redirectStub(page) {
+  const to = site.pagePath('sr-cyr', page);
+  return '<!DOCTYPE html>\n<html lang="sr-Cyrl">\n<head>\n<meta charset="utf-8">\n' +
+    '<title>Винча</title>\n' +
+    '<meta name="robots" content="noindex">\n' +
+    '<link rel="canonical" href="' + site.pageUrl('sr-cyr', page) + '">\n' +
+    '<meta http-equiv="refresh" content="0; url=' + to + '">\n' +
+    '<script>location.replace(' + JSON.stringify(to) + ' + location.search + location.hash);</script>\n' +
+    '</head>\n<body><a href="' + to + '">' + to + '</a></body>\n</html>\n';
+}
+
 function homeContent(L) {
   return site.homeHtml({
     locale: L,
@@ -138,6 +158,10 @@ function homeContent(L) {
 function render(template, L, page, canonical) {
   let html = template.replace(/<!--seo:start-->[\s\S]*?<!--seo:end-->/, seoBlock(L, page, canonical));
   html = html.replace(/<html lang="[^"]*"/, '<html lang="' + site.HREFLANG[L] + '"');
+  /* Linkovi u zaglavlju vode na isti jezik i bez JS-a. */
+  html = html.replace(/(<a id="tab-([a-z]+)" role="tab" href=")[^"]*"/g,
+    (m, pre, id) => pre + site.pagePath(L, TAB_PAGE[id] || 'home') + '"');
+  html = html.replace(/(<a id="brand-home" class="brand" href=")[^"]*"/, '$1' + site.pagePath(L, 'home') + '"');
   /* Aktivan prikaz od prvog iscrtavanja, da strana ne blesne praznim. */
   html = html.replace(/(<section id="view-[a-z]+" class="view) active"/g, '$1"');
   html = html.replace('<section id="' + VIEW_ID[page] + '" class="view"', '<section id="' + VIEW_ID[page] + '" class="view active"');
@@ -155,7 +179,7 @@ if (!/<!--seo:start-->/.test(template) || !/<!--\/homewrap-->/.test(template)) {
 }
 
 /* Koren: srpska ćirilica, početna, canonical na / (x-default). */
-const rootHtml = render(template, 'sr-cyr', 'home', site.ORIGIN + '/');
+const rootHtml = render(template, 'sr-cyr', 'home');
 if (rootHtml !== template) fs.writeFileSync(indexPath, rootHtml);
 
 let n = 0;
@@ -164,7 +188,14 @@ if (!onlyRoot) {
     fs.mkdirSync(path.join(ROOT, L), { recursive: true });
     for (const page of site.PAGES) {
       const file = page === 'home' ? path.join(L, 'index.html') : path.join(L, page + '.html');
-      fs.writeFileSync(path.join(ROOT, file), render(template, L, page));
+      if (L === 'sr-cyr') {
+        /* Ćirilica živi u korenu; sr-cyr/ samo preusmerava stare linkove. */
+        fs.writeFileSync(path.join(ROOT, file), redirectStub(page));
+        if (page === 'home') continue; // koren je index.html, već napisan
+        fs.writeFileSync(path.join(ROOT, page + '.html'), render(template, L, page));
+      } else {
+        fs.writeFileSync(path.join(ROOT, file), render(template, L, page));
+      }
       n++;
     }
   }
@@ -178,7 +209,7 @@ for (const page of site.PAGES) {
     const alts = site.LOCALES.map(loc =>
       '    <xhtml:link rel="alternate" hreflang="' + site.HREFLANG[loc] + '" href="' + site.pageUrl(loc, page) + '"/>');
     alts.push('    <xhtml:link rel="alternate" hreflang="x-default" href="' +
-      (page === 'home' ? site.ORIGIN + '/' : site.pageUrl('sr-cyr', page)) + '"/>');
+      site.pageUrl('sr-cyr', page) + '"/>');
     urls.push('  <url>\n    <loc>' + site.pageUrl(L, page) + '</loc>\n    <lastmod>' + today + '</lastmod>\n' +
       '    <changefreq>' + (page === 'home' || page === 'map' ? 'weekly' : 'monthly') + '</changefreq>\n' +
       '    <priority>' + (page === 'home' ? '1.0' : page === 'map' ? '0.9' : '0.7') + '</priority>\n' +
