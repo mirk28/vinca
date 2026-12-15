@@ -15,7 +15,8 @@
  *     borders, main roads (faint) and place / water / peak names;
  *   - drops modern clutter: buildings, POIs, shop labels, minor roads,
  *     railways, airports, road names and shields;
- *   - recolours everything from the PALETTES below.
+ *   - recolours everything from the PALETTES below (pastel Serbian-flag
+ *     palette matching css/styles.css: navy night, cream day).
  *
  * Kept light on purpose (measured on the first load of the Balkans view):
  *   - one font, Noto Sans Regular: every extra font stack costs 40–75 KB per
@@ -44,35 +45,35 @@ const WITH_RELIEF = false;
 const PALETTES = {
   'dark-historic': {
     name: 'Dark historic (OpenFreeMap)',
-    background: '#12151b',
+    background: '#121722',
     relief: { opacity: 0.32, saturation: -0.85, brightnessMax: 0.42, contrast: 0.15 },
-    wood: '#171d1c', woodOpacity: 0.85,
-    ice: '#1e2329',
-    residential: '#191c22',
-    water: '#1f4659',
-    waterway: '#3f84a0', waterwayMinor: '#2f6478',
-    road: '#2b2f37', roadMajor: '#353a43',
-    boundary: '#5a5f6b', boundaryState: '#383c45',
-    waterLabel: '#7fb0c4', waterHalo: 'rgba(12,15,20,.85)',
-    peakLabel: '#b49f7d',
-    placeLabel: '#d5cdbd', placeLabelMinor: '#a39c8f', placeHalo: 'rgba(12,15,20,.9)',
-    stateLabel: '#6f7480', countryLabel: '#8e8676'
+    wood: '#161d22', woodOpacity: 0.85,
+    ice: '#1b2230',
+    residential: '#171d29',
+    water: '#1c3a57',
+    waterway: '#5b8fc4', waterwayMinor: '#3d6d9c',
+    road: '#262d3b', roadMajor: '#313a4b',
+    boundary: '#8a7462', boundaryState: '#3a4152',
+    waterLabel: '#9fc3ee', waterHalo: 'rgba(14,18,27,.85)',
+    peakLabel: '#c9a9a6',
+    placeLabel: '#e6e1d6', placeLabelMinor: '#aeb4c0', placeHalo: 'rgba(14,18,27,.9)',
+    stateLabel: '#7a8295', countryLabel: '#e6b896'
   },
   'light-historic': {
     name: 'Light historic (OpenFreeMap)',
-    background: '#efe9db',
+    background: '#f3eee4',
     relief: { opacity: 0.45, saturation: -0.6, brightnessMax: 1, contrast: 0 },
-    wood: '#dfdcc6', woodOpacity: 0.9,
-    ice: '#f6f4ee',
-    residential: '#e7dfcf',
-    water: '#a9c4cc',
-    waterway: '#5f93a6', waterwayMinor: '#8eb0bb',
-    road: '#dbd1bf', roadMajor: '#d2c6b0',
-    boundary: '#a3937b', boundaryState: '#cbbfa9',
-    waterLabel: '#2f5b6d', waterHalo: 'rgba(244,240,230,.9)',
-    peakLabel: '#6e5a3e',
-    placeLabel: '#3a332a', placeLabelMinor: '#5d5548', placeHalo: 'rgba(244,240,230,.92)',
-    stateLabel: '#9b8f7c', countryLabel: '#7a6c58'
+    wood: '#e3e4cf', woodOpacity: 0.9,
+    ice: '#faf8f3',
+    residential: '#ebe4d6',
+    water: '#b9d0e8',
+    waterway: '#7ba3cf', waterwayMinor: '#a3bfdc',
+    road: '#e1d8c8', roadMajor: '#d8cdb9',
+    boundary: '#c9a07f', boundaryState: '#d8cbbb',
+    waterLabel: '#2c5b97', waterHalo: 'rgba(248,244,236,.9)',
+    peakLabel: '#7a5a4e',
+    placeLabel: '#2b2f3a', placeLabelMinor: '#5a5f6b', placeHalo: 'rgba(248,244,236,.92)',
+    stateLabel: '#9a8f80', countryLabel: '#a0561f'
   }
 };
 

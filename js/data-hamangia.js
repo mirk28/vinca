@@ -149,7 +149,7 @@ window.VINCA.sites.push(
       fid: 'ham-004-c', title: 'Ženska figurina od pečene zemlje', type: 'antropomorfna',
       material: 'pečena zemlja', dating: '4900–4600. p.n.e.',
       museum: 'Arheologičeski muzej Varna', inv: 'Varm53',
-      img: 'img/ham-004/ham-004-zenska-figurina-od-pecene-zemlje.jpg',
+      img: 'img/zbr-015/zbr-015-zenska-figurina-od-pecene-zemlje.jpg',
       srcUrl: 'https://commons.wikimedia.org/wiki/File:Female_figurine%2C_clay%2C_4900-4600_BC%2C_AM_Varna%2C_Varm53.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },
@@ -157,7 +157,7 @@ window.VINCA.sites.push(
       fid: 'ham-004-d', title: 'Ženske figurine od zemlje, slonovače i kosti', type: 'antropomorfna',
       material: 'pečena zemlja, slonovača, kost', dating: '4900–4600. p.n.e.',
       museum: 'Arheologičeski muzej Varna', inv: 'Varm51',
-      img: 'img/ham-004/ham-004-zenske-figurine-od-zemlje-slonovace-i-kost.jpg',
+      img: 'img/zbr-015/zbr-015-zenske-figurine-od-zemlje-slonovace-i-kost.jpg',
       srcUrl: 'https://commons.wikimedia.org/wiki/File:Female_figurines%2C_clay%2C_ivory%2C_bone%2C_4900-4600_BC%2C_AM_Varna%2C_Varm51.jpg',
       credit: 'Wikimedia Commons', license: 'CC BY-SA'
     },

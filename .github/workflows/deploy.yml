@@ -38,6 +38,10 @@ jobs:
       # internet i zavisi od tuđeg servisa.
       - name: Izveštaj i manifest slika su u koraku sa bazom
         run: git diff --exit-code -- IZVESTAJ.md js/data-images.js
+      # SEO blok i iscrtana početna u index.html i sitemap.xml prave se iz
+      # js/site.js; moraju biti regenerisani posle izmene tekstova.
+      - name: SEO zaglavlje i sitemap su u koraku sa tekstovima
+        run: node tools/build-pages.js --check && git diff --exit-code -- index.html sitemap.xml
 
   objava:
     name: Objava na GitHub Pages
@@ -50,8 +54,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      # Sajt je statičan i nema build korak, pa se objavljuje radni direktorijum
-      # kakav jeste. node_modules ovde ne postoji jer se npm ci ne pokreće.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Jedini korak gradnje: statične ulazne stranice /{lang}/ i /{lang}/{page}
+      # sa sopstvenim naslovom, opisom, hreflang i OG oznakama (v. tools/build-pages.js).
+      # node_modules ovde ne postoji jer se npm ci ne pokreće.
+      - run: node tools/build-pages.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

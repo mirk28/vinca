@@ -364,6 +364,14 @@
     return I18N && I18N.localeCode ? I18N.localeCode() : 'sr-cyr';
   }
 
+  /* Podloga prati temu sajta: tamna istorijska uz tamnu, svetla uz svetlu.
+     Korisnik i dalje može da izabere bilo koju drugu u filterima. */
+  function podlogaTeme() {
+    return document.documentElement.getAttribute('data-theme') === 'light'
+      ? 'light-historic' : 'dark-historic';
+  }
+  $('#basemap').value = podlogaTeme();
+
   var mapa = window.MapGL.create({
     container: 'map',
     center: [20.8, 44.6],
@@ -400,6 +408,30 @@
   /* Ako OpenFreeMap ne odgovori, modul sam prelazi na rasterski OSM; izbor to prati. */
   mapa.on('basemap', function (e) { $('#basemap').value = e.key; });
   $('#hillshade').addEventListener('change', function (e) { mapa.setHillshade(e.target.checked); });
+  /* Slika koja ne može da se učita (spoljni server ne radi, format koji
+   * pregledač ne prikazuje) ne sme da ostavi alt tekst preko kartice:
+   * zamenjuje se istim okvirom kao predmet bez slike. Događaj error ne
+   * putuje naviše, pa se hvata u fazi hvatanja. */
+  document.addEventListener('error', function (e) {
+    var im = e.target;
+    if (!im || im.tagName !== 'IMG' || !im.parentNode || !im.parentNode.classList ||
+        !im.parentNode.classList.contains('gal-card')) return;
+    var d = document.createElement('div');
+    d.className = 'noimg';
+    d.innerHTML = '<span class="noimg-label">' + t('gal.noimg') + '</span>';
+    im.parentNode.replaceChild(d, im);
+  }, true);
+
+  document.addEventListener('vinca:theme', function () {
+    var cur = $('#basemap').value;
+    if (cur === 'dark-historic' || cur === 'light-historic') {
+      var next = podlogaTeme();
+      if (next !== cur) { $('#basemap').value = next; mapa.setBasemap(next); }
+    }
+    if (window.VINCA_STATS && $('#view-stats').classList.contains('active')) {
+      try { window.VINCA_STATS.destroy(); window.VINCA_STATS.render(state.filtered, true); } catch (err) { /* ignore */ }
+    }
+  });
 
   function dms(v, isLat) {
     var hemi = isLat ? (v >= 0 ? 'N' : 'S') : (v >= 0 ? 'E' : 'W');
@@ -1760,13 +1792,14 @@
   function showView(page) {
     var R = window.VINCA_ROUTER;
     var pages = (R && R.PAGES) || {
+      home: { tab: '#tab-home', view: '#view-home' },
       map: { tab: '#tab-map', view: '#view-map' },
       gallery: { tab: '#tab-gallery', view: '#view-gallery' },
       tables: { tab: '#tab-table', view: '#view-table' },
       statistics: { tab: '#tab-stats', view: '#view-stats' },
       methodology: { tab: '#tab-about', view: '#view-about' }
     };
-    if (!pages[page]) page = 'map';
+    if (!pages[page]) page = 'home';
 
     Object.keys(pages).forEach(function (p) {
       var meta = pages[p];
@@ -1812,12 +1845,27 @@
     var brandHome = $('#brand-home');
     if (brandHome) {
       brandHome.addEventListener('click', function (e) {
-        spaNavClick(e, function () { window.VINCA_ROUTER.setPage('map'); });
+        spaNavClick(e, function () { window.VINCA_ROUTER.setPage('home'); });
       });
     }
   } else {
-    showView('map');
+    showView('home');
   }
+
+  /* Početna: izbor kulture otvara kartu samo sa tom kulturom. */
+  window.VINCA_APP = {
+    showCulture: function (k) {
+      if (!META.cultures[k]) return;
+      state.culture.clear();
+      state.culture.add(k);
+      document.querySelectorAll('.chip[data-key="culture"]').forEach(function (c) {
+        c.classList.toggle('on', c.dataset.val === k);
+      });
+      apply();
+      if (window.VINCA_ROUTER) window.VINCA_ROUTER.setPage('map');
+      else showView('map');
+    }
+  };
 
   function osveziKartu() {
     setTimeout(function () { mapa.resize(); }, 220);

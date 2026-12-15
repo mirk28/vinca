@@ -115,7 +115,8 @@
     'crkvine crkva humka gradac ćuka kula banja voda vode ' +
     'naselje nekropola lokalitet potes groblje iskopavanje ' +
     'rekognosciranje praistorijsko neolitsko vinčansko vinča ' +
-    'karta galerija tabela filteri nalazište figurine').split(' ');
+    'karta galerija tabela filteri nalazište figurine muzej muzeja'
+    ).split(' ');
 
   var STRANE = {};
   STRANE_REČI.forEach(function (w) { if (w) STRANE[w] = 1; });
