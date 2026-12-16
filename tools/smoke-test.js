@@ -75,6 +75,30 @@ window.maplibregl = {
 window.URL.createObjectURL = () => 'blob:stub';
 window.URL.revokeObjectURL = () => {};
 
+/* Test je sinhron sve do pretrage na kraju, pa jsdom ne stiže do mikrozadataka:
+   zapisi MutationObserver-a (translit.js) bi se gomilali i držali u memoriji
+   svaku zamenjenu galeriju i tabelu. Pregledač ih isporučuje posle svakog
+   događaja; isto se ovde radi ručno, posle svakog dispatchEvent-a. */
+{
+  const posmatrači = [];
+  const IzvorniMO = window.MutationObserver;
+  window.MutationObserver = class extends IzvorniMO {
+    constructor(cb) { super(cb); this.__cb = cb; posmatrači.push(this); }
+  };
+  const isprazni = () => {
+    for (const o of posmatrači) {
+      const zapisi = o.takeRecords();
+      if (zapisi.length) o.__cb(zapisi, o);
+    }
+  };
+  const izvorniDispatch = window.EventTarget.prototype.dispatchEvent;
+  window.EventTarget.prototype.dispatchEvent = function (ev) {
+    const r = izvorniDispatch.call(this, ev);
+    isprazni();
+    return r;
+  };
+}
+
 /* Fetch za data/external-media.json u jsdom-u. */
 window.fetch = async (url) => {
   const u = String(url);
@@ -223,7 +247,13 @@ const slobodna = f => {
   const lic = META.licenses[f.license];
   return !!(lic && lic.free && (f.img || f.commons));
 };
-const saSlikom = s => nalazi(s).some(slobodna);
+/* Prikazuje se i slika čiji je autor lično dozvolio objavljivanje (licenca sa
+   `shown`), iako nije slobodna. */
+const prikaziva = f => {
+  const lic = META.licenses[f.license];
+  return !!(lic && (lic.free || lic.shown) && (f.img || f.commons));
+};
+const saSlikom = s => nalazi(s).some(prikaziva);
 /* Filter po državi grupiše po normalizovanoj vrednosti iz core.js (Kosovo ide
    pod Srbiju), a zapis zadržava izvorno polje `country`. */
 const drzava = s => META.countryGroups[s.country] || s.country;
@@ -778,7 +808,7 @@ for (const [key, brojač] of [
 /* --- 8. „Samo nalazišta sa slikom" --- */
 {
   const sa = SITES.filter(saSlikom).length;
-  ok(sa > 0 && sa < N, `nalazišta sa slobodnom slikom: ${sa} od ${N} — provera nema smisla`);
+  ok(sa > 0 && sa < N, `nalazišta sa prikazivom slikom: ${sa} od ${N} — provera nema smisla`);
   const cb = $('#only-img');
   cb.checked = true;
   cb.dispatchEvent(new window.Event('change', { bubbles: true }));
@@ -841,7 +871,7 @@ for (const [key, brojač] of [
   ok(karta, 'u galeriji nema ni jedne kartice sa slikom');
   const f = SITES.flatMap(s => s._finds || []).find(x => x.fid === karta.dataset.fid);
   ok(f, `predmet "${karta.dataset.fid}" iz galerije ne postoji u bazi`);
-  ok(f._free, 'prva kartica sa slikom treba da bude slobodna (CC)');
+  ok(f._show, 'prva kartica sa slikom treba da se sme prikazati (slobodna licenca ili dozvola autora)');
 
   klik(karta);
   ok(otvoreno.length === 0, `slobodna slika ne sme window.open (otvoreno=${otvoreno.length})`);

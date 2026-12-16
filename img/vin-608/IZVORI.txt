@@ -1,0 +1,11 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv | opis
+
+# --- Milorad Stojić ---
+# Fotografije i opisi Milorada Stojića (arheolog, autor knjiga o Medvednjaku i Belici), objavljeni
+# uz njegovu ličnu dozvolu. Izvori: njegove objave na Facebooku i knjige „Medvednjak" (HERAedu, 2019)
+# i „Belica" (HERAedu, 2018). U knjigama su kao fotografi navedeni i S. Milutinović-Leteći, M. Konrad,
+# N. Borić, N. Petrović, M. Todorović, Z. Štromar, M. Marković, S. Kostić, Ž. Milanović, M. Brajković,
+# A. Kapuran, R. Kraus i fototeka Narodnog muzeja u Smederevskoj Palanci.
+vin-608-stojic-stragari-kod-trstenika-neobicna-ke.jpg | Stragari (kod Trstenika), neobična keramička figurina, vinčanska kultura | Milorad Stojić | uz dozvolu autora | https://www.facebook.com/milorad.stojic.98/posts/pfbid0zX4EvgWo5e2X861dT4qSJorRTszqx625k5VRW4Cx8W5Cth2gLzApZW5uXWjokwkol | antropomorfna | pečena zemlja | vinčanska kultura |  |  | Stragari (kod Trstenika), neobična keramička figurina, vinčanska kultura. Opšrinije u knjizi Kruševac, kulturna stratigrafija praistorijskih nalazišta u zoni stave Zapadne Morave i Južne Morave, autora Milorada Stojića i Gordane Čađenović
+vin-608-stojic-dva-ginomorfna-reljefa-iz-stanista.jpg | Dva ginomorfna reljefa iz staništa stradalog u požaru, protostarčevačka ili starčevačka kultura… (1/2) | Milorad Stojić | uz dozvolu autora | https://www.facebook.com/milorad.stojic.98/posts/pfbid02GX89zxFaN6QXg5imUnQMBKeB9kDVfvrSF7ZFfP9zJ1z32PifNbRktPvPA215VSX1l | antropomorfna |  | starčevačka kultura |  |  | Dva ginomorfna reljefa iz staništa stradalog u požaru, protostarčevačka ili starčevačka kultura (pre približno 8 000 godina), Stragari. Opširnije u knjizi Kruševac, Milorada Stojića i Gordane Čađenovič
+vin-608-stojic-dva-ginomorfna-reljefa-iz-stanista-2.jpg | Dva ginomorfna reljefa iz staništa stradalog u požaru, protostarčevačka ili starčevačka kultura… (2/2) | Milorad Stojić | uz dozvolu autora | https://www.facebook.com/milorad.stojic.98/posts/pfbid02GX89zxFaN6QXg5imUnQMBKeB9kDVfvrSF7ZFfP9zJ1z32PifNbRktPvPA215VSX1l | antropomorfna |  | starčevačka kultura |  |  | Dva ginomorfna reljefa iz staništa stradalog u požaru, protostarčevačka ili starčevačka kultura (pre približno 8 000 godina), Stragari. Opširnije u knjizi Kruševac, Milorada Stojića i Gordane Čađenovič

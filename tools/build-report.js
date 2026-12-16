@@ -57,7 +57,7 @@ for (const s of S) {
 const problems = [];
 const seen = new Set();
 const fids = new Set();
-let predmeta = 0, slika = 0, samoLink = 0;
+let predmeta = 0, slika = 0, dozvola = 0, samoLink = 0;
 
 for (const s of S) {
   const err = m => problems.push(`${s.id} (${s.name}): ${m}`);
@@ -104,6 +104,10 @@ for (const s of S) {
     if (lic && lic.free) {
       if (!imaSliku) ferr('licenca je slobodna, ali nije navedena ni slika (img/commons) ni razlog');
       slika++;
+    } else if (lic && lic.shown) {
+      // Lična dozvola autora: slika se prikazuje, ali autor mora biti naveden.
+      if (!imaSliku) ferr('slika uz dozvolu autora nema img');
+      dozvola++;
     } else if (lic) {
       if (imaSliku) ferr('zaštićena fotografija ne sme imati ugrađenu sliku — samo srcUrl');
       if (!f.srcUrl) ferr('zaštićena fotografija mora imati srcUrl ka stranici izvora');
@@ -140,7 +144,7 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(`Provera integriteta: ${S.length} nalazišta i ${predmeta} predmeta ispravno ` +
-  `(${slika} sa slobodnom slikom, ${samoLink} samo sa vezom ka izvoru), ` +
+  `(${slika} sa slobodnom slikom, ${dozvola} sa slikom uz dozvolu autora, ${samoLink} samo sa vezom ka izvoru), ` +
   `${xrefs} unakrsnih referenci razrešeno.`);
 
 /* ==================== IZVEŠTAJ ==================== */
@@ -195,6 +199,7 @@ ${CUL_KEYS.map(c => {
 | Muzejskih zbirki bez dokumentovanog nalazišta | ${ZBIRKE.length} |
 | Predmeta u katalogu | **${predmeta}** |
 | Predmeta sa slobodnom slikom | ${slika} |
+| Predmeta sa slikom uz dozvolu autora | ${dozvola} |
 | Predmeta samo sa vezom ka izvoru | ${samoLink} |
 | Predmeta bez datovanja i inventarskog broja | ${bezPodataka} |
 | Objavljenih figurina ukupno (približno) | **${figurina.toLocaleString('sr-RS')}** |
@@ -215,13 +220,13 @@ ${Object.keys(META.findtypes).filter(k => FINDTYPE_COUNT[k])
 
 ### Licencni režim slika
 
-Nijedna slika u bazi ne postoji bez polja \`credit\` i \`license\`; generator prekida rad ako ih nema. Zaštićena fotografija ne sme imati ugrađenu sliku — samo vezu ka stranici izvora.
+Nijedna slika u bazi ne postoji bez polja \`credit\` i \`license\`; generator prekida rad ako ih nema. Zaštićena fotografija ne sme imati ugrađenu sliku — samo vezu ka stranici izvora. Izuzetak su fotografije čiji je autor lično dozvolio objavljivanje na ovom sajtu (\`uz dozvolu autora\`): one se prikazuju uz ime autora, ali nisu slobodne i ne broje se kao slobodne slike.
 
 | Licenca | Ugrađivanje | Predmeta |
 |---|---|---|
 ${Object.keys(META.licenses).map(k => {
   const n = svePredmeti.filter(({ f }) => f.license === k).length;
-  return `| \`${k}\` | ${META.licenses[k].free ? 'dopušteno' : 'samo veza ka izvoru'} | ${n} |`;
+  return `| \`${k}\` | ${META.licenses[k].free ? 'dopušteno' : META.licenses[k].shown ? 'uz ličnu dozvolu autora' : 'samo veza ka izvoru'} | ${n} |`;
 }).join('\n')}
 
 ---
@@ -256,7 +261,7 @@ for (const c of CUL_KEYS) {
       const fig = s.nfig ? `**${s.nfig}**` : '—';
       const predmetiTxt = (s.finds || []).length
         ? `<br><br>**Predmeti:** ${(s.finds || []).map(f =>
-            `${cell(f.title)} (${f.type}${f.h ? ', ' + f.h + ' cm' : ''}${META.licenses[f.license] && META.licenses[f.license].free ? ', slika' : ', bez slobodne slike'})`
+            `${cell(f.title)} (${f.type}${f.h ? ', ' + f.h + ' cm' : ''}${META.licenses[f.license] && META.licenses[f.license].free ? ', slika' : META.licenses[f.license] && META.licenses[f.license].shown ? ', slika uz dozvolu autora' : ', bez slobodne slike'})`
           ).join('; ')}`
         : '';
       const zb = `${cell(s.desc)}<br><br>**Iskopavanja:** ${cell(s.digs)}<br>**Čuva se:** ${cell(s.museum.join('; '))}` +
@@ -272,11 +277,11 @@ out += `
 
 ## Popis slika, autora i licenci
 
-Svaka slika u katalogu, sa autorom i licencom. Predmeti bez slobodne fotografije nose vezu ka stranici izvora i ovde su izostavljeni.
+Svaka slika u katalogu, sa autorom i licencom. Predmeti bez slobodne fotografije ili dozvole autora nose vezu ka stranici izvora i ovde su izostavljeni.
 
 | Predmet | Nalazište | Autor | Licenca |
 |---|---|---|---|
-${svePredmeti.filter(({ f }) => META.licenses[f.license] && META.licenses[f.license].free)
+${svePredmeti.filter(({ f }) => META.licenses[f.license] && (META.licenses[f.license].free || META.licenses[f.license].shown))
   .map(({ f, s }) => `| ${cell(f.title)} | ${cell(s.name)} | ${cell(f.credit)} | \`${f.license}\` |`).join('\n')}
 
 ---

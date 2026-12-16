@@ -71,6 +71,7 @@
         dating: im.dating || '',
         museum: im.museum || '',
         inv: im.inv || '',
+        desc: im.desc || '',
         img: im.path,
         credit: im.credit,
         license: im.license,
@@ -83,6 +84,9 @@
       var lokalna = f.img && f.img.indexOf('img/') === 0 ? f.img : '';
       var druga = (!lokalna && f.img) ? f.img : '';
       f._free = !!lic.free;
+      // _show: slika se sme prikazati (slobodna licenca ili lična dozvola
+      // autora). _free ostaje samo za slobodne licence (statistika, izvoz).
+      f._show = !!(lic.free || lic.shown);
       f._lic = lic;
       f._puna = lokalna || (lic.free ? (druga || (f.commons ? commonsThumb(f.commons, 1200) : '')) : '');
       f._mala = lokalna || (lic.free ? (druga || (f.commons ? commonsThumb(f.commons, 480) : '')) : '');
@@ -129,7 +133,7 @@
   function mediaRank(f) {
     if (f.img && f.img.indexOf('img/') === 0) return 3;
     if (f._free && f.commons) return 2;
-    if (f._free && f._mala) return 1;
+    if (f._show && f._mala) return 1;
     return 0;
   }
 
@@ -644,7 +648,7 @@
           (f.dating ? '<br><span data-lat>' + esc(f.dating) + '</span>' : '') +
           kontekst +
           (f.inv ? ' <span data-lat>' + esc(f.inv) + '</span>' : '') + '</div>' +
-        '<div class="flic">' + (f._free
+        '<div class="flic">' + (f._show
           ? '<span data-lat>' + esc(f.credit) + ' · ' + esc(f.license) + '</span>'
           : t('find.protected')) + '</div>' +
         findSourcesHtml(f) +
@@ -673,6 +677,7 @@
       '<span data-lat>' + esc(f._site.name) + '</span>, ' + esc(zemlja(f._site.country)) +
       (f.museum ? ' · <span data-lat>' + esc(f.museum) + '</span>' : '') +
       (f.inv ? ' <span data-lat>' + esc(f.inv) + '</span>' : '') + '<br>' +
+      (f.desc ? '<span class="lb-desc" data-lat>' + esc(f.desc) + '</span><br>' : '') +
       t('lightbox.foto') + '<span data-lat>' + esc(f.credit) + '</span>' + t('lightbox.license') +
       '<span data-lat>' + esc(f.license) + '</span>' +
       (f._izvor ? ' · <a href="' + esc(f._izvor) + '" target="_blank" rel="noopener">' + t('lightbox.source') + '</a>' : '');
@@ -1389,9 +1394,8 @@
       var cu = META.cultures[f._site.culture];
       var ft = META.findtypes[f.type] || { label: f.type, icon: '·' };
       var tip = ftLabel(f.type);
-      var mere = [f.material, f.h ? f.h + ' cm' : ''].filter(Boolean).join(' · ');
       var thumb = f._preview || f._mala;
-      var srcHint = !f._free && f._izvor
+      var srcHint = !f._show && f._izvor
         ? '<br><span class="gal-src">' + t('gal.open_source') + '</span>'
         : '';
       return '<div class="gal-card" data-fid="' + esc(f.fid) + '" data-site="' + esc(f._site.id) + '">' +
@@ -1403,12 +1407,10 @@
         '<div class="gal-body">' +
           '<h3 data-lat>' + esc(f.title) + '</h3>' +
           '<div class="site" data-lat>' + esc(f._site.name) + '</div>' +
-          '<div class="meta">' + ft.icon + ' ' + esc(tip) +
-            (mere ? '<br>' + esc(mere) : '') +
-            (f.dating ? '<br><span data-lat>' + esc(f.dating) + '</span>' : '') +
-            (f.museum ? '<br><span data-lat>' + esc(f.museum) + '</span>' : '') + '</div>' +
-          '<span class="gal-tag" style="background:' + cu.color + '22;color:' + cu.color + '">' + esc(cu.short) + '</span>' +
-          '<div class="lic">' + (f._free
+          '<div class="meta">' +
+            '<span class="gal-tag" style="background:' + cu.color + '22;color:' + cu.color + '">' + esc(cu.short) + '</span>' +
+            ft.icon + ' ' + esc(tip) + '</div>' +
+          '<div class="lic">' + (f._show
             ? t('gal.photo') + '<span data-lat>' + esc(f.credit) + '</span> · <span data-lat>' + esc(f.license) + '</span>'
             : t('gal.protected')) +
             srcHint + '</div>' +
@@ -1420,11 +1422,11 @@
       k.addEventListener('click', function () {
         var f = nadjiPredmet(k.dataset.site, k.dataset.fid);
         if (!f) return;
-        if (f._free && (f._puna || f._mala)) {
+        if (f._show && (f._puna || f._mala)) {
           otvoriSliku(f);
           return;
         }
-        if (!f._free && f._izvor) {
+        if (!f._show && f._izvor) {
           window.open(f._izvor, '_blank', 'noopener,noreferrer');
           return;
         }

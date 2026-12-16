@@ -199,8 +199,7 @@
       '</div>' +
       '<div class="gal-body">' +
         '<h3 data-lat>' + esc(title) + '</h3>' +
-        '<div class="meta">' + esc(t('gal.ext.hosted')) + '</div>' +
-        tag +
+        '<div class="meta">' + tag + esc(t('gal.ext.hosted')) + '</div>' +
         '<div class="lic"><span data-lat>' + esc(item.credit || platform) + '</span>' +
           '<br><a class="gal-src" href="' + esc(item.url) + '" target="_blank" rel="noopener noreferrer" data-lat>' +
           esc(t('gal.ext.open_source')) + '</a></div>' +

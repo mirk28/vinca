@@ -1,0 +1,10 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv | opis
+
+# --- Milorad Stojić ---
+# Fotografije i opisi Milorada Stojića (arheolog, autor knjiga o Medvednjaku i Belici), objavljeni
+# uz njegovu ličnu dozvolu. Izvori: njegove objave na Facebooku i knjige „Medvednjak" (HERAedu, 2019)
+# i „Belica" (HERAedu, 2018). U knjigama su kao fotografi navedeni i S. Milutinović-Leteći, M. Konrad,
+# N. Borić, N. Petrović, M. Todorović, Z. Štromar, M. Marković, S. Kostić, Ž. Milanović, M. Brajković,
+# A. Kapuran, R. Kraus i fototeka Narodnog muzeja u Smederevskoj Palanci.
+vin-003-stojic-selevac.jpg | Selevac (1/2) | Milorad Stojić | uz dozvolu autora | https://www.facebook.com/milorad.stojic.98/posts/pfbid05VhZ9ZBJC8AjoyFDvLKiDjUhE9qQLFMYfk6qaGvv4qfCH1R6gswY31CvhRghdBzal | nakit | kost | vinčanska kultura |  |  | Selevac. Veliko vinčansko naselje. Grupni nalaz ogrlice od puževa i antropomorfna figurina od istog matrerijaloa čako grupni nalaz figurina sa Medvednjaka - Porodica sa Medvednjaka. kao i predmet od kosti koji je možda služio za astronommska posmatranja.
+vin-003-stojic-selevac-2.jpg | Selevac (2/2) | Milorad Stojić | uz dozvolu autora | https://www.facebook.com/milorad.stojic.98/posts/pfbid05VhZ9ZBJC8AjoyFDvLKiDjUhE9qQLFMYfk6qaGvv4qfCH1R6gswY31CvhRghdBzal | nakit | kost | vinčanska kultura |  |  | Selevac. Veliko vinčansko naselje. Grupni nalaz ogrlice od puževa i antropomorfna figurina od istog matrerijaloa čako grupni nalaz figurina sa Medvednjaka - Porodica sa Medvednjaka. kao i predmet od kosti koji je možda služio za astronommska posmatranja.

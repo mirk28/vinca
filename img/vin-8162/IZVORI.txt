@@ -1,0 +1,9 @@
+# fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv | opis
+
+# --- Milorad Stojić ---
+# Fotografije i opisi Milorada Stojića (arheolog, autor knjiga o Medvednjaku i Belici), objavljeni
+# uz njegovu ličnu dozvolu. Izvori: njegove objave na Facebooku i knjige „Medvednjak" (HERAedu, 2019)
+# i „Belica" (HERAedu, 2018). U knjigama su kao fotografi navedeni i S. Milutinović-Leteći, M. Konrad,
+# N. Borić, N. Petrović, M. Todorović, Z. Štromar, M. Marković, S. Kostić, Ž. Milanović, M. Brajković,
+# A. Kapuran, R. Kraus i fototeka Narodnog muzeja u Smederevskoj Palanci.
+vin-8162-stojic-gravure-geometrijskog-tipa-na-kera.jpg | Gravure geometrijskog tipa na keramici vinčanske kilture sa lokaliteta Benska bara u Šapcu;… | Milorad Stojić | uz dozvolu autora | https://www.facebook.com/milorad.stojic.98/posts/pfbid0XX6LtdNRBpz4v6wKvg5i41uxycpq9aPjqTzzgqpJXpngEE5ZEeovmBvp57YiUAtPl | antropomorfna |  | vinčanska kultura |  |  | Gravure geometrijskog tipa na keramici vinčanske kilture sa lokaliteta Benska bara u Šapcu; opširnije u knjizi Šabac, Milorada Stojića i Mome Cerovića- Pojeidni stručnjaci smatraju da su u pitanju grafeme ("slova") vinčanske kulture. Izvesno je da su zaista u pitanju određeni znaci (koji nešto označavaju), ali još uvek nema čvrstih dokaza da bi moglo da se govori o slovima vinčanskog pisma.

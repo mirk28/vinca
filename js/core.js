@@ -251,6 +251,10 @@ window.VINCA.meta = {
     'CC BY-SA':                { label: 'CC BY-SA (verzija na stranici fajla)', free: true },
     'javno dobro':             { label: 'javno dobro (istekla zaštita)', free: true },
     'slobodna':                { label: 'slobodna licenca — uslovi na stranici fajla', free: true },
-    'zaštićeno':               { label: 'zaštićeno autorskim pravom — samo link ka izvoru', free: false }
+    'zaštićeno':               { label: 'zaštićeno autorskim pravom — samo link ka izvoru', free: false },
+    // Autor je lično dozvolio objavljivanje na ovom sajtu. Slika se prikazuje
+    // uz ime autora, ali nije slobodna: ne ulazi u brojanje slobodnih slika
+    // i ne sme se preuzimati za drugu upotrebu bez njegove dozvole.
+    'uz dozvolu autora':       { label: 'uz dozvolu autora — sva prava zadržana', free: false, shown: true }
   }
 };
