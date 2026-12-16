@@ -41,7 +41,7 @@ jobs:
       # SEO blok i iscrtana početna u index.html i sitemap.xml prave se iz
       # js/site.js; moraju biti regenerisani posle izmene tekstova.
       - name: SEO zaglavlje i sitemap su u koraku sa tekstovima
-        run: node tools/build-pages.js --check && git diff --exit-code -- index.html sitemap.xml
+        run: node tools/build-pages.js --check && git diff --exit-code -- index.html sitemap.xml data/dataset-meta.json
 
   objava:
     name: Objava na GitHub Pages

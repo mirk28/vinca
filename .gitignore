@@ -25,3 +25,6 @@ tools/gazetteer/_raw/
 /hu/
 /ru/
 /zh/
+/data/vinca-corpus.csv
+/data/vinca-corpus.geojson
+/data/vinca-corpus.json

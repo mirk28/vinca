@@ -12,7 +12,8 @@
  *   node tools/build-pages.js          → {page}.html u korenu (ćirilica),
  *                                        {lang}/index.html, {lang}/{page}.html,
  *                                        sr-cyr/* preusmerenja na stare adrese,
- *                                        sitemap.xml i SEO blok u index.html
+ *                                        sitemap.xml, SEO blok u index.html i
+ *                                        data/vinca-corpus.{csv,geojson,json}
  *   node tools/build-pages.js --check  → samo index.html i sitemap.xml, bez kopija
  *
  * GitHub Pages služi /en/map iz en/map.html, /en/ iz en/index.html i /map iz map.html. Kopije se
@@ -62,6 +63,128 @@ function loadTabs() {
 let tabText;
 try { tabText = loadTabs(); } catch (e) { tabText = (l, k) => k; }
 
+/* ------------------------------------------------------------ Baza --- */
+/* Ista baza koju učitava index.html (core.js + data-*.js), uz lokalne slike
+   kao predmete, kao u app.js. Iz nje nastaju stalni fajlovi za preuzimanje
+   i Dataset u JSON-LD. */
+const IZVOZ = require(path.join(ROOT, 'js', 'export.js'));
+function loadDb() {
+  const files = [...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
+    .matchAll(/<script src="js\/([^"]+)"><\/script>/g)].map(m => m[1])
+    .filter(f => f === 'core.js' || /^data-/.test(f));
+  const sandbox = { window: {} };
+  vm.createContext(sandbox);
+  for (const f of files) {
+    vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'), sandbox, { filename: f });
+  }
+  const db = sandbox.window.VINCA;
+  return IZVOZ.withLocalImages(db.sites, db.images, site.ORIGIN)
+    .sort((x, y) => x.id.localeCompare(y.id));
+}
+const SITES = loadDb();
+const DATA_JSON = IZVOZ.json(SITES);
+
+/* Datum izmene baze: menja se samo kad se promeni sadržaj izvoza, da
+   provera u CI-ju (--check) ne pada svaki dan. Čuva se u data/dataset-meta.json. */
+function datasetMeta() {
+  const hash = require('crypto').createHash('sha256').update(DATA_JSON.replace(/\r\n/g, '\n')).digest('hex').slice(0, 16);
+  const metaPath = path.join(ROOT, 'data', 'dataset-meta.json');
+  let meta = null;
+  try { meta = JSON.parse(fs.readFileSync(metaPath, 'utf8')); } catch (e) { /* prvi put */ }
+  if (!meta || meta.hash !== hash) {
+    meta = { hash, dateModified: new Date().toISOString().slice(0, 10) };
+    fs.mkdirSync(path.dirname(metaPath), { recursive: true });
+    fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2) + '\n');
+  }
+  return meta;
+}
+const DS_META = datasetMeta();
+
+/* Godina p.n.e. u ISO 8601 (astronomsko brojanje: 1. p.n.e. = 0000). */
+function isoYear(y) {
+  const a = y < 0 ? y + 1 : y;
+  return (a < 0 ? '-' : '') + String(Math.abs(a)).padStart(4, '0');
+}
+
+const DS_STATS = (() => {
+  /* Okvir karte bez muzejskih zbirki van terena (Klivlend, Kijev…). */
+  const teren = SITES.filter(s => s.sitetype !== 'zbirka');
+  const r2 = n => Math.round(n * 100) / 100;
+  return {
+    sites: SITES.length,
+    finds: SITES.reduce((a, s) => a + (s.finds || []).length, 0),
+    box: [r2(Math.min(...teren.map(s => s.lat))), r2(Math.min(...teren.map(s => s.lon))),
+      r2(Math.max(...teren.map(s => s.lat))), r2(Math.max(...teren.map(s => s.lon)))].join(' '),
+    temporal: isoYear(Math.min(...SITES.map(s => s.from))) + '/' + isoYear(Math.max(...SITES.map(s => s.to)))
+  };
+})();
+
+const AUTHOR = {
+  '@type': 'Person',
+  '@id': site.ORIGIN + '/#autor',
+  name: 'Marko Mihajlović',
+  alternateName: 'Marko Mihajlovic'
+};
+
+const DATA_FILES = [
+  { file: 'vinca-corpus.csv', mime: 'text/csv', text: () => '﻿' + IZVOZ.csv(SITES) },
+  { file: 'vinca-corpus.geojson', mime: 'application/geo+json', text: () => IZVOZ.geojson(SITES) },
+  { file: 'vinca-corpus.json', mime: 'application/json', text: () => DATA_JSON }
+];
+
+/* WebSite + Dataset + autor, na jeziku stranice. */
+function graphLd(L) {
+  const fill = { sites: DS_STATS.sites, finds: DS_STATS.finds };
+  const langs = [...new Set(site.LOCALES.map(l => l.startsWith('sr') ? 'sr' : l))];
+  const graph = [
+    AUTHOR,
+    {
+      '@type': 'WebSite',
+      '@id': site.ORIGIN + '/#site',
+      url: site.ORIGIN + '/',
+      name: 'Vinča — koreni evropske civilizacije',
+      alternateName: ['Винча — корени европске цивилизације', 'Vinča — roots of European civilization'],
+      inLanguage: langs,
+      author: { '@id': AUTHOR['@id'] },
+      publisher: { '@id': AUTHOR['@id'] }
+    },
+    {
+      '@type': 'Dataset',
+      '@id': site.ORIGIN + '/#dataset',
+      name: 'VINČA-CORPUS — ' + T(L, 'ds.title'),
+      alternateName: 'VINČA-CORPUS',
+      description: site.text(L, 'ds.desc', fill, L === 'sr-cyr' ? toCyr : null),
+      url: site.pageUrl(L, 'home'),
+      inLanguage: site.HREFLANG[L],
+      creator: { '@id': AUTHOR['@id'] },
+      publisher: { '@id': AUTHOR['@id'] },
+      creditText: 'Marko Mihajlović, VINČA-CORPUS (vinca.do.rs), CC BY 4.0',
+      license: 'https://creativecommons.org/licenses/by/4.0/',
+      isAccessibleForFree: true,
+      dateModified: DS_META.dateModified,
+      keywords: ['Vinča', 'neolit', 'Neolithic', 'figurine', 'arheologija', 'archaeology', 'Balkan',
+        'Starčevo', 'Lepenski Vir', 'Butmir', 'Hamangia', 'Cucuteni', 'Karanovo', 'Gumelnița', 'Vučedol'],
+      spatialCoverage: {
+        '@type': 'Place',
+        name: 'Balkan',
+        geo: { '@type': 'GeoShape', box: DS_STATS.box }
+      },
+      temporalCoverage: DS_STATS.temporal,
+      variableMeasured: ['culture', 'phase', 'dating (from–to, years BCE)', 'site type', 'country', 'region',
+        'latitude', 'longitude', 'location confidence', 'published figurine count', 'excavations',
+        'museum', 'catalogued objects', 'sources'],
+      distribution: DATA_FILES.map(d => ({
+        '@type': 'DataDownload',
+        encodingFormat: d.mime,
+        contentUrl: site.ORIGIN + '/data/' + d.file
+      }))
+    }
+  ];
+  return '<script type="application/ld+json">' +
+    JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') +
+    '</script>';
+}
+
 const esc = site.esc;
 const T = (L, key) => site.text(L, key, null, toCyr);
 
@@ -101,6 +224,7 @@ function seoBlock(L, page, canonical) {
     '<meta name="twitter:description" content="' + esc(desc) + '">',
     '<meta name="twitter:image" content="' + site.ORIGIN + '/assets/og-image.jpg">'
   );
+  lines.push(graphLd(L));
   if (page === 'home') {
     /* Pitanja sa početne kao FAQPage: odgovori koje pretraživači i AI
        asistenti mogu da citiraju, na jeziku te stranice. */
@@ -200,6 +324,12 @@ if (!onlyRoot) {
       n++;
     }
   }
+}
+
+/* Stalni fajlovi baze za preuzimanje (Dataset.distribution). Ne čuvaju se
+   u repozitorijumu; pravi ih korak objave, kao i stranice. */
+if (!onlyRoot) {
+  for (const d of DATA_FILES) fs.writeFileSync(path.join(ROOT, 'data', d.file), d.text());
 }
 
 /* sitemap.xml sa hreflang alternativama za svaku stranicu. */

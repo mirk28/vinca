@@ -125,7 +125,9 @@
     'home.q9': 'Šta nudi vinca.do.rs?',
     'home.a9': 'Besplatnu interaktivnu kartu sa više od 700 neolitskih nalazišta i muzeja Balkana, katalog predmeta sa slikama pod slobodnim licencama, tabele i statistiku. Uz svaki zapis navedeni su izvor i literatura, a podaci se mogu preuzeti pod licencom CC BY 4.0.',
     'home.faq_src': 'Izvori: Radivojević i sar. 2010 i 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Podaci: CC BY 4.0 · Slike: licenca navedena uz svaku · Podloga karte: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Podaci: CC BY 4.0 · Slike: licenca navedena uz svaku · Podloga karte: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'neolitska nalazišta i plastika Balkana',
+    'ds.desc': 'Katalog neolitskih nalazišta Balkana sa antropomorfnom i zoomorfnom plastikom: vinčanska kultura, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița i Vučedol. Obuhvata {sites} nalazišta i zbirki i {finds} predmeta u katalogu, sa koordinatama, datovanjem, slikama i izvorima.'
   };
 
   STR.en = {
@@ -208,7 +210,9 @@
     'home.q9': 'What does vinca.do.rs offer?',
     'home.a9': 'A free interactive map of more than 700 Neolithic sites and museums of the Balkans, a catalogue of objects with freely licensed images, tables and statistics. Every record lists its source and literature, and the data can be downloaded under a CC BY 4.0 licence.',
     'home.faq_src': 'Sources: Radivojević et al. 2010 and 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Data: CC BY 4.0 · Images: licence given with each · Basemap: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Data: CC BY 4.0 · Images: licence given with each · Basemap: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Neolithic sites and figurative art of the Balkans',
+    'ds.desc': 'Catalogue of Neolithic sites of the Balkans with anthropomorphic and zoomorphic figurines: the Vinča culture, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița and Vučedol. It covers {sites} sites and collections and {finds} catalogued objects, with coordinates, dating, images and sources.'
   };
 
   STR.de = {
@@ -291,7 +295,9 @@
     'home.q9': 'Was bietet vinca.do.rs?',
     'home.a9': 'Eine kostenlose interaktive Karte mit mehr als 700 neolithischen Fundorten und Museen des Balkans, einen Objektkatalog mit frei lizenzierten Bildern, Tabellen und Statistiken. Zu jedem Eintrag sind Quelle und Literatur angegeben; die Daten stehen unter CC BY 4.0 zum Download bereit.',
     'home.faq_src': 'Quellen: Radivojević u. a. 2010 und 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Daten: CC BY 4.0 · Bilder: Lizenz jeweils angegeben · Karte: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Daten: CC BY 4.0 · Bilder: Lizenz jeweils angegeben · Karte: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Neolithische Fundstellen und Plastik des Balkans',
+    'ds.desc': 'Katalog neolithischer Fundstellen des Balkans mit anthropomorpher und zoomorpher Plastik: Vinča-Kultur, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița und Vučedol. Er umfasst {sites} Fundstellen und Sammlungen sowie {finds} katalogisierte Objekte, mit Koordinaten, Datierung, Bildern und Quellen.'
   };
 
   STR.it = {
@@ -374,7 +380,9 @@
     'home.q9': 'Che cosa offre vinca.do.rs?',
     'home.a9': 'Una mappa interattiva gratuita con oltre 700 siti neolitici e musei dei Balcani, un catalogo di oggetti con immagini a licenza libera, tabelle e statistiche. Ogni scheda indica fonte e bibliografia, e i dati si possono scaricare con licenza CC BY 4.0.',
     'home.faq_src': 'Fonti: Radivojević et al. 2010 e 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Dati: CC BY 4.0 · Immagini: licenza indicata per ciascuna · Mappa: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Dati: CC BY 4.0 · Immagini: licenza indicata per ciascuna · Mappa: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Siti neolitici e plastica figurativa dei Balcani',
+    'ds.desc': 'Catalogo dei siti neolitici dei Balcani con plastica antropomorfa e zoomorfa: cultura di Vinča, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița e Vučedol. Comprende {sites} siti e collezioni e {finds} oggetti catalogati, con coordinate, datazioni, immagini e fonti.'
   };
 
   STR.fr = {
@@ -457,7 +465,9 @@
     'home.q9': 'Que propose vinca.do.rs ?',
     'home.a9': 'Une carte interactive gratuite de plus de 700 sites néolithiques et musées des Balkans, un catalogue d’objets avec des images sous licence libre, des tableaux et des statistiques. Chaque fiche indique sa source et sa bibliographie, et les données sont téléchargeables sous licence CC BY 4.0.',
     'home.faq_src': 'Sources : Radivojević et al. 2010 et 2013 ; Winn 1981 ; Gimbutas 1991 ; Srejović 1969 ; Haarmann 1996.',
-    'home.foot': 'Données : CC BY 4.0 · Images : licence indiquée pour chacune · Fond de carte : OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Données : CC BY 4.0 · Images : licence indiquée pour chacune · Fond de carte : OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Sites néolithiques et plastique figurative des Balkans',
+    'ds.desc': 'Catalogue des sites néolithiques des Balkans livrant une plastique anthropomorphe et zoomorphe : culture de Vinča, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița et Vučedol. Il recense {sites} sites et collections et {finds} objets catalogués, avec coordonnées, datations, images et sources.'
   };
 
   STR.ro = {
@@ -540,7 +550,9 @@
     'home.q9': 'Ce oferă vinca.do.rs?',
     'home.a9': 'O hartă interactivă gratuită cu peste 700 de situri neolitice și muzee din Balcani, un catalog de obiecte cu imagini sub licență liberă, tabele și statistici. Fiecare înregistrare își indică sursa și bibliografia, iar datele pot fi descărcate sub licența CC BY 4.0.',
     'home.faq_src': 'Surse: Radivojević et al. 2010 și 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Date: CC BY 4.0 · Imagini: licența este indicată la fiecare · Hartă de bază: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Date: CC BY 4.0 · Imagini: licența este indicată la fiecare · Hartă de bază: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Situri neolitice și plastica Balcanilor',
+    'ds.desc': 'Catalog al siturilor neolitice din Balcani cu plastică antropomorfă și zoomorfă: cultura Vinča, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița și Vučedol. Cuprinde {sites} situri și colecții și {finds} obiecte catalogate, cu coordonate, datări, imagini și surse.'
   };
 
   STR.bg = {
@@ -623,7 +635,9 @@
     'home.q9': 'Какво предлага vinca.do.rs?',
     'home.a9': 'Безплатна интерактивна карта на над 700 неолитни обекта и музея на Балканите, каталог на предмети с изображения под свободни лицензи, таблици и статистика. При всеки запис са посочени източникът и литературата, а данните могат да се изтеглят под лиценз CC BY 4.0.',
     'home.faq_src': 'Източници: Radivojević et al. 2010 и 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Данни: CC BY 4.0 · Изображения: лицензът е посочен при всяко · Картна основа: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Данни: CC BY 4.0 · Изображения: лицензът е посочен при всяко · Картна основа: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Неолитни обекти и пластика на Балканите',
+    'ds.desc': 'Каталог на неолитните обекти на Балканите с антропоморфна и зооморфна пластика: културите Винча, Старчево, Лепенски вир, Бутмир, Хаманджия, Кукутени, Караново–Гумелница и Вучедол. Обхваща {sites} обекта и сбирки и {finds} каталогизирани предмета, с координати, датировки, изображения и източници.'
   };
 
   STR.hu = {
@@ -706,7 +720,9 @@
     'home.q9': 'Mit kínál a vinca.do.rs?',
     'home.a9': 'Ingyenes interaktív térképet a Balkán több mint 700 újkőkori lelőhelyével és múzeumával, tárgykatalógust szabad licencű képekkel, táblázatokat és statisztikát. Minden rekordnál fel van tüntetve a forrás és a szakirodalom, az adatok pedig CC BY 4.0 licenc alatt letölthetők.',
     'home.faq_src': 'Források: Radivojević és mtsai 2010 és 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Adatok: CC BY 4.0 · Képek: a licenc mindegyiknél fel van tüntetve · Alaptérkép: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Adatok: CC BY 4.0 · Képek: a licenc mindegyiknél fel van tüntetve · Alaptérkép: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'A Balkán neolitikus lelőhelyei és plasztikája',
+    'ds.desc': 'A Balkán neolitikus lelőhelyeinek katalógusa antropomorf és zoomorf plasztikával: Vinča-kultúra, Starčevo, Lepenski Vir, Butmir, Hamangia, Cucuteni, Karanovo–Gumelnița és Vučedol. {sites} lelőhelyet és gyűjteményt, valamint {finds} katalogizált tárgyat tartalmaz koordinátákkal, keltezéssel, képekkel és forrásokkal.'
   };
 
   STR.ru = {
@@ -789,7 +805,9 @@
     'home.q9': 'Что предлагает vinca.do.rs?',
     'home.a9': 'Бесплатную интерактивную карту более чем 700 неолитических памятников и музеев Балкан, каталог предметов с изображениями под свободными лицензиями, таблицы и статистику. У каждой записи указаны источник и литература, а данные можно скачать по лицензии CC BY 4.0.',
     'home.faq_src': 'Источники: Radivojević et al. 2010 и 2013; Winn 1981; Gimbutas 1991; Srejović 1969; Haarmann 1996.',
-    'home.foot': 'Данные: CC BY 4.0 · Изображения: лицензия указана у каждого · Подложка: OpenFreeMap, © OpenStreetMap'
+    'home.foot': 'Данные: CC BY 4.0 · Изображения: лицензия указана у каждого · Подложка: OpenFreeMap, © OpenStreetMap',
+    'ds.title': 'Неолитические памятники и пластика Балкан',
+    'ds.desc': 'Каталог неолитических памятников Балкан с антропоморфной и зооморфной пластикой: культура Винча, Старчево, Лепенски-Вир, Бутмир, Хаманджия, Кукутени, Караново–Гумельница и Вучедол. Памятников и собраний: {sites}; предметов в каталоге: {finds}. С координатами, датировками, изображениями и источниками.'
   };
 
   STR.zh = {
@@ -872,7 +890,9 @@
     'home.q9': 'vinca.do.rs 提供什么？',
     'home.a9': '一张免费的交互式地图，收录巴尔干700多处新石器时代遗址和博物馆；一份附有自由许可图片的器物目录；以及表格和统计。每条记录都注明来源和参考文献，数据可按 CC BY 4.0 许可下载。',
     'home.faq_src': '来源：Radivojević 等 2010 与 2013；Winn 1981；Gimbutas 1991；Srejović 1969；Haarmann 1996。',
-    'home.foot': '数据：CC BY 4.0 · 图片：各附许可 · 底图：OpenFreeMap，© OpenStreetMap'
+    'home.foot': '数据：CC BY 4.0 · 图片：各附许可 · 底图：OpenFreeMap，© OpenStreetMap',
+    'ds.title': '巴尔干新石器时代遗址与塑像',
+    'ds.desc': '巴尔干新石器时代遗址目录，收录人形与动物形塑像：温查文化、斯塔切沃、莱彭斯基维尔、布特米尔、哈曼吉亚、库库特尼、卡拉诺沃–古梅尔尼察和武切多尔。共收录{sites}处遗址与藏品、{finds}件目录器物，附坐标、年代、图片和出处。'
   };
 
   function dictKey(locale) {
