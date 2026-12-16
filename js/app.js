@@ -1746,40 +1746,18 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   }
 
-  function izvozniZapis(s) {
-    var o = {};
-    Object.keys(s).forEach(function (k) { if (k.charAt(0) !== '_') o[k] = s[k]; });
-    return o;
-  }
+  var IZVOZ = window.VINCA_EXPORT;
 
   $('#exp-csv').addEventListener('click', function () {
-    var cols = ['id', 'name', 'local', 'culture', 'phase', 'from', 'to', 'sitetype', 'country', 'region',
-                'lat', 'lon', 'conf', 'nfig', 'digs', 'museum', 'desc', 'finds', 'src'];
-    var q = function (v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; };
-    var csv = cols.join(';') + '\n' + state.filtered.map(function (s) {
-      return cols.map(function (c) {
-        if (c === 'src' || c === 'museum') return q((s[c] || []).join(' | '));
-        if (c === 'finds') return q((s.finds || []).map(function (f) { return f.title; }).join(' | '));
-        return q(s[c]);
-      }).join(';');
-    }).join('\n');
-    download('vinca-corpus.csv', csv, 'text/csv');
+    download('vinca-corpus.csv', IZVOZ.csv(state.filtered), 'text/csv');
   });
 
   $('#exp-json').addEventListener('click', function () {
-    download('vinca-corpus.json', JSON.stringify(state.filtered.map(izvozniZapis), null, 2), 'application/json');
+    download('vinca-corpus.json', IZVOZ.json(state.filtered), 'application/json');
   });
 
   $('#exp-geojson').addEventListener('click', function () {
-    var gj = {
-      type: 'FeatureCollection',
-      features: state.filtered.map(function (s) {
-        var props = izvozniZapis(s);
-        delete props.lat; delete props.lon;
-        return { type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] }, properties: props };
-      })
-    };
-    download('vinca-corpus.geojson', JSON.stringify(gj, null, 2), 'application/geo+json');
+    download('vinca-corpus.geojson', IZVOZ.geojson(state.filtered), 'application/geo+json');
   });
 
   /* ======================= FIOKA I LEGENDA ======================= */
