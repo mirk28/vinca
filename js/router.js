@@ -2,7 +2,7 @@
 (function () {
   var LANGS = {
     'sr-cyr': 1, 'sr-lat': 1,
-    en: 1, de: 1, it: 1, fr: 1, ru: 1, zh: 1
+    en: 1, de: 1, it: 1, fr: 1, ro: 1, bg: 1, hu: 1, ru: 1, zh: 1
   };
 
   var PAGES = {

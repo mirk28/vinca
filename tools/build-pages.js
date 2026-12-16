@@ -38,7 +38,7 @@ function loadTranslit() {
 }
 const toCyr = loadTranslit();
 
-/* Nazivi tabova (za kartice na početnoj) iz js/i18n.js i i18n-locales.js. */
+/* Nazivi tabova (za kartice na početnoj) iz js/i18n.js i rečnika stranih jezika. */
 function loadTabs() {
   const sandbox = {
     window: {}, localStorage: { getItem() { return null; }, setItem() {} },
@@ -50,7 +50,7 @@ function loadTabs() {
   };
   sandbox.window = Object.assign(sandbox.window, sandbox);
   vm.createContext(sandbox);
-  for (const f of ['i18n.js', 'i18n-locales.js']) {
+  for (const f of ['i18n.js', 'i18n-locales.js', 'i18n-ro.js', 'i18n-bg.js', 'i18n-hu.js']) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', f), 'utf8'), sandbox);
   }
   const I = sandbox.window.VINCA_I18N;
@@ -165,7 +165,8 @@ function render(template, L, page, canonical) {
   /* Aktivan prikaz od prvog iscrtavanja, da strana ne blesne praznim. */
   html = html.replace(/(<section id="view-[a-z]+" class="view) active"/g, '$1"');
   html = html.replace('<section id="' + VIEW_ID[page] + '" class="view"', '<section id="' + VIEW_ID[page] + '" class="view active"');
-  html = html.replace(/<body[^>]*>/, page === 'home' ? '<body class="page-home">' : '<body>');
+  const bodyClass = { home: 'page-home no-filters', methodology: 'page-methodology no-filters' }[page];
+  html = html.replace(/<body[^>]*>/, bodyClass ? '<body class="' + bodyClass + '">' : '<body>');
   html = html.replace(/<div id="homewrap">[\s\S]*?<\/div><!--\/homewrap-->/,
     '<div id="homewrap">' + (page === 'home' ? homeContent(L) : '') + '</div><!--/homewrap-->');
   return html;
