@@ -24,6 +24,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, '..');
 const site = require(path.join(ROOT, 'js', 'site.js'));
@@ -188,6 +189,18 @@ function graphLd(L) {
 const esc = site.esc;
 const T = (L, key) => site.text(L, key, null, toCyr);
 
+/* Slika za deljenje: assets/og/{jezik}-{strana}.jpg iz tools/build-og.js.
+   Upit ?v= je deo heša sadržaja, da mreže povuku novu sliku kad se promeni. */
+function ogImage(L, page) {
+  const rel = 'assets/og/' + L + '-' + page + '.jpg';
+  const file = path.join(ROOT, rel);
+  if (!fs.existsSync(file)) {
+    throw new Error('Nema ' + rel + ': pokreni node tools/build-og.js');
+  }
+  const v = crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0, 8);
+  return site.ORIGIN + '/' + rel + '?v=' + v;
+}
+
 function seoBlock(L, page, canonical) {
   const titleLat = site.text(L === 'sr-cyr' ? 'sr-lat' : L, 'seo.' + page + '.title');
   const title = L === 'sr-cyr' ? toCyr(titleLat) : titleLat;
@@ -214,15 +227,18 @@ function seoBlock(L, page, canonical) {
   const alt = new Set(site.LOCALES.map(loc => site.OG_LOCALE[loc]));
   alt.delete(site.OG_LOCALE[L]);
   for (const og of alt) lines.push('<meta property="og:locale:alternate" content="' + og + '">');
+  const img = ogImage(L, page);
   lines.push(
-    '<meta property="og:image" content="' + site.ORIGIN + '/assets/og-image.jpg">',
+    '<meta property="og:image" content="' + img + '">',
+    '<meta property="og:image:type" content="image/jpeg">',
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
-    '<meta property="og:image:alt" content="' + esc(T(L, 'home.caption')) + '">',
+    '<meta property="og:image:alt" content="' + esc(title) + '">',
     '<meta name="twitter:card" content="summary_large_image">',
     '<meta name="twitter:title" content="' + esc(title) + '">',
     '<meta name="twitter:description" content="' + esc(desc) + '">',
-    '<meta name="twitter:image" content="' + site.ORIGIN + '/assets/og-image.jpg">'
+    '<meta name="twitter:image" content="' + img + '">',
+    '<meta name="twitter:image:alt" content="' + esc(title) + '">'
   );
   lines.push(graphLd(L));
   if (page === 'home') {
