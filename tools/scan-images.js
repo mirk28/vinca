@@ -10,11 +10,15 @@
  *   2. ubaciti fotografije (.jpg .jpeg .png .webp .avif)
  *   3. u istom folderu napraviti IZVORI.txt sa po jednim redom za svaku sliku:
  *
- *      fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv
+ *      fajl | naslov | autor | licenca | izvor | tip | materijal | datovanje | muzej | inv | opis
  *
  *      Prva četiri polja su obavezna. `licenca` mora biti jedan od ključeva iz
  *      META.licenses u js/core.js. `tip` je ključ iz META.findtypes i ako se
  *      izostavi uzima se „antropomorfna". Redovi koji počinju sa # su beleške.
+ *
+ *      `opis` je slobodan tekst autora fotografije (npr. opis iz njegove objave);
+ *      prikazuje se ispod slike. Znak | se u njemu ne sme pojaviti; novi pasus
+ *      se piše kao \n.
  *
  *      Poslednja četiri polja su opciona i namerno smeju ostati prazna: za veliki
  *      deo ovog materijala fotografija je jedino što postoji, pa se predmet
@@ -66,7 +70,7 @@ if (fs.existsSync(IMG)) {
       if (!t || t.startsWith('#')) return;
       const p = t.split('|').map(x => x.trim());
       const [fajl, naslov, credit, license, srcUrl, tip,
-             material, dating, museum, inv] = p;
+             material, dating, museum, inv, opis] = p;
       const gde = `img/${id}/IZVORI.txt red ${i + 1}`;
       if (p.length < 4 || !fajl || !naslov || !credit || !license) {
         problemi.push(`${gde}: potrebna su najmanje četiri polja — fajl | naslov | autor | licenca`);
@@ -92,7 +96,8 @@ if (fs.existsSync(IMG)) {
         material: material || '',
         dating: dating || '',
         museum: museum || '',
-        inv: inv || ''
+        inv: inv || '',
+        desc: (opis || '').replace(/\\n/g, '\n')
       });
     });
 

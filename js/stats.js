@@ -277,7 +277,9 @@
     sites.forEach(function (s) {
       finds += (s._finds && s._finds.length) || 0;
       if (s.nfig > 0) nfig += s.nfig;
-      images += (s._slike && s._slike.length) || 0;
+      // Samo slobodne licence: oznaka je „slobodnih slika". Slike objavljene
+      // uz ličnu dozvolu autora vide se u galeriji, ali se ovde ne broje.
+      (s._slike || []).forEach(function (f) { if (f._free) images++; });
       if (s._drzava) countries[s._drzava] = 1;
       (s.museum || []).forEach(function (m) {
         if (m) museums[m] = 1;
