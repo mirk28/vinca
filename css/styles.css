@@ -1036,8 +1036,14 @@ td.ds { color: var(--fg-dim); max-width: 44ch; }
 
 .brand-mark img { width: 100%; height: 100%; display: block; border-radius: 11px; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
 
-/* Na početnoj nema filtera: traka i dugme za fioku se kriju. */
-body.page-home #sidebar, body.page-home #drawer-open, body.page-home #scrim { display: none !important; }
+/* Na početnoj i metodologiji nema filtera: traka i dugme za fioku se kriju. */
+body.no-filters #sidebar, body.no-filters #drawer-open, body.no-filters #scrim { display: none !important; }
+/* Metodologija: tekst centriran u punoj širini. */
+body.page-methodology #aboutwrap { margin-left: auto; margin-right: auto; }
+/* Bugarski naslov je najduži (ćirilica, član): manji font da ostane u jednom redu. */
+@media (min-width: 1061px) {
+  html[lang="bg"] .brand h1 { font-size: 19.5px; }
+}
 #view-home { overflow-y: auto; overflow-x: hidden; scroll-behavior: smooth; }
 /* Srednje širine: podnaslov brenda i razmaci tabova se skraćuju pre nego što
    bi zaglavlje prešlo u dva reda. */

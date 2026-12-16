@@ -267,7 +267,7 @@
     if (strani && window.VINCA_I18N && window.VINCA_I18N.tekući) {
       var code = window.VINCA_I18N.tekući();
       document.documentElement.lang = ({
-        en: 'en', de: 'de', it: 'it', fr: 'fr', ru: 'ru', zh: 'zh-Hans'
+        en: 'en', de: 'de', it: 'it', fr: 'fr', ro: 'ro', bg: 'bg', hu: 'hu', ru: 'ru', zh: 'zh-Hans'
       })[code] || 'en';
     } else {
       document.documentElement.lang = pismo === 'cyr' ? 'sr-Cyrl' : 'sr-Latn';

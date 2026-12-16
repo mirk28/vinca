@@ -1,4 +1,4 @@
-/* JEZIK — sučelje (sr / en / de / it / fr / ru / zh)
+/* JEZIK — sučelje (sr / en / de / it / fr / ro / bg / hu / ru / zh)
  *
  * Katalog (name, local, digs, museum, src, phase) ostaje na srpskom/izvornom.
  * Opisi: desc + descEn (+ opcioni descDe…); strani jezici padaju na descEn.
@@ -10,13 +10,16 @@
 
   var KEY = 'vinca.lang';
   var lang = 'sr';
-  var FOREIGN = { en: 1, de: 1, it: 1, fr: 1, ru: 1, zh: 1 };
+  var FOREIGN = { en: 1, de: 1, it: 1, fr: 1, ro: 1, bg: 1, hu: 1, ru: 1, zh: 1 };
   var HTML_LANG = {
     sr: 'sr-Latn',
     en: 'en',
     de: 'de',
     it: 'it',
     fr: 'fr',
+    ro: 'ro',
+    bg: 'bg',
+    hu: 'hu',
     ru: 'ru',
     zh: 'zh-Hans'
   };
@@ -25,6 +28,9 @@
     de: 'De',
     it: 'It',
     fr: 'Fr',
+    ro: 'Ro',
+    bg: 'Bg',
+    hu: 'Hu',
     ru: 'Ru',
     zh: 'Zh'
   };
@@ -814,6 +820,9 @@
       de: 'de-DE',
       it: 'it-IT',
       fr: 'fr-FR',
+      ro: 'ro-RO',
+      bg: 'bg-BG',
+      hu: 'hu-HU',
       ru: 'ru-RU',
       zh: 'zh-CN'
     })[code] || 'en-GB';

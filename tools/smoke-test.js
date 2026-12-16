@@ -364,9 +364,16 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
      $('#lang-select option[value="de"]') &&
      $('#lang-select option[value="it"]') &&
      $('#lang-select option[value="fr"]') &&
+     $('#lang-select option[value="ro"]') &&
+     $('#lang-select option[value="bg"]') &&
+     $('#lang-select option[value="hu"]') &&
      $('#lang-select option[value="ru"]') &&
      $('#lang-select option[value="zh"]'),
-    'padajući meni nema opcije SR ћир / SR lat / EN / DE / IT / FR / RU / ZH');
+    'padajući meni nema opcije SR ћир / SR lat / EN / DE / IT / FR / RO / BG / HU / RU / ZH');
+  for (const f of ['i18n-ro.js', 'i18n-bg.js', 'i18n-hu.js']) {
+    ok(FILES.includes(f) && FILES.indexOf('i18n.js') < FILES.indexOf(f),
+      `index.html ne učitava ${f} posle i18n.js`);
+  }
 
   ok(FILES.includes('i18n-locales.js'), 'index.html ne učitava i18n-locales.js');
   ok(FILES.indexOf('i18n.js') < FILES.indexOf('i18n-locales.js'),
@@ -397,6 +404,16 @@ const predmetaGal = lista => lista.reduce((n, s) => n + galFinds(s).length, 0);
     ok($('#lang-select').value === 'de',
       `padajući meni nije na DE: "${$('#lang-select').value}"`);
     ok(window.VINCA_I18N.isForeign(), 'DE nije označen kao strani jezik');
+
+    for (const [code, mapa] of [['ro', 'Hartă'], ['bg', 'Карта'], ['hu', 'Térkép']]) {
+      setLocale(code);
+      ok($('#tab-map').textContent === mapa,
+        `${code.toUpperCase()} ne menja jezičak karte: "${$('#tab-map').textContent}"`);
+      ok(window.document.documentElement.lang === code,
+        `html[lang] nije ${code}: "${window.document.documentElement.lang}"`);
+      ok($('#lang-select').value === code,
+        `padajući meni nije na ${code}: "${$('#lang-select').value}"`);
+    }
 
     setLocale('zh');
     ok($('#tab-map').textContent.length > 0 && $('#tab-map').textContent !== 'Karta' &&
@@ -1057,6 +1074,14 @@ const pretraga = async (v, najmanje, opis) => {
   ok(window.location.pathname === '/en/map' && $('#view-map').classList.contains('active') &&
      !window.document.body.classList.contains('page-home'),
     `klik na Kartu sa početne ne otvara mapu: ${window.location.pathname}`);
+  ok(!window.document.body.classList.contains('no-filters'),
+    'karta ne sme da sakrije filtere');
+
+  klik($('#tab-about'));
+  ok($('#view-about').classList.contains('active') &&
+     window.document.body.classList.contains('no-filters') &&
+     window.document.body.classList.contains('page-methodology'),
+    'metodologija mora da sakrije traku sa filterima (body.no-filters)');
 
   R.navigate('en', 'statistics', { replace: true });
   klik($('#tab-gallery'));
@@ -1087,6 +1112,9 @@ const pretraga = async (v, najmanje, opis) => {
     load2('core.js');
     load2('i18n.js');
     load2('i18n-locales.js');
+    load2('i18n-ro.js');
+    load2('i18n-bg.js');
+    load2('i18n-hu.js');
     load2('router.js');
     ok(w2.VINCA_I18N.localeCode() === 'en',
       `deep link ne postavlja EN: ${w2.VINCA_I18N && w2.VINCA_I18N.localeCode()}`);
